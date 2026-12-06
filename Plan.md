@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 0 accepted. Phase 1 sky prototypes authorized on 2026-12-06 (Asia/Taipei).
+**Status:** Phase 1 accepted. Phase 2 authorized on 2026-12-06 and the Phase 2.1 navigation and data refinements authorized on 2026-12-07 (Asia/Taipei).
 
-**Current review gate:** Gate 1. See `AGENTS.md` for the active scope.
+**Current review gate:** Gate 2. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -57,9 +57,9 @@ The architecture should allow future paintings as independent worlds, but only *
 
 1. Which IGN DEM product, map period, coordinate extent and elevation resolution to use for future distant ridge profiles, and how to adapt the independently authored playable landscape.
 2. Which source code (if any) to reuse, and which techniques are cleanly independently implementable. No upstream repository is selected yet.
-3. Sky method (texture, procedural or hybrid), renderer, hardware/browser targets, FPS and memory/download budgets.
-4. Exact ground scale, road width/grade, walking speed, player/camera mode, map/HUD and mobile scope.
-5. Exact church reference, number of individually authored houses, asset palette, material style and whether any interiors are needed.
+3. Review hardware targets and working FPS, memory and download budgets for the accepted C Hybrid WebGL 2 baseline.
+4. Exact ground scale, road width/grade, camera parameters, map/HUD and mobile scope.
+5. Exact church reference, detailed model designs, asset palette, material specifics and whether any interiors are needed.
 6. Question positions, interaction distance, whether all markers appear concurrently, whether markers are hidden at the initial painting view, and whether an optional pure art mode is included.
 7. Final branding, translations, original painting image rights and deployment/release policy.
 
@@ -71,6 +71,12 @@ Record all proposals and approvals in `docs/decision-log.md`. Do not turn an unr
 - Implement and compare authored texture A, procedural B, and hybrid C. Test a bounded WebGPU/TSL comparison for the leading candidate where practical. C is a candidate and Gate 1 decides the production technique. Numerical targets remain provisional.
 - Use independently authored or rights-cleared sky assets. Link to MoMA for the original. Use a 1250 × 1000 controlled composition frame and responsive ordinary desktop viewing, with Chrome and Edge as priorities.
 - For later phases, use an independently authored playable landscape with IGN DEM-informed distant ridges. Preserve the painting's church silhouette with historically informed Provençal architectural details. Maintain the City/Maze assignment contract and decide file reuse authorization before Phase 6. Implementation of those later phases requires separate approval.
+
+### 2.5 Approved Gate 1 decisions
+
+- Use C Hybrid as the primary sky and A as the static fallback. Keep B and the C WebGPU/TSL experiment available for comparison. Use the existing WebGL 2/GLSL renderer and pinned local Three.js r187 modules for the primary path.
+- Preserve world-direction sky sampling, Original Painting View, desktop Chrome and Edge, fullscreen, Clean View, animation, quality and diagnostics. The instructor accepted the artistic and interaction experience in Phase 1. Performance figures remain provisional and the final composition belongs to Phase 3.
+- Build Phase 2 with an authored walkable landscape, one descending road, two village branches, two transverse streets and preliminary 3D proxies. Derive distant profile evidence from bounded and attributed IGN data. Phase 2 work stops at Gate 2.
 
 ## 3. Spatial design and historical grounding
 
@@ -147,7 +153,7 @@ For each reference, record actual repository/author, commit or tag where accessi
 | B | Procedural shader/flow field and layered brush strokes | Flexible animation; difficult to match the painting; shader/device performance risk. |
 | C | Hybrid: authored base plus dynamic shader/brushstroke overlays | Potentially balances fidelity, motion and performance; compositing and seam complexity. |
 
-C is an initial recommendation, not a selected implementation. Later prototypes should compare all feasible alternatives, or justify any omission before implementation. The sky should be directional and effectively distant; player translation must not make stars drift or show near-field parallax. Avoid sky rotation tied to the camera, obvious texture seams, stretched poles, or flickering. The primary composition should remain recognizable even while strokes and halos move gently. Use one sky across all outdoor regions; mountains/buildings/trees should occlude it normally. Check the view from hillside, street, behind houses, and looking straight up. Include fixed-time screenshots, short motion samples and runtime performance evidence.
+Phase 1 compared all three options and the instructor selected C at Gate 1. The direction remains world-fixed during translation. Preserve seams, poles, recognizable celestial anchors, subtle motion and normal terrain, building and tree occlusion. Include fixed-time screenshots and runtime evidence at each applicable gate.
 
 ### 4.3 Architecture and asset strategy
 
@@ -180,11 +186,15 @@ Use one main update/render loop, independent education state and input/UI focus 
 - **Background assets:** simple Three.js geometry or simplified reusable meshes with recognizable roof silhouettes and window illumination, primarily to support the distant village composition.
 - **Terrain/vegetation:** continuous hills, winding road, foreground cypress, regional trees and fields; use efficient procedural mesh and instancing where appropriate. Preserve mountain silhouettes and the line of sight from the original viewpoint.
 
-Number of hero buildings and house archetypes is not fixed. Propose an asset list and a small set of reference images/drawings with provenance first. Validate a church and one representative roadside house before scaling production. Do not assume the real Saint-Martin church is the painted church; make the selected artistic/historical treatment explicit.
+On 2026-12-07 the instructor approved `church`, `west-branch-house`, `east-branch-house`, `first-cross-house` and `second-cross-house` as the five detailed replacement candidates. Keep the other 26 houses as simplified Three.js geometry and improve their appearance primarily with reusable materials and textures while keeping polygon counts modest. Candidate surfaces include stone and plaster, terracotta roofs, wood doors and shutters, window and emissive textures, and normal and roughness maps. Keep the material and lighting styles compatible with the detailed Blender models.
+
+After the applicable phase is authorized, propose reference images or drawings with provenance. Validate the church and one representative roadside house before scaling production. Make the church's artistic and historical references explicit.
 
 ### 5.2 Modeling workflow
 
 Use Blender Python scripts and/or editable `.blend` files where appropriate, with reproducible output, named objects/materials, consistent metric scale, orientation, origin, transforms, and glTF/GLB export settings. Verify the Three.js coordinate conversion and the model's pivot/base placement. Maintain asset metadata: source/reference, license, author, generator version, bounding box, materials, triangle count, texture sizes, output hash and intended usage. Verify lighting, mesh integrity and appearance from all accessible sides; avoid missing back faces, clipping, floating foundations, z-fighting and uncontrolled geometry duplication.
+
+Use project- or script-relative paths for Blender sources, textures, exports and processing tools so the checkout can move across drives and parent directories. Optional executable or input locations can use PATH, environment variables or explicit arguments.
 
 Use baked/texture details for fine repetition when appropriate and real geometry for important silhouettes and near-view details. Share materials and repeated assets; consider LOD, instancing, frustum culling and texture compression after profiling. Do not use external asset marketplaces, generated image APIs or paid services without permission; record provenance and terms for all generated or imported assets.
 
@@ -202,9 +212,13 @@ Keep the ground readable at night with a coherent cool blue ambient environment 
 - The fixed view should be repeatable within the agreed aspect ratio. Decide how to handle marker/UI visibility during composition viewing; do not silently disable educational functionality.
 - Optional original painting comparison: only a rights-cleared file, credit and dismissible overlay; not a prerequisite for initial camera functionality.
 
+**Future Phase 3 camera strategy C.** Use one continuous 3D world. Start with a composed 3D Original Painting View that closely resembles *The Starry Night*, then blend smoothly to a distinct Walking View camera on the first deliberate movement input. Start moving immediately and use a provisional camera blend of about 1–2 seconds, subject to visual review. Original Painting View return restores the canonical position, orientation, FOV and painting-view state. Keep the same world, buildings, terrain scale and celestial directions throughout the transition. Phase 3 will review village proportions, church visibility, cypress placement, camera parameters and composition.
+
 ### 6.2 Navigation and accessibility
 
 Desktop browser is the initial proposed target; confirm touch/mobile scope before implementation. Provide intuitive keyboard and mouse controls and an instruction overlay. Implement ground collision, slope handling, building collision and safe world boundaries; allow looking upward without forcing a movement mode. Consider reduced-motion sky option, UI keyboard access, readable contrast and non-color-only question state. If pointer lock is used, release it during dialogs and handle Escape/focus loss without stuck keys. No mandatory flight, teleport map, vehicles, NPCs or multiplayer. A return to Original Painting View is not an answer reset.
+
+Phase 2.1 uses 3.8 m/s for ordinary horizontal travel and 5.7 m/s while either Shift key is held. Normalize diagonal movement at both paces and keep collision substeps at most 0.10 m.
 
 ## 7. Digital Electronics learning workflow
 
@@ -240,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The 2026-12-06 instruction authorizes Phase 1 only.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The 2026-12-07 instruction authorizes Phase 2.1 refinements on the existing PR #3 branch.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -274,27 +288,29 @@ Research may use read-only browser/repository inspection, official documentation
 
 **Gate 0:** instructor reviews the research reports, chooses/approves sky prototype scope, renderer/dependency candidates, geographical approach and rights boundaries. Stop after reporting the branch/PR and review checklist; no Phase 1 until specifically authorized. Phase 0 research need not fabricate performance measurements.
 
-### Phase 1 — Sky technical prototypes (current)
+### Phase 1 — Sky technical prototypes (accepted)
 
 Build a single local static comparison site for A/B/C using the decisions in Section 2.4. Use a minimal proxy hillside, downhill path, cypress, village, steeple and distant ridges with a common set of lights and viewpoints. Provide a provisional Original Painting View, animation and quality controls, quiet diagnostics, navigation and the linked museum reference. Compare 360-degree continuity, zenith, occlusion, camera translation, motion, frame timing and initialization on the same scene. Document original assets, tests and actual browser/backends. Reserve production terrain, architecture and education for their respective approvals.
 
 **Gate 1:** approve a sky implementation and renderer, appearance/motion targets and measurable performance budget; unresolved options are documented.
 
-### Phase 2 — Terrain, road graph, simplified town and navigation (not authorized)
+### Phase 2 — Terrain, road graph, simplified town and navigation (current)
 
 Create a coherent metric world from approved terrain approach, continuous downhill path, two branches and two cross streets. Add simplified volume proxies for town/landmarks, collision and player/camera controls. Integrate the accepted sky. Validate road slopes, grounding, walking route timing, hill-to-town travel and upward viewing, accessible terrain boundaries and safe reset. Use versioned layouts/config; distinguish visual background and walkable mesh.
+
+Phase 2.1 adds the approved movement paces and preserves the verified IGN source snapshot in local `research-data/`. Verify derivation and Git, build and future deployment exclusions. Record the approved future camera and modeling directions for their applicable phases. [Phase 2.1 results](docs/phase-2.1-results.md)
 
 **Gate 2:** approve layout, walkability, scale, road simplicity, and terrain/sky integration via actual browser traversal. No extensive detailed buildings before this gate.
 
 ### Phase 3 — Original Painting View and artistic composition (not authorized)
 
-Tune camera, foreground cypress, mountain silhouettes, skyline and sky composition using a reference artwork and approved rights. Add fixed view/reset, preserve future education state via clear interfaces, compare screenshots at reference aspect ratio and other supported layouts. Test starting movement and reset from multiple street/hill points.
+Tune camera, foreground cypress, mountain silhouettes, skyline and sky composition using a reference artwork and approved rights. Apply the approved camera strategy C described in Section 6.1. Preserve future education state via clear interfaces, compare screenshots at reference aspect ratio and other supported layouts, and test starting movement and reset from multiple street/hill points.
 
 **Gate 3:** instructor accepts composition and locks initial camera/major landmark layout. Later composition-altering changes need explicit review.
 
 ### Phase 4 — Selected detailed Blender architecture (not authorized)
 
-Agree on hero church and selected roadside houses. Author and inspect one church/one representative house sample first. Use approved Blender workflow, materials, exports and collision proxies. Review near/far angles and source/provenance. Only after sample approval, create remaining approved models; other buildings stay simplified. Keep asset sizes and performance measurable. Do not turn this into a complete town reconstruction.
+Use the five approved candidates in Section 5.1. Author and inspect the church and one representative house sample first. Use approved Blender workflow, materials, exports and collision proxies. Review near/far angles and source/provenance. After sample approval, create the remaining approved models. Keep the other 26 houses simplified and measure asset size and performance.
 
 **Gate 4:** approve selected hero models, visual ground style, placement, performance and exported asset checks. Document actual model count and rationale.
 
@@ -341,12 +357,12 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Treat public-domain status of the painting separately from a particular digitization, website image or derived asset. Treat code licenses separately from third-party asset/data licenses. Maintain provenance and attribution; block release of unresolved material. Keep research links rather than distributing restricted copies. Consult instructor when licensing is ambiguous; this is engineering documentation, not a legal determination.
 - Keep initial repo private until explicit release/visibility approval. Do not add an overarching MIT license before instructor approval and inventory of third-party terms. Existing upstream notices must be preserved where reuse is authorized.
 - High risks: artistic sky fidelity, ground/sky lighting integration, unreliable historic mapping, asset rights, steep terrain navigation, GPU/browser portability, excessive model complexity and education contract drift. Phase-specific prototypes and measured gates mitigate these.
-- Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. Use `.gitignore` deliberately after research; do not remove tracked data without approval.
+- Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 1 task
+## 11. Immediate Phase 2.1 task
 
-1. Read `AGENTS.md`, `Plan.md`, `docs/decision-log.md` and the Phase 0 reports. Verify merged PR #1 and latest `main`, preserve local work and go to `prototype/phase-1-sky`.
-2. Implement and test the comparison described in Section 8. Keep the reproducible original texture, development commands and Phase 1 evidence in the repository.
-3. Publish only the Phase 1 branch and draft PR for review. Provide an instructor checklist and report measured results and limitations in Traditional Chinese. Stop at Gate 1.
+1. Verify the existing draft PR #3 and its branch `feature/phase-2-terrain`. Preserve local work.
+2. Verify the approved walking paces, continuous navigation, camera reset, exact local IGN copy and portability. Record the future camera and modeling decisions.
+3. Push to the same branch and update draft PR #3. Report measured results in Traditional Chinese and stop at Gate 2 for instructor review of the complete walk.
 

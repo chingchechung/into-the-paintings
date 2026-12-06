@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Group, PerspectiveCamera, Vector3 } from 'three';
 import { percentile, summarizeIntervals } from '../src/measure.js';
-import { createProxyScene, groundY } from '../src/scene.js';
+import { createWorld, walkingSurface } from '../src/scene.js';
 import { FRAME, features, frameRay, panoramaPoint } from '../src/sky/directions.js';
 import { EYE_HEIGHT, viewpoints } from '../src/viewpoints.js';
+import { groundY } from '../src/world/terrain.js';
 
 const close = (actual, expected, tolerance = 1e-9) => assert.ok(Math.abs(actual - expected) < tolerance, `${actual} ≈ ${expected}`);
 
@@ -33,16 +34,17 @@ test('panorama convention places the seam behind the view and samples both poles
   close(panoramaPoint([0, -1, -0.01])[1], 1);
 });
 
-test('evaluation views and named 3D occluders share the one proxy scene', () => {
-  const world = createProxyScene(new Group());
-  assert.deepEqual(Object.keys(viewpoints), ['canonical', 'path', 'street', 'church', 'outskirts', 'rear', 'zenith']);
+test('evaluation views and named 3D occluders share the single walkable scene', () => {
+  const world = createWorld(new Group());
+  assert.deepEqual(Object.keys(viewpoints), ['canonical', 'path', 'uphill', 'entry', 'left', 'right', 'cross1', 'cross2', 'street', 'church', 'outskirts', 'rear', 'zenith']);
   assert.ok(world.getObjectByName('Foreground cypress crown 1')?.isMesh);
   assert.ok(world.getObjectByName('Pointed church steeple')?.isMesh);
   assert.ok(world.getObjectByName('Distance ridge 1')?.isMesh);
   assert.ok(viewpoints.path.position[1] > viewpoints.street.position[1]);
-  for (const view of Object.values(viewpoints).slice(1)) {
+  for (const view of Object.values(viewpoints)) {
     const [x, y, z] = view.position;
     close(y, groundY(x, z) + EYE_HEIGHT);
+    assert(walkingSurface.canStand(x, z), `${view.label} has room to stand`);
   }
 });
 

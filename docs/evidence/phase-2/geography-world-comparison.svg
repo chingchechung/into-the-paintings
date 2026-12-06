@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="686" viewBox="0 0 900 686" role="img" aria-labelledby="title desc">
+<title id="title">Source and runtime Alpilles skyline profiles</title>
+<desc id="desc">Compare the skyline angle measured from IGN terrain with elevations of the actual farthest ridge mesh in the corresponding artistic sector.</desc>
+<rect width="100%" height="100%" fill="#fcfaf3"/>
+<g font-family="Arial, sans-serif" fill="#22313a" font-size="14">
+<text x="46" y="34" font-size="25" font-weight="700">Alpilles skyline and artistic terrain</text>
+<text x="46" y="82" font-size="18" font-weight="700">Measured source skyline</text>
+<text x="46" y="105" >Elevation angle from the town-center observer</text>
+<line x1="76" y1="287" x2="838" y2="287" stroke="#d8ddd3"/>
+<text x="66" y="291" text-anchor="end">0°</text>
+<line x1="76" y1="260" x2="838" y2="260" stroke="#d8ddd3"/>
+<text x="66" y="264" text-anchor="end">1°</text>
+<line x1="76" y1="233" x2="838" y2="233" stroke="#d8ddd3"/>
+<text x="66" y="237" text-anchor="end">2°</text>
+<line x1="76" y1="206" x2="838" y2="206" stroke="#d8ddd3"/>
+<text x="66" y="210" text-anchor="end">3°</text>
+<line x1="76" y1="179" x2="838" y2="179" stroke="#d8ddd3"/>
+<text x="66" y="183" text-anchor="end">4°</text>
+<line x1="76" y1="152" x2="838" y2="152" stroke="#d8ddd3"/>
+<text x="66" y="156" text-anchor="end">5°</text>
+<line x1="76" y1="125" x2="838" y2="125" stroke="#d8ddd3"/>
+<text x="66" y="129" text-anchor="end">6°</text>
+<line x1="76" y1="125" x2="76" y2="287" stroke="#d8ddd3"/>
+<line x1="266.5" y1="125" x2="266.5" y2="287" stroke="#d8ddd3"/>
+<line x1="457" y1="125" x2="457" y2="287" stroke="#d8ddd3"/>
+<line x1="647.5" y1="125" x2="647.5" y2="287" stroke="#d8ddd3"/>
+<line x1="838" y1="125" x2="838" y2="287" stroke="#d8ddd3"/>
+<polyline points="76.00,154.78 85.53,155.95 95.05,148.67 104.57,143.99 114.10,142.61 123.63,139.64 133.15,141.21 142.68,144.95 152.20,144.23 161.72,145.99 171.25,154.22 180.78,154.14 190.30,152.38 199.82,151.80 209.35,148.43 218.88,143.24 228.40,138.25 237.93,146.42 247.45,146.51 256.98,145.17 266.50,158.34 276.02,154.28 285.55,148.34 295.07,153.78 304.60,161.17 314.13,163.21 323.65,168.94 333.18,162.96 342.70,149.64 352.22,134.20 361.75,145.53 371.28,177.06 380.80,183.90 390.32,189.68 399.85,197.78 409.38,185.99 418.90,171.29 428.43,174.12 437.95,170.20 447.47,164.24 457.00,174.93 466.52,177.33 476.05,196.72 485.57,196.33 495.10,197.27 504.63,192.03 514.15,196.02 523.67,198.62 533.20,192.13 542.73,190.71 552.25,185.68 561.77,191.13 571.30,192.38 580.83,190.09 590.35,189.39 599.88,186.47 609.40,181.90 618.93,186.14 628.45,184.36 637.98,191.23 647.50,189.32 657.02,176.96 666.55,181.23 676.07,188.49 685.60,190.14 695.13,189.80 704.65,191.68 714.18,198.38 723.70,195.01 733.23,197.99 742.75,198.14 752.27,201.29 761.80,199.68 771.32,201.75 780.85,197.18 790.38,202.56 799.90,202.72 809.43,204.06 818.95,209.10 828.48,218.93 838.00,220.69" fill="none" stroke="#263e66" stroke-width="3" stroke-linejoin="round"/>
+<text x="76" y="307" text-anchor="middle">140°</text>
+<text x="266.5" y="307" text-anchor="middle">160°</text>
+<text x="457" y="307" text-anchor="middle">180°</text>
+<text x="647.5" y="307" text-anchor="middle">200°</text>
+<text x="838" y="307" text-anchor="middle">220°</text>
+<text x="457" y="330" text-anchor="middle">Lambert-93 grid bearing (180° is grid south)</text>
+<text x="46" y="375" font-size="18" font-weight="700">Farthest ridge in the walkable world</text>
+<text x="46" y="400" >Crown height in scene metres · nominal radius 610 m · actual mesh vertices</text>
+<line x1="76" y1="579" x2="838" y2="579" stroke="#d8ddd3"/>
+<text x="66" y="583" text-anchor="end">40 m</text>
+<line x1="76" y1="553" x2="838" y2="553" stroke="#d8ddd3"/>
+<text x="66" y="557" text-anchor="end">50 m</text>
+<line x1="76" y1="527" x2="838" y2="527" stroke="#d8ddd3"/>
+<text x="66" y="531" text-anchor="end">60 m</text>
+<line x1="76" y1="501" x2="838" y2="501" stroke="#d8ddd3"/>
+<text x="66" y="505" text-anchor="end">70 m</text>
+<line x1="76" y1="475" x2="838" y2="475" stroke="#d8ddd3"/>
+<text x="66" y="479" text-anchor="end">80 m</text>
+<line x1="76" y1="449" x2="838" y2="449" stroke="#d8ddd3"/>
+<text x="66" y="453" text-anchor="end">90 m</text>
+<line x1="76" y1="423" x2="838" y2="423" stroke="#d8ddd3"/>
+<text x="66" y="427" text-anchor="end">100 m</text>
+<line x1="76" y1="423" x2="76" y2="579" stroke="#d8ddd3"/>
+<line x1="266.5" y1="423" x2="266.5" y2="579" stroke="#d8ddd3"/>
+<line x1="457" y1="423" x2="457" y2="579" stroke="#d8ddd3"/>
+<line x1="647.5" y1="423" x2="647.5" y2="579" stroke="#d8ddd3"/>
+<line x1="838" y1="423" x2="838" y2="579" stroke="#d8ddd3"/>
+<polyline points="79.85,558.89 99.70,548.13 119.55,518.61 139.40,485.74 159.25,464.86 179.10,460.14 198.95,452.27 218.80,433.52 238.65,429.32 258.50,440.51 278.35,445.80 298.20,453.77 318.05,469.34 337.90,447.58 357.75,440.98 377.60,502.77 397.45,532.14 417.30,506.00 437.15,482.06 457.00,489.95 476.85,525.13 496.70,535.35 516.55,531.96 536.40,522.58 556.25,515.53 576.10,517.49 595.95,510.97 615.80,507.61 635.65,513.76 655.50,507.40 675.35,513.67 695.20,527.12 715.05,537.37 734.90,543.43 754.75,545.64 774.60,541.71 794.45,538.67 814.30,536.46 834.15,533.91" fill="none" stroke="#b45322" stroke-width="3" stroke-linejoin="round"/>
+<text x="76" y="599" text-anchor="middle">-38.4°</text>
+<text x="266.5" y="599" text-anchor="middle">-19.2°</text>
+<text x="457" y="599" text-anchor="middle">0.0°</text>
+<text x="647.5" y="599" text-anchor="middle">19.2°</text>
+<text x="838" y="599" text-anchor="middle">38.4°</text>
+<text x="457" y="622" text-anchor="middle">Scene azimuth (0° looks along −Z)</text>
+<text x="46" y="660" font-size="13">Terrain from IGN RGE ALTI® · 5 m extraction, 6 Dec 2026 · Licence Ouverte 2.0</text>
+</g>
+</svg>

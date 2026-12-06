@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1529">
-  <title>Starry Night · Sky Study</title>
+  <title>Starry Night · Hillside and Village</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./src/style.css">
   <script type="importmap">
@@ -16,15 +16,15 @@
   </script>
 </head>
 <body>
-  <main id="stage" aria-label="Interactive Starry Night sky study">
+  <main id="stage" aria-label="Walkable Starry Night hillside and village">
     <div id="viewport">
-      <canvas id="world" tabindex="0" aria-label="Night landscape. Drag to look around. WASD or arrow keys to walk."></canvas>
+      <canvas id="world" tabindex="0" aria-label="Night landscape. Drag to look around. WASD or arrow keys to walk. Hold Shift to speed up."></canvas>
     </div>
 
     <header class="masthead" data-interface>
       <div class="title">
         <span class="title-kicker">Into the Paintings</span>
-        <h1>Starry Night <span>Sky Study</span></h1>
+        <h1>Starry Night <span>Hillside and Village</span></h1>
       </div>
       <div class="upper-actions">
         <a class="utility" href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener noreferrer">Original at MoMA <span aria-hidden="true">↗</span></a>
@@ -34,12 +34,12 @@
     </header>
 
     <div class="control-area" data-interface>
-      <p class="movement-hint">Drag to look <span aria-hidden="true">·</span> WASD / Arrows to walk</p>
+      <p class="movement-hint">Drag to look <span aria-hidden="true">·</span> WASD / Arrows to walk <span aria-hidden="true">·</span> Hold Shift to speed up</p>
       <div class="dock">
         <div class="sky-modes" role="group" aria-label="Sky approach">
-          <button type="button" data-sky="A" aria-pressed="true"><span class="letter">A</span> Authored texture</button>
+          <button type="button" data-sky="A" aria-pressed="false"><span class="letter">A</span> Authored texture</button>
           <button type="button" data-sky="B" aria-pressed="false"><span class="letter">B</span> Procedural shader</button>
-          <button type="button" data-sky="C" aria-pressed="false"><span class="letter">C</span> Hybrid</button>
+          <button type="button" data-sky="C" aria-pressed="true"><span class="letter">C</span> Hybrid</button>
         </div>
         <div class="view-tools">
           <button type="button" id="restore">Original Painting View</button>
@@ -68,9 +68,10 @@
     </div>
 
     <button type="button" id="show-controls" class="utility" hidden title="Restore controls (V)">Show controls</button>
-    <p id="status" role="status">Loading sky study…</p>
+    <a class="geo-credit" data-interface href="https://www.data.gouv.fr/datasets/rge-alti-r" target="_blank" rel="noopener noreferrer" title="IGN RGE ALTI® v2.0 · catalogue revision 2026-10-01 · extracted 2026-12-06 · transformed by Into the Paintings">Ridge reference · IGN RGE ALTI® v2.0 · Licence Ouverte 2.0</a>
+    <p id="status" role="status">Loading hillside and village…</p>
     <aside id="diagnostics" aria-label="Rendering diagnostics" data-interface hidden></aside>
-    <noscript><p class="no-script">Enable JavaScript to run the sky study.</p></noscript>
+    <noscript><p class="no-script">Enable JavaScript to explore the world.</p></noscript>
   </main>
   <script type="module" src="./src/main.js"></script>
 </body>

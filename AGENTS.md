@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE: PHASE 1 SKY PROTOTYPES ONLY.** The instructor merged Phase 0 PR #1 and explicitly authorized Phase 1 on 2026-12-06 (Asia/Taipei). Build and evaluate A/B/C in a single local static website with independently authored sky artwork, temporary 3D scene proxies and pinned Three.js r187. Record evidence and stop at Gate 1. Production terrain, IGN data processing, final roads, Blender production, education integration, deployment and release packaging remain later work.
+**CURRENT SCOPE: PHASE 2.1 NAVIGATION, DATA PRESERVATION AND PORTABILITY.** The instructor authorized the refinements on 2026-12-07 (Asia/Taipei) on `feature/phase-2-terrain` and draft PR #3. Keep the Phase 2 world and accepted Hybrid sky. Add the approved walking paces, preserve the verified IGN snapshot locally, validate relative paths and record the future camera and architecture decisions. Gate 2 remains the review boundary.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -57,6 +57,7 @@ The Phase 0 reports guide Phase 1. For follow-up research, use the same evidence
 - Keep required notices in future distribution. Do not select or change the project's own license until the owner authorizes it; do not remove upstream notices. Private development is not a substitute for license compliance.
 - Do not commit real course questions/answers, private GUI exports, student info, tokens, credentials, private server configuration or backups. Use synthetic test fixtures and an empty default manifest. Treat logs/screenshots as potentially sensitive. Do not post secrets in PRs, reports, commands or tool outputs. Avoid unnecessary access to unrelated data.
 - Keep raw/reference downloads, cache, temporary screenshots, `.blend1` backups and large intermediate assets outside tracked runtime files. Introduce `.gitignore`/asset storage only when relevant to the authorized phase and review large binary strategy before tracking. Preserve editable source and reproducible scripts for approved assets.
+- Keep the original IGN DEM and its local records under the ignored `research-data/` directory. Exclude it from Git, the static build and future deployment packages. Use relative project paths for assets, Blender tools and geographic processing. Resolve optional executables through PATH, configuration or an explicit override.
 
 ## 6. Engineering guidance
 
@@ -72,7 +73,7 @@ Use metric world scale (proposed Three.js convention Y-up), document axis/coordi
 
 ### 6.2 Sky and composition
 
-In the approved Phase 1, implement and compare A/B/C on WebGL 2. Keep one provisional 1250 × 1000 frame and a responsive desktop view. Evaluate Chrome and Edge, and a bounded C comparison with WebGPU/TSL where practical. Use directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Record actual timings, software versus hardware, seams, poles and lighting. The instructor chooses the production sky at Gate 1.
+Use the Gate 1 decision of C Hybrid on WebGL 2/GLSL with local Three.js r187. Preserve A as the static fallback, B in the comparison, and the WebGPU/TSL experiment with the actual backend shown. Keep directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Preserve the provisional 1250 × 1000 frame and responsive desktop view. Phase 1 manual acceptance covers actual interaction smoothness. A quantitative FPS target is still provisional.
 
 After Phase 3 approval, store deterministic original view location/orientation/FOV, player anchor and aspect handling in a central config. Test actual start and return behavior. Do not alter accepted composition or major landmark arrangement casually during later work. Keep the user able to look up at the sky while walking around the village.
 
@@ -113,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 1 checklist
+## 10. Phase 2.1 checklist
 
-- Read the planning files, decision log and merged Phase 0 reports. Work from verified `main` on `prototype/phase-1-sky`.
-- Use shared world directions, anchors, viewpoints, one scene and one render loop across A/B/C. Keep any C-only TSL experiment identified by its actual backend.
-- Run the local comparison site and record reproducible review images, functional results, performance evidence, license provenance and unresolved choices.
-- Commit and push the Phase 1 branch and open a draft PR. Stop at Gate 1 and summarize the instructor review checklist in Traditional Chinese. Phase 2 requires separate authorization.
+- Read the plans, decision log, Phase 2 reports, runtime and regressions. Verify the existing `feature/phase-2-terrain` branch and draft PR #3.
+- Verify ordinary pace 3.8 m/s, either Shift key at 5.7 m/s, focus and return resets, and the 0.10 m collision substep limit. Keep A/B/C controls, views, fullscreen, Clean View and the experimental TSL backend.
+- Preserve and verify the exact original IGN data locally. Run relative-path derivation, Git and static build exclusions, and a relocated-copy smoke check where practical.
+- Commit and push to the same branch, update PR #3 and stop at Gate 2 with a Traditional Chinese retest checklist. Implement the selected camera strategy and detailed buildings only in their separately authorized phases.
 
