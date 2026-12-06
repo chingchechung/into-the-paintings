@@ -28,7 +28,7 @@ The descent ends at the village fork. Each branch runs through both intersection
 | First cross street, west to east | 3.2 | 44.00 / 44.00 | +0.16 | +0.35% / 1.86% |
 | Second cross street, west to east | 3.2 | 44.00 / 44.00 | −0.14 | −0.31% / 1.17% |
 
-Measurements use the unrounded centre lines and sample the shared ground over intervals of at most 0.25 m. Descent centre-line samples were all level or downhill. Following the centre line at the provisional horizontal pace of 1.9 m/s takes about **71 seconds**. The grade, pace, accessible extent and street width remain Gate 2 review items. [Road geometry and graph](../src/world/roads.js) · [Machine-readable measurements](evidence/phase-2/world-metrics.json)
+Measurements use the unrounded centre lines and sample the shared ground over intervals of at most 0.25 m. Descent centre-line samples were all level or downhill. The 135 m descent takes about **35.5 seconds** at 3.8 m/s or **23.7 seconds** at 5.7 m/s, excluding steering delays and pauses. Grade, accessible extent, street width and walking feel remain Gate 2 review items. [Road geometry and graph](../src/world/roads.js) · [Machine-readable measurements](evidence/phase-2/world-metrics.json)
 
 ## Village and replaceable anchors
 
@@ -42,6 +42,6 @@ The village has 30 houses and one church. Eighteen houses sit along the streets 
 | `first-cross-house` | −12.10, −58.20 | 8.3 × 7.1 | 0.130 |
 | `second-cross-house` | −11.90, −90.80 | 8.0 × 6.8 | −0.120 |
 
-Each anchor is a ground-centred metric placement with yaw about +Y, local +Z facing the front and dimensions stored independently of the mesh. When authorized, a replacement GLB can use the same transform, with its ground pivot and collision footprint checked against the site. The anchor positions and quantities are provisional. [Village definitions and placement](../src/world/village.js)
+Each anchor is a ground-centred metric placement with yaw about +Y, local +Z facing the front and dimensions stored independently of the mesh. The instructor approved these five detailed-building candidates during Phase 2.1. Their current coordinates are part of the provisional layout. After the modeling phase is authorized, a replacement GLB can use the same transform, with its ground pivot and collision footprint checked against the site. The other 26 houses will retain simplified Three.js geometry and receive reusable surface materials in a later phase. [Village definitions and placement](../src/world/village.js) · [Approved architecture direction](../Plan.md#51-selective-blender-modeling)
 
 Recreate the map and metrics with `node scripts/world-layout.mjs` after installing dependencies. The generator reads the same terrain grid, roads and footprint data as the prototype. [Generator](../scripts/world-layout.mjs)

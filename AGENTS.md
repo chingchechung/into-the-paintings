@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE: PHASE 2 TERRAIN, VILLAGE LAYOUT AND NAVIGATION.** The instructor merged PR #2, passed all eight Phase 1 manual checks and explicitly authorized Phase 2 on 2026-12-06 (Asia/Taipei). Build the walkable world, simple road network, building proxies and collision. Use bounded IGN evidence for distant ridge profiles. Integrate the accepted Hybrid sky in the existing site and record evidence at Gate 2. Final composition, detailed Blender models, education integration, deployment and release packaging require later approval.
+**CURRENT SCOPE: PHASE 2.1 NAVIGATION, DATA PRESERVATION AND PORTABILITY.** The instructor authorized the refinements on 2026-12-07 (Asia/Taipei) on `feature/phase-2-terrain` and draft PR #3. Keep the Phase 2 world and accepted Hybrid sky. Add the approved walking paces, preserve the verified IGN snapshot locally, validate relative paths and record the future camera and architecture decisions. Gate 2 remains the review boundary.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -57,6 +57,7 @@ The Phase 0 reports guide Phase 1. For follow-up research, use the same evidence
 - Keep required notices in future distribution. Do not select or change the project's own license until the owner authorizes it; do not remove upstream notices. Private development is not a substitute for license compliance.
 - Do not commit real course questions/answers, private GUI exports, student info, tokens, credentials, private server configuration or backups. Use synthetic test fixtures and an empty default manifest. Treat logs/screenshots as potentially sensitive. Do not post secrets in PRs, reports, commands or tool outputs. Avoid unnecessary access to unrelated data.
 - Keep raw/reference downloads, cache, temporary screenshots, `.blend1` backups and large intermediate assets outside tracked runtime files. Introduce `.gitignore`/asset storage only when relevant to the authorized phase and review large binary strategy before tracking. Preserve editable source and reproducible scripts for approved assets.
+- Keep the original IGN DEM and its local records under the ignored `research-data/` directory. Exclude it from Git, the static build and future deployment packages. Use relative project paths for assets, Blender tools and geographic processing. Resolve optional executables through PATH, configuration or an explicit override.
 
 ## 6. Engineering guidance
 
@@ -113,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 2 checklist
+## 10. Phase 2.1 checklist
 
-- Read the planning files, decision log, Phase 0 and Phase 1 reports, runtime and regression tests. Work from verified `main` on `feature/phase-2-terrain`.
-- Use one metric authored play surface for rendering and grounding, a descent with two branches and two cross streets, simple building collision and one continuous sky. Record the source, transformation and rights for distant relief separately.
-- Verify actual browser traversal, the scene, comparable performance, screenshots and provenance. Keep A/B/C controls, views, fullscreen, Clean View and the experimental TSL backend.
-- Commit and push the Phase 2 branch and open a draft PR. Stop at Gate 2 and provide a Traditional Chinese review checklist. Phase 3 requires separate authorization.
+- Read the plans, decision log, Phase 2 reports, runtime and regressions. Verify the existing `feature/phase-2-terrain` branch and draft PR #3.
+- Verify ordinary pace 3.8 m/s, either Shift key at 5.7 m/s, focus and return resets, and the 0.10 m collision substep limit. Keep A/B/C controls, views, fullscreen, Clean View and the experimental TSL backend.
+- Preserve and verify the exact original IGN data locally. Run relative-path derivation, Git and static build exclusions, and a relocated-copy smoke check where practical.
+- Commit and push to the same branch, update PR #3 and stop at Gate 2 with a Traditional Chinese retest checklist. Implement the selected camera strategy and detailed buildings only in their separately authorized phases.
 

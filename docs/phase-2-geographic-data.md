@@ -1,6 +1,6 @@
 # Phase 2 geographic data
 
-The playable hillside, road and village use authored elevations. The farthest background ridge uses a measured Alpilles skyline as one input to its composition. Phase 2 obtained a 70 km² section of IGN bare-earth terrain at 5 m output spacing and converted it into 81 lightweight skyline samples. The 11.2 MB source raster remains in temporary storage. Runtime rendering reads the checked-in profile and has no geographic service dependency.
+The playable hillside, road and village use authored elevations. The farthest background ridge uses a measured Alpilles skyline as one input to its composition. Phase 2 obtained a 70 km² section of IGN bare-earth terrain at 5 m output spacing and converted it into 81 lightweight skyline samples. Phase 2.1 preserved the exact source under the ignored local path `research-data/IGN/RGE_ALTI/original-dem.bil` and retained the temporary original. Runtime rendering uses the checked-in profile and has no geographic service dependency.
 
 ![Geographic reference window with transect and controlling ridge points](evidence/phase-2/geography-reference.svg)
 
@@ -52,23 +52,22 @@ This modern terrain supports the regional contrast between low plain, cultivated
 
 ## Reproducing the evidence
 
-For the matching input, use the retained temporary raster or download the published URL. The live service can revise its source later. A changed response must be documented as a new snapshot with its own review and hash before regeneration.
+From the repository root, verify the local archive and the existing generated files. The Python script resolves the default raster relative to its own location. An explicitly supplied path can be relative to the shell working directory or absolute.
 
 ```powershell
-$path = Join-Path ([IO.Path]::GetTempPath()) 'into-the-paintings-phase2-ign-842500-6294500-5m.bil'
-$uri = 'https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&CRS=EPSG%3A2154&BBOX=842500,6294500,852500,6301500&WIDTH=2000&HEIGHT=1400&LAYERS=RGEALTI-MNT_PYR-ZIP_FXX_LAMB93_WMS&STYLES=normal&FORMAT=image%2Fx-bil%3Bbits%3D32'
-Invoke-WebRequest -Uri $uri -OutFile $path
-Get-FileHash -Algorithm SHA256 -LiteralPath $path
-python scripts/geography/derive_alpilles.py $path
-python scripts/geography/derive_alpilles.py $path --check
-node scripts/geography/compare-ridges.mjs
+Get-FileHash -Algorithm SHA256 -LiteralPath research-data/IGN/RGE_ALTI/original-dem.bil
+python scripts/geography/derive_alpilles.py --check
+python scripts/geography/derive_alpilles.py research-data/IGN/RGE_ALTI/original-dem.bil --check
 node scripts/geography/compare-ridges.mjs --check
 ```
 
 The offline generator uses Python's standard library and verifies exact input size, SHA-256 and sensible value bounds. Its evidence contains the map, profiles and a small machine-readable sample record, with no raw DEM cells retained as a grid. The comparison script uses the existing pinned Three.js dependency and the actual ridge mesh generator. [Python generator](../scripts/geography/derive_alpilles.py) · [Mesh evidence generator](../scripts/geography/compare-ridges.mjs) · [Measurements and source metadata](evidence/phase-2/geography-samples.json)
+
+Run both generators without `--check` to regenerate their outputs from the matching source. Keep `SHA256SUMS.txt`, `SOURCE.md` and `metadata.json` alongside the raster during project moves and backups. Git clones omit this local directory. If a backup is lost, download from the URL above into a separate file and compare its size and SHA-256 before accepting it as an exact recovery. A different digest identifies a separate live-service snapshot and requires its own provenance and review.
 
 ## Checks completed
 
 - `Invoke-WebRequest` retrieved the exact WMS, quality WFS and altimetry point queries above with HTTP 200. `Get-FileHash -Algorithm SHA256` matched the raster recorded in this report.
 - `python scripts/geography/derive_alpilles.py <local-bil-path>` and its `--check` repeat exited 0. The 81 horizontal positions span −1 through +1 in strictly increasing order. Heights fall between 0 and 1, inclusive.
 - `node scripts/geography/compare-ridges.mjs` and its `--check` repeat exited 0. XML parsing validated all three SVGs. A local headless Chrome render showed all three charts, including labels, legends and footer credits.
+- Phase 2.1 verified the preserved copy from both the default and explicit relative input paths. The local geographic suite also checked the ignored files and the static build. [Phase 2.1 results](phase-2.1-results.md)

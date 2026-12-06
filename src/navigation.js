@@ -1,7 +1,8 @@
 import { PLAYER } from './world/config.js';
-import { walkingDelta } from './world/walking.js';
+import { walkingDelta, walkingSpeed } from './world/walking.js';
 
 const walkingKeys = new Set(['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowLeft', 'ArrowDown', 'ArrowRight']);
+const shiftKeys = ['ShiftLeft', 'ShiftRight'];
 const pitchLimit = Math.PI / 2 - 0.0005;
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 
@@ -33,28 +34,32 @@ export function createNavigation(camera, canvas, walkingSurface, groundY) {
 
   function held(...codes) { return codes.some((code) => keys.has(code)); }
 
-  function walk(delta, forward, right) {
+  function accelerating() { return held(...shiftKeys); }
+
+  function walk(delta, forward, right, accelerated = false) {
     if (!forward && !right) return;
-    const [dx, dz] = walkingDelta(yaw, forward, right, delta);
+    const [dx, dz] = walkingDelta(yaw, forward, right, delta, accelerated);
     camera.position.fromArray(walkingSurface.move(camera.position.x, camera.position.z, dx, dz));
   }
 
   function update(delta) {
     const forward = Number(held('KeyW', 'ArrowUp')) - Number(held('KeyS', 'ArrowDown'));
     const right = Number(held('KeyD', 'ArrowRight')) - Number(held('KeyA', 'ArrowLeft'));
-    walk(delta, forward, right);
+    walk(delta, forward, right, accelerating());
   }
 
   window.addEventListener('keydown', (event) => {
-    if (!walkingKeys.has(event.code) || event.altKey || event.ctrlKey || event.metaKey) return;
+    const isWalkingKey = walkingKeys.has(event.code);
+    if ((!isWalkingKey && !shiftKeys.includes(event.code)) || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (document.hidden) return;
     if (document.activeElement !== canvas && document.activeElement !== document.body) return;
-    event.preventDefault();
+    if (isWalkingKey) event.preventDefault();
     if (!event.repeat) keys.add(event.code);
   });
   window.addEventListener('keyup', (event) => keys.delete(event.code));
   window.addEventListener('blur', clearInput);
-  canvas.addEventListener('blur', () => keys.clear());
-  document.addEventListener('visibilitychange', () => { if (document.hidden) keys.clear(); });
+  canvas.addEventListener('blur', clearInput);
+  document.addEventListener('visibilitychange', clearInput);
 
   canvas.addEventListener('pointerdown', (event) => {
     if (event.button !== 0 || !event.isPrimary) return;
@@ -70,5 +75,9 @@ export function createNavigation(camera, canvas, walkingSurface, groundY) {
   });
   canvas.addEventListener('lostpointercapture', () => { pointer = null; });
 
-  return { setPose, orient, update, walk, pose: () => ({ position: camera.position.toArray(), yaw, pitch }) };
+  return {
+    setPose, orient, update, walk,
+    speed: () => walkingSpeed(accelerating()),
+    pose: () => ({ position: camera.position.toArray(), yaw, pitch }),
+  };
 }

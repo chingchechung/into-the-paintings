@@ -10,7 +10,7 @@ npm.cmd ci
 npm.cmd run dev
 ```
 
-At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Follow the descending gravel road to the fork, then explore both branches, the two connecting streets, and the surrounding countryside. Drag the canvas to look around. Use **WASD** or the arrow keys to walk. **Original Painting View** returns to the starting pose. The viewpoint menu gives direct access to the road, village and sky review positions. Open the prototype at [localhost:8080](http://localhost:8080/).
+At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Follow the descending gravel road to the fork, then explore both branches and the two connecting streets. Drag the canvas to look around. Use **WASD** or the arrow keys to walk at **3.8 m/s**. Hold either **Shift** key to move at **5.7 m/s**. **Original Painting View** returns to the starting pose and clears held input. Open the prototype at [localhost:8080](http://localhost:8080/).
 
 The **A Authored texture** and **B Procedural shader** controls remain available. **Settings** offers the fixed 1250 × 1000 frame, motion, quality and optional diagnostics. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them.
 
@@ -25,8 +25,12 @@ npm.cmd run serve -- 8080 /review/sky/
 
 Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and the license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Builds overwrite the current files and leave unrelated files under `dist/` alone. Run the build again after source changes. No CDN is needed by the study. The **Original at MoMA** link opens the museum in a separate tab.
 
+## Local geographic research data
+
+The preserved offline source is `research-data/IGN/RGE_ALTI/original-dem.bil`. Move the local `research-data/` directory with the checkout if you plan to regenerate geographic evidence. Git and the static build exclude it. The website uses the tracked derived profile. With Python on PATH and the preserved raster available, run `python scripts/geography/derive_alpilles.py --check`. After building, `npm.cmd run test:geography` verifies the data, derivation and exclusions. [Source and reproduction](docs/phase-2-geographic-data.md)
+
 ## Gate 2 review
 
-See the [instructor checklist](docs/phase-2-instructor-review.md), [world overview](docs/phase-2-world-layout.md), [geographic data](docs/phase-2-geographic-data.md) and [test results and screenshots](docs/phase-2-results.md).
+See the [instructor checklist](docs/phase-2-instructor-review.md), [Phase 2.1 results](docs/phase-2.1-results.md), [world overview](docs/phase-2-world-layout.md) and [Phase 2 screenshots and performance baseline](docs/phase-2-results.md).
 
 Run `npm.cmd test` for unit checks. After building, use `npm.cmd run test:browser` to run the desktop Chrome and Edge regressions, or `npm.cmd run review:capture -- --output .review-output/phase-2` to record the Phase 2 screenshots. The authored panorama is already included. To regenerate it, use local Chrome and `node scripts/generate-sky.mjs`. [Phase 1 comparison](docs/sky-rendering-comparison.md)

@@ -12,6 +12,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 EVIDENCE = ROOT / "docs" / "evidence" / "phase-2"
+DEFAULT_DEM = ROOT / "research-data" / "IGN" / "RGE_ALTI" / "original-dem.bil"
 CELL = 5
 BOUNDS = 842500, 6294500, 852500, 6301500  # Lambert-93: west, south, east, north
 WIDTH = (BOUNDS[2] - BOUNDS[0]) // CELL
@@ -295,7 +296,10 @@ def geographic_metadata(heights, points, anchors, rays, smooth, profile, eye):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, help="The exact retained IGN 32-bit BIL download")
+    parser.add_argument(
+        "input", type=Path, nargs="?", default=DEFAULT_DEM,
+        help=f"The exact retained IGN 32-bit BIL download (default: {DEFAULT_DEM.relative_to(ROOT)})",
+    )
     parser.add_argument("--check", action="store_true", help="compare generated text without rewriting files")
     args = parser.parse_args()
 

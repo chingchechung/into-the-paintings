@@ -19,7 +19,8 @@
   ],
   "player": {
     "eyeHeight": 1.66,
-    "walkSpeed": 1.9,
+    "walkSpeed": 3.8,
+    "sprintMultiplier": 1.5,
     "radius": 0.32,
     "maxGrade": 0.42,
     "maxStep": 0.1,
@@ -121,7 +122,8 @@
       "averageGrade": -12.047495813602039,
       "steepest": 14.048924334626316,
       "uphillSamples": 0,
-      "ordinaryWalkSeconds": 71.05042899519822
+      "ordinaryWalkSeconds": 35.52521449759911,
+      "acceleratedWalkSeconds": 23.68347633173274
     },
     "left": {
       "width": 3.4,
@@ -131,7 +133,8 @@
       "averageGrade": 0.24336160024639636,
       "steepest": 2.3426377773285267,
       "uphillSamples": 247,
-      "ordinaryWalkSeconds": 52.20692186915316
+      "ordinaryWalkSeconds": 26.10346093457658,
+      "acceleratedWalkSeconds": 17.402307289717722
     },
     "right": {
       "width": 3.4,
@@ -141,7 +144,8 @@
       "averageGrade": -0.2807663284734703,
       "steepest": 2.2411215305328747,
       "uphillSamples": 165,
-      "ordinaryWalkSeconds": 52.20692186915316
+      "ordinaryWalkSeconds": 26.10346093457658,
+      "acceleratedWalkSeconds": 17.402307289717722
     },
     "cross1": {
       "width": 3.2,
@@ -151,7 +155,8 @@
       "averageGrade": 0.3523450006138193,
       "steepest": 1.858918070793314,
       "uphillSamples": 102,
-      "ordinaryWalkSeconds": 23.157894736842106
+      "ordinaryWalkSeconds": 11.578947368421053,
+      "acceleratedWalkSeconds": 7.719298245614036
     },
     "cross2": {
       "width": 3.2,
@@ -161,7 +166,8 @@
       "averageGrade": -0.308031880148602,
       "steepest": 1.1742845177650618,
       "uphillSamples": 58,
-      "ordinaryWalkSeconds": 23.157894736842106
+      "ordinaryWalkSeconds": 11.578947368421053,
+      "acceleratedWalkSeconds": 7.719298245614036
     }
   },
   "buildingAnchors": [

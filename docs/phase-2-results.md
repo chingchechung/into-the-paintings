@@ -1,5 +1,7 @@
 # Phase 2 results
 
+This report records the original 1.9 m/s Phase 2 baseline. The linked world metrics now include the Phase 2.1 paces. [Phase 2.1 navigation, data and portability verification](phase-2.1-results.md)
+
 Phase 2 extends the accepted sky study into a walkable hillside, road and village within the same local static application. Hybrid C is the default on direct WebGL 2. A and B, the controlled painting frame and the bounded C TSL comparison remain available. Sky rendering and movement share the same render loop. Gate 2 awaits the instructor's walk and layout review. [Review checklist](phase-2-instructor-review.md)
 
 ## Rendered evidence

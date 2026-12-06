@@ -1,8 +1,12 @@
 import { PLAYER } from './config.js';
 
-export function walkingDelta(yaw, forward, right, seconds) {
+export function walkingSpeed(accelerated = false) {
+  return PLAYER.walkSpeed * (accelerated ? PLAYER.sprintMultiplier : 1);
+}
+
+export function walkingDelta(yaw, forward, right, seconds, accelerated = false) {
   const norm = Math.max(1, Math.hypot(forward, right));
-  const distance = PLAYER.walkSpeed * Math.min(PLAYER.maxDelta, Math.max(0, seconds)) / norm;
+  const distance = walkingSpeed(accelerated) * Math.min(PLAYER.maxDelta, Math.max(0, seconds)) / norm;
   const sine = Math.sin(yaw);
   const cosine = Math.cos(yaw);
   return [(right * cosine - forward * sine) * distance, (-right * sine - forward * cosine) * distance];

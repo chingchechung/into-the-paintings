@@ -1,13 +1,17 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { Group } from 'three';
 import { createWorld } from '../src/scene.js';
 import { HILLSIDE_START, PLAYER } from '../src/world/config.js';
 import { roadEdges, roadNodes, routes } from '../src/world/roads.js';
 import { bounds, groundY, terrainGrid } from '../src/world/terrain.js';
 import { buildingAnchors } from '../src/world/village.js';
+import { walkingSpeed } from '../src/world/walking.js';
 
-const output = resolve(process.argv[2] ?? 'docs/evidence/phase-2');
+const output = process.argv[2]
+  ? resolve(process.argv[2])
+  : fileURLToPath(new URL('../docs/evidence/phase-2/', import.meta.url));
 await mkdir(output, { recursive: true });
 
 function roadMetrics({ width, points }) {
@@ -29,7 +33,8 @@ function roadMetrics({ width, points }) {
   }
   const netRise = groundY(...points.at(-1)) - groundY(...points[0]);
   return { width, horizontal, alongSurface, netRise, averageGrade: 100 * netRise / horizontal,
-    steepest, uphillSamples: uphill, ordinaryWalkSeconds: horizontal / PLAYER.walkSpeed };
+    steepest, uphillSamples: uphill, ordinaryWalkSeconds: horizontal / walkingSpeed(),
+    acceleratedWalkSeconds: horizontal / walkingSpeed(true) };
 }
 
 function terrainRange() {

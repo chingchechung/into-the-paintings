@@ -11,6 +11,7 @@ import { PLAYER } from '../src/world/config.js';
 import { roadNodes, routes } from '../src/world/roads.js';
 import { bounds, groundY } from '../src/world/terrain.js';
 import { buildingColliders } from '../src/world/village.js';
+import { walkingSpeed } from '../src/world/walking.js';
 
 const { values: options } = parseArgs({ options: {
   capture: { type: 'boolean' }, measure: { type: 'boolean' },
@@ -274,7 +275,7 @@ function assertGrounded([x, y, z], context) {
   assert(Math.abs(y - groundY(x, z) - PLAYER.eyeHeight) < 1e-6, `${context}: camera stays at eye height above terrain`);
 }
 
-async function checkContinuousRoute(page) {
+async function checkContinuousRoute(page, accelerated) {
   const itinerary = [
     ['Downhill', 'descent', 'start', 'entry'],
     ['Left branch', 'left', 'entry', 'leftEnd'],
@@ -287,8 +288,9 @@ async function checkContinuousRoute(page) {
     ['Left to village entry', 'left', 'leftCross1', 'entry'],
     ['Uphill', 'descent', 'entry', 'start'],
   ].map(([label, name, from, to]) => ({ label, points: roadSection(name, from, to) }));
+  const pace = walkingSpeed(accelerated);
   await page.evaluate(() => window.__skyReview.setView('canonical'));
-  const summary = await page.evaluate(async ({ itinerary, player }) => {
+  const summary = await page.evaluate(async ({ itinerary, player, pace, accelerated }) => {
     const review = window.__skyReview;
     const { groundY } = await import(new URL('src/world/terrain.js', location.href));
     const currentPosition = () => review.state().pose.position;
@@ -305,7 +307,7 @@ async function checkContinuousRoute(page) {
       for (const [targetX, targetZ] of points.slice(1)) {
         let reached = false;
         const [initialX, , initialZ] = currentPosition();
-        const limit = Math.ceil(Math.hypot(targetX - initialX, targetZ - initialZ) / (player.walkSpeed * player.maxDelta)) + 2;
+        const limit = Math.ceil(Math.hypot(targetX - initialX, targetZ - initialZ) / (pace * player.maxDelta)) + 2;
         for (let index = 0; index < limit; index += 1) {
           const [x, , z] = currentPosition();
           const distance = Math.hypot(targetX - x, targetZ - z);
@@ -313,9 +315,9 @@ async function checkContinuousRoute(page) {
             reached = true;
             break;
           }
-          const delta = Math.min(player.maxDelta, distance / player.walkSpeed);
+          const delta = Math.min(player.maxDelta, distance / pace);
           review.orient(Math.atan2(x - targetX, z - targetZ), 0.1);
-          review.walk(delta, 1, 0);
+          review.walk(delta, 1, 0, accelerated);
           const [nextX, nextY, nextZ] = currentPosition();
           const step = Math.hypot(nextX - x, nextZ - z);
           seconds += delta;
@@ -330,28 +332,29 @@ async function checkContinuousRoute(page) {
       const end = currentPosition();
       return { label, start: [startX, startY, startZ], end, metres, seconds, steps, maxStep, maxGroundError };
     });
-  }, { itinerary, player: PLAYER });
+  }, { itinerary, player: PLAYER, pace, accelerated });
   for (const [index, { label, start, end, maxStep, maxGroundError }] of summary.entries()) {
-    assert(maxStep <= PLAYER.walkSpeed * PLAYER.maxDelta + 1e-6, `${label}: ordinary step size`);
+    assert(maxStep <= pace * PLAYER.maxDelta + 1e-6, `${label}: frame travel at the configured pace`);
     assert(maxGroundError < 1e-6, `${label}: terrain grounding through every step`);
     assertGrounded(end, label);
     if (index > 0) assert.deepEqual(start, summary[index - 1].end, `${label}: continuous itinerary`);
   }
   assert(summary[0].end[1] < summary[0].start[1] - 10, 'Clear descent into the village');
   assert(summary.at(-1).end[1] > summary.at(-1).start[1] + 10, 'Continuous uphill return');
+  assert.equal(Number(summary[0].seconds.toFixed(1)), accelerated ? 23.7 : 35.5, 'Downhill traversal duration');
   return summary;
 }
 
-async function stepFor(page, pose, { forward = 1, right = 0, steps = 20 } = {}) {
-  return page.evaluate(({ pose, forward, right, steps, delta }) => {
+async function stepFor(page, pose, { forward = 1, right = 0, steps = 20, accelerated = false } = {}) {
+  return page.evaluate(({ pose, forward, right, steps, delta, accelerated }) => {
     const review = window.__skyReview;
     review.setPose(pose);
-    for (let i = 0; i < steps; i += 1) review.walk(delta, forward, right);
+    for (let i = 0; i < steps; i += 1) review.walk(delta, forward, right, accelerated);
     return review.state().pose.position;
-  }, { pose, forward, right, steps, delta: PLAYER.maxDelta });
+  }, { pose, forward, right, steps, delta: PLAYER.maxDelta, accelerated });
 }
 
-async function checkWalkingSafety(page) {
+async function checkWalkingSafety(page, accelerated) {
   const collisions = {};
   for (const id of ['west-branch-house', 'church']) {
     const wall = buildingColliders.find((item) => item.id === id);
@@ -360,7 +363,7 @@ async function checkWalkingSafety(page) {
     const x = wall.x + Math.sin(wall.yaw) * clearance;
     const z = wall.z + Math.cos(wall.yaw) * clearance;
     const pose = { position: [x, groundY(x, z) + PLAYER.eyeHeight, z], yaw: wall.yaw, pitch: 0 };
-    const end = await stepFor(page, pose, { steps: 55 });
+    const end = await stepFor(page, pose, { steps: 55, accelerated });
     const moved = Math.hypot(end[0] - x, end[2] - z);
     const wallGap = (end[0] - wall.x) * Math.sin(wall.yaw) + (end[2] - wall.z) * Math.cos(wall.yaw) - wall.halfDepth;
     assert(moved > 1, `${id}: reached the wall from outside it`);
@@ -371,15 +374,15 @@ async function checkWalkingSafety(page) {
 
   const edgeX = bounds.maxX - PLAYER.radius;
   const beforeEdge = { position: [edgeX - 1, groundY(edgeX - 1, 20) + PLAYER.eyeHeight, 20], yaw: -Math.PI / 2, pitch: 0 };
-  const boundary = await stepFor(page, beforeEdge);
+  const boundary = await stepFor(page, beforeEdge, { accelerated });
   assert(Math.abs(boundary[0] - edgeX) < 1e-6, 'Safe side of finite terrain boundary is reachable');
   assertGrounded(boundary, 'Boundary');
 
   const entry = poseOnly(viewpoints.entry);
-  const straight = await stepFor(page, entry, { steps: 4 });
-  const diagonal = await stepFor(page, entry, { right: 1, steps: 4 });
+  const straight = await stepFor(page, entry, { steps: 4, accelerated });
+  const diagonal = await stepFor(page, entry, { right: 1, steps: 4, accelerated });
   const lengthFromEntry = ([x, , z]) => Math.hypot(x - entry.position[0], z - entry.position[2]);
-  assert(Math.abs(lengthFromEntry(straight) - PLAYER.walkSpeed * PLAYER.maxDelta * 4) < 1e-6);
+  assert(Math.abs(lengthFromEntry(straight) - walkingSpeed(accelerated) * PLAYER.maxDelta * 4) < 1e-6);
   assert(Math.abs(lengthFromEntry(diagonal) - lengthFromEntry(straight)) < 1e-6, 'Diagonal walking does not gain speed');
   assertGrounded(diagonal, 'Diagonal movement');
   return { collisions, boundary, straight: lengthFromEntry(straight), diagonal: lengthFromEntry(diagonal) };
@@ -390,8 +393,10 @@ async function checkRestores(page) {
     await page.locator('#viewpoint').selectOption(spot);
     const position = (await state(page)).pose.position;
     await page.locator('#world').focus();
+    await page.keyboard.down(spot === 'left' ? 'ShiftLeft' : 'ShiftRight');
     await page.keyboard.down('ArrowUp');
     try {
+      assert.equal((await state(page)).walkSpeed, walkingSpeed(true));
       await page.waitForFunction((before) => {
         const current = window.__skyReview.state().pose.position;
         return Math.hypot(current[0] - before[0], current[2] - before[2]) > 0.03;
@@ -400,10 +405,55 @@ async function checkRestores(page) {
       await page.locator('#world').focus();
       await settle(page);
       checkViewPose((await state(page)).pose, viewpoints.canonical, `${spot}: safe reset clears held movement`);
+      assert.equal((await state(page)).walkSpeed, walkingSpeed(), `${spot}: return clears Shift`);
     } finally {
       await page.keyboard.up('ArrowUp');
+      await page.keyboard.up(spot === 'left' ? 'ShiftLeft' : 'ShiftRight');
     }
   }
+}
+
+async function checkShiftControls(page) {
+  await page.locator('#settings summary').click();
+  await page.locator('#diagnostics-toggle').check();
+  await page.locator('#world').focus();
+  const before = (await state(page)).pose;
+  const expectPace = async (expected, message) => {
+    assert(Math.abs((await state(page)).walkSpeed - expected) < 1e-8, message);
+  };
+  await expectPace(3.8, 'Ordinary pace');
+  for (const [first, second] of [['ShiftLeft', 'ShiftRight'], ['ShiftRight', 'ShiftLeft']]) {
+    await page.keyboard.down(first);
+    await expectPace(5.7, `${first} accelerates walking`);
+    await page.keyboard.down(second);
+    await expectPace(5.7, 'Holding both Shift keys applies acceleration once');
+    await settle(page);
+    assert.deepEqual((await state(page)).pose, before, 'Shift alone does not move the player');
+    await page.keyboard.up(first);
+    await expectPace(5.7, 'The other Shift still accelerates walking');
+    await page.waitForFunction(() => document.querySelector('#diagnostics').textContent.includes('Walk · 5.7 m/s'));
+    await page.keyboard.up(second);
+    await expectPace(3.8, 'Last Shift release restores ordinary pace immediately');
+    await page.waitForFunction(() => document.querySelector('#diagnostics').textContent.includes('Walk · 3.8 m/s'));
+  }
+
+  const clearsShift = [
+    ['canvas blur', () => page.locator('#viewpoint').focus()],
+    ['window blur', () => page.evaluate(() => window.dispatchEvent(new Event('blur')))],
+    ['visibility change', () => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))],
+    ['viewpoint reset', () => page.evaluate(() => window.__skyReview.setView('left'))],
+  ];
+  for (const [message, reset] of clearsShift) {
+    await page.locator('#world').focus();
+    await page.keyboard.down('ShiftRight');
+    await expectPace(5.7, `Shift held before ${message}`);
+    await reset();
+    await expectPace(3.8, `Shift cleared by ${message}`);
+    await page.keyboard.up('ShiftRight');
+  }
+  await page.locator('#diagnostics-toggle').uncheck();
+  await page.locator('#settings summary').click();
+  await page.locator('#restore').click();
 }
 
 async function verify(browser, url) {
@@ -411,9 +461,12 @@ async function verify(browser, url) {
   try {
     const { page } = session;
     // Return buttons must remain interactive while holding a movement key during reset.
-    const route = await checkContinuousRoute(page);
-    const walking = await checkWalkingSafety(page);
+    const route = await checkContinuousRoute(page, false);
+    const acceleratedRoute = await checkContinuousRoute(page, true);
+    const walking = await checkWalkingSafety(page, false);
+    const acceleratedWalking = await checkWalkingSafety(page, true);
     await checkRestores(page);
+    await checkShiftControls(page);
     await checkControls(page);
     const pixels = await checkRenderedModes(page);
     await page.evaluate(async () => {
@@ -425,7 +478,7 @@ async function verify(browser, url) {
     });
     pixels.tsl = await checkTslPreviews(browser, url, page, await frame(page));
     checkSession(session, await state(page));
-    return { route, walking, pixels };
+    return { route, acceleratedRoute, walking, acceleratedWalking, pixels };
   } finally {
     await session.context.close();
   }

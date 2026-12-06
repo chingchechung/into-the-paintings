@@ -2,7 +2,7 @@ import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, isAbsolute, relative, resolve, sep } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const mediaTypes = {
   '.css': 'text/css; charset=utf-8',
@@ -12,7 +12,9 @@ const mediaTypes = {
   '.png': 'image/png',
 };
 
-export async function serveSite({ port = 8080, mount = '/', root = 'dist' } = {}) {
+const builtSite = fileURLToPath(new URL('../dist/', import.meta.url));
+
+export async function serveSite({ port = 8080, mount = '/', root = builtSite } = {}) {
   if (!mount.startsWith('/') || !mount.endsWith('/')) throw new Error('Use a mount such as / or /review/sky/.');
   const base = resolve(root);
   await stat(resolve(base, 'index.html'));

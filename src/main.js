@@ -152,7 +152,8 @@ async function runStudy() {
     renderer.getDrawingBufferSize(bufferSize);
     return {
       backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
-      pose: navigation.pose(), fov: camera.fov, res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
+      pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov,
+      res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
       textureSize: usesTexture ? [textureWidth, textureHeight] : [0, 0],
       textureMiB: usesTexture ? textureWidth * textureHeight * 4 * 4 / 3 / 2 ** 20 : 0,
@@ -224,9 +225,9 @@ async function runStudy() {
       }
     }
     if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
-      const { drawCalls, triangles, res, textureMiB, pose } = readState();
+      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed } = readState();
       const [x, y, z] = pose.position;
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${PLAYER.walkSpeed.toFixed(1)} m/s`;
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s`;
       lastDiagnostics = now;
     }
   }

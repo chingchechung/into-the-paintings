@@ -9,4 +9,4 @@
 | Playwright Core `1.65.2` | Apache-2.0, development dependency only. The suite launches installed desktop Chrome/Edge. [Lockfile](../package-lock.json) · [Upstream licence](https://github.com/microsoft/playwright/blob/v1.65.2/LICENSE) |
 | Phase 2 screenshots, map and navigation measurements | Produced from this prototype and its original geometry. The skyline visible in screenshots includes the transformed IGN profile. Geographic SVGs carry IGN credit. [Reproduction and evidence](phase-2-results.md) |
 
-Repository licensing remains with the instructor. Build output, raw IGN raster and temporary captures stay outside the tracked source and visual evidence. The site uses local files for rendering and links to MoMA and the official IGN dataset record.
+Repository licensing remains with the instructor. The exact raw IGN raster and its provenance sidecars are preserved locally under `research-data/IGN/RGE_ALTI/`, outside Git and the static build. The site uses local files for rendering and links to MoMA and the official IGN dataset record. [Local preservation and hash](phase-2.1-results.md)

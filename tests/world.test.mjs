@@ -3,10 +3,11 @@ import test from 'node:test';
 import { Group, Raycaster, Vector3 } from 'three';
 import { walkingSurface } from '../src/scene.js';
 import { HILLSIDE_START, PLAYER, VILLAGE_ENTRY } from '../src/world/config.js';
+import { landscapeColliders } from '../src/world/landscape.js';
 import { addRoads, roadEdges, roadLift, roadNodes, routes } from '../src/world/roads.js';
 import { addTerrain, bounds, groundY, terrainGrid } from '../src/world/terrain.js';
 import { buildingColliders } from '../src/world/village.js';
-import { createWalkingSurface, walkingDelta } from '../src/world/walking.js';
+import { createWalkingSurface, walkingDelta, walkingSpeed } from '../src/world/walking.js';
 
 const close = (actual, expected, tolerance = 1e-6) => assert.ok(Math.abs(actual - expected) < tolerance, `${actual} ≈ ${expected}`);
 
@@ -112,4 +113,57 @@ test('diagonal speed, world edges, and maximum climb stay constrained', () => {
   const blocked = steep.move(0, 0, 0.5, 0.2);
   close(blocked[0], 0);
   close(blocked[2], 0.2);
+});
+
+test('ordinary and Shift paces normalize diagonals and give the expected descent times', () => {
+  const points = routes.descent.points;
+  const length = points.slice(1).reduce((sum, [x, z], index) =>
+    sum + Math.hypot(x - points[index][0], z - points[index][1]), 0);
+  for (const [accelerated, speed, seconds] of [[false, 3.8, 35.5], [true, 5.7, 23.7]]) {
+    close(walkingSpeed(accelerated), speed);
+    for (const right of [0, 1]) {
+      close(Math.hypot(...walkingDelta(0.6, 1, right, 0.1, accelerated)), speed * 0.1);
+    }
+    assert(walkingDelta(0.6, 0, 0, 0.1, accelerated).every((axis) => axis === 0));
+    assert.equal(Number((length / speed).toFixed(1)), seconds);
+  }
+});
+
+test('maximum accelerated travel uses 0.10 m collision substeps and respects the slope limit', () => {
+  assert.equal(PLAYER.maxStep, 0.10);
+  const [dx, dz] = walkingDelta(0, 0, 1, PLAYER.maxDelta, true);
+  const samples = [];
+  const grade = createWalkingSurface((x) => {
+    samples.push(x);
+    return 0.40 * x;
+  }, bounds, []);
+  const [x, y] = grade.move(0, 0, dx, dz);
+  close(x, 0.57);
+  close(y, 0.40 * x + PLAYER.eyeHeight);
+  assert.equal(samples.length, 13, 'Six collision substeps plus final ground sample');
+  for (let index = 1; index < samples.length; index += 2) {
+    assert(Math.abs(samples[index] - samples[index - 1]) <= PLAYER.maxStep);
+  }
+  const steep = createWalkingSurface((x) => 0.80 * x, bounds, []);
+  assert.deepEqual(steep.move(0, 0, dx, dz), [0, PLAYER.eyeHeight, 0]);
+});
+
+test('accelerated movement still stops at a cypress trunk and a stone field wall', () => {
+  for (const id of ['East cypress', 'upper-field-wall']) {
+    const obstacle = landscapeColliders.find((item) => item.id === id);
+    assert(obstacle, id);
+    const { x, z, yaw = 0 } = obstacle;
+    const [outX, outZ] = [Math.cos(yaw), -Math.sin(yaw)];
+    const rim = (obstacle.radius ?? obstacle.halfWidth) + PLAYER.radius;
+    const start = rim + 1.5;
+    let position = [x + outX * start, 0, z + outZ * start];
+    assert(walkingSurface.canStand(position[0], position[2]), `${id}: approach is clear`);
+    const [dx, dz] = walkingDelta(Math.atan2(outX, outZ), 1, 0, PLAYER.maxDelta, true);
+    for (let step = 0; step < 8; step += 1) {
+      position = walkingSurface.move(position[0], position[2], dx, dz);
+    }
+    const gap = (position[0] - x) * outX + (position[2] - z) * outZ;
+    assert(gap >= rim - 1e-6 && gap < rim + PLAYER.maxStep, `${id}: stops at the blocker`);
+    close(position[1], groundY(position[0], position[2]) + PLAYER.eyeHeight);
+  }
 });
