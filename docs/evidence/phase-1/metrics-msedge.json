@@ -1,0 +1,1317 @@
+{
+  "capturedAt": "2026-12-06T11:54:11.654Z",
+  "channel": "msedge",
+  "version": "158.0.4370.61",
+  "headless": true,
+  "os": "Windows 11 Education",
+  "osRelease": "10.0.26300",
+  "gpu": [
+    {
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.9818"
+    }
+  ],
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+  "gpuCompositing": "enabled",
+  "webgpu": "enabled",
+  "origin": "local HTTP nested path",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "durationMs": 5000,
+  "runs": 2,
+  "setup": "New context per row. First render from a cold browser context (OS/driver caches uncontrolled). Animated variants at frozen t=8 s, capture UI off; 1200 ms warm-up, then same full-turn yaw and sinusoidal pitch from canonical position.",
+  "tests": [
+    {
+      "name": "A",
+      "sky": "A",
+      "cold": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "A",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 82.10000002384186,
+        "assetsReadyMs": 110.80000007152557,
+        "firstRenderMs": 352.3000000715256,
+        "firstSubmitMs": 220.60000002384186,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "canonical": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "A",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 82.10000002384186,
+        "assetsReadyMs": 110.80000007152557,
+        "firstRenderMs": 352.3000000715256,
+        "firstSubmitMs": 220.60000002384186,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "A",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 82.10000002384186,
+          "assetsReadyMs": 110.80000007152557,
+          "firstRenderMs": 352.3000000715256,
+          "firstSubmitMs": 220.60000002384186,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5031.700000000001,
+          "samples": 161,
+          "medianMs": 31.200000000000728,
+          "p95Ms": 31.700000000000273,
+          "p99Ms": 32.099999999999454,
+          "lowOnePercentFps": 31.15264797507797,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.7999999523162842,
+          "gpuMedianMs": 5.966145,
+          "gpuSamples": 161,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "A",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 82.10000002384186,
+          "assetsReadyMs": 110.80000007152557,
+          "firstRenderMs": 352.3000000715256,
+          "firstSubmitMs": 220.60000002384186,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5030.9,
+          "samples": 161,
+          "medianMs": 31.200000000000728,
+          "p95Ms": 31.699999999999818,
+          "p99Ms": 32,
+          "lowOnePercentFps": 30.95975232198125,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.6999999284744263,
+          "gpuMedianMs": 5.828489,
+          "gpuSamples": 161,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "sky": "B",
+      "cold": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "B",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          0,
+          0
+        ],
+        "textureMiB": 0,
+        "assetBodyBytes": 0,
+        "assetTransferBytes": 0,
+        "initMs": 10,
+        "assetsReadyMs": 29.700000047683716,
+        "firstRenderMs": 593.6000000238419,
+        "firstSubmitMs": 554.3999999761581,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "canonical": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "B",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          0,
+          0
+        ],
+        "textureMiB": 0,
+        "assetBodyBytes": 0,
+        "assetTransferBytes": 0,
+        "initMs": 10,
+        "assetsReadyMs": 29.700000047683716,
+        "firstRenderMs": 593.6000000238419,
+        "firstSubmitMs": 554.3999999761581,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "B",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            0,
+            0
+          ],
+          "textureMiB": 0,
+          "assetBodyBytes": 0,
+          "assetTransferBytes": 0,
+          "initMs": 10,
+          "assetsReadyMs": 29.700000047683716,
+          "firstRenderMs": 593.6000000238419,
+          "firstSubmitMs": 554.3999999761581,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000.2,
+          "samples": 160,
+          "medianMs": 31.299999999999727,
+          "p95Ms": 31.699999999999818,
+          "p99Ms": 31.700000000000728,
+          "lowOnePercentFps": 31.496062992125534,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "gpuMedianMs": 8.983489,
+          "gpuSamples": 160,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "B",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            0,
+            0
+          ],
+          "textureMiB": 0,
+          "assetBodyBytes": 0,
+          "assetTransferBytes": 0,
+          "initMs": 10,
+          "assetsReadyMs": 29.700000047683716,
+          "firstRenderMs": 593.6000000238419,
+          "firstSubmitMs": 554.3999999761581,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000,
+          "samples": 160,
+          "medianMs": 31.200000000000728,
+          "p95Ms": 31.700000000000728,
+          "p99Ms": 31.80000000000109,
+          "lowOnePercentFps": 31.347962382444607,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "gpuMedianMs": 8.972552,
+          "gpuSamples": 160,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "sky": "C",
+      "cold": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 8.5,
+        "assetsReadyMs": 35.59999990463257,
+        "firstRenderMs": 215.89999997615814,
+        "firstSubmitMs": 169.39999997615814,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "canonical": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 8.5,
+        "assetsReadyMs": 35.59999990463257,
+        "firstRenderMs": 215.89999997615814,
+        "firstSubmitMs": 169.39999997615814,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 8.5,
+          "assetsReadyMs": 35.59999990463257,
+          "firstRenderMs": 215.89999997615814,
+          "firstSubmitMs": 169.39999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000,
+          "samples": 160,
+          "medianMs": 31.200000000000045,
+          "p95Ms": 31.700000000000728,
+          "p99Ms": 31.899999999999636,
+          "lowOnePercentFps": 31.34796238244505,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "gpuMedianMs": 6.805937,
+          "gpuSamples": 160,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 8.5,
+          "assetsReadyMs": 35.59999990463257,
+          "firstRenderMs": 215.89999997615814,
+          "firstSubmitMs": 169.39999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000.1,
+          "samples": 160,
+          "medianMs": 31.200000000000728,
+          "p95Ms": 31.699999999999818,
+          "p99Ms": 31.899999999999636,
+          "lowOnePercentFps": 31.34796238244505,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.6999999284744263,
+          "gpuMedianMs": 7.140572,
+          "gpuSamples": 160,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "solid",
+      "sky": "B",
+      "cold": null,
+      "canonical": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "solid",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          0,
+          0
+        ],
+        "textureMiB": 0,
+        "assetBodyBytes": 0,
+        "assetTransferBytes": 0,
+        "initMs": 9,
+        "assetsReadyMs": 28.700000047683716,
+        "firstRenderMs": 78.10000002384186,
+        "firstSubmitMs": 38.89999997615814,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "solid",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            0,
+            0
+          ],
+          "textureMiB": 0,
+          "assetBodyBytes": 0,
+          "assetTransferBytes": 0,
+          "initMs": 9,
+          "assetsReadyMs": 28.700000047683716,
+          "firstRenderMs": 78.10000002384186,
+          "firstSubmitMs": 38.89999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5031.200000000001,
+          "samples": 161,
+          "medianMs": 31.299999999999727,
+          "p95Ms": 31.700000000000045,
+          "p99Ms": 32,
+          "lowOnePercentFps": 31.20124804992182,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.6999999284744263,
+          "gpuMedianMs": 5.176041,
+          "gpuSamples": 161,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "solid",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            0,
+            0
+          ],
+          "textureMiB": 0,
+          "assetBodyBytes": 0,
+          "assetTransferBytes": 0,
+          "initMs": 9,
+          "assetsReadyMs": 28.700000047683716,
+          "firstRenderMs": 78.10000002384186,
+          "firstSubmitMs": 38.89999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5031.1,
+          "samples": 161,
+          "medianMs": 31.200000000000728,
+          "p95Ms": 31.700000000000728,
+          "p99Ms": 31.899999999999636,
+          "lowOnePercentFps": 31.250000000000888,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "gpuMedianMs": 5.328281,
+          "gpuSamples": 161,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "C light preset",
+      "sky": "C",
+      "quality": "low",
+      "cold": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "low",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1382,
+          777
+        ],
+        "pixelRatio": 0.72,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 8.5,
+        "assetsReadyMs": 35.89999997615814,
+        "firstRenderMs": 197.69999992847443,
+        "firstSubmitMs": 154.69999992847443,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "canonical": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "low",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1382,
+          777
+        ],
+        "pixelRatio": 0.72,
+        "drawCalls": 33,
+        "triangles": 46664,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 8.5,
+        "assetsReadyMs": 35.89999997615814,
+        "firstRenderMs": 197.69999992847443,
+        "firstSubmitMs": 154.69999992847443,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "low",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1382,
+            777
+          ],
+          "pixelRatio": 0.72,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 8.5,
+          "assetsReadyMs": 35.89999997615814,
+          "firstRenderMs": 197.69999992847443,
+          "firstSubmitMs": 154.69999992847443,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000,
+          "samples": 150,
+          "medianMs": 31.300000000000182,
+          "p95Ms": 62.29999999999927,
+          "p99Ms": 62.69999999999982,
+          "lowOnePercentFps": 15.936254980079681,
+          "over33msPercent": 6.666666666666667,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "gpuMedianMs": 4.283541,
+          "gpuSamples": 150,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "low",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1382,
+            777
+          ],
+          "pixelRatio": 0.72,
+          "drawCalls": 33,
+          "triangles": 46664,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 8.5,
+          "assetsReadyMs": 35.89999997615814,
+          "firstRenderMs": 197.69999992847443,
+          "firstSubmitMs": 154.69999992847443,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000.200000000001,
+          "samples": 150,
+          "medianMs": 31.299999999999272,
+          "p95Ms": 62.099999999999454,
+          "p99Ms": 62.69999999999982,
+          "lowOnePercentFps": 15.936254980079566,
+          "over33msPercent": 6.666666666666667,
+          "cpuSubmitMedianMs": 0.5,
+          "gpuMedianMs": 4.571302,
+          "gpuSamples": 150,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "C WebGPU request",
+      "backend": "webgpu",
+      "cold": {
+        "backend": "Native WebGPU",
+        "gpu": "intel gen-12lp",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 34,
+        "triangles": 46665,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 126.39999997615814,
+        "assetsReadyMs": 167.10000002384186,
+        "firstRenderMs": 305.39999997615814,
+        "firstSubmitMs": 136.70000004768372,
+        "contextLost": false,
+        "gpuTimerAvailable": false
+      },
+      "canonical": {
+        "backend": "Native WebGPU",
+        "gpu": "intel gen-12lp",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 34,
+        "triangles": 46665,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 126.39999997615814,
+        "assetsReadyMs": 167.10000002384186,
+        "firstRenderMs": 305.39999997615814,
+        "firstSubmitMs": 136.70000004768372,
+        "contextLost": false,
+        "gpuTimerAvailable": false
+      },
+      "trials": [
+        {
+          "backend": "Native WebGPU",
+          "gpu": "intel gen-12lp",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 34,
+          "triangles": 46665,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 126.39999997615814,
+          "assetsReadyMs": 167.10000002384186,
+          "firstRenderMs": 305.39999997615814,
+          "firstSubmitMs": 136.70000004768372,
+          "contextLost": false,
+          "gpuTimerAvailable": false,
+          "durationMs": 5001.2,
+          "samples": 160,
+          "medianMs": 31.299999999999272,
+          "p95Ms": 31.700000000000728,
+          "p99Ms": 32.100000000000364,
+          "lowOnePercentFps": 31.05590062111775,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 2.100000023841858,
+          "gpuMedianMs": null,
+          "gpuSamples": 0,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "Native WebGPU",
+          "gpu": "intel gen-12lp",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 34,
+          "triangles": 46665,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 126.39999997615814,
+          "assetsReadyMs": 167.10000002384186,
+          "firstRenderMs": 305.39999997615814,
+          "firstSubmitMs": 136.70000004768372,
+          "contextLost": false,
+          "gpuTimerAvailable": false,
+          "durationMs": 5000.400000000001,
+          "samples": 160,
+          "medianMs": 31.299999999999272,
+          "p95Ms": 31.700000000000728,
+          "p99Ms": 31.900000000001455,
+          "lowOnePercentFps": 31.298904538340445,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 2,
+          "gpuMedianMs": null,
+          "gpuSamples": 0,
+          "gpuDisjoint": false
+        }
+      ]
+    },
+    {
+      "name": "C forced WebGL TSL",
+      "backend": "tsl-webgl",
+      "cold": {
+        "backend": "WebGL 2 (TSL)",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 0,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 34,
+        "triangles": 46665,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 81.60000002384186,
+        "assetsReadyMs": 121,
+        "firstRenderMs": 529.5,
+        "firstSubmitMs": 404.89999997615814,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "canonical": {
+        "backend": "WebGL 2 (TSL)",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "playing": false,
+        "speed": 1,
+        "time": 8,
+        "quality": "review",
+        "composition": false,
+        "pose": {
+          "position": [
+            0,
+            11,
+            16
+          ],
+          "yaw": 0,
+          "pitch": 0.18
+        },
+        "fov": 50,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "drawCalls": 34,
+        "triangles": 46665,
+        "textureSize": [
+          4096,
+          2048
+        ],
+        "textureMiB": 42.666666666666664,
+        "assetBodyBytes": 1308796,
+        "assetTransferBytes": 1309096,
+        "initMs": 81.60000002384186,
+        "assetsReadyMs": 121,
+        "firstRenderMs": 529.5,
+        "firstSubmitMs": 404.89999997615814,
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "backend": "WebGL 2 (TSL)",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 34,
+          "triangles": 46665,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 81.60000002384186,
+          "assetsReadyMs": 121,
+          "firstRenderMs": 529.5,
+          "firstSubmitMs": 404.89999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5000.1,
+          "samples": 160,
+          "medianMs": 31.299999999999272,
+          "p95Ms": 31.90000000000009,
+          "p99Ms": 32.100000000000364,
+          "lowOnePercentFps": 31.055900621117967,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 2,
+          "gpuMedianMs": 9.950572,
+          "gpuSamples": 160,
+          "gpuDisjoint": false
+        },
+        {
+          "backend": "WebGL 2 (TSL)",
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "mode": "C",
+          "playing": false,
+          "speed": 1,
+          "time": 8,
+          "quality": "review",
+          "composition": false,
+          "pose": {
+            "position": [
+              0,
+              11,
+              16
+            ],
+            "yaw": 6.283185307179586,
+            "pitch": 0.17999999999999988
+          },
+          "fov": 50,
+          "res": [
+            1920,
+            1080
+          ],
+          "pixelRatio": 1,
+          "drawCalls": 34,
+          "triangles": 46665,
+          "textureSize": [
+            4096,
+            2048
+          ],
+          "textureMiB": 42.666666666666664,
+          "assetBodyBytes": 1308796,
+          "assetTransferBytes": 1309096,
+          "initMs": 81.60000002384186,
+          "assetsReadyMs": 121,
+          "firstRenderMs": 529.5,
+          "firstSubmitMs": 404.89999997615814,
+          "contextLost": false,
+          "gpuTimerAvailable": true,
+          "durationMs": 5031.5,
+          "samples": 161,
+          "medianMs": 31.299999999999272,
+          "p95Ms": 31.80000000000109,
+          "p99Ms": 32.19999999999891,
+          "lowOnePercentFps": 31.007751937984935,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 2.399999976158142,
+          "gpuMedianMs": 10.282604,
+          "gpuSamples": 161,
+          "gpuDisjoint": false
+        }
+      ]
+    }
+  ]
+}

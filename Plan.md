@@ -4,8 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Initial planning; implementation has not been approved.  
-**Current review gate:** Phase 0 research only. See `AGENTS.md` for operational rules.
+**Status:** Phase 0 accepted. Phase 1 sky prototypes authorized on 2026-12-06 (Asia/Taipei).
+
+**Current review gate:** Gate 1. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -54,7 +55,7 @@ The architecture should allow future paintings as independent worlds, but only *
 
 ### 2.3 Open decisions / explicit review gates
 
-1. Which authentic terrain data, map period, coordinate extent and elevation resolution to use; how far to distort terrain for the composition.
+1. Which IGN DEM product, map period, coordinate extent and elevation resolution to use for future distant ridge profiles, and how to adapt the independently authored playable landscape.
 2. Which source code (if any) to reuse, and which techniques are cleanly independently implementable. No upstream repository is selected yet.
 3. Sky method (texture, procedural or hybrid), renderer, hardware/browser targets, FPS and memory/download budgets.
 4. Exact ground scale, road width/grade, walking speed, player/camera mode, map/HUD and mobile scope.
@@ -63,6 +64,13 @@ The architecture should allow future paintings as independent worlds, but only *
 7. Final branding, translations, original painting image rights and deployment/release policy.
 
 Record all proposals and approvals in `docs/decision-log.md`. Do not turn an unresolved decision into a permanent requirement without review. Choose only reversible research/prototype defaults as needed and label them.
+
+### 2.4 Approved Gate 0 decisions
+
+- Independently develop the application. Pin Three.js r187 (`0.187.0`) and all used modules to the same locally hosted package. Use WebGL 2 as the common Phase 1 baseline.
+- Implement and compare authored texture A, procedural B, and hybrid C. Test a bounded WebGPU/TSL comparison for the leading candidate where practical. C is a candidate and Gate 1 decides the production technique. Numerical targets remain provisional.
+- Use independently authored or rights-cleared sky assets. Link to MoMA for the original. Use a 1250 × 1000 controlled composition frame and responsive ordinary desktop viewing, with Chrome and Edge as priorities.
+- For later phases, use an independently authored playable landscape with IGN DEM-informed distant ridges. Preserve the painting's church silhouette with historically informed Provençal architectural details. Maintain the City/Maze assignment contract and decide file reuse authorization before Phase 6. Implementation of those later phases requires separate approval.
 
 ## 3. Spatial design and historical grounding
 
@@ -232,9 +240,9 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions; a PR merge alone does not authorize the next phase. No implementation phases are authorized by this initial plan.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The 2026-12-06 instruction authorizes Phase 1 only.
 
-### Phase 0 — Research and design options (CURRENT)
+### Phase 0 — Research and design options (completed)
 
 **Goal:** gather enough reliable geographic, historical, artistic, technical, licensing and compatibility evidence to make informed choices. Do not create the runtime application, Blender models, shader prototypes or final scene assets in this phase.
 
@@ -266,9 +274,9 @@ Research may use read-only browser/repository inspection, official documentation
 
 **Gate 0:** instructor reviews the research reports, chooses/approves sky prototype scope, renderer/dependency candidates, geographical approach and rights boundaries. Stop after reporting the branch/PR and review checklist; no Phase 1 until specifically authorized. Phase 0 research need not fabricate performance measurements.
 
-### Phase 1 — Sky technical prototypes (not authorized)
+### Phase 1 — Sky technical prototypes (current)
 
-Implement minimal isolated prototypes with approved dependency versions and alternatives from Section 4. Use rights-cleared or original test assets, not unlicensed ripped textures. Add camera rotation/translation test, scene occluders and repeatable screenshot angles. Compare original-composition direction, 360-degree continuity, animation, sky readability and CPU/GPU cost. Deliver comparison report, screenshots and browser/device metrics; choose sky technique only after review. No production town or large asset pipeline.
+Build a single local static comparison site for A/B/C using the decisions in Section 2.4. Use a minimal proxy hillside, downhill path, cypress, village, steeple and distant ridges with a common set of lights and viewpoints. Provide a provisional Original Painting View, animation and quality controls, quiet diagnostics, navigation and the linked museum reference. Compare 360-degree continuity, zenith, occlusion, camera translation, motion, frame timing and initialization on the same scene. Document original assets, tests and actual browser/backends. Reserve production terrain, architecture and education for their respective approvals.
 
 **Gate 1:** approve a sky implementation and renderer, appearance/motion targets and measurable performance budget; unresolved options are documented.
 
@@ -336,11 +344,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. Use `.gitignore` deliberately after research; do not remove tracked data without approval.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate first task for Codex
+## 11. Immediate Phase 1 task
 
-1. Read `AGENTS.md` and this `Plan.md` end-to-end. Check `git status`, branch, origin, existing files, and available tools/access; do not change remote state during inspection.
-2. Verify the repository is the intended new project. If the instructor has placed these documents in an uncommitted checkout, preserve them and work with them on the Phase 0 research branch. If they already exist on `main`, branch from that verified base. If no safe branch base exists, explain and do not force changes.
-3. Create a dedicated research branch (suggested `research/phase-0-foundations`) from verified `main` when safe, without committing directly to `main`. Research Sections 3–4 and 7, split workstreams when helpful, and produce every Phase 0 deliverable. Keep results source-backed, mark uncertainty, and do not build application code.
-4. Check deliverable completeness, internal consistency, provenance coverage and Git diff; report inaccessible data/sources. Commit/push research docs and open a draft PR if repository access and user authorization for this workflow are available. Otherwise retain the branch and report exactly what is blocked. Do not merge or publish.
-5. Stop at Gate 0. Provide the instructor with a concise Traditional Chinese summary of findings, recommendations, alternatives, licensing constraints, outstanding decisions, paths and PR URL if actually created. Wait for explicit Phase 1 instructions.
+1. Read `AGENTS.md`, `Plan.md`, `docs/decision-log.md` and the Phase 0 reports. Verify merged PR #1 and latest `main`, preserve local work and go to `prototype/phase-1-sky`.
+2. Implement and test the comparison described in Section 8. Keep the reproducible original texture, development commands and Phase 1 evidence in the repository.
+3. Publish only the Phase 1 branch and draft PR for review. Provide an instructor checklist and report measured results and limitations in Traditional Chinese. Stop at Gate 1.
 

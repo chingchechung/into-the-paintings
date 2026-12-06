@@ -1,0 +1,300 @@
+import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
+import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
+import { createNavigation } from './navigation.js';
+import { createProxyScene } from './scene.js';
+import { createSky } from './sky/index.js';
+import { FRAME } from './sky/directions.js';
+import { panoramaUrl } from './sky/panorama.js';
+import { viewpoints } from './viewpoints.js';
+
+const $ = (id) => document.getElementById(id);
+const stage = $('stage');
+const canvas = $('world');
+const status = $('status');
+const params = new URLSearchParams(location.search);
+const requestedBackend = params.get('backend');
+const useTSL = requestedBackend === 'webgpu' || requestedBackend === 'tsl-webgl';
+const started = performance.now();
+const skyButtons = [...document.querySelectorAll('[data-sky]')];
+const interfaceElements = [...document.querySelectorAll('[data-interface]')];
+const modes = useTSL ? ['C'] : ['A', 'B', 'C'];
+const initialMode = useTSL ? 'C' : (modes.includes(params.get('sky')) ? params.get('sky') : 'A');
+const qualityOptions = {
+  review: { detail: 1, scale: 1, interval: 0 },
+  low: { detail: 0.55, scale: 0.72, interval: 1000 / 30 },
+};
+
+function setStatus(message, error = false) {
+  status.textContent = message;
+  status.classList.toggle('error', error);
+  status.hidden = !message;
+}
+
+async function openRenderer() {
+  if (!useTSL) {
+    const context = canvas.getContext('webgl2', { antialias: true, alpha: false, powerPreference: 'high-performance' });
+    if (!context) throw new Error('WebGL 2 is unavailable. Try Chrome or Edge with graphics acceleration enabled.');
+    return { renderer: new WebGLRenderer({ canvas, context }), backend: 'WebGL 2', context };
+  }
+  const { WebGPURenderer } = await import('three/webgpu');
+  const renderer = new WebGPURenderer({ canvas, antialias: true, alpha: false, trackTimestamp: false,
+    forceWebGL: requestedBackend === 'tsl-webgl' });
+  await renderer.init();
+  const backend = renderer.backend.isWebGPUBackend ? 'Native WebGPU' : 'WebGL 2 (TSL)';
+  return { renderer, backend, context: renderer.backend.gl };
+}
+
+function adapterLabel(context, renderer) {
+  const debug = context?.getExtension('WEBGL_debug_renderer_info');
+  if (debug) return context.getParameter(debug.UNMASKED_RENDERER_WEBGL);
+  const info = renderer.backend?.device?.adapterInfo;
+  return info ? [info.vendor, info.architecture, info.description].filter(Boolean).join(' ') : 'Unavailable';
+}
+
+async function runStudy() {
+  const { renderer, backend, context } = await openRenderer();
+  renderer.info.autoReset = false;
+  const initialized = performance.now();
+  const scene = new Scene();
+  const ground = createProxyScene(new Group());
+  scene.fog = ground.fog;
+  scene.add(ground);
+  const camera = new PerspectiveCamera(FRAME.fov, 1, 0.08, 3600);
+  const navigation = createNavigation(camera, canvas);
+  const sky = await createSky(scene, { useTSL, initialMode });
+  const assetReady = performance.now();
+  const gpu = adapterLabel(context, renderer);
+  const bufferSize = new Vector2();
+  let composition = params.get('frame') === 'painting';
+  let quality = Object.hasOwn(qualityOptions, params.get('quality')) ? params.get('quality') : 'review';
+  let playing = params.get('motion') !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let speed = 1;
+  let seconds = 0;
+  let clean = false;
+  let capture = false;
+  let diagnostics = false;
+  let lastFrame = null;
+  let nextLowFrame = null;
+  let lastDiagnostics = 0;
+  let firstRender;
+  let contextLost = false;
+  let measurement;
+  let sizing;
+
+  function sizeFrame() {
+    stage.classList.toggle('composition', composition);
+    const viewport = $('viewport');
+    const width = composition ? FRAME.width : Math.max(1, viewport.clientWidth);
+    const height = composition ? FRAME.height : Math.max(1, viewport.clientHeight);
+    const ratio = composition ? 1 : Math.min(1, devicePixelRatio) * qualityOptions[quality].scale;
+    const key = `${width}/${height}/${ratio}`;
+    if (key === sizing) return;
+    renderer.setPixelRatio(ratio);
+    renderer.setSize(width, height, false);
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    sizing = key;
+  }
+
+  function setView(id) {
+    if (!Object.hasOwn(viewpoints, id)) return;
+    camera.fov = FRAME.fov;
+    camera.updateProjectionMatrix();
+    navigation.setPose(viewpoints[id]);
+    $('viewpoint').value = id;
+  }
+
+  function showMode() {
+    for (const button of skyButtons) button.setAttribute('aria-pressed', String(button.dataset.sky === sky.mode));
+    stage.dataset.sky = sky.mode;
+  }
+
+  async function selectMode(mode, allowControl = false) {
+    if (!modes.includes(mode) && !(allowControl && mode === 'solid')) return false;
+    const selected = await sky.setMode(mode);
+    if (selected) showMode();
+    return selected;
+  }
+
+  function showInterface() {
+    $('diagnostics').hidden = !diagnostics;
+    for (const element of interfaceElements) {
+      element.classList.toggle('concealed', clean || capture);
+      element.inert = clean || capture;
+    }
+    $('show-controls').hidden = !clean || capture;
+  }
+
+  function setClean(value) {
+    clean = value;
+    if (clean) $('settings').open = false;
+    showInterface();
+    (clean ? $('show-controls') : $('clean')).focus({ preventScroll: true });
+  }
+
+  function setPlaying(value) {
+    playing = value;
+    $('animate').checked = value;
+  }
+
+  function setFrozen(time) {
+    seconds = time;
+    setPlaying(false);
+  }
+
+  function readState() {
+    const stats = renderer.info.render;
+    const [textureWidth, textureHeight] = sky.textureSize;
+    const usesTexture = sky.mode === 'A' || sky.mode === 'C';
+    const resource = performance.getEntriesByName(panoramaUrl.href).at(-1);
+    renderer.getDrawingBufferSize(bufferSize);
+    return {
+      backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
+      pose: navigation.pose(), fov: camera.fov, res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
+      drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
+      textureSize: usesTexture ? [textureWidth, textureHeight] : [0, 0],
+      textureMiB: usesTexture ? textureWidth * textureHeight * 4 * 4 / 3 / 2 ** 20 : 0,
+      assetBodyBytes: usesTexture ? resource?.encodedBodySize ?? null : 0,
+      assetTransferBytes: usesTexture ? resource?.transferSize ?? null : 0,
+      initMs: initialized - started, assetsReadyMs: assetReady - started,
+      firstRenderMs: firstRender ? firstRender.at - started : null,
+      firstSubmitMs: firstRender?.submit ?? null, contextLost,
+      gpuTimerAvailable: Boolean(context?.getExtension('EXT_disjoint_timer_query_webgl2')),
+    };
+  }
+
+  function measure({ durationMs = 30000, sweep = true } = {}) {
+    if (measurement) throw new Error('A measurement is already in progress.');
+    return new Promise((resolve) => {
+      measurement = {
+        durationMs, sweep, pose: navigation.pose(), start: null, previous: null,
+        intervals: [], submit: [], timer: createGpuTimer(context), resolve,
+      };
+    });
+  }
+
+  function frame(now) {
+    if (contextLost) return;
+    requestAnimationFrame(frame);
+    const preset = qualityOptions[quality];
+    if (preset.interval) {
+      nextLowFrame ??= now;
+      if (now + 1 < nextLowFrame) return;
+      nextLowFrame = Math.max(nextLowFrame + preset.interval, now);
+    } else {
+      nextLowFrame = null;
+    }
+    const delta = Math.min(0.1, (now - (lastFrame ?? now)) / 1000);
+    lastFrame = now;
+    if (playing) seconds += delta * speed;
+    navigation.update(delta);
+    const probe = measurement;
+    if (probe) {
+      probe.start ??= now;
+      if (probe.previous !== null) probe.intervals.push(now - probe.previous);
+      probe.previous = now;
+      if (probe.sweep) {
+        const phase = Math.min(1, (now - probe.start) / probe.durationMs) * Math.PI * 2;
+        navigation.orient(probe.pose.yaw + phase, probe.pose.pitch + 0.47 * Math.sin(phase));
+      }
+      probe.timer?.begin();
+    }
+    sky.update(camera, seconds, preset.detail);
+    renderer.info.reset();
+    const before = performance.now();
+    renderer.render(scene, camera);
+    const after = performance.now();
+    if (!firstRender) {
+      firstRender = { at: after, submit: after - before };
+      stage.dataset.ready = 'true';
+      setStatus(useTSL && requestedBackend === 'webgpu' && backend !== 'Native WebGPU'
+        ? 'Native WebGPU is unavailable. This C preview is using the TSL WebGL 2 backend.' : '');
+    }
+    if (probe) {
+      probe.timer?.end();
+      probe.submit.push(after - before);
+      if (now - probe.start >= probe.durationMs) {
+        const timing = probe.timer?.finalize() ?? { gpuMedianMs: null, gpuSamples: 0, gpuDisjoint: false };
+        probe.resolve({ ...readState(), durationMs: now - probe.start, ...summarizeIntervals(probe.intervals),
+          cpuSubmitMedianMs: percentile(probe.submit, 0.5), ...timing });
+        navigation.setPose(probe.pose);
+        measurement = null;
+      }
+    }
+    if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
+      const { drawCalls, triangles, res, textureMiB } = readState();
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.`;
+      lastDiagnostics = now;
+    }
+  }
+
+  for (const [id, view] of Object.entries(viewpoints)) $('viewpoint').add(new Option(view.label, id));
+  $('viewpoint').addEventListener('change', (event) => setView(event.target.value));
+  $('restore').addEventListener('click', () => setView('canonical'));
+  for (const button of skyButtons) {
+    button.disabled = !modes.includes(button.dataset.sky);
+    button.addEventListener('click', () => selectMode(button.dataset.sky)
+      .catch(() => setStatus('The panorama could not be loaded. Sky B can still be used.', true)));
+  }
+  $('animate').addEventListener('change', (event) => setPlaying(event.target.checked));
+  $('speed').addEventListener('input', (event) => {
+    speed = Number(event.target.value);
+    $('speed-value').value = `${speed}×`;
+  });
+  $('freeze').addEventListener('click', () => setFrozen(0));
+  $('quality').value = quality;
+  $('quality').addEventListener('change', (event) => { quality = event.target.value; sizeFrame(); });
+  $('composition').checked = composition;
+  $('composition').addEventListener('change', (event) => { composition = event.target.checked; sizeFrame(); });
+  $('diagnostics-toggle').addEventListener('change', (event) => { diagnostics = event.target.checked; showInterface(); });
+  $('clean').addEventListener('click', () => setClean(true));
+  $('show-controls').addEventListener('click', () => setClean(false));
+  $('fullscreen').addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await stage.requestFullscreen();
+    } catch { setStatus('Fullscreen is unavailable in this browser session.'); }
+  });
+  document.addEventListener('fullscreenchange', () => {
+    $('fullscreen').textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+    sizeFrame();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+    if (event.code === 'KeyV' && (event.target === canvas || event.target === document.body || clean)) setClean(!clean);
+  });
+  function graphicsStopped() {
+    contextLost = true;
+    if (measurement) {
+      measurement.resolve({ ...readState(), ...summarizeIntervals(measurement.intervals) });
+      measurement = null;
+    }
+    setStatus('The graphics context stopped. Reload to restart the study.', true);
+  }
+  canvas.addEventListener('webglcontextlost', graphicsStopped);
+  renderer.backend?.device?.lost.then(graphicsStopped);
+  window.addEventListener('resize', sizeFrame);
+  if (useTSL) {
+    $('backend-link').textContent = 'Back to A/B/C · WebGL 2';
+    $('backend-link').href = '?';
+  }
+
+  setView(params.get('view') ?? 'canonical');
+  setPlaying(playing);
+  showMode();
+  sizeFrame();
+  if (params.get('review') === '1') {
+    window.__skyReview = {
+      state: readState, setMode: (mode) => selectMode(mode, true), setView, setPose: navigation.setPose,
+      setTime: setFrozen, measure, showGround: (visible) => { ground.visible = visible; },
+      showSky: (visible) => sky.setVisible(visible), setCapture: (value) => { capture = value; showInterface(); },
+    };
+  }
+  stage.dataset.backend = backend;
+  requestAnimationFrame(frame);
+}
+
+runStudy().catch((error) => {
+  console.error(error);
+  setStatus(`Unable to start the sky study. ${error.message || 'Check the local build and reload.'}`, true);
+});
