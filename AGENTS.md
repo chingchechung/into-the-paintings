@@ -1,0 +1,125 @@
+# AGENTS.md — Into the Paintings
+
+## 1. Mission and current authorization
+
+Repository: `chingchechung/into-the-paintings`  
+Project: **Into the Paintings / 走進名畫**  
+First world: **The Starry Night — The World of Vincent van Gogh**  
+Policy baseline: 2026-12-06 (Asia/Taipei)
+
+Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
+
+**CURRENT GATE: PHASE 0 RESEARCH ONLY.** If the instructor asks to begin according to these documents, perform Phase 0 and stop. The later phases in `Plan.md` describe intended sequencing, not permission to implement them. Do not start runtime code, shader prototypes, Blender production, dataset processing, CI deployment, or release packaging in Phase 0. Research documentation, evidence registers and conceptual design diagrams are allowed. Small read-only metadata retrieval and inspection of accessible licensed public source are allowed; do not vendor external code or assets now.
+
+The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
+
+## 2. Non-negotiable product direction
+
+Preserve the confirmed requirements R01–R09 in `Plan.md`:
+
+- An immersive walkable 3D interpretation of *The Starry Night* with Digital Electronics education.
+- Fixed Original Painting View on the hillside; this is the initial spatial anchor and composition acceptance baseline. The road begins there and descends continuously into the village. Returning to this view must not erase education progress.
+- Keep surrounding slopes and hill-to-town views; the village road graph has two main branches and two cross streets. Avoid unnecessary road networks, maze behavior or separate scenes for the hill and town.
+- Selected church and roadside houses receive refined Blender modeling; other buildings can be simplified. Preserve geometric and architectural detail rather than treating every house as a box or applying a global coarse oil-paint filter.
+- Refined stylized 3D ground, strongly painterly Van Gogh sky. Shared sky is visible from outdoor locations across the world, subject to normal occlusion.
+- Floating arrows indicate question locations; do not introduce modern terminals, mandatory NPCs or easels in their place.
+- Incorporate authentic geographic/historical information, clearly distinguish artistic interpretations, and avoid unsupported claims of exact 1889 reconstruction.
+
+Do not assume fixed town dimensions, model counts, exact marker points, renderer, sky algorithm, interiors, mobile support, extra roads, flight mode or pure art mode. These are review items or proposed defaults. No multiplayer, AI NPC service, login system, tracking, real-time external geographic API, VR or other large scope additions without explicit approval.
+
+## 3. Before work and repository discipline
+
+1. Inspect working directory, `git status --short --branch`, current branch, remote names/URLs and base revision. Read any existing relevant project docs. Check remote/branch status with non-destructive commands if network access permits. Do not print credentials or token-bearing URLs; redact sensitive values in reports.
+2. Confirm the intended new repository; do not write to `engineering-city-lab`, `ece_hw_webproject` or unrelated projects. Never change the instructor's global Git configuration, existing Git history, or unrelated files.
+3. Preserve all instructor edits and untracked files. The initial `Plan.md` and `AGENTS.md` may be placed manually in the checkout; incorporate them on the research branch if appropriate. Do not delete, reset, stash, overwrite or discard user work to get a clean tree. If checkout is empty or has no valid base, report the issue and choose only non-destructive steps authorized by the instructor.
+4. Use a dedicated branch from verified `main` for each approved work package, e.g. `research/phase-0-foundations`, `prototype/phase-1-sky`, `feature/phase-2-terrain`. Avoid mixing unrelated changes or multiple phase implementations in one PR. Fixes within the active phase may use the same review branch when the instructor requests it.
+5. No direct commit to `main`, force-push, destructive reset/clean, rewriting tags, history migration, branch deletion affecting other work, or auto-merge. No automatic repository creation, visibility changes, license selection, secrets configuration or branch-protection changes. Never modify the Git hash algorithm; the proposed repo uses SHA-1, while future release artifacts use SHA-256 checksums.
+6. If the approved workflow permits, commit focused changes, push only the intended branch, and open a draft PR with scope, evidence, limitations, test instructions and review questions. Verify remote results before claiming success. If GitHub authentication, network restrictions or permissions prevent push/PR, retain local changes and report exact blocker, branch/commit and safe manual next step. Never invent PR numbers/URLs.
+7. Stop for instructor review at each phase gate. Do not merge, deploy to Apache, upload real coursework, create tags, publish a Release, or change visibility without distinct authorization.
+
+## 4. Phase 0 research operating instructions
+
+Use the Phase 0 workstreams/deliverables in `Plan.md` as the checklist. If subagents are supported, divide research into independent art/history, geography, buildings, reference projects/rendering, and education workstreams. Assign non-overlapping outputs and have one integrator reconcile evidence. Subagents inherit this same scope, rights, privacy and Git restrictions. Do not claim subagents ran if the tool is unavailable; a sequential approach is acceptable.
+
+- Prefer primary sources: museums and archives, official geographic products, upstream source/license files and exact repository revisions. Record accessible URL, author, date/period of evidence, access date, specific relevant finding and license. Cite evidence in each report, not just in a final list.
+- Distinguish **confirmed fact**, **source claim**, **inference**, **artistic decision**, **proposed implementation** and **unverified**. Modern maps and photos do not demonstrate a specific 1889 arrangement. The painting is not a surveyed map.
+- Verify claims about Painting Worlds, Walking Into Van Gogh, Impasto and The World of Van Gogh. Use public demos for visual observations, official public source for implementation details, and pinned commits/tags for code findings. Do not infer license from a GitHub URL or infer code from screenshots. Do not scrape private/proprietary deployed bundles or assets. If a site or repo cannot be inspected, explicitly record that limitation.
+- Compare at least the feasible sky approaches and rendering stacks outlined in `Plan.md`, with a recommended next-phase experiment, proposed metrics and clear reasons. Research only: do not implement prototypes or report fabricated FPS. Use conceptual diagrams or pseudocode in docs as needed, not executable application code.
+- Check authoritative City/Maze Lab schemas and original validators at the referenced revisions. Preserve exact semantics and record rights. Do not assume the entire reference project is MIT or that all prior files are accessible. Do not contact students or request real answer files.
+- Keep research artifacts small and auditable. Source metadata/links are preferred over downloaded maps, images, datasets, source trees, fonts, audio or models. Do not commit external material without verified permission and approval. Record unavailable sources and license ambiguity in `docs/research/SOURCE_REGISTER.md`.
+- Complete all required Phase 0 Markdown outputs, decision log and a concrete review checklist. Verify internal links/paths, factual support and consistency with Plan. If evidence is incomplete, label it and propose a bounded experiment or decision for the instructor rather than pretending it was verified.
+
+## 5. Source, asset, and data governance (all phases)
+
+- A painting may be public domain while a particular digital reproduction, photo, 3D derivative, soundtrack, font or site asset has separate terms. Public availability is not a redistribution license. Check intended use (research, adaptation, bundling, redistribution and any attribution/share-alike obligations) separately.
+- Preserve provenance for code, maps, DEM, textures, models, references, fonts and audio. Record exact source/commit, author, license/version, terms URL, access date, allowed use, attribution text, local filename/hash if authorized, modifications and dependencies. Do not ship material with unknown/incompatible terms. For mixed geodata/derived databases, investigate applicable ODbL or other obligations and present questions for owner review; no blanket license assertions.
+- Prefer original Blender/procedural assets, documented references and rights-cleared textures. Do not copy code/assets from a demo with no established license; do not assume MIT covers all its artwork. No paid asset purchases, external image generation API calls or other billable services without explicit approval.
+- Keep required notices in future distribution. Do not select or change the project's own license until the owner authorizes it; do not remove upstream notices. Private development is not a substitute for license compliance.
+- Do not commit real course questions/answers, private GUI exports, student info, tokens, credentials, private server configuration or backups. Use synthetic test fixtures and an empty default manifest. Treat logs/screenshots as potentially sensitive. Do not post secrets in PRs, reports, commands or tool outputs. Avoid unnecessary access to unrelated data.
+- Keep raw/reference downloads, cache, temporary screenshots, `.blend1` backups and large intermediate assets outside tracked runtime files. Introduce `.gitignore`/asset storage only when relevant to the authorized phase and review large binary strategy before tracking. Preserve editable source and reproducible scripts for approved assets.
+
+## 6. Engineering guidance for later authorized phases
+
+These are guardrails, **not authorization to implement now**.
+
+### 6.1 Architecture and dependencies
+
+Use a modular Three.js application with one render/update loop, a world/scene layer, camera/player/input, sky subsystem, asset management, education subsystem and UI kept separate. The education session must not control terrain/physics. Keep world configuration, canonical camera and question ground anchors in single, testable sources of truth. Avoid building a general engine, an unnecessary backend or an overcomplex toolchain.
+
+Choose renderer and exact Three.js version based on approved research/prototype evidence. Pin all versioned dependencies consistently, including addons; use reproducible lockfiles and local shipped dependencies where appropriate. No floating `@dev`, `latest`, or mixed Three.js versions. Do not fetch mandatory runtime assets from unstable public URLs. Final output must be static HTTP(S), nested-directory friendly, and not require development tools on Apache. External course video/Form links are intentional exceptions. Document any runtime external dependencies.
+
+Use metric world scale (proposed Three.js convention Y-up), document axis/coordinate choices and maintain reproducible terrain transformations. Ground/collision and visual meshes must agree sufficiently for walking. Keep movement stable across FPS and focus changes; avoid uncontrolled catch-up time steps. No unnecessary traffic/vehicle modules from City Lab.
+
+### 6.2 Sky and composition
+
+After explicit Phase 1 approval, implement only the approved minimal prototype scope. Compare feasible texture/procedural/hybrid options with repeatable views and actual metrics. Use directional, distant sky coordinates so camera translation does not cause nearby parallax. Preserve natural occlusion, 360-degree coverage, stable direction and controlled swirls/starlight motion. Check seams, poles, lighting and device compatibility. Do not choose a production sky solely by technical novelty.
+
+After Phase 3 approval, store deterministic original view location/orientation/FOV, player anchor and aspect handling in a central config. Test actual start and return behavior. Do not alter accepted composition or major landmark arrangement casually during later work. Keep the user able to look up at the sky while walking around the village.
+
+### 6.3 Blender and assets
+
+After explicit model-phase authorization, author the selected hero church and roadside house sample before producing additional buildings. Use original/reference-backed assets with a reproducible Blender pipeline, known units/pivots/orientation, named objects/materials, GLB export and metric validation in Three.js. Document asset count, triangles, textures and provenance. Prioritize near-player detail, stable silhouettes, natural warm windows and appropriate geometry/material efficiency. Reuse selected house models with controlled variations and simplify background structures. Do not model every building individually or create interiors without approval. Validate from multiple accessible sides and retain editable source/generator scripts. Don't silently replace an approved asset with a generated image or billboard.
+
+### 6.4 Education compatibility
+
+Use original City/Maze assignment contract and teacher GUI if approved and verified. Read `Plan.md` Section 7 and inspect exact schemas/source; do not implement from a summary alone. Do not change v1/v2 field semantics, option count, `correctOptions` single-select accepted-set behavior, URL rules, 4/5 question logic, manifest allowlist or loader transactional safety. Do not rebuild the teacher GUI. No actual teaching JSON in the repository. Use relative URLs and synthetic fixtures.
+
+Floating arrows are the spatial representation; they do not introduce collision objects. Proposed Q01–Q05 labels, status, proximity and X interaction require review. Q05 is hidden/inactive in four-question units. Wrong answers allow retry, passing remains recorded, explanation optional, Google Form unlocks only after every required question passes. Explicit safe external links, no watch tracking, no automatic new tabs, no identity/grade collection. Demo must not pretend external links are real. Failed/canceled loads preserve the active session, and Original Painting View/movement must not clear it. Keep UI keyboard-accessible and avoid input leakage when dialogs are open.
+
+## 7. Tests, performance and evidence
+
+Before an authorized code change, establish relevant current repository baselines (if any); after changes, run focused and applicable full regression. New repo initially has no established test baseline: do not copy City Lab test counts as this repo's results. Phase 0 is docs-only; validate report completeness, provenance and consistency, not nonexistent runtime tests.
+
+For implementation phases, include pure logic tests, data/asset consistency tests and browser-level workflows as appropriate. Test real navigation and sky behavior rather than only screenshots. Validate canonical view restoration, downhill road, both branches/cross streets, collision, upward look, sky continuity, and education progress preservation. Add targeted regression for bugs. Avoid weakening tests to make them pass. Record skipped tests, failures and environmental constraints.
+
+Measure performance before/after changes using an agreed repeatable scenario: hardware, GPU/driver, OS, browser version, viewport/DPR, quality preset, cache condition and duration. Report FPS/frame times, resource/draw metrics and package size when actually measured. Do not claim virtual/software GPU results as physical GPU performance, mocked external links as real submission, screenshots as full interaction tests, or generated assets as manually approved. Numerical budgets and target device matrix require instructor review. Do not promise mobile support unless tested and approved.
+
+For every phase report, record commands actually executed, exit status/results, files changed, artifacts and paths, exact commit(s), and limitations. Use UTC or explicit timezone for timestamps. Mark manual/instructor tests as pending until actual feedback. Record review decisions faithfully; never assert human approval without evidence.
+
+## 8. Future packaging/release guardrails
+
+Only when Phase 7 is authorized, create a clean static runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Document Apache HTTPS deployment, teacher unit-first/manifest-last update, rollback and supported browsers.
+
+Compute SHA-256 on actual final ZIP bytes and verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree; Git SHA-1 object IDs are unrelated. Do not publish, upload assets, create tags or mutate a release until owner separately authorizes it. Keep reproducible rollback points. The instructor controls actual school server deployment and real course publication.
+
+## 9. Documentation and communication
+
+Default technical documentation and code comments: English; preserve original French names, include Chinese labels as useful. Summarize each phase for the instructor in Traditional Chinese, unless requested otherwise. Use UTF-8. Prefer precise requirements, IDs, small reviewable changes and source citations rather than speculative filler.
+
+At the end of each authorized work package, report:
+
+1. Scope completed and how it meets the active phase; branch, commit and draft PR if actually available.
+2. Deliverable paths and concise conclusions; decisions versus alternatives; changes to the decision log.
+3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
+4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
+
+## 10. First execution checklist
+
+When instructed to start, complete **Phase 0 only**:
+
+- Read both planning files and inspect repository state safely.
+- Use a dedicated research branch. Follow the workstreams and required deliverable paths in `Plan.md` Section 8.
+- Compare both instructor-preferred references and other relevant public projects; research authentic geographic/historical data, original painting composition, architectural references, sky techniques, source rights and assignment reuse.
+- Integrate findings into an actionable proposal and evidence register. Make unknowns visible; no runtime code, models, course data, vendored source or final assets.
+- Verify documentation, commit/push/open draft PR only when allowed by the approved workflow, and report results with a Traditional Chinese review checklist. Stop at Gate 0.
+
