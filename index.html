@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1529">
+  <title>Starry Night · Sky Study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/webgpu": "./vendor/three/three.webgpu.js",
+      "three/tsl": "./vendor/three/three.tsl.js"
+    } }
+  </script>
+</head>
+<body>
+  <main id="stage" aria-label="Interactive Starry Night sky study">
+    <div id="viewport">
+      <canvas id="world" tabindex="0" aria-label="Night landscape. Drag to look around. WASD or arrow keys to walk."></canvas>
+    </div>
+
+    <header class="masthead" data-interface>
+      <div class="title">
+        <span class="title-kicker">Into the Paintings</span>
+        <h1>Starry Night <span>Sky Study</span></h1>
+      </div>
+      <div class="upper-actions">
+        <a class="utility" href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener noreferrer">Original at MoMA <span aria-hidden="true">↗</span></a>
+        <button type="button" id="fullscreen" class="utility">Fullscreen</button>
+        <button type="button" id="clean" class="utility" title="Hide controls (V)">Clean view</button>
+      </div>
+    </header>
+
+    <div class="control-area" data-interface>
+      <p class="movement-hint">Drag to look <span aria-hidden="true">·</span> WASD / Arrows to walk</p>
+      <div class="dock">
+        <div class="sky-modes" role="group" aria-label="Sky approach">
+          <button type="button" data-sky="A" aria-pressed="true"><span class="letter">A</span> Authored texture</button>
+          <button type="button" data-sky="B" aria-pressed="false"><span class="letter">B</span> Procedural shader</button>
+          <button type="button" data-sky="C" aria-pressed="false"><span class="letter">C</span> Hybrid</button>
+        </div>
+        <div class="view-tools">
+          <button type="button" id="restore">Original Painting View</button>
+          <label class="sr-only" for="viewpoint">Viewpoint</label>
+          <select id="viewpoint" aria-label="Viewpoint"></select>
+          <details id="settings">
+            <summary>Settings</summary>
+            <div class="settings-panel">
+              <label><input id="animate" type="checkbox"> Animation on</label>
+              <label class="stack" for="speed"><span>Animation speed <output id="speed-value" for="speed">1×</output></span>
+                <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
+              </label>
+              <button type="button" id="freeze">Freeze at first frame</button>
+              <label for="quality">Quality</label>
+              <select id="quality">
+                <option value="review">Review</option>
+                <option value="low">Light · 30 FPS cap</option>
+              </select>
+              <label><input id="composition" type="checkbox"> 1250 × 1000 frame</label>
+              <label><input id="diagnostics-toggle" type="checkbox"> Show diagnostics</label>
+              <a id="backend-link" href="?backend=webgpu">Try C / WebGPU</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="show-controls" class="utility" hidden title="Restore controls (V)">Show controls</button>
+    <p id="status" role="status">Loading sky study…</p>
+    <aside id="diagnostics" aria-label="Rendering diagnostics" data-interface hidden></aside>
+    <noscript><p class="no-script">Enable JavaScript to run the sky study.</p></noscript>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

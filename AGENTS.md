@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT GATE: PHASE 0 RESEARCH ONLY.** If the instructor asks to begin according to these documents, perform Phase 0 and stop. The later phases in `Plan.md` describe intended sequencing, not permission to implement them. Do not start runtime code, shader prototypes, Blender production, dataset processing, CI deployment, or release packaging in Phase 0. Research documentation, evidence registers and conceptual design diagrams are allowed. Small read-only metadata retrieval and inspection of accessible licensed public source are allowed; do not vendor external code or assets now.
+**CURRENT SCOPE: PHASE 1 SKY PROTOTYPES ONLY.** The instructor merged Phase 0 PR #1 and explicitly authorized Phase 1 on 2026-12-06 (Asia/Taipei). Build and evaluate A/B/C in a single local static website with independently authored sky artwork, temporary 3D scene proxies and pinned Three.js r187. Record evidence and stop at Gate 1. Production terrain, IGN data processing, final roads, Blender production, education integration, deployment and release packaging remain later work.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -37,9 +37,9 @@ Do not assume fixed town dimensions, model counts, exact marker points, renderer
 6. If the approved workflow permits, commit focused changes, push only the intended branch, and open a draft PR with scope, evidence, limitations, test instructions and review questions. Verify remote results before claiming success. If GitHub authentication, network restrictions or permissions prevent push/PR, retain local changes and report exact blocker, branch/commit and safe manual next step. Never invent PR numbers/URLs.
 7. Stop for instructor review at each phase gate. Do not merge, deploy to Apache, upload real coursework, create tags, publish a Release, or change visibility without distinct authorization.
 
-## 4. Phase 0 research operating instructions
+## 4. Phase 0 research operating instructions (completed)
 
-Use the Phase 0 workstreams/deliverables in `Plan.md` as the checklist. If subagents are supported, divide research into independent art/history, geography, buildings, reference projects/rendering, and education workstreams. Assign non-overlapping outputs and have one integrator reconcile evidence. Subagents inherit this same scope, rights, privacy and Git restrictions. Do not claim subagents ran if the tool is unavailable; a sequential approach is acceptable.
+The Phase 0 reports guide Phase 1. For follow-up research, use the same evidence and rights standards below. When work is delegated, assign non-overlapping outputs and have one integrator reconcile evidence. Subagents inherit the active scope, rights, privacy and Git restrictions.
 
 - Prefer primary sources: museums and archives, official geographic products, upstream source/license files and exact repository revisions. Record accessible URL, author, date/period of evidence, access date, specific relevant finding and license. Cite evidence in each report, not just in a final list.
 - Distinguish **confirmed fact**, **source claim**, **inference**, **artistic decision**, **proposed implementation** and **unverified**. Modern maps and photos do not demonstrate a specific 1889 arrangement. The painting is not a surveyed map.
@@ -58,9 +58,9 @@ Use the Phase 0 workstreams/deliverables in `Plan.md` as the checklist. If subag
 - Do not commit real course questions/answers, private GUI exports, student info, tokens, credentials, private server configuration or backups. Use synthetic test fixtures and an empty default manifest. Treat logs/screenshots as potentially sensitive. Do not post secrets in PRs, reports, commands or tool outputs. Avoid unnecessary access to unrelated data.
 - Keep raw/reference downloads, cache, temporary screenshots, `.blend1` backups and large intermediate assets outside tracked runtime files. Introduce `.gitignore`/asset storage only when relevant to the authorized phase and review large binary strategy before tracking. Preserve editable source and reproducible scripts for approved assets.
 
-## 6. Engineering guidance for later authorized phases
+## 6. Engineering guidance
 
-These are guardrails, **not authorization to implement now**.
+Apply these guardrails only within the instructor-approved phase.
 
 ### 6.1 Architecture and dependencies
 
@@ -72,7 +72,7 @@ Use metric world scale (proposed Three.js convention Y-up), document axis/coordi
 
 ### 6.2 Sky and composition
 
-After explicit Phase 1 approval, implement only the approved minimal prototype scope. Compare feasible texture/procedural/hybrid options with repeatable views and actual metrics. Use directional, distant sky coordinates so camera translation does not cause nearby parallax. Preserve natural occlusion, 360-degree coverage, stable direction and controlled swirls/starlight motion. Check seams, poles, lighting and device compatibility. Do not choose a production sky solely by technical novelty.
+In the approved Phase 1, implement and compare A/B/C on WebGL 2. Keep one provisional 1250 × 1000 frame and a responsive desktop view. Evaluate Chrome and Edge, and a bounded C comparison with WebGPU/TSL where practical. Use directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Record actual timings, software versus hardware, seams, poles and lighting. The instructor chooses the production sky at Gate 1.
 
 After Phase 3 approval, store deterministic original view location/orientation/FOV, player anchor and aspect handling in a central config. Test actual start and return behavior. Do not alter accepted composition or major landmark arrangement casually during later work. Keep the user able to look up at the sky while walking around the village.
 
@@ -113,13 +113,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. First execution checklist
+## 10. Phase 1 checklist
 
-When instructed to start, complete **Phase 0 only**:
-
-- Read both planning files and inspect repository state safely.
-- Use a dedicated research branch. Follow the workstreams and required deliverable paths in `Plan.md` Section 8.
-- Compare both instructor-preferred references and other relevant public projects; research authentic geographic/historical data, original painting composition, architectural references, sky techniques, source rights and assignment reuse.
-- Integrate findings into an actionable proposal and evidence register. Make unknowns visible; no runtime code, models, course data, vendored source or final assets.
-- Verify documentation, commit/push/open draft PR only when allowed by the approved workflow, and report results with a Traditional Chinese review checklist. Stop at Gate 0.
+- Read the planning files, decision log and merged Phase 0 reports. Work from verified `main` on `prototype/phase-1-sky`.
+- Use shared world directions, anchors, viewpoints, one scene and one render loop across A/B/C. Keep any C-only TSL experiment identified by its actual backend.
+- Run the local comparison site and record reproducible review images, functional results, performance evidence, license provenance and unresolved choices.
+- Commit and push the Phase 1 branch and open a draft PR. Stop at Gate 1 and summarize the instructor review checklist in Traditional Chinese. Phase 2 requires separate authorization.
 

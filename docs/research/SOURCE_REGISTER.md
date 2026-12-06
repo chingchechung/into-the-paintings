@@ -1,5 +1,7 @@
 # Phase 0 source register
 
+See [Phase 1 source and asset provenance](../phase-1-provenance.md) for the active prototype and runtime dependency records.
+
 Access date is 2026-12-06 (Asia/Taipei) unless stated otherwise. Findings describe the cited source's scope. Candidate file use is subject to the applicable terms and owner approval. This register records source links and provenance. Phase 0 added no third-party content files, so there are no local asset paths, hashes or asset modifications to record. Future file-level records should add exact acquisition and export dates, filename and hash, author, rights and attribution, dependencies, modifications and approved distribution scope.
 
 ## Reference projects
