@@ -79,6 +79,7 @@ details[open] summary::after { content: "▴"; }
 .stack span { display: flex; justify-content: space-between; }
 #quality { margin-block-start: -.35rem; }
 #show-controls { position: absolute; right: 1rem; top: 1rem; opacity: .86; }
+.geo-credit { position: absolute; right: max(1rem, env(safe-area-inset-right)); bottom: 0.15rem; color: #d5deef; font-size: 0.66rem; text-shadow: 0 1px 5px #030912; }
 #status, .no-script { position: absolute; inset: 45% auto auto 50%; transform: translateX(-50%); max-width: min(33rem, 88vw); background: var(--glass); padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .6rem; text-align: center; pointer-events: none; }
 #status.error { color: #ffd2b4; }
 #diagnostics { position: absolute; right: 1rem; top: 5.9rem; background: var(--glass); border: 1px solid var(--line); border-radius: .45rem; padding: .55rem .72rem; white-space: pre-line; color: var(--muted); font: .75rem/1.45 ui-monospace, monospace; }

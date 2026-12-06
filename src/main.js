@@ -1,11 +1,13 @@
 import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
 import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
 import { createNavigation } from './navigation.js';
-import { createProxyScene } from './scene.js';
+import { createWorld, walkingSurface } from './scene.js';
 import { createSky } from './sky/index.js';
 import { FRAME } from './sky/directions.js';
 import { panoramaUrl } from './sky/panorama.js';
 import { viewpoints } from './viewpoints.js';
+import { PLAYER } from './world/config.js';
+import { groundY } from './world/terrain.js';
 
 const $ = (id) => document.getElementById(id);
 const stage = $('stage');
@@ -18,7 +20,7 @@ const started = performance.now();
 const skyButtons = [...document.querySelectorAll('[data-sky]')];
 const interfaceElements = [...document.querySelectorAll('[data-interface]')];
 const modes = useTSL ? ['C'] : ['A', 'B', 'C'];
-const initialMode = useTSL ? 'C' : (modes.includes(params.get('sky')) ? params.get('sky') : 'A');
+const initialMode = modes.includes(params.get('sky')) ? params.get('sky') : 'C';
 const qualityOptions = {
   review: { detail: 1, scale: 1, interval: 0 },
   low: { detail: 0.55, scale: 0.72, interval: 1000 / 30 },
@@ -56,11 +58,11 @@ async function runStudy() {
   renderer.info.autoReset = false;
   const initialized = performance.now();
   const scene = new Scene();
-  const ground = createProxyScene(new Group());
+  const ground = createWorld(new Group());
   scene.fog = ground.fog;
   scene.add(ground);
   const camera = new PerspectiveCamera(FRAME.fov, 1, 0.08, 3600);
-  const navigation = createNavigation(camera, canvas);
+  const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
   const sky = await createSky(scene, { useTSL, initialMode });
   const assetReady = performance.now();
   const gpu = adapterLabel(context, renderer);
@@ -217,20 +219,21 @@ async function runStudy() {
         const timing = probe.timer?.finalize() ?? { gpuMedianMs: null, gpuSamples: 0, gpuDisjoint: false };
         probe.resolve({ ...readState(), durationMs: now - probe.start, ...summarizeIntervals(probe.intervals),
           cpuSubmitMedianMs: percentile(probe.submit, 0.5), ...timing });
-        navigation.setPose(probe.pose);
+        navigation.setPose(probe.pose, { grounded: false });
         measurement = null;
       }
     }
     if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
-      const { drawCalls, triangles, res, textureMiB } = readState();
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.`;
+      const { drawCalls, triangles, res, textureMiB, pose } = readState();
+      const [x, y, z] = pose.position;
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${PLAYER.walkSpeed.toFixed(1)} m/s`;
       lastDiagnostics = now;
     }
   }
 
   for (const [id, view] of Object.entries(viewpoints)) $('viewpoint').add(new Option(view.label, id));
   $('viewpoint').addEventListener('change', (event) => setView(event.target.value));
-  $('restore').addEventListener('click', () => setView('canonical'));
+  $('restore').addEventListener('click', () => { setView('canonical'); canvas.focus({ preventScroll: true }); });
   for (const button of skyButtons) {
     button.disabled = !modes.includes(button.dataset.sky);
     button.addEventListener('click', () => selectMode(button.dataset.sky)
@@ -285,7 +288,9 @@ async function runStudy() {
   sizeFrame();
   if (params.get('review') === '1') {
     window.__skyReview = {
-      state: readState, setMode: (mode) => selectMode(mode, true), setView, setPose: navigation.setPose,
+      state: readState, setMode: (mode) => selectMode(mode, true), setView,
+      setPose: (pose) => navigation.setPose(pose, { grounded: false }),
+      orient: navigation.orient, walk: navigation.walk,
       setTime: setFrozen, measure, showGround: (visible) => { ground.visible = visible; },
       showSky: (visible) => sky.setVisible(visible), setCapture: (value) => { capture = value; showInterface(); },
     };
@@ -296,5 +301,5 @@ async function runStudy() {
 
 runStudy().catch((error) => {
   console.error(error);
-  setStatus(`Unable to start the sky study. ${error.message || 'Check the local build and reload.'}`, true);
+  setStatus(`Unable to start the world. ${error.message || 'Check the local build and reload.'}`, true);
 });

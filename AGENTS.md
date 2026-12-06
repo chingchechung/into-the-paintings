@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE: PHASE 1 SKY PROTOTYPES ONLY.** The instructor merged Phase 0 PR #1 and explicitly authorized Phase 1 on 2026-12-06 (Asia/Taipei). Build and evaluate A/B/C in a single local static website with independently authored sky artwork, temporary 3D scene proxies and pinned Three.js r187. Record evidence and stop at Gate 1. Production terrain, IGN data processing, final roads, Blender production, education integration, deployment and release packaging remain later work.
+**CURRENT SCOPE: PHASE 2 TERRAIN, VILLAGE LAYOUT AND NAVIGATION.** The instructor merged PR #2, passed all eight Phase 1 manual checks and explicitly authorized Phase 2 on 2026-12-06 (Asia/Taipei). Build the walkable world, simple road network, building proxies and collision. Use bounded IGN evidence for distant ridge profiles. Integrate the accepted Hybrid sky in the existing site and record evidence at Gate 2. Final composition, detailed Blender models, education integration, deployment and release packaging require later approval.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -72,7 +72,7 @@ Use metric world scale (proposed Three.js convention Y-up), document axis/coordi
 
 ### 6.2 Sky and composition
 
-In the approved Phase 1, implement and compare A/B/C on WebGL 2. Keep one provisional 1250 × 1000 frame and a responsive desktop view. Evaluate Chrome and Edge, and a bounded C comparison with WebGPU/TSL where practical. Use directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Record actual timings, software versus hardware, seams, poles and lighting. The instructor chooses the production sky at Gate 1.
+Use the Gate 1 decision of C Hybrid on WebGL 2/GLSL with local Three.js r187. Preserve A as the static fallback, B in the comparison, and the WebGPU/TSL experiment with the actual backend shown. Keep directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Preserve the provisional 1250 × 1000 frame and responsive desktop view. Phase 1 manual acceptance covers actual interaction smoothness. A quantitative FPS target is still provisional.
 
 After Phase 3 approval, store deterministic original view location/orientation/FOV, player anchor and aspect handling in a central config. Test actual start and return behavior. Do not alter accepted composition or major landmark arrangement casually during later work. Keep the user able to look up at the sky while walking around the village.
 
@@ -113,10 +113,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 1 checklist
+## 10. Phase 2 checklist
 
-- Read the planning files, decision log and merged Phase 0 reports. Work from verified `main` on `prototype/phase-1-sky`.
-- Use shared world directions, anchors, viewpoints, one scene and one render loop across A/B/C. Keep any C-only TSL experiment identified by its actual backend.
-- Run the local comparison site and record reproducible review images, functional results, performance evidence, license provenance and unresolved choices.
-- Commit and push the Phase 1 branch and open a draft PR. Stop at Gate 1 and summarize the instructor review checklist in Traditional Chinese. Phase 2 requires separate authorization.
+- Read the planning files, decision log, Phase 0 and Phase 1 reports, runtime and regression tests. Work from verified `main` on `feature/phase-2-terrain`.
+- Use one metric authored play surface for rendering and grounding, a descent with two branches and two cross streets, simple building collision and one continuous sky. Record the source, transformation and rights for distant relief separately.
+- Verify actual browser traversal, the scene, comparable performance, screenshots and provenance. Keep A/B/C controls, views, fullscreen, Clean View and the experimental TSL backend.
+- Commit and push the Phase 2 branch and open a draft PR. Stop at Gate 2 and provide a Traditional Chinese review checklist. Phase 3 requires separate authorization.
 

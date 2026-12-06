@@ -1,0 +1,12 @@
+# Phase 2 asset and data provenance
+
+| Asset or dependency | Source, use and attribution |
+| --- | --- |
+| Alpilles ridge profile and geographic diagrams | IGN (Institut national de l’information géographique et forestière), RGE ALTI® v2.0 and separately queried quality metadata. Catalogue revision 2026-10-01, acquired 2026-12-06, Licence Ouverte 2.0. The bounded float raster was reduced to angular samples, smoothed, normalized and artistically transformed. The runtime credits IGN and uses the local 81-pair profile. The geographic report records the exact queries, SHA-256, reproduction commands and licence. [Geographic source record](phase-2-geographic-data.md) |
+| Walking ground, roads, gravel texture, vegetation, walls, village and church | Original deterministic Phase 2 geometry and materials in `src/world/`, with local metres and author-defined palettes. The gravel texture is a single generated 128 × 128 RGBA texture. The village uses in-code geometry and instanced forms. No third-party model or texture is included. [World layout and generator](phase-2-world-layout.md) |
+| A/C panorama, sky shaders, moon and stars | Original Phase 1 program and artwork, carried forward with unchanged asset and sky implementation. The linked MoMA record is the composition reference. The museum reproduction stays on the museum site. [Phase 1 provenance and artwork hash](phase-1-provenance.md) |
+| Three.js r187, npm `three@0.187.0` | MIT. Exact pinned local modules and upstream licence copied to `dist/vendor/three/` during build. [Lockfile](../package-lock.json) · [Upstream r187 licence](https://github.com/mrdoob/three.js/blob/r187/LICENSE) |
+| Playwright Core `1.65.2` | Apache-2.0, development dependency only. The suite launches installed desktop Chrome/Edge. [Lockfile](../package-lock.json) · [Upstream licence](https://github.com/microsoft/playwright/blob/v1.65.2/LICENSE) |
+| Phase 2 screenshots, map and navigation measurements | Produced from this prototype and its original geometry. The skyline visible in screenshots includes the transformed IGN profile. Geographic SVGs carry IGN credit. [Reproduction and evidence](phase-2-results.md) |
+
+Repository licensing remains with the instructor. Build output, raw IGN raster and temporary captures stay outside the tracked source and visual evidence. The site uses local files for rendering and links to MoMA and the official IGN dataset record.

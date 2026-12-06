@@ -43,5 +43,5 @@ export async function serveSite({ port = 8080, mount = '/', root = 'dist' } = {}
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const { url } = await serveSite({ port: Number(process.argv[2] ?? 8080), mount: process.argv[3] ?? '/' });
-  console.log(`Phase 1 review · ${url}`);
+  console.log(`Into the Paintings · ${url}`);
 }

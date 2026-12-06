@@ -1,0 +1,756 @@
+{
+  "units": "metres",
+  "bounds": {
+    "minX": -150,
+    "maxX": 150,
+    "minZ": -175,
+    "maxZ": 170
+  },
+  "terrainGrid": {
+    "minX": -170,
+    "minZ": -195,
+    "step": 2.5,
+    "cellsX": 136,
+    "cellsZ": 154
+  },
+  "terrainSampleRange": [
+    -1.4930124282836914,
+    22.04029655456543
+  ],
+  "player": {
+    "eyeHeight": 1.66,
+    "walkSpeed": 1.9,
+    "radius": 0.32,
+    "maxGrade": 0.42,
+    "maxStep": 0.1,
+    "maxDelta": 0.1
+  },
+  "start": {
+    "x": 0,
+    "z": 116,
+    "yaw": 0,
+    "groundY": 16.19755630493164
+  },
+  "roadNodes": {
+    "start": [
+      0,
+      116
+    ],
+    "entry": [
+      0,
+      -18
+    ],
+    "leftCross1": [
+      -22,
+      -49
+    ],
+    "rightCross1": [
+      22,
+      -49
+    ],
+    "leftCross2": [
+      -22,
+      -82
+    ],
+    "rightCross2": [
+      22,
+      -82
+    ],
+    "leftEnd": [
+      -22,
+      -108
+    ],
+    "rightEnd": [
+      22,
+      -108
+    ]
+  },
+  "roadEdges": [
+    {
+      "route": "descent",
+      "from": "start",
+      "to": "entry"
+    },
+    {
+      "route": "left",
+      "from": "entry",
+      "to": "leftCross1"
+    },
+    {
+      "route": "left",
+      "from": "leftCross1",
+      "to": "leftCross2"
+    },
+    {
+      "route": "left",
+      "from": "leftCross2",
+      "to": "leftEnd"
+    },
+    {
+      "route": "right",
+      "from": "entry",
+      "to": "rightCross1"
+    },
+    {
+      "route": "right",
+      "from": "rightCross1",
+      "to": "rightCross2"
+    },
+    {
+      "route": "right",
+      "from": "rightCross2",
+      "to": "rightEnd"
+    },
+    {
+      "route": "cross1",
+      "from": "leftCross1",
+      "to": "rightCross1"
+    },
+    {
+      "route": "cross2",
+      "from": "leftCross2",
+      "to": "rightCross2"
+    }
+  ],
+  "routes": {
+    "descent": {
+      "width": 3.4,
+      "horizontal": 134.99581509087662,
+      "alongSurface": 136.0412697316183,
+      "netRise": -16.26361517161131,
+      "averageGrade": -12.047495813602039,
+      "steepest": 14.048924334626316,
+      "uphillSamples": 0,
+      "ordinaryWalkSeconds": 71.05042899519822
+    },
+    "left": {
+      "width": 3.4,
+      "horizontal": 99.19315155139101,
+      "alongSurface": 99.20019091804274,
+      "netRise": 0.2413980409502983,
+      "averageGrade": 0.24336160024639636,
+      "steepest": 2.3426377773285267,
+      "uphillSamples": 247,
+      "ordinaryWalkSeconds": 52.20692186915316
+    },
+    "right": {
+      "width": 3.4,
+      "horizontal": 99.19315155139101,
+      "alongSurface": 99.19811819794936,
+      "netRise": -0.2785009697079657,
+      "averageGrade": -0.2807663284734703,
+      "steepest": 2.2411215305328747,
+      "uphillSamples": 165,
+      "ordinaryWalkSeconds": 52.20692186915316
+    },
+    "cross1": {
+      "width": 3.2,
+      "horizontal": 44,
+      "alongSurface": 44.001663168450904,
+      "netRise": 0.15503180027008048,
+      "averageGrade": 0.3523450006138193,
+      "steepest": 1.858918070793314,
+      "uphillSamples": 102,
+      "ordinaryWalkSeconds": 23.157894736842106
+    },
+    "cross2": {
+      "width": 3.2,
+      "horizontal": 44,
+      "alongSurface": 44.00122974105236,
+      "netRise": -0.13553402726538488,
+      "averageGrade": -0.308031880148602,
+      "steepest": 1.1742845177650618,
+      "uphillSamples": 58,
+      "ordinaryWalkSeconds": 23.157894736842106
+    }
+  },
+  "buildingAnchors": [
+    {
+      "id": "church",
+      "x": 12,
+      "z": -64,
+      "width": 8.8,
+      "depth": 14,
+      "yaw": -0.035,
+      "wallHeight": 7,
+      "roofRise": 2.6,
+      "roof": "gable",
+      "towerHeight": 13.1,
+      "spireHeight": 5.7,
+      "kind": "church",
+      "replacementCandidate": true
+    },
+    {
+      "id": "approach-west-house",
+      "x": -18,
+      "z": -20,
+      "width": 8.2,
+      "depth": 6.7,
+      "yaw": 0.45,
+      "wallHeight": 5.5,
+      "roofRise": 2,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "approach-east-house",
+      "x": 17,
+      "z": -22,
+      "width": 6.6,
+      "depth": 7.6,
+      "yaw": -0.37,
+      "wallHeight": 4,
+      "roofRise": 1.9,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-branch-house",
+      "x": -30,
+      "z": -41.1,
+      "width": 8.5,
+      "depth": 7.4,
+      "yaw": 1.4007963267948966,
+      "wallHeight": 5.8,
+      "roofRise": 2,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true
+    },
+    {
+      "id": "east-branch-house",
+      "x": 30.7,
+      "z": -40.6,
+      "width": 7.5,
+      "depth": 7.9,
+      "yaw": -1.4807963267948965,
+      "wallHeight": 6.4,
+      "roofRise": 2.15,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": true
+    },
+    {
+      "id": "fork-west-house",
+      "x": -8.1,
+      "z": -39.5,
+      "width": 6.3,
+      "depth": 6.9,
+      "yaw": -1.1907963267948967,
+      "wallHeight": 4.7,
+      "roofRise": 1.65,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "fork-east-house",
+      "x": 8.1,
+      "z": -40.3,
+      "width": 5.9,
+      "depth": 6.6,
+      "yaw": 1.2907963267948965,
+      "wallHeight": 5.25,
+      "roofRise": 2,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "first-cross-house",
+      "x": -12.1,
+      "z": -58.2,
+      "width": 8.3,
+      "depth": 7.1,
+      "yaw": 0.13,
+      "wallHeight": 6.9,
+      "roofRise": 2.05,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true
+    },
+    {
+      "id": "west-lane-house",
+      "x": -30.9,
+      "z": -55.7,
+      "width": 8.8,
+      "depth": 7.9,
+      "yaw": 1.6007963267948966,
+      "wallHeight": 6.35,
+      "roofRise": 2.3,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-lane-house",
+      "x": 29.6,
+      "z": -55,
+      "width": 7,
+      "depth": 6.9,
+      "yaw": -1.7407963267948965,
+      "wallHeight": 5,
+      "roofRise": 1.84,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-mid-house",
+      "x": -30.5,
+      "z": -69.5,
+      "width": 8.4,
+      "depth": 6.8,
+      "yaw": 1.4807963267948965,
+      "wallHeight": 5.7,
+      "roofRise": 2.05,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-mid-house",
+      "x": 30.9,
+      "z": -69,
+      "width": 9.1,
+      "depth": 8.3,
+      "yaw": -1.5107963267948965,
+      "wallHeight": 6.9,
+      "roofRise": 2.1,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "forecourt-house",
+      "x": -12.6,
+      "z": -71.1,
+      "width": 7.7,
+      "depth": 7.5,
+      "yaw": -1.4407963267948967,
+      "wallHeight": 5.35,
+      "roofRise": 1.85,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "second-cross-house",
+      "x": -11.9,
+      "z": -90.8,
+      "width": 8,
+      "depth": 6.8,
+      "yaw": -0.12,
+      "wallHeight": 6.5,
+      "roofRise": 2.35,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true
+    },
+    {
+      "id": "cross-east-house",
+      "x": 11.1,
+      "z": -90.1,
+      "width": 7.9,
+      "depth": 7.2,
+      "yaw": 0.15,
+      "wallHeight": 6,
+      "roofRise": 2.1,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-end-house",
+      "x": -30.9,
+      "z": -92.2,
+      "width": 8.4,
+      "depth": 7.3,
+      "yaw": 1.7507963267948965,
+      "wallHeight": 5.35,
+      "roofRise": 1.8,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-end-house",
+      "x": 31.3,
+      "z": -92,
+      "width": 9,
+      "depth": 7.8,
+      "yaw": -1.6307963267948966,
+      "wallHeight": 6.4,
+      "roofRise": 2.2,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-far-house",
+      "x": -30.3,
+      "z": -104.9,
+      "width": 7,
+      "depth": 6.9,
+      "yaw": 1.4307963267948964,
+      "wallHeight": 4.95,
+      "roofRise": 1.8,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-far-house",
+      "x": 30.7,
+      "z": -106.5,
+      "width": 7.4,
+      "depth": 7.05,
+      "yaw": -1.4207963267948966,
+      "wallHeight": 4.6,
+      "roofRise": 1.95,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-back-1",
+      "x": -42.6,
+      "z": -50,
+      "width": 8,
+      "depth": 6.2,
+      "yaw": -0.16,
+      "wallHeight": 5.5,
+      "roofRise": 1.9,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-back-2",
+      "x": -44.9,
+      "z": -64.8,
+      "width": 7.3,
+      "depth": 7.1,
+      "yaw": 0.26,
+      "wallHeight": 6.2,
+      "roofRise": 2.1,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-back-3",
+      "x": -41.8,
+      "z": -81.5,
+      "width": 7.4,
+      "depth": 8,
+      "yaw": 0.34,
+      "wallHeight": 5.7,
+      "roofRise": 2.25,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "west-back-4",
+      "x": -43.6,
+      "z": -96.7,
+      "width": 8.1,
+      "depth": 7.3,
+      "yaw": -0.39,
+      "wallHeight": 4.8,
+      "roofRise": 1.9,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-back-1",
+      "x": 42.8,
+      "z": -49.1,
+      "width": 7.5,
+      "depth": 8,
+      "yaw": 0.28,
+      "wallHeight": 6.2,
+      "roofRise": 2.1,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-back-2",
+      "x": 44,
+      "z": -65.5,
+      "width": 8.7,
+      "depth": 7.6,
+      "yaw": -0.23,
+      "wallHeight": 5.25,
+      "roofRise": 1.95,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-back-3",
+      "x": 41.4,
+      "z": -80.5,
+      "width": 7.3,
+      "depth": 7.7,
+      "yaw": 0.47,
+      "wallHeight": 6.3,
+      "roofRise": 1.9,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "east-back-4",
+      "x": 44.2,
+      "z": -96.1,
+      "width": 7.6,
+      "depth": 7.3,
+      "yaw": -0.35,
+      "wallHeight": 4.85,
+      "roofRise": 1.65,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "ridge-back-1",
+      "x": -10.6,
+      "z": -103.6,
+      "width": 6.9,
+      "depth": 6.9,
+      "yaw": -0.06,
+      "wallHeight": 5.3,
+      "roofRise": 2,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "ridge-back-2",
+      "x": 4.4,
+      "z": -106.9,
+      "width": 8.1,
+      "depth": 7,
+      "yaw": 0.32,
+      "wallHeight": 5.6,
+      "roofRise": 2.25,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "ridge-back-3",
+      "x": 15.5,
+      "z": -117.3,
+      "width": 6.5,
+      "depth": 6.2,
+      "yaw": -0.27,
+      "wallHeight": 4.65,
+      "roofRise": 2.05,
+      "roof": "gable",
+      "kind": "background",
+      "replacementCandidate": false
+    },
+    {
+      "id": "ridge-back-4",
+      "x": -29,
+      "z": -118.7,
+      "width": 6.9,
+      "depth": 6.6,
+      "yaw": 0.07,
+      "wallHeight": 4.65,
+      "roofRise": 1.8,
+      "roof": "hip",
+      "kind": "background",
+      "replacementCandidate": false
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Distant valley floor",
+      "triangles": 2,
+      "geometryBytes": 140
+    },
+    {
+      "name": "Playable hillside and fields",
+      "triangles": 41888,
+      "geometryBytes": 1015788
+    },
+    {
+      "name": "Packed-earth descent and village streets",
+      "triangles": 9627,
+      "geometryBytes": 1270764
+    },
+    {
+      "name": "Village masonry and trim",
+      "triangles": 7500,
+      "geometryBytes": 840
+    },
+    {
+      "name": "Warm village windows",
+      "triangles": 1080,
+      "geometryBytes": 840
+    },
+    {
+      "name": "Gabled village roofs",
+      "triangles": 128,
+      "geometryBytes": 576
+    },
+    {
+      "name": "Hipped village roofs",
+      "triangles": 120,
+      "geometryBytes": 576
+    },
+    {
+      "name": "Church portal",
+      "triangles": 18,
+      "geometryBytes": 406
+    },
+    {
+      "name": "Pointed church steeple",
+      "triangles": 8,
+      "geometryBytes": 656
+    },
+    {
+      "name": "Foreground cypress trunk",
+      "triangles": 28,
+      "geometryBytes": 1640
+    },
+    {
+      "name": "Foreground cypress crown 1",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Foreground cypress crown 2",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Foreground cypress crown 3",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Foreground cypress crown 4",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "East cypress trunk",
+      "triangles": 28,
+      "geometryBytes": 1640
+    },
+    {
+      "name": "East cypress crown 1",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "East cypress crown 2",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "East cypress crown 3",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "East cypress crown 4",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "West cypress trunk",
+      "triangles": 28,
+      "geometryBytes": 1640
+    },
+    {
+      "name": "West cypress crown 1",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "West cypress crown 2",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "West cypress crown 3",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "West cypress crown 4",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Outskirts cypress trunk",
+      "triangles": 28,
+      "geometryBytes": 1640
+    },
+    {
+      "name": "Outskirts cypress crown 1",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Outskirts cypress crown 2",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Outskirts cypress crown 3",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Outskirts cypress crown 4",
+      "triangles": 352,
+      "geometryBytes": 38016
+    },
+    {
+      "name": "Olive trunks",
+      "triangles": 576,
+      "geometryBytes": 1424
+    },
+    {
+      "name": "Olive crowns",
+      "triangles": 7680,
+      "geometryBytes": 7680
+    },
+    {
+      "name": "Low field boundaries",
+      "triangles": 912,
+      "geometryBytes": 840
+    },
+    {
+      "name": "Field-edge brush",
+      "triangles": 4080,
+      "geometryBytes": 1920
+    },
+    {
+      "name": "Distance ridge 1",
+      "triangles": 1440,
+      "geometryBytes": 30360
+    },
+    {
+      "name": "Distance ridge 2",
+      "triangles": 1440,
+      "geometryBytes": 30360
+    },
+    {
+      "name": "Distance ridge 3",
+      "triangles": 1440,
+      "geometryBytes": 30360
+    }
+  ]
+}
