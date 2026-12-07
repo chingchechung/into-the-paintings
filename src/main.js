@@ -1,6 +1,7 @@
 import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
 import { createArchitecture } from './architecture.js';
 import { createCameraView } from './camera-view.js';
+import { createEnvironmentAudio } from './environment-audio.js';
 import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
 import { createNavigation } from './navigation.js';
 import { createWorld, walkingSurface } from './scene.js';
@@ -9,6 +10,8 @@ import { FRAME } from './sky/directions.js';
 import { panoramaUrl } from './sky/panorama.js';
 import { viewpoints } from './viewpoints.js';
 import { PAINTING_CAMERA, PLAYER, WALKING_CAMERA } from './world/config.js';
+import { createEnvironmentMotion } from './world/environment-motion.js';
+import { defaultLighting, lightingPresets } from './world/lighting.js';
 import { groundY } from './world/terrain.js';
 
 const $ = (id) => document.getElementById(id);
@@ -18,6 +21,7 @@ const status = $('status');
 const params = new URLSearchParams(location.search);
 const requestedBackend = params.get('backend');
 const useTSL = requestedBackend === 'webgpu' || requestedBackend === 'tsl-webgl';
+const review = params.get('review') === '1';
 const started = performance.now();
 const skyButtons = [...document.querySelectorAll('[data-sky]')];
 const interfaceElements = [...document.querySelectorAll('[data-interface]')];
@@ -60,15 +64,20 @@ async function runStudy() {
   renderer.info.autoReset = false;
   const initialized = performance.now();
   const scene = new Scene();
-  const ground = createWorld(new Group());
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const motion = await createEnvironmentMotion({ useTSL, playing: !reducedMotion.matches && params.get('environment-motion') !== 'off' });
+  const audio = createEnvironmentAudio();
+  const requestedLight = params.get('lighting');
+  const lighting = review && Object.hasOwn(lightingPresets, requestedLight) ? requestedLight : defaultLighting;
+  const ground = createWorld(new Group(), { lighting, motion });
   scene.fog = ground.fog;
   scene.add(ground);
   const architecture = createArchitecture(ground, ground.hideBuildingProxy, started);
   const camera = new PerspectiveCamera(PAINTING_CAMERA.fov, 1, 0.08, 3600);
   const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
   const cameraView = createCameraView(camera, PAINTING_CAMERA, WALKING_CAMERA);
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const sky = await createSky(scene, { useTSL, initialMode });
+  if (review && params.get('sky-art') === 'study') sky.setArt('study');
   const assetReady = performance.now();
   const gpu = adapterLabel(context, renderer);
   const bufferSize = new Vector2();
@@ -84,10 +93,12 @@ async function runStudy() {
   let nextLowFrame = null;
   let lastDiagnostics = 0;
   let firstRender;
+  let environmentReadyMs = null;
   let contextLost = false;
   let manualCamera = false;
   let measurement;
   let sizing;
+  let userMotionChoice = params.get('environment-motion') === 'off' ? false : null;
 
   function sizeFrame() {
     stage.classList.toggle('composition', composition);
@@ -150,6 +161,34 @@ async function runStudy() {
     setPlaying(false);
   }
 
+  function refreshMotion() {
+    const active = userMotionChoice ?? !reducedMotion.matches;
+    motion.setPlaying(active);
+    $('environment-motion').checked = active;
+  }
+
+  function setEnvironmentMotion(active) {
+    userMotionChoice = Boolean(active);
+    refreshMotion();
+  }
+
+  function setEnvironmentTime(time) {
+    setEnvironmentMotion(false);
+    motion.setTime(time);
+  }
+
+  function setLighting(preset) {
+    const valid = ground.lighting.setPreset(preset);
+    if (valid) $('lighting').value = preset;
+    return valid;
+  }
+
+  function setSkyArt(art) {
+    const valid = sky.setArt(art);
+    if (valid) $('sky-art').value = art;
+    return valid;
+  }
+
   function readState() {
     const stats = renderer.info.render;
     const [textureWidth, textureHeight] = sky.textureSize;
@@ -157,9 +196,12 @@ async function runStudy() {
     const resource = performance.getEntriesByName(panoramaUrl.href).at(-1);
     renderer.getDrawingBufferSize(bufferSize);
     return {
-      backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
+      backend, gpu, mode: sky.mode, skyArt: sky.art, playing, speed, time: seconds, quality, composition,
       ...cameraView.state(),
       ...architecture.state(),
+      lighting: ground.lighting.state(), audio: audio.state(),
+      environment: { readyMs: environmentReadyMs, materials: ground.buildingMaterials.state(), motion: motion.state(),
+        ground: ground.groundMaterials.state(), ...ground.landscape.state() },
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, aspect: camera.aspect,
       res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
@@ -201,6 +243,8 @@ async function runStudy() {
     if (playing) seconds += delta * speed;
     const moving = navigation.update(delta);
     if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
+    if (!document.hidden) motion.advance(elapsed, quality);
+    ground.lighting.update(motion.time, motion.time > 0);
     const probe = measurement;
     if (probe) {
       probe.start ??= now;
@@ -221,6 +265,9 @@ async function runStudy() {
       firstRender = { at: after, submit: after - before };
       stage.dataset.ready = 'true';
       void architecture.load();
+      void Promise.allSettled([ground.buildingMaterials.load({ useTSL }), ground.groundMaterials.load({ useTSL }), ground.landscape.load()]).then(() => {
+        environmentReadyMs = performance.now() - started;
+      });
       setStatus(useTSL && requestedBackend === 'webgpu' && backend !== 'Native WebGPU'
         ? 'Native WebGPU is unavailable. This C preview is using the TSL WebGL 2 backend.' : '');
     }
@@ -236,10 +283,10 @@ async function runStudy() {
       }
     }
     if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
-      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings } = readState();
+      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings, environment, lighting, audio } = readState();
       const [x, y, z] = pose.position;
       const modelStatus = buildings.map(({ id, status, reason }) => `${id}: ${status}${reason ? ` (${reason})` : ''}`).join('\n');
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\n${modelStatus}`;
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\nLocal lights · ${lighting.activeLocalLights}\nSound · ${audio.status}\nHouse materials · ${environment.materials.status}\nGround materials · ${environment.ground.status}\nForeground cypress · ${environment.cypress.status}\n${modelStatus}`;
       lastDiagnostics = now;
     }
   }
@@ -258,8 +305,35 @@ async function runStudy() {
     $('speed-value').value = `${speed}×`;
   });
   $('freeze').addEventListener('click', () => setFrozen(0));
+  refreshMotion();
+  reducedMotion.addEventListener('change', refreshMotion);
+  $('environment-motion').addEventListener('change', (event) => setEnvironmentMotion(event.target.checked));
+  $('art-review-controls').hidden = !review;
+  $('lighting').value = lighting;
+  $('sky-art').value = sky.art;
+  $('lighting').addEventListener('change', (event) => setLighting(event.target.value));
+  $('sky-art').addEventListener('change', (event) => setSkyArt(event.target.value));
+  $('sound').addEventListener('change', async (event) => {
+    await audio.setEnabled(event.target.checked);
+    const { enabled, status } = audio.state();
+    $('sound').checked = enabled;
+    $('sound-status').hidden = status !== 'unavailable';
+    $('sound-status').textContent = status === 'unavailable' ? 'Sound is unavailable in this browser session.' : '';
+  });
+  $('volume').addEventListener('input', (event) => {
+    const volume = Number(event.target.value);
+    audio.setVolume(volume / 100);
+    $('volume-value').value = `${volume}%`;
+  });
+  function updateVisibility() {
+    audio.setVisible(!document.hidden);
+    lastFrame = nextLowFrame = null;
+  }
+  updateVisibility();
+  document.addEventListener('visibilitychange', updateVisibility);
   $('quality').value = quality;
-  $('quality').addEventListener('change', (event) => { quality = event.target.value; sizeFrame(); });
+  ground.landscape.setQuality(quality);
+  $('quality').addEventListener('change', (event) => { quality = event.target.value; ground.landscape.setQuality(quality); sizeFrame(); });
   $('composition').checked = composition;
   $('composition').addEventListener('change', (event) => { composition = event.target.checked; sizeFrame(); });
   $('diagnostics-toggle').addEventListener('change', (event) => { diagnostics = event.target.checked; showInterface(); });
@@ -281,6 +355,7 @@ async function runStudy() {
   });
   function graphicsStopped() {
     contextLost = true;
+    void audio.setSuspended(true);
     if (measurement) {
       measurement.resolve({ ...readState(), ...summarizeIntervals(measurement.intervals) });
       measurement = null;
@@ -300,10 +375,11 @@ async function runStudy() {
   setPlaying(playing);
   showMode();
   sizeFrame();
-  if (params.get('review') === '1') {
+  if (review) {
     window.__skyReview = {
       state: readState, setMode: (mode) => selectMode(mode, true), setView,
       setPose: (pose) => navigation.setPose(pose, { grounded: false }),
+      setLighting, setSkyArt, setEnvironmentMotion, setEnvironmentTime,
       orient: navigation.orient, walk: navigation.walk,
       stepCamera: (seconds, forward = 0, right = 0, accelerated = false) => {
         manualCamera = true;

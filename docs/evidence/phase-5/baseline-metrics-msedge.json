@@ -1,0 +1,1447 @@
+{
+  "capturedAt": "2026-12-07T05:08:01.392Z",
+  "stage": "baseline",
+  "channel": "msedge",
+  "browserVersion": "158.0.4370.61",
+  "headless": true,
+  "os": "Windows 11 Education",
+  "osRelease": "10.0.26300",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+  "gpuCompositing": "enabled",
+  "gpu": [
+    {
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.9818"
+    }
+  ],
+  "build": {
+    "files": 41,
+    "bytes": 9321525
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "durationMs": 3000,
+  "repeats": 2,
+  "setup": "Nested loopback, fresh browser context per pose with HTTP cache disabled by routing. WebGL 2 Hybrid C, time 8 s, Review. Wait for assets then warm up for 1000 ms. Fixed poses without yaw sweep.",
+  "tests": [
+    {
+      "view": "painting-1920",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "PAINTING_VIEW",
+        "drawCalls": 36,
+        "triangles": 85442,
+        "firstRenderMs": 494.5,
+        "firstSubmitMs": 264.2999999523163,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "PAINTING_VIEW",
+        "drawCalls": 77,
+        "triangles": 120905,
+        "firstRenderMs": 494.5,
+        "firstSubmitMs": 264.2999999523163,
+        "architectureReadyMs": 585.6000000238419
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "gpuMedianMs": 9.393802,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.4999999999995,
+          "drawCalls": 77,
+          "triangles": 120905,
+          "cpuSubmitMedianMs": 1,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 9.56453,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.7,
+          "drawCalls": 77,
+          "triangles": 120905,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 229.5,
+          "responseEnd": 235.39999997615814,
+          "duration": 5.899999976158142,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 615.5999999046326,
+          "responseEnd": 627,
+          "duration": 11.400000095367432,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 615.7999999523163,
+          "responseEnd": 626.2999999523163,
+          "duration": 10.5,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 615.7999999523163,
+          "responseEnd": 628.5,
+          "duration": 12.700000047683716,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 615.8999999761581,
+          "responseEnd": 631.0999999046326,
+          "duration": 15.199999928474426,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 616,
+          "responseEnd": 654.5999999046326,
+          "duration": 38.59999990463257,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "downhill",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            3.700129458509706,
+            11.559999999999999,
+            62
+          ],
+          "yaw": 0.01,
+          "pitch": 0.09
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 27,
+        "triangles": 82598,
+        "firstRenderMs": 265.3000000715256,
+        "firstSubmitMs": 182.80000007152557,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            3.700129458509706,
+            11.559999999999999,
+            62
+          ],
+          "yaw": 0.01,
+          "pitch": 0.09
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 68,
+        "triangles": 118061,
+        "firstRenderMs": 265.3000000715256,
+        "firstSubmitMs": 182.80000007152557,
+        "architectureReadyMs": 349.10000002384186
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.552656,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6,
+          "drawCalls": 68,
+          "triangles": 118061,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.258541,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 68,
+          "triangles": 118061,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 140.10000002384186,
+          "responseEnd": 144.5,
+          "duration": 4.399999976158142,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 373.8000000715256,
+          "responseEnd": 382.7000000476837,
+          "duration": 8.899999976158142,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 373.89999997615814,
+          "responseEnd": 382.10000002384186,
+          "duration": 8.200000047683716,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 374,
+          "responseEnd": 385.3000000715256,
+          "duration": 11.300000071525574,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 374,
+          "responseEnd": 385.10000002384186,
+          "duration": 11.100000023841858,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 374.10000002384186,
+          "responseEnd": 386.5,
+          "duration": 12.399999976158142,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "entry",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            1.5939411333203313,
+            -18
+          ],
+          "yaw": 0,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 21,
+        "triangles": 80250,
+        "firstRenderMs": 257.2000000476837,
+        "firstSubmitMs": 177.30000007152557,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            1.5939411333203313,
+            -18
+          ],
+          "yaw": 0,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 61,
+        "triangles": 115653,
+        "firstRenderMs": 257.2000000476837,
+        "firstSubmitMs": 177.30000007152557,
+        "architectureReadyMs": 344.8000000715256
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999955,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.145677,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000.2,
+          "drawCalls": 61,
+          "triangles": 115653,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 6.748281,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 61,
+          "triangles": 115653,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 145.39999997615814,
+          "responseEnd": 149.39999997615814,
+          "duration": 4,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 371.1999999284744,
+          "responseEnd": 384,
+          "duration": 12.800000071525574,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 371.5,
+          "responseEnd": 382.10000002384186,
+          "duration": 10.600000023841858,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 371.5,
+          "responseEnd": 383,
+          "duration": 11.5,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 371.60000002384186,
+          "responseEnd": 381.89999997615814,
+          "duration": 10.299999952316284,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 371.60000002384186,
+          "responseEnd": 382.60000002384186,
+          "duration": 11,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        }
+      ]
+    },
+    {
+      "view": "left",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -22,
+            1.5961006692051884,
+            -60
+          ],
+          "yaw": -0.1,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 14,
+        "triangles": 78788,
+        "firstRenderMs": 241,
+        "firstSubmitMs": 161.70000004768372,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -22,
+            1.5961006692051884,
+            -60
+          ],
+          "yaw": -0.1,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 25,
+        "triangles": 83063,
+        "firstRenderMs": 241,
+        "firstSubmitMs": 161.70000004768372,
+        "architectureReadyMs": 324.39999997615814
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.899999999999636,
+          "gpuMedianMs": 5.748541,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 25,
+          "triangles": 83063,
+          "cpuSubmitMedianMs": 0.40000009536743164,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "gpuMedianMs": 5.645468,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5999999999995,
+          "drawCalls": 25,
+          "triangles": 83063,
+          "cpuSubmitMedianMs": 0.3999999761581421,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 143,
+          "responseEnd": 147.5,
+          "duration": 4.5,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 352.8000000715256,
+          "responseEnd": 362,
+          "duration": 9.199999928474426,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 353,
+          "responseEnd": 361.7000000476837,
+          "duration": 8.700000047683716,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 353.10000002384186,
+          "responseEnd": 364.3000000715256,
+          "duration": 11.200000047683716,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 353.2000000476837,
+          "responseEnd": 365.90000009536743,
+          "duration": 12.700000047683716,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 353.2000000476837,
+          "responseEnd": 365.8000000715256,
+          "duration": 12.600000023841858,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "right",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            22,
+            1.4969535833597183,
+            -60
+          ],
+          "yaw": 0.2,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 19,
+        "triangles": 80224,
+        "firstRenderMs": 253.60000002384186,
+        "firstSubmitMs": 170.80000007152557,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            22,
+            1.4969535833597183,
+            -60
+          ],
+          "yaw": 0.2,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 34,
+        "triangles": 97399,
+        "firstRenderMs": 253.60000002384186,
+        "firstSubmitMs": 170.80000007152557,
+        "architectureReadyMs": 342
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999727,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.778906,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 34,
+          "triangles": 97399,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.899999999999636,
+          "gpuMedianMs": 8.769739,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 34,
+          "triangles": 97399,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 150.30000007152557,
+          "responseEnd": 155,
+          "duration": 4.699999928474426,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 373.3000000715256,
+          "responseEnd": 383.3000000715256,
+          "duration": 10,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 373.5,
+          "responseEnd": 382.40000009536743,
+          "duration": 8.900000095367432,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 373.60000002384186,
+          "responseEnd": 385.40000009536743,
+          "duration": 11.800000071525574,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 373.7000000476837,
+          "responseEnd": 386.90000009536743,
+          "duration": 13.200000047683716,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 373.8000000715256,
+          "responseEnd": 386.8000000715256,
+          "duration": 13,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "cross1",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -12,
+            1.3047895169258117,
+            -49
+          ],
+          "yaw": -1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 21,
+        "triangles": 80250,
+        "firstRenderMs": 257.09999990463257,
+        "firstSubmitMs": 175.09999990463257,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -12,
+            1.3047895169258117,
+            -49
+          ],
+          "yaw": -1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 41,
+        "triangles": 104978,
+        "firstRenderMs": 257.09999990463257,
+        "firstSubmitMs": 175.09999990463257,
+        "architectureReadyMs": 346.6999999284744
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.899999999999636,
+          "gpuMedianMs": 8.339322,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 41,
+          "triangles": 104978,
+          "cpuSubmitMedianMs": 0.40000009536743164,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 7.904322,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000.1000000000004,
+          "drawCalls": 41,
+          "triangles": 104978,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 149.79999995231628,
+          "responseEnd": 154.5,
+          "duration": 4.700000047683716,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 373.09999990463257,
+          "responseEnd": 383,
+          "duration": 9.900000095367432,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 373.2999999523163,
+          "responseEnd": 381.39999997615814,
+          "duration": 8.100000023841858,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 373.39999997615814,
+          "responseEnd": 384.6999999284744,
+          "duration": 11.299999952316284,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 373.5,
+          "responseEnd": 386.89999997615814,
+          "duration": 13.399999976158142,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 373.59999990463257,
+          "responseEnd": 386.6999999284744,
+          "duration": 13.100000023841858,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "cross2",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            12,
+            1.6231676785647868,
+            -82
+          ],
+          "yaw": 1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 14,
+        "triangles": 78788,
+        "firstRenderMs": 244.5,
+        "firstSubmitMs": 164.39999997615814,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            12,
+            1.6231676785647868,
+            -82
+          ],
+          "yaw": 1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 41,
+        "triangles": 92573,
+        "firstRenderMs": 244.5,
+        "firstSubmitMs": 164.39999997615814,
+        "architectureReadyMs": 335.8000000715256
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999727,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 7.655416,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 41,
+          "triangles": 92573,
+          "cpuSubmitMedianMs": 0.40000009536743164,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "gpuMedianMs": 7.128228,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 41,
+          "triangles": 92573,
+          "cpuSubmitMedianMs": 0.7999999523162842,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 144,
+          "responseEnd": 148,
+          "duration": 4,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 356.8000000715256,
+          "responseEnd": 368.60000002384186,
+          "duration": 11.799999952316284,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 357.10000002384186,
+          "responseEnd": 372.60000002384186,
+          "duration": 15.5,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 357.2000000476837,
+          "responseEnd": 373.3000000715256,
+          "duration": 16.100000023841858,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 357.3000000715256,
+          "responseEnd": 372.90000009536743,
+          "duration": 15.600000023841858,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 357.3000000715256,
+          "responseEnd": 372.40000009536743,
+          "duration": 15.100000023841858,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "church",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            25.6,
+            1.5524366676807402,
+            -48
+          ],
+          "yaw": 0.85,
+          "pitch": 0.42
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 16,
+        "triangles": 78814,
+        "firstRenderMs": 232.10000002384186,
+        "firstSubmitMs": 158.70000004768372,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            25.6,
+            1.5524366676807402,
+            -48
+          ],
+          "yaw": 0.85,
+          "pitch": 0.42
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 49,
+        "triangles": 107231,
+        "firstRenderMs": 232.10000002384186,
+        "firstSubmitMs": 158.70000004768372,
+        "architectureReadyMs": 329.5
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999727,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.686458,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 49,
+          "triangles": 107231,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 8.826822,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 49,
+          "triangles": 107231,
+          "cpuSubmitMedianMs": 0.40000009536743164,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 135.20000004768372,
+          "responseEnd": 139.70000004768372,
+          "duration": 4.5,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 338.5,
+          "responseEnd": 350,
+          "duration": 11.5,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 338.90000009536743,
+          "responseEnd": 347.8000000715256,
+          "duration": 8.899999976158142,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 339,
+          "responseEnd": 348.90000009536743,
+          "duration": 9.900000095367432,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 339,
+          "responseEnd": 351.90000009536743,
+          "duration": 12.900000095367432,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 339.10000002384186,
+          "responseEnd": 353.90000009536743,
+          "duration": 14.800000071525574,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "outskirts",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            53,
+            2.1373228347301483,
+            -30
+          ],
+          "yaw": 0.85,
+          "pitch": 0.085
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 26,
+        "triangles": 81686,
+        "firstRenderMs": 251.39999997615814,
+        "firstSubmitMs": 170,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            53,
+            2.1373228347301483,
+            -30
+          ],
+          "yaw": 0.85,
+          "pitch": 0.085
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 67,
+        "triangles": 117149,
+        "firstRenderMs": 251.39999997615814,
+        "firstSubmitMs": 170,
+        "architectureReadyMs": 362.10000002384186
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 6.632187,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5999999999995,
+          "drawCalls": 67,
+          "triangles": 117149,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 7.577135,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 67,
+          "triangles": 117149,
+          "cpuSubmitMedianMs": 0.5,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 142.5,
+          "responseEnd": 146.79999995231628,
+          "duration": 4.299999952316284,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 362.6999999284744,
+          "responseEnd": 372.5,
+          "duration": 9.800000071525574,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 362.89999997615814,
+          "responseEnd": 372.1999999284744,
+          "duration": 9.299999952316284,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 362.89999997615814,
+          "responseEnd": 376.1999999284744,
+          "duration": 13.299999952316284,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 363.09999990463257,
+          "responseEnd": 376,
+          "duration": 12.900000095367432,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 363.1999999284744,
+          "responseEnd": 375.6999999284744,
+          "duration": 12.5,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "olive-grove",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -13,
+            14.228786811828616,
+            81
+          ],
+          "yaw": 0.8760580505981934,
+          "pitch": -0.02409131196484535
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 20,
+        "triangles": 81136,
+        "firstRenderMs": 263.5,
+        "firstSubmitMs": 174.90000009536743,
+        "architectureReadyMs": null
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -13,
+            14.228786811828616,
+            81
+          ],
+          "yaw": 0.8760580505981934,
+          "pitch": -0.02409131196484535
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 29,
+        "triangles": 84888,
+        "firstRenderMs": 263.5,
+        "firstSubmitMs": 174.90000009536743,
+        "architectureReadyMs": 348
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 5.623853,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6,
+          "drawCalls": 29,
+          "triangles": 84888,
+          "cpuSubmitMedianMs": 0.3999999761581421,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 6.357239,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 29,
+          "triangles": 84888,
+          "cpuSubmitMedianMs": 0.3999999761581421,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 148.89999997615814,
+          "responseEnd": 154.60000002384186,
+          "duration": 5.700000047683716,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 376.39999997615814,
+          "responseEnd": 389.2000000476837,
+          "duration": 12.800000071525574,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 376.7000000476837,
+          "responseEnd": 406.5,
+          "duration": 29.799999952316284,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 376.8000000715256,
+          "responseEnd": 388,
+          "duration": 11.199999928474426,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 376.8000000715256,
+          "responseEnd": 387.60000002384186,
+          "duration": 10.799999952316284,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 376.8000000715256,
+          "responseEnd": 387.10000002384186,
+          "duration": 10.299999952316284,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    }
+  ]
+}

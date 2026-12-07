@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 4.2–4.4 ARCHITECTURE.** The instructor accepted all eleven Phase 4.1 manual checks on 2026-12-07 (Asia/Taipei). Preserve the approved church and west branch house and the accepted world, camera, five anchor IDs and IGN data. Author the remaining east branch and two cross-street houses, extend the reusable material library and integrate all five detailed buildings. Continue `feature/phase-4-architecture-samples` and update existing draft PR #5. Stop at Gate 4 for instructor review. Comprehensive materials for the other 26 houses belong to Phase 5 and require separate approval.
+**CURRENT SCOPE — FINAL PHASE 5 AUDIO REFINEMENT.** The instructor passed all thirteen Gate 5 manual checks at `f14cfcab8d9293f48274f28ccaadf28280b5cb07`. Remove all footstep audio and its runtime resources. Retain the accepted ambience, sound opt-in and volume, visibility and suspension behavior, environment art and gameplay. Continue `feature/phase-5-environment` and draft PR #6. Stop after the audio refinement and verification. Phase 6, Phase 7 and merging remain outside this authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -114,10 +114,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 4.2–4.4 checklist
+## 10. Final Phase 5 audio checklist
 
-- Verify draft PR #5 and freeze its accepted two-building revision `a48146810f2526253749bff0410e28094143df1d`. Record the accepted source and GLB hashes and geometry signatures before working on the new models.
-- Reuse verified Blender 4.5.17 LTS and the local r187 loader. Include all five editable sources and three separate repeat exports for verification. Record dimensions, materials, geometry, hashes, validation and provenance. Export material resources separately for future review and reuse.
-- Replace each proxy only after its GLB passes placement and material checks. Keep lightweight collision, accepted roads, paces, camera, sky and data exclusion. Run the unit, geography, browser, failure, portability and performance checks.
-- Extend the inspector to all five GLBs. Compare Phase 4.1 and Phase 4.4 renders and performance under matched conditions. Commit and push to the existing draft PR #5, update its description and stop at Gate 4 with the Traditional Chinese checklist.
+- Record all thirteen passes at the exact review revision. Preserve its visual evidence and assets, the L2 lighting, Hybrid C sky, model bytes, world configuration and gameplay.
+- Verify that the sound control starts silent and enables one unchanged ambience loop. Verify sound and volume controls, visibility, suspension, return, failure handling and movement on all three surfaces at both speeds.
+- Run unit, geographic and both browser channels' regressions. Record actual allocations, initialization, test counts and local retest steps. Update the description of existing draft PR #6 and stop after verification.
 

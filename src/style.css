@@ -71,10 +71,13 @@ details[open] summary::after { content: "▴"; }
 .settings-panel {
   position: absolute; z-index: 2; inset: auto 0 calc(100% + .6rem) auto;
   width: 15.5rem; display: grid; gap: .55rem; padding: .86rem;
+  max-height: min(39rem, calc(100dvh - 9rem)); overflow-y: auto;
   border: 1px solid var(--line); border-radius: .7rem; background: #111b32;
   box-shadow: 0 .5rem 2rem #02060dd0; font-size: .88rem;
 }
 .settings-panel select { width: 100%; }
+#art-review-controls:not([hidden]) { display: grid; gap: .35rem; }
+#sound-status { margin: 0; color: var(--muted); }
 .stack { display: grid; gap: .18rem; }
 .stack span { display: flex; justify-content: space-between; }
 #quality { margin-block-start: -.35rem; }

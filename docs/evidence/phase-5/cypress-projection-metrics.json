@@ -1,0 +1,80 @@
+{
+  "baseline": "6148c128a5a958ba78b14d851c4dbb3f7ee7c66c",
+  "baselineGeometry": "src/world/landscape.js",
+  "finalGeometry": "assets/vegetation/foreground-cypress.glb",
+  "method": "Transform baseline proxy and final GLB triangles to world coordinates, project through the same 49.5 degree Original Painting View at both aspects, and rasterize each tree independently at pixel centres. Both triangle sides are included, without terrain occlusion, lighting, antialiasing or material thresholds. IoU is intersection pixel count divided by union count. The upper comparison clips to the first 80% of image rows. Bounds are inclusive pixel indices. Tip is measured from the highest vertex in normalized top-left coordinates.",
+  "eye": [
+    0,
+    14.329230651855468,
+    82
+  ],
+  "yaw": -0.012,
+  "pitch": 0.18,
+  "baselineTriangles": 1436,
+  "baselineBounds": [
+    [
+      -7.027298538017273,
+      10.54701894760132,
+      67.11711192131042
+    ],
+    [
+      -2.953488507270813,
+      22.980769035339357,
+      69.54834861412048
+    ]
+  ],
+  "projection": [
+    {
+      "width": 500,
+      "height": 400,
+      "oldPixels": 28152,
+      "newPixels": 23715,
+      "overlap": 23497,
+      "union": 28370,
+      "intersectionOverUnion": 0.8282340500528728,
+      "upperEightyPercentIntersectionOverUnion": 0.9825432935605182,
+      "baselineBoundingBox": [
+        25,
+        30,
+        146,
+        399
+      ],
+      "modelBoundingBox": [
+        24,
+        30,
+        147,
+        399
+      ],
+      "tip": [
+        0.19994678862767562,
+        0.0724234851609108
+      ]
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "oldPixels": 22808,
+      "newPixels": 19219,
+      "overlap": 19036,
+      "union": 22991,
+      "intersectionOverUnion": 0.8279761645861424,
+      "upperEightyPercentIntersectionOverUnion": 0.9817307141629918,
+      "baselineBoundingBox": [
+        118,
+        27,
+        226,
+        359
+      ],
+      "modelBoundingBox": [
+        116,
+        27,
+        227,
+        359
+      ],
+      "tip": [
+        0.2890250857538344,
+        0.0724234851609108
+      ]
+    }
+  ]
+}

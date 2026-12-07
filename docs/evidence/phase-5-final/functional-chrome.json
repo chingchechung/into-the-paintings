@@ -1,0 +1,944 @@
+{
+  "channel": "chrome",
+  "browser": "158.0.8127.108",
+  "capturedAt": "2026-12-07T09:00:13.421Z",
+  "backends": {
+    "webgpu": {
+      "backend": "Native WebGPU",
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 11.602877340433503,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.636757905980922,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.58197811546214,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.304930229112076,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.646862848653445,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "motion": {
+        "changed": {
+          "fraction": 0.009540412808641976,
+          "averageMaxChannel": 0.16188078703703704
+        },
+        "paused": {
+          "fraction": 0,
+          "averageMaxChannel": 0
+        },
+        "resumed": {
+          "time": 1.7833,
+          "playing": true,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 227032
+        }
+      },
+      "sky": {
+        "fraction": 0,
+        "averageMaxChannel": 0
+      }
+    },
+    "tsl-webgl": {
+      "backend": "WebGL 2 (TSL)",
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 11.781926226117035,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.79431866667281,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.262916026698191,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.540557810114807,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.698559747251451,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "motion": {
+        "changed": {
+          "fraction": 0.009674961419753086,
+          "averageMaxChannel": 0.16171875
+        },
+        "paused": {
+          "fraction": 0,
+          "averageMaxChannel": 0
+        },
+        "resumed": {
+          "time": 1.7833999999999997,
+          "playing": true,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 227032
+        }
+      },
+      "sky": {
+        "fraction": 0,
+        "averageMaxChannel": 0
+      }
+    }
+  },
+  "initial": {
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "mode": "C",
+    "skyArt": "original",
+    "time": 8,
+    "quality": "review",
+    "pose": {
+      "position": [
+        12.6,
+        1.3786490273475644,
+        -50.7
+      ],
+      "yaw": 0.0949517063427563,
+      "pitch": 0.11314059443029267
+    },
+    "fov": 62,
+    "aspect": 1.7777777777777777,
+    "res": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "cameraMode": "WALKING_VIEW",
+    "drawCalls": 64,
+    "triangles": 121790,
+    "firstRenderMs": 1076.1000000238419,
+    "firstSubmitMs": 461.89999997615814,
+    "architectureReadyMs": 1480.6000000238419,
+    "textureMiB": 42.666666666666664,
+    "environment": {
+      "readyMs": 1316.6000000238419,
+      "materials": {
+        "status": "ready",
+        "elapsedMs": 106.69999992847443,
+        "houses": 26,
+        "texturedHouses": 26,
+        "materialCount": 14,
+        "roles": [
+          "limestone",
+          "plaster_weathered",
+          "roof_tile",
+          "timber",
+          "dark",
+          "stone_trim",
+          "shutter_blue",
+          "glass",
+          "plaster_ochre",
+          "plaster",
+          "shutter",
+          "shutter_oxblood",
+          "shutter_charcoal",
+          "glow"
+        ],
+        "batches": 16,
+        "uniqueTextures": 15,
+        "textureBodyBytes": 165941,
+        "estimatedTextureBytes": 1310700,
+        "missingTextures": []
+      },
+      "motion": {
+        "time": 1.0833,
+        "playing": true,
+        "animatedBatches": 70,
+        "animatedMaterials": 4,
+        "attributeBytes": 220584
+      },
+      "ground": {
+        "status": "ready",
+        "elapsedMs": 14.399999976158142,
+        "uniqueTextures": 4,
+        "textureBodyBytes": 776421,
+        "estimatedTextureBytes": 2446672,
+        "missingTextures": []
+      },
+      "cypress": {
+        "status": "detailed",
+        "triangles": 9314,
+        "elapsedMs": 239.29999995231628,
+        "bodyBytes": 347980,
+        "transferBytes": 348280
+      },
+      "vegetation": {
+        "quality": "review",
+        "categories": {
+          "cypress": 6,
+          "olive": 32,
+          "grass": 390,
+          "flowers": 81,
+          "stone": 57,
+          "poppy": 65,
+          "rosemary": 93,
+          "lavender": 28,
+          "wheat": 44,
+          "flowerpot": 9,
+          "bench": 1,
+          "foreground-cypress": 1
+        },
+        "regions": {
+          "B": 184,
+          "C": 58,
+          "D": 98,
+          "F": 41,
+          "G": 314,
+          "A": 48,
+          "E": 64
+        },
+        "materialCount": 2,
+        "total": 807,
+        "visible": 807,
+        "batches": 77,
+        "triangles": 121214,
+        "colliders": 45
+      }
+    },
+    "lighting": {
+      "preset": "l2",
+      "fogDensity": 0.00403,
+      "globalLights": 3,
+      "totalLights": 9,
+      "activeLights": 9,
+      "activeLocalLights": 6,
+      "lanterns": 7,
+      "lanternTriangles": 3052,
+      "lanternDraws": 2,
+      "shadows": 0,
+      "local": [
+        {
+          "id": "approach-west-house",
+          "position": [
+            -15.128015797321122,
+            2.7891424777098703,
+            -13.267399384464117
+          ],
+          "color": 16761990,
+          "intensity": 11.830191502869443,
+          "range": 8.1
+        },
+        {
+          "id": "west-branch-house",
+          "position": [
+            -25.272478178295998,
+            2.694206377506657,
+            -41.98291416644681
+          ],
+          "color": 16760709,
+          "intensity": 10.407878370296677,
+          "range": 8.1
+        },
+        {
+          "id": "east-branch-house",
+          "position": [
+            25.81186417017817,
+            2.706833080531433,
+            -41.80554058795714
+          ],
+          "color": 16761990,
+          "intensity": 10.786462372837347,
+          "range": 8.1
+        },
+        {
+          "id": "church",
+          "position": [
+            13.35570753245342,
+            2.85827928405878,
+            -56.137744783686486
+          ],
+          "color": 16760709,
+          "intensity": 10.160895018446084,
+          "range": 8.1
+        },
+        {
+          "id": "cross-east-house",
+          "position": [
+            10.651598556920204,
+            2.6960617227236736,
+            -85.57214883793162
+          ],
+          "color": 16761990,
+          "intensity": 10.730838545226037,
+          "range": 8.1
+        },
+        {
+          "id": "east-lane-house window",
+          "position": [
+            25.845144584847997,
+            1.708380076645207,
+            -57.537331484316475
+          ],
+          "color": 16759935,
+          "intensity": 5.5,
+          "range": 5.4
+        }
+      ]
+    },
+    "audio": {
+      "enabled": false,
+      "volume": 0.55,
+      "visible": true,
+      "suspended": false,
+      "playing": false,
+      "status": "off",
+      "footsteps": 0,
+      "lastSurface": null,
+      "ambienceSources": 0,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 0,
+      "startupMs": null
+    }
+  },
+  "lighting": {
+    "baseline": {
+      "preset": "baseline",
+      "fogDensity": 0.0033,
+      "globalLights": 3,
+      "totalLights": 9,
+      "activeLights": 3,
+      "activeLocalLights": 0,
+      "lanterns": 7,
+      "lanternTriangles": 3052,
+      "lanternDraws": 0,
+      "shadows": 0,
+      "local": [
+        {
+          "id": "approach-west-house",
+          "position": [
+            -15.128015797321122,
+            2.7891424777098703,
+            -13.267399384464117
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "west-branch-house",
+          "position": [
+            -25.272478178295998,
+            2.694206377506657,
+            -41.98291416644681
+          ],
+          "color": 16760709,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "east-branch-house",
+          "position": [
+            25.81186417017817,
+            2.706833080531433,
+            -41.80554058795714
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "church",
+          "position": [
+            13.35570753245342,
+            2.85827928405878,
+            -56.137744783686486
+          ],
+          "color": 16760709,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "cross-east-house",
+          "position": [
+            10.651598556920204,
+            2.6960617227236736,
+            -85.57214883793162
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "east-lane-house window",
+          "position": [
+            25.845144584847997,
+            1.708380076645207,
+            -57.537331484316475
+          ],
+          "color": 16759935,
+          "intensity": 0,
+          "range": 5.4
+        }
+      ]
+    },
+    "l1": {
+      "preset": "l1",
+      "fogDensity": 0.00365,
+      "globalLights": 3,
+      "totalLights": 9,
+      "activeLights": 3,
+      "activeLocalLights": 0,
+      "lanterns": 7,
+      "lanternTriangles": 3052,
+      "lanternDraws": 0,
+      "shadows": 0,
+      "local": [
+        {
+          "id": "approach-west-house",
+          "position": [
+            -15.128015797321122,
+            2.7891424777098703,
+            -13.267399384464117
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "west-branch-house",
+          "position": [
+            -25.272478178295998,
+            2.694206377506657,
+            -41.98291416644681
+          ],
+          "color": 16760709,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "east-branch-house",
+          "position": [
+            25.81186417017817,
+            2.706833080531433,
+            -41.80554058795714
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "church",
+          "position": [
+            13.35570753245342,
+            2.85827928405878,
+            -56.137744783686486
+          ],
+          "color": 16760709,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "cross-east-house",
+          "position": [
+            10.651598556920204,
+            2.6960617227236736,
+            -85.57214883793162
+          ],
+          "color": 16761990,
+          "intensity": 0,
+          "range": 8.1
+        },
+        {
+          "id": "east-lane-house window",
+          "position": [
+            25.845144584847997,
+            1.708380076645207,
+            -57.537331484316475
+          ],
+          "color": 16759935,
+          "intensity": 0,
+          "range": 5.4
+        }
+      ]
+    },
+    "l2": {
+      "preset": "l2",
+      "fogDensity": 0.00403,
+      "globalLights": 3,
+      "totalLights": 9,
+      "activeLights": 9,
+      "activeLocalLights": 6,
+      "lanterns": 7,
+      "lanternTriangles": 3052,
+      "lanternDraws": 2,
+      "shadows": 0,
+      "local": [
+        {
+          "id": "approach-west-house",
+          "position": [
+            -15.128015797321122,
+            2.7891424777098703,
+            -13.267399384464117
+          ],
+          "color": 16761990,
+          "intensity": 12,
+          "range": 8.1
+        },
+        {
+          "id": "west-branch-house",
+          "position": [
+            -25.272478178295998,
+            2.694206377506657,
+            -41.98291416644681
+          ],
+          "color": 16760709,
+          "intensity": 10.5,
+          "range": 8.1
+        },
+        {
+          "id": "east-branch-house",
+          "position": [
+            25.81186417017817,
+            2.706833080531433,
+            -41.80554058795714
+          ],
+          "color": 16761990,
+          "intensity": 10.5,
+          "range": 8.1
+        },
+        {
+          "id": "church",
+          "position": [
+            13.35570753245342,
+            2.85827928405878,
+            -56.137744783686486
+          ],
+          "color": 16760709,
+          "intensity": 10.5,
+          "range": 8.1
+        },
+        {
+          "id": "cross-east-house",
+          "position": [
+            10.651598556920204,
+            2.6960617227236736,
+            -85.57214883793162
+          ],
+          "color": 16761990,
+          "intensity": 10.5,
+          "range": 8.1
+        },
+        {
+          "id": "east-lane-house window",
+          "position": [
+            25.845144584847997,
+            1.708380076645207,
+            -57.537331484316475
+          ],
+          "color": 16759935,
+          "intensity": 5.5,
+          "range": 5.4
+        }
+      ]
+    },
+    "l3": {
+      "preset": "l3",
+      "fogDensity": 0.005,
+      "globalLights": 3,
+      "totalLights": 9,
+      "activeLights": 9,
+      "activeLocalLights": 6,
+      "lanterns": 7,
+      "lanternTriangles": 3052,
+      "lanternDraws": 2,
+      "shadows": 0,
+      "local": [
+        {
+          "id": "approach-west-house",
+          "position": [
+            -15.128015797321122,
+            2.7891424777098703,
+            -13.267399384464117
+          ],
+          "color": 16761990,
+          "intensity": 15.120000000000001,
+          "range": 8.1
+        },
+        {
+          "id": "west-branch-house",
+          "position": [
+            -25.272478178295998,
+            2.694206377506657,
+            -41.98291416644681
+          ],
+          "color": 16760709,
+          "intensity": 13.23,
+          "range": 8.1
+        },
+        {
+          "id": "east-branch-house",
+          "position": [
+            25.81186417017817,
+            2.706833080531433,
+            -41.80554058795714
+          ],
+          "color": 16761990,
+          "intensity": 13.23,
+          "range": 8.1
+        },
+        {
+          "id": "church",
+          "position": [
+            13.35570753245342,
+            2.85827928405878,
+            -56.137744783686486
+          ],
+          "color": 16760709,
+          "intensity": 13.23,
+          "range": 8.1
+        },
+        {
+          "id": "cross-east-house",
+          "position": [
+            10.651598556920204,
+            2.6960617227236736,
+            -85.57214883793162
+          ],
+          "color": 16761990,
+          "intensity": 13.23,
+          "range": 8.1
+        },
+        {
+          "id": "east-lane-house window",
+          "position": [
+            25.845144584847997,
+            1.708380076645207,
+            -57.537331484316475
+          ],
+          "color": 16759935,
+          "intensity": 6.93,
+          "range": 5.4
+        }
+      ]
+    }
+  },
+  "nearWarmth": {
+    "fraction": 0.7213300540123457,
+    "averageMaxChannel": 13.862217399691358
+  },
+  "sky": {
+    "fraction": 0,
+    "averageMaxChannel": 0
+  },
+  "motion": {
+    "changed": {
+      "fraction": 0.009667245370370371,
+      "averageMaxChannel": 0.1617992862654321
+    },
+    "paused": {
+      "fraction": 0,
+      "averageMaxChannel": 0
+    },
+    "resumed": {
+      "time": 1.7834999999999999,
+      "playing": true,
+      "animatedBatches": 70,
+      "animatedMaterials": 4,
+      "attributeBytes": 220584
+    }
+  },
+  "collision": [
+    [
+      [
+        -4.95,
+        12.652461551666256,
+        69.89000000000001
+      ],
+      [
+        -4.95,
+        12.652461551666256,
+        69.89000000000001
+      ]
+    ],
+    [
+      [
+        -2.2050000000000005,
+        12.390768966674806,
+        68
+      ],
+      [
+        -2.2050000000000005,
+        12.390768966674806,
+        68
+      ]
+    ],
+    [
+      [
+        -4.95,
+        12.207999855041498,
+        66.67999999999998
+      ],
+      [
+        -4.95,
+        12.207999855041498,
+        66.67999999999998
+      ]
+    ],
+    [
+      [
+        -7.504999999999999,
+        12.390768966674806,
+        68
+      ],
+      [
+        -7.504999999999999,
+        12.390768966674806,
+        68
+      ]
+    ]
+  ],
+  "audio": {
+    "initial": {
+      "enabled": false,
+      "volume": 0.55,
+      "visible": true,
+      "suspended": false,
+      "playing": false,
+      "status": "off",
+      "footsteps": 0,
+      "lastSurface": null,
+      "ambienceSources": 0,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 0,
+      "startupMs": null
+    },
+    "start": {
+      "enabled": true,
+      "volume": 0.55,
+      "visible": true,
+      "suspended": false,
+      "playing": true,
+      "status": "playing",
+      "footsteps": 0,
+      "lastSurface": null,
+      "ambienceSources": 1,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 1754880,
+      "startupMs": 91.70000004768372
+    },
+    "walks": [
+      {
+        "surface": "gravel",
+        "travelled": 1.773079999999968,
+        "shift": false,
+        "steps": 1
+      },
+      {
+        "surface": "grass",
+        "travelled": 1.836919999999994,
+        "shift": false,
+        "steps": 1
+      },
+      {
+        "surface": "stone",
+        "travelled": 2.7553799999999917,
+        "shift": true,
+        "steps": 2
+      }
+    ],
+    "wallTravel": 0,
+    "paused": {
+      "enabled": true,
+      "volume": 0.31,
+      "visible": false,
+      "suspended": false,
+      "playing": false,
+      "status": "paused",
+      "footsteps": 4,
+      "lastSurface": "stone",
+      "ambienceSources": 1,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 1754880,
+      "startupMs": 91.70000004768372
+    },
+    "restored": {
+      "enabled": true,
+      "volume": 0.31,
+      "visible": true,
+      "suspended": false,
+      "playing": true,
+      "status": "playing",
+      "footsteps": 4,
+      "lastSurface": "stone",
+      "ambienceSources": 1,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 1754880,
+      "startupMs": 91.70000004768372
+    },
+    "off": {
+      "enabled": false,
+      "volume": 0.31,
+      "visible": true,
+      "suspended": false,
+      "playing": false,
+      "status": "off",
+      "footsteps": 4,
+      "lastSurface": "stone",
+      "ambienceSources": 1,
+      "activeSteps": 0,
+      "audioAssetBytes": 0,
+      "generatedPCMBytes": 1754880,
+      "startupMs": 91.70000004768372
+    },
+    "visibilityMethod": "Controlled document.hidden and real visibilitychange handler in headless Chromium"
+  },
+  "reducedMotion": {
+    "time": 0,
+    "playing": false,
+    "animatedBatches": 70,
+    "animatedMaterials": 4,
+    "attributeBytes": 220584
+  },
+  "audioFailure": {
+    "enabled": false,
+    "volume": 0.55,
+    "visible": true,
+    "suspended": false,
+    "playing": false,
+    "status": "unavailable",
+    "footsteps": 0,
+    "lastSurface": null,
+    "ambienceSources": 0,
+    "activeSteps": 0,
+    "audioAssetBytes": 0,
+    "generatedPCMBytes": 0,
+    "startupMs": null
+  }
+}

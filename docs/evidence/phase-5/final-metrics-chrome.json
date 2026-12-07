@@ -1,0 +1,4177 @@
+{
+  "capturedAt": "2026-12-07T05:18:22.742Z",
+  "stage": "final",
+  "channel": "chrome",
+  "browserVersion": "158.0.8127.108",
+  "headless": true,
+  "os": "Windows 11 Education",
+  "osRelease": "10.0.26300",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+  "gpuCompositing": "enabled",
+  "gpu": [
+    {
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.9818"
+    }
+  ],
+  "build": {
+    "files": 64,
+    "bytes": 9844921
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "durationMs": 3000,
+  "repeats": 2,
+  "setup": "Nested loopback, fresh browser context per pose with HTTP cache disabled by routing. WebGL 2 Hybrid C, time 8 s, Review. Wait for assets then warm up for 1000 ms. Fixed poses without yaw sweep.",
+  "tests": [
+    {
+      "view": "painting-1920",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "PAINTING_VIEW",
+        "drawCalls": 107,
+        "triangles": 166518,
+        "firstRenderMs": 501.39999997615814,
+        "firstSubmitMs": 357.60000002384186,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 77.09999990463257,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "PAINTING_VIEW",
+        "drawCalls": 141,
+        "triangles": 208347,
+        "firstRenderMs": 501.39999997615814,
+        "firstSubmitMs": 357.60000002384186,
+        "architectureReadyMs": 630.6000000238419,
+        "environment": {
+          "readyMs": 631,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 77.09999990463257,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 128.60000002384186,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.09999999999991,
+          "gpuMedianMs": 10.639062,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 141,
+          "triangles": 208347,
+          "cpuSubmitMedianMs": 1.899999976158142,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.199999999999818,
+          "gpuMedianMs": 10.764791,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 141,
+          "triangles": 208347,
+          "cpuSubmitMedianMs": 2.5,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 224.69999992847443,
+          "responseEnd": 229.10000002384186,
+          "duration": 4.400000095367432,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 604.2999999523163,
+          "responseEnd": 608.2999999523163,
+          "duration": 4,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 614.1000000238419,
+          "responseEnd": 620.3999999761581,
+          "duration": 6.299999952316284,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 614.1000000238419,
+          "responseEnd": 622.1999999284744,
+          "duration": 8.099999904632568,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 614.1999999284744,
+          "responseEnd": 622.2999999523163,
+          "duration": 8.100000023841858,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 614.1999999284744,
+          "responseEnd": 622.7999999523163,
+          "duration": 8.600000023841858,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 614.2999999523163,
+          "responseEnd": 623.3999999761581,
+          "duration": 9.100000023841858,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 614.2999999523163,
+          "responseEnd": 623.8999999761581,
+          "duration": 9.600000023841858,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 614.2999999523163,
+          "responseEnd": 624.1000000238419,
+          "duration": 9.800000071525574,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 614.2999999523163,
+          "responseEnd": 624.3999999761581,
+          "duration": 10.100000023841858,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 624.7999999523163,
+          "duration": 10.299999952316284,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 628.1999999284744,
+          "duration": 13.699999928474426,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 631.6000000238419,
+          "duration": 17.100000023841858,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 631.7999999523163,
+          "duration": 17.299999952316284,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 631.8999999761581,
+          "duration": 17.399999976158142,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 632.5,
+          "duration": 18,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 614.5,
+          "responseEnd": 633.1000000238419,
+          "duration": 18.600000023841858,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 623.1000000238419,
+          "responseEnd": 662.8999999761581,
+          "duration": 39.799999952316284,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 623.3999999761581,
+          "responseEnd": 642.2999999523163,
+          "duration": 18.899999976158142,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 623.5,
+          "responseEnd": 644.7999999523163,
+          "duration": 21.299999952316284,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 623.5,
+          "responseEnd": 644.6999999284744,
+          "duration": 21.199999928474426,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 623.6000000238419,
+          "responseEnd": 644.2999999523163,
+          "duration": 20.699999928474426,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 624.1999999284744,
+          "responseEnd": 644.1000000238419,
+          "duration": 19.90000009536743,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    },
+    {
+      "view": "downhill",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            3.700129458509706,
+            11.559999999999999,
+            62
+          ],
+          "yaw": 0.01,
+          "pitch": 0.09
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 97,
+        "triangles": 154998,
+        "firstRenderMs": 331.39999997615814,
+        "firstSubmitMs": 214.29999995231628,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 56.10000002384186,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            3.700129458509706,
+            11.559999999999999,
+            62
+          ],
+          "yaw": 0.01,
+          "pitch": 0.09
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 134,
+        "triangles": 190461,
+        "firstRenderMs": 331.39999997615814,
+        "firstSubmitMs": 214.29999995231628,
+        "architectureReadyMs": 478.5,
+        "environment": {
+          "readyMs": 465.39999997615814,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 56.10000002384186,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 133.09999990463257,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 9.692968,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000.0000000000005,
+          "drawCalls": 134,
+          "triangles": 190461,
+          "cpuSubmitMedianMs": 0.9000000953674316,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "gpuMedianMs": 10.599687,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000.0999999999995,
+          "drawCalls": 134,
+          "triangles": 190461,
+          "cpuSubmitMedianMs": 1.100000023841858,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 187.40000009536743,
+          "responseEnd": 218.70000004768372,
+          "duration": 31.299999952316284,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 459.8000000715256,
+          "responseEnd": 468.3000000715256,
+          "duration": 8.5,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 470,
+          "responseEnd": 478.3000000715256,
+          "duration": 8.300000071525574,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 470.10000002384186,
+          "responseEnd": 478.7000000476837,
+          "duration": 8.600000023841858,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 470.10000002384186,
+          "responseEnd": 497.90000009536743,
+          "duration": 27.800000071525574,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 470.2000000476837,
+          "responseEnd": 499.10000002384186,
+          "duration": 28.899999976158142,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 470.2000000476837,
+          "responseEnd": 499.2000000476837,
+          "duration": 29,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 470.2000000476837,
+          "responseEnd": 499.90000009536743,
+          "duration": 29.700000047683716,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 470.2000000476837,
+          "responseEnd": 500,
+          "duration": 29.799999952316284,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 470.2000000476837,
+          "responseEnd": 500.90000009536743,
+          "duration": 30.700000047683716,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 470.40000009536743,
+          "responseEnd": 505.7000000476837,
+          "duration": 35.299999952316284,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 470.40000009536743,
+          "responseEnd": 505.8000000715256,
+          "duration": 35.39999997615814,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 470.40000009536743,
+          "responseEnd": 507.10000002384186,
+          "duration": 36.699999928474426,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 470.40000009536743,
+          "responseEnd": 508,
+          "duration": 37.59999990463257,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 470.5,
+          "responseEnd": 508.40000009536743,
+          "duration": 37.90000009536743,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 470.5,
+          "responseEnd": 510.7000000476837,
+          "duration": 40.200000047683716,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 470.5,
+          "responseEnd": 511.90000009536743,
+          "duration": 41.40000009536743,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 514.7000000476837,
+          "responseEnd": 543.1000000238419,
+          "duration": 28.399999976158142,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 515.2000000476837,
+          "responseEnd": 553.2000000476837,
+          "duration": 38,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 515.3000000715256,
+          "responseEnd": 550.3000000715256,
+          "duration": 35,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 515.3000000715256,
+          "responseEnd": 550.7000000476837,
+          "duration": 35.39999997615814,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 515.5,
+          "responseEnd": 550.1000000238419,
+          "duration": 34.60000002384186,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 515.5,
+          "responseEnd": 547.5,
+          "duration": 32,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "entry",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            1.5939411333203313,
+            -18
+          ],
+          "yaw": 0,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 61,
+        "triangles": 113118,
+        "firstRenderMs": 356.10000002384186,
+        "firstSubmitMs": 234.79999995231628,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "loading",
+            "elapsedMs": null,
+            "houses": 26,
+            "texturedHouses": 11,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 6,
+            "textureBodyBytes": 80165,
+            "estimatedTextureBytes": 524280,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            0,
+            1.5939411333203313,
+            -18
+          ],
+          "yaw": 0,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 97,
+        "triangles": 148521,
+        "firstRenderMs": 356.10000002384186,
+        "firstSubmitMs": 234.79999995231628,
+        "architectureReadyMs": 507.8000000715256,
+        "environment": {
+          "readyMs": 473.89999997615814,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 85.39999997615814,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 117,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "gpuMedianMs": 9.821562,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 97,
+          "triangles": 148521,
+          "cpuSubmitMedianMs": 2.399999976158142,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 9.873958,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 97,
+          "triangles": 148521,
+          "cpuSubmitMedianMs": 2.100000023841858,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 184.79999995231628,
+          "responseEnd": 234.19999992847443,
+          "duration": 49.39999997615814,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 483.6999999284744,
+          "responseEnd": 491.39999997615814,
+          "duration": 7.700000047683716,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 496.6999999284744,
+          "responseEnd": 522.5,
+          "duration": 25.800000071525574,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 496.89999997615814,
+          "responseEnd": 525.6999999284744,
+          "duration": 28.799999952316284,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 496.89999997615814,
+          "responseEnd": 525.7999999523163,
+          "duration": 28.899999976158142,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 497,
+          "responseEnd": 527.1000000238419,
+          "duration": 30.100000023841858,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 497,
+          "responseEnd": 527.1999999284744,
+          "duration": 30.199999928474426,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 497,
+          "responseEnd": 527.2999999523163,
+          "duration": 30.299999952316284,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 497,
+          "responseEnd": 547.1000000238419,
+          "duration": 50.10000002384186,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 497,
+          "responseEnd": 549.5,
+          "duration": 52.5,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 497.2999999523163,
+          "responseEnd": 551.3999999761581,
+          "duration": 54.10000002384186,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 497.39999997615814,
+          "responseEnd": 551.5,
+          "duration": 54.10000002384186,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 497.39999997615814,
+          "responseEnd": 551.6999999284744,
+          "duration": 54.299999952316284,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 497.39999997615814,
+          "responseEnd": 552.3999999761581,
+          "duration": 55,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 497.39999997615814,
+          "responseEnd": 554.3999999761581,
+          "duration": 57,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 497.39999997615814,
+          "responseEnd": 554.7999999523163,
+          "duration": 57.39999997615814,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 497.5,
+          "responseEnd": 555.6999999284744,
+          "duration": 58.199999928474426,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 503.39999997615814,
+          "responseEnd": 530.5,
+          "duration": 27.100000023841858,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 503.89999997615814,
+          "responseEnd": 545.6000000238419,
+          "duration": 41.700000047683716,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 504,
+          "responseEnd": 539.6000000238419,
+          "duration": 35.60000002384186,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 504.10000002384186,
+          "responseEnd": 542.3999999761581,
+          "duration": 38.299999952316284,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 504.10000002384186,
+          "responseEnd": 543.1000000238419,
+          "duration": 39,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 504.1999999284744,
+          "responseEnd": 541.6999999284744,
+          "duration": 37.5,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "left",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -22,
+            1.5961006692051884,
+            -60
+          ],
+          "yaw": -0.1,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 45,
+        "triangles": 93641,
+        "firstRenderMs": 322.39999997615814,
+        "firstSubmitMs": 220.29999995231628,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 82.5,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -22,
+            1.5961006692051884,
+            -60
+          ],
+          "yaw": -0.1,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 53,
+        "triangles": 97924,
+        "firstRenderMs": 322.39999997615814,
+        "firstSubmitMs": 220.29999995231628,
+        "architectureReadyMs": 494.3000000715256,
+        "environment": {
+          "readyMs": 494.8000000715256,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 82.5,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 171.30000007152557,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 9.907291,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.3999999999996,
+          "drawCalls": 53,
+          "triangles": 97924,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "gpuMedianMs": 9.930833,
+          "gpuSamples": 179,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 53,
+          "triangles": 97924,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "frames": 180
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 213.5,
+          "responseEnd": 237.20000004768372,
+          "duration": 23.700000047683716,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 474.7999999523163,
+          "responseEnd": 484.10000002384186,
+          "duration": 9.300000071525574,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 485.7999999523163,
+          "responseEnd": 513.6000000238419,
+          "duration": 27.800000071525574,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 514.1000000238419,
+          "duration": 28.200000047683716,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 522.7000000476837,
+          "duration": 36.800000071525574,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 525.2999999523163,
+          "duration": 39.39999997615814,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 527.6000000238419,
+          "duration": 41.700000047683716,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 530.6000000238419,
+          "duration": 44.700000047683716,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 485.89999997615814,
+          "responseEnd": 532.7000000476837,
+          "duration": 46.800000071525574,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 486,
+          "responseEnd": 534.7999999523163,
+          "duration": 48.799999952316284,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 486.10000002384186,
+          "responseEnd": 535.2000000476837,
+          "duration": 49.10000002384186,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 486.10000002384186,
+          "responseEnd": 540,
+          "duration": 53.89999997615814,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 486.10000002384186,
+          "responseEnd": 543.2000000476837,
+          "duration": 57.10000002384186,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 486.2000000476837,
+          "responseEnd": 543.5,
+          "duration": 57.299999952316284,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 486.2000000476837,
+          "responseEnd": 544.7000000476837,
+          "duration": 58.5,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 486.2000000476837,
+          "responseEnd": 550.1000000238419,
+          "duration": 63.89999997615814,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 486.2000000476837,
+          "responseEnd": 549.3999999761581,
+          "duration": 63.199999928474426,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 553.3999999761581,
+          "responseEnd": 579.7999999523163,
+          "duration": 26.399999976158142,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 553.6000000238419,
+          "responseEnd": 576,
+          "duration": 22.399999976158142,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 553.7000000476837,
+          "responseEnd": 576.2999999523163,
+          "duration": 22.59999990463257,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 553.7000000476837,
+          "responseEnd": 577.8999999761581,
+          "duration": 24.199999928474426,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 553.7999999523163,
+          "responseEnd": 575.7999999523163,
+          "duration": 22,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 554.2000000476837,
+          "responseEnd": 574.5,
+          "duration": 20.299999952316284,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    },
+    {
+      "view": "right",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            22,
+            1.4969535833597183,
+            -60
+          ],
+          "yaw": 0.2,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 46,
+        "triangles": 94925,
+        "firstRenderMs": 322.7000000476837,
+        "firstSubmitMs": 223.5,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 71.70000004768372,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            22,
+            1.4969535833597183,
+            -60
+          ],
+          "yaw": 0.2,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 58,
+        "triangles": 112108,
+        "firstRenderMs": 322.7000000476837,
+        "firstSubmitMs": 223.5,
+        "architectureReadyMs": 499.39999997615814,
+        "environment": {
+          "readyMs": 469,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 71.70000004768372,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 145.29999995231628,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "gpuMedianMs": 10.004166,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5000000000005,
+          "drawCalls": 58,
+          "triangles": 112108,
+          "cpuSubmitMedianMs": 1.7000000476837158,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "gpuMedianMs": 9.427343,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 58,
+          "triangles": 112108,
+          "cpuSubmitMedianMs": 1.8000000715255737,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 205.60000002384186,
+          "responseEnd": 220.40000009536743,
+          "duration": 14.800000071525574,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 467.7000000476837,
+          "responseEnd": 474.3000000715256,
+          "duration": 6.600000023841858,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 477.2000000476837,
+          "responseEnd": 499.10000002384186,
+          "duration": 21.899999976158142,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 477.2000000476837,
+          "responseEnd": 500.8000000715256,
+          "duration": 23.600000023841858,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 500.5,
+          "duration": 23.199999928474426,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 512,
+          "duration": 34.699999928474426,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 512.9000000953674,
+          "duration": 35.60000002384186,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 513,
+          "duration": 35.699999928474426,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 515.2000000476837,
+          "duration": 37.89999997615814,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 477.3000000715256,
+          "responseEnd": 516.3000000715256,
+          "duration": 39,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 477.5,
+          "responseEnd": 515.3000000715256,
+          "duration": 37.800000071525574,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 477.5,
+          "responseEnd": 528,
+          "duration": 50.5,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 477.60000002384186,
+          "responseEnd": 528.7000000476837,
+          "duration": 51.10000002384186,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 477.60000002384186,
+          "responseEnd": 530.1000000238419,
+          "duration": 52.5,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 477.60000002384186,
+          "responseEnd": 530.8000000715256,
+          "duration": 53.200000047683716,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 477.60000002384186,
+          "responseEnd": 531.9000000953674,
+          "duration": 54.300000071525574,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 477.60000002384186,
+          "responseEnd": 532.1000000238419,
+          "duration": 54.5,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 502.5,
+          "responseEnd": 537.3000000715256,
+          "duration": 34.800000071525574,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 503.3000000715256,
+          "responseEnd": 559.9000000953674,
+          "duration": 56.60000002384186,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 503.40000009536743,
+          "responseEnd": 547.9000000953674,
+          "duration": 44.5,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 503.5,
+          "responseEnd": 549.9000000953674,
+          "duration": 46.40000009536743,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 503.60000002384186,
+          "responseEnd": 549.2000000476837,
+          "duration": 45.60000002384186,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 503.7000000476837,
+          "responseEnd": 547.1000000238419,
+          "duration": 43.39999997615814,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        }
+      ]
+    },
+    {
+      "view": "cross1",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -12,
+            1.3047895169258117,
+            -49
+          ],
+          "yaw": -1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 52,
+        "triangles": 103375,
+        "firstRenderMs": 356.8000000715256,
+        "firstSubmitMs": 246.80000007152557,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "loading",
+            "elapsedMs": null,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 14,
+            "textureBodyBytes": 158294,
+            "estimatedTextureBytes": 1223320,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -12,
+            1.3047895169258117,
+            -49
+          ],
+          "yaw": -1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 68,
+        "triangles": 128103,
+        "firstRenderMs": 356.8000000715256,
+        "firstSubmitMs": 246.80000007152557,
+        "architectureReadyMs": 494.3000000715256,
+        "environment": {
+          "readyMs": 495.2000000476837,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 74.60000002384186,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 137.5,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "gpuMedianMs": 9.408802,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3000,
+          "drawCalls": 68,
+          "triangles": 128103,
+          "cpuSubmitMedianMs": 2,
+          "frames": 180
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "gpuMedianMs": 9.176458,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 68,
+          "triangles": 128103,
+          "cpuSubmitMedianMs": 2,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 183.89999997615814,
+          "responseEnd": 222.60000002384186,
+          "duration": 38.700000047683716,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 484.10000002384186,
+          "responseEnd": 496,
+          "duration": 11.899999976158142,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 498.89999997615814,
+          "responseEnd": 519.2000000476837,
+          "duration": 20.300000071525574,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 499,
+          "responseEnd": 522.1000000238419,
+          "duration": 23.100000023841858,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 499,
+          "responseEnd": 523.3000000715256,
+          "duration": 24.300000071525574,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 499,
+          "responseEnd": 523.3000000715256,
+          "duration": 24.300000071525574,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 499,
+          "responseEnd": 523.3999999761581,
+          "duration": 24.399999976158142,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 499.10000002384186,
+          "responseEnd": 523.6000000238419,
+          "duration": 24.5,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 499.10000002384186,
+          "responseEnd": 526.8000000715256,
+          "duration": 27.700000047683716,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 499.10000002384186,
+          "responseEnd": 530,
+          "duration": 30.899999976158142,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 499.2000000476837,
+          "responseEnd": 531.1000000238419,
+          "duration": 31.899999976158142,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 499.3000000715256,
+          "responseEnd": 531.2000000476837,
+          "duration": 31.899999976158142,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 499.3000000715256,
+          "responseEnd": 531.6000000238419,
+          "duration": 32.299999952316284,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 499.3000000715256,
+          "responseEnd": 532.5,
+          "duration": 33.199999928474426,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 499.3000000715256,
+          "responseEnd": 539.5,
+          "duration": 40.199999928474426,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 499.3000000715256,
+          "responseEnd": 541.1000000238419,
+          "duration": 41.799999952316284,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 499.39999997615814,
+          "responseEnd": 540.6000000238419,
+          "duration": 41.200000047683716,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 522.6000000238419,
+          "responseEnd": 556.8999999761581,
+          "duration": 34.299999952316284,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 522.8000000715256,
+          "responseEnd": 552.5,
+          "duration": 29.699999928474426,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 522.8999999761581,
+          "responseEnd": 554.7000000476837,
+          "duration": 31.800000071525574,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 522.8999999761581,
+          "responseEnd": 555.3000000715256,
+          "duration": 32.40000009536743,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 523,
+          "responseEnd": 555,
+          "duration": 32,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 523.6000000238419,
+          "responseEnd": 559.7000000476837,
+          "duration": 36.10000002384186,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    },
+    {
+      "view": "cross2",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            12,
+            1.6231676785647868,
+            -82
+          ],
+          "yaw": 1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 54,
+        "triangles": 105928,
+        "firstRenderMs": 330.89999997615814,
+        "firstSubmitMs": 236.69999992847443,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 71,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            12,
+            1.6231676785647868,
+            -82
+          ],
+          "yaw": 1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 78,
+        "triangles": 119721,
+        "firstRenderMs": 330.89999997615814,
+        "firstSubmitMs": 236.69999992847443,
+        "architectureReadyMs": 495.2000000476837,
+        "environment": {
+          "readyMs": 488.89999997615814,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 71,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 156.79999995231628,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "gpuMedianMs": 8.4025,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5999999999995,
+          "drawCalls": 78,
+          "triangles": 119721,
+          "cpuSubmitMedianMs": 2.1999999284744263,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.099999999999454,
+          "gpuMedianMs": 7.872135,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 78,
+          "triangles": 119721,
+          "cpuSubmitMedianMs": 2,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 194.30000007152557,
+          "responseEnd": 212.5,
+          "duration": 18.199999928474426,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 465.60000002384186,
+          "responseEnd": 478.60000002384186,
+          "duration": 13,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 482.7000000476837,
+          "responseEnd": 505.7000000476837,
+          "duration": 23,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 506.40000009536743,
+          "duration": 23.600000023841858,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 506.8000000715256,
+          "duration": 24,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 508,
+          "duration": 25.199999928474426,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 508.8000000715256,
+          "duration": 26,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 508.90000009536743,
+          "duration": 26.100000023841858,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 482.8000000715256,
+          "responseEnd": 519.2000000476837,
+          "duration": 36.39999997615814,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 482.90000009536743,
+          "responseEnd": 523.9000000953674,
+          "duration": 41,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 483,
+          "responseEnd": 523,
+          "duration": 40,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 483,
+          "responseEnd": 524.1000000238419,
+          "duration": 41.10000002384186,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 483,
+          "responseEnd": 524.1000000238419,
+          "duration": 41.10000002384186,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 483,
+          "responseEnd": 526.4000000953674,
+          "duration": 43.40000009536743,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 483,
+          "responseEnd": 531.2000000476837,
+          "duration": 48.200000047683716,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 483.10000002384186,
+          "responseEnd": 532.5,
+          "duration": 49.39999997615814,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 483.10000002384186,
+          "responseEnd": 532.5,
+          "duration": 49.39999997615814,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 514.6000000238419,
+          "responseEnd": 549.6000000238419,
+          "duration": 35,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 515.1000000238419,
+          "responseEnd": 553.9000000953674,
+          "duration": 38.800000071525574,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 515.1000000238419,
+          "responseEnd": 551.3000000715256,
+          "duration": 36.200000047683716,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 515.1000000238419,
+          "responseEnd": 557.8000000715256,
+          "duration": 42.700000047683716,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 515.2000000476837,
+          "responseEnd": 561,
+          "duration": 45.799999952316284,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 515.2000000476837,
+          "responseEnd": 561.3000000715256,
+          "duration": 46.10000002384186,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        }
+      ]
+    },
+    {
+      "view": "church",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            25.6,
+            1.5524366676807402,
+            -48
+          ],
+          "yaw": 0.85,
+          "pitch": 0.42
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 54,
+        "triangles": 104083,
+        "firstRenderMs": 358.90000009536743,
+        "firstSubmitMs": 263.7000000476837,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "loading",
+            "elapsedMs": null,
+            "houses": 26,
+            "texturedHouses": 16,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 11,
+            "textureBodyBytes": 135739,
+            "estimatedTextureBytes": 961180,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            25.6,
+            1.5524366676807402,
+            -48
+          ],
+          "yaw": 0.85,
+          "pitch": 0.42
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 84,
+        "triangles": 132508,
+        "firstRenderMs": 358.90000009536743,
+        "firstSubmitMs": 263.7000000476837,
+        "architectureReadyMs": 495.40000009536743,
+        "environment": {
+          "readyMs": 495.8000000715256,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 112.59999990463257,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 134.70000004768372,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.199999999999818,
+          "gpuMedianMs": 9.529479,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.7,
+          "drawCalls": 84,
+          "triangles": 132508,
+          "cpuSubmitMedianMs": 2.100000023841858,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.199999999999818,
+          "gpuMedianMs": 9.493125,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 84,
+          "triangles": 132508,
+          "cpuSubmitMedianMs": 2.3000000715255737,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 196.5,
+          "responseEnd": 213,
+          "duration": 16.5,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 494.2999999523163,
+          "responseEnd": 502.7000000476837,
+          "duration": 8.400000095367432,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 526.7999999523163,
+          "duration": 19.59999990463257,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 527.2000000476837,
+          "duration": 20,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 531.2999999523163,
+          "duration": 24.09999990463257,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 534.2000000476837,
+          "duration": 27,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 534.8999999761581,
+          "duration": 27.699999928474426,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 536.6000000238419,
+          "duration": 29.399999976158142,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 507.2000000476837,
+          "responseEnd": 538.5,
+          "duration": 31.299999952316284,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 507.2999999523163,
+          "responseEnd": 537.7000000476837,
+          "duration": 30.40000009536743,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 507.5,
+          "responseEnd": 544.8999999761581,
+          "duration": 37.39999997615814,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 507.5,
+          "responseEnd": 546.7999999523163,
+          "duration": 39.299999952316284,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 507.5,
+          "responseEnd": 548.1000000238419,
+          "duration": 40.60000002384186,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 507.60000002384186,
+          "responseEnd": 549.1000000238419,
+          "duration": 41.5,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 507.60000002384186,
+          "responseEnd": 549.2000000476837,
+          "duration": 41.60000002384186,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 507.60000002384186,
+          "responseEnd": 549.2999999523163,
+          "duration": 41.699999928474426,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 507.60000002384186,
+          "responseEnd": 584.2000000476837,
+          "duration": 76.60000002384186,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 529.8999999761581,
+          "responseEnd": 567.3999999761581,
+          "duration": 37.5,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 530.1000000238419,
+          "responseEnd": 565.2999999523163,
+          "duration": 35.199999928474426,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 530.1000000238419,
+          "responseEnd": 567.2000000476837,
+          "duration": 37.10000002384186,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 530.1000000238419,
+          "responseEnd": 567.8999999761581,
+          "duration": 37.799999952316284,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 530.2999999523163,
+          "responseEnd": 564.7999999523163,
+          "duration": 34.5,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 530.7000000476837,
+          "responseEnd": 573.7000000476837,
+          "duration": 43,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    },
+    {
+      "view": "outskirts",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            53,
+            2.1373228347301483,
+            -30
+          ],
+          "yaw": 0.85,
+          "pitch": 0.085
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 71,
+        "triangles": 127108,
+        "firstRenderMs": 376.1999999284744,
+        "firstSubmitMs": 258.5,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "loading",
+            "elapsedMs": null,
+            "houses": 26,
+            "texturedHouses": 11,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 6,
+            "textureBodyBytes": 80165,
+            "estimatedTextureBytes": 524280,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            53,
+            2.1373228347301483,
+            -30
+          ],
+          "yaw": 0.85,
+          "pitch": 0.085
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 108,
+        "triangles": 162571,
+        "firstRenderMs": 376.1999999284744,
+        "firstSubmitMs": 258.5,
+        "architectureReadyMs": 532.3999999761581,
+        "environment": {
+          "readyMs": 532.1000000238419,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 71.80000007152557,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 155,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.09999999999991,
+          "gpuMedianMs": 9.424166,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 108,
+          "triangles": 162571,
+          "cpuSubmitMedianMs": 1.899999976158142,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17.199999999999818,
+          "gpuMedianMs": 10.239166,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "durationMs": 3016.5,
+          "drawCalls": 108,
+          "triangles": 162571,
+          "cpuSubmitMedianMs": 2.700000047683716,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 181.29999995231628,
+          "responseEnd": 221.5,
+          "duration": 40.200000047683716,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 500,
+          "responseEnd": 523.7999999523163,
+          "duration": 23.799999952316284,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 525.6999999284744,
+          "responseEnd": 550.7999999523163,
+          "duration": 25.100000023841858,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 552.1999999284744,
+          "duration": 26.399999976158142,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 552,
+          "duration": 26.200000047683716,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 552.2999999523163,
+          "duration": 26.5,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 553,
+          "duration": 27.200000047683716,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 553.1000000238419,
+          "duration": 27.300000071525574,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 525.7999999523163,
+          "responseEnd": 558.7999999523163,
+          "duration": 33,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 525.8999999761581,
+          "responseEnd": 558.8999999761581,
+          "duration": 33,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 526,
+          "responseEnd": 559.3999999761581,
+          "duration": 33.39999997615814,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 526.1000000238419,
+          "responseEnd": 562.6999999284744,
+          "duration": 36.59999990463257,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 526.1000000238419,
+          "responseEnd": 563.1000000238419,
+          "duration": 37,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 526.1000000238419,
+          "responseEnd": 563.6000000238419,
+          "duration": 37.5,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 526.1999999284744,
+          "responseEnd": 564.6999999284744,
+          "duration": 38.5,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 526.1999999284744,
+          "responseEnd": 565.1999999284744,
+          "duration": 39,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 526.2999999523163,
+          "responseEnd": 565.1999999284744,
+          "duration": 38.89999997615814,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 573.8999999761581,
+          "responseEnd": 597.5,
+          "duration": 23.600000023841858,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 574.1000000238419,
+          "responseEnd": 584.2999999523163,
+          "duration": 10.199999928474426,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 574.1999999284744,
+          "responseEnd": 585.1999999284744,
+          "duration": 11,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 574.2999999523163,
+          "responseEnd": 589.3999999761581,
+          "duration": 15.100000023841858,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 574.2999999523163,
+          "responseEnd": 597.3999999761581,
+          "duration": 23.100000023841858,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 574.5,
+          "responseEnd": 596.3999999761581,
+          "duration": 21.899999976158142,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    },
+    {
+      "view": "olive-grove",
+      "initial": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -13,
+            14.228786811828616,
+            81
+          ],
+          "yaw": 0.8760580505981934,
+          "pitch": -0.02409131196484535
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 61,
+        "triangles": 117572,
+        "firstRenderMs": 336.60000002384186,
+        "firstSubmitMs": 244.39999997615814,
+        "architectureReadyMs": null,
+        "environment": {
+          "readyMs": null,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 73.89999997615814,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "loading",
+            "triangles": 1436
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 101438,
+            "colliders": 42
+          }
+        }
+      },
+      "settled": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "composition": false,
+        "quality": "review",
+        "mode": "C",
+        "time": 8,
+        "pose": {
+          "position": [
+            -13,
+            14.228786811828616,
+            81
+          ],
+          "yaw": 0.8760580505981934,
+          "pitch": -0.02409131196484535
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "pixelRatio": 1,
+        "res": [
+          1920,
+          1080
+        ],
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 67,
+        "triangles": 121332,
+        "firstRenderMs": 336.60000002384186,
+        "firstSubmitMs": 244.39999997615814,
+        "architectureReadyMs": 491.5,
+        "environment": {
+          "readyMs": 482.5,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 73.89999997615814,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 7802,
+            "elapsedMs": 145,
+            "bodyBytes": 301800,
+            "transferBytes": 302100
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 263,
+              "flowers": 61,
+              "stone": 57,
+              "poppy": 58,
+              "rosemary": 84,
+              "lavender": 28,
+              "wheat": 39,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 132,
+              "C": 38,
+              "D": 78,
+              "F": 30,
+              "G": 266,
+              "A": 40,
+              "E": 55
+            },
+            "materialCount": 2,
+            "total": 639,
+            "visible": 639,
+            "batches": 75,
+            "triangles": 107804,
+            "colliders": 42
+          }
+        }
+      },
+      "samples": [
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "gpuMedianMs": 9.646406,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.7000000000003,
+          "drawCalls": 67,
+          "triangles": 121332,
+          "cpuSubmitMedianMs": 0.7000000476837158,
+          "frames": 181
+        },
+        {
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.800000000000182,
+          "gpuMedianMs": 9.063177,
+          "gpuSamples": 181,
+          "gpuDisjoint": false,
+          "durationMs": 3016.6000000000004,
+          "drawCalls": 67,
+          "triangles": 121332,
+          "cpuSubmitMedianMs": 0.6000000238418579,
+          "frames": 181
+        }
+      ],
+      "assets": [
+        {
+          "path": "/review/phase-5/environment/assets/sky/night-panorama.webp",
+          "startTime": 196.29999995231628,
+          "responseEnd": 218.19999992847443,
+          "duration": 21.899999976158142,
+          "encodedBodySize": 1308796,
+          "transferSize": 1309096
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/catalog.json",
+          "startTime": 473.6999999284744,
+          "responseEnd": 480,
+          "duration": 6.300000071525574,
+          "encodedBodySize": 13603,
+          "transferSize": 13903
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-albedo.png",
+          "startTime": 485.10000002384186,
+          "responseEnd": 512.1999999284744,
+          "duration": 27.09999990463257,
+          "encodedBodySize": 11479,
+          "transferSize": 11779
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/limestone-normal.png",
+          "startTime": 485.10000002384186,
+          "responseEnd": 513.7999999523163,
+          "duration": 28.699999928474426,
+          "encodedBodySize": 16069,
+          "transferSize": 16369
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_weathered-albedo.png",
+          "startTime": 485.1999999284744,
+          "responseEnd": 513.8999999761581,
+          "duration": 28.700000047683716,
+          "encodedBodySize": 8169,
+          "transferSize": 8469
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-normal.png",
+          "startTime": 485.1999999284744,
+          "responseEnd": 514.7999999523163,
+          "duration": 29.600000023841858,
+          "encodedBodySize": 12900,
+          "transferSize": 13200
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-albedo.png",
+          "startTime": 485.2999999523163,
+          "responseEnd": 516.8999999761581,
+          "duration": 31.600000023841858,
+          "encodedBodySize": 10386,
+          "transferSize": 10686
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/roof_tile-normal.png",
+          "startTime": 485.2999999523163,
+          "responseEnd": 517,
+          "duration": 31.700000047683716,
+          "encodedBodySize": 21162,
+          "transferSize": 21462
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-albedo.png",
+          "startTime": 485.2999999523163,
+          "responseEnd": 517.6000000238419,
+          "duration": 32.300000071525574,
+          "encodedBodySize": 6897,
+          "transferSize": 7197
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/timber-normal.png",
+          "startTime": 485.2999999523163,
+          "responseEnd": 522.5,
+          "duration": 37.200000047683716,
+          "encodedBodySize": 24150,
+          "transferSize": 24450
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/stone_trim-albedo.png",
+          "startTime": 485.39999997615814,
+          "responseEnd": 522.6000000238419,
+          "duration": 37.200000047683716,
+          "encodedBodySize": 7782,
+          "transferSize": 8082
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_blue-albedo.png",
+          "startTime": 485.5,
+          "responseEnd": 532.8999999761581,
+          "duration": 47.39999997615814,
+          "encodedBodySize": 8724,
+          "transferSize": 9024
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster-albedo.png",
+          "startTime": 485.5,
+          "responseEnd": 537.2999999523163,
+          "duration": 51.799999952316284,
+          "encodedBodySize": 7993,
+          "transferSize": 8293
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/plaster_ochre-albedo.png",
+          "startTime": 485.5,
+          "responseEnd": 537.8999999761581,
+          "duration": 52.39999997615814,
+          "encodedBodySize": 8021,
+          "transferSize": 8321
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_oxblood-albedo.png",
+          "startTime": 485.60000002384186,
+          "responseEnd": 536.3999999761581,
+          "duration": 50.799999952316284,
+          "encodedBodySize": 7647,
+          "transferSize": 7947
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter-albedo.png",
+          "startTime": 485.60000002384186,
+          "responseEnd": 536.8999999761581,
+          "duration": 51.299999952316284,
+          "encodedBodySize": 8678,
+          "transferSize": 8978
+        },
+        {
+          "path": "/review/phase-5/environment/assets/materials/buildings/shutter_charcoal-albedo.png",
+          "startTime": 485.60000002384186,
+          "responseEnd": 539.6999999284744,
+          "duration": 54.09999990463257,
+          "encodedBodySize": 5884,
+          "transferSize": 6184
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/church.glb",
+          "startTime": 514,
+          "responseEnd": 595.3999999761581,
+          "duration": 81.39999997615814,
+          "encodedBodySize": 1130712,
+          "transferSize": 1131012
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/west-branch-house.glb",
+          "startTime": 514.1000000238419,
+          "responseEnd": 561.1000000238419,
+          "duration": 47,
+          "encodedBodySize": 502784,
+          "transferSize": 503084
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/first-cross-house.glb",
+          "startTime": 514.1999999284744,
+          "responseEnd": 563,
+          "duration": 48.800000071525574,
+          "encodedBodySize": 478804,
+          "transferSize": 479104
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/east-branch-house.glb",
+          "startTime": 514.1999999284744,
+          "responseEnd": 563.8999999761581,
+          "duration": 49.700000047683716,
+          "encodedBodySize": 573608,
+          "transferSize": 573908
+        },
+        {
+          "path": "/review/phase-5/environment/assets/models/second-cross-house.glb",
+          "startTime": 514.2999999523163,
+          "responseEnd": 562.1999999284744,
+          "duration": 47.89999997615814,
+          "encodedBodySize": 443180,
+          "transferSize": 443480
+        },
+        {
+          "path": "/review/phase-5/environment/assets/vegetation/foreground-cypress.glb",
+          "startTime": 514.6999999284744,
+          "responseEnd": 558.6999999284744,
+          "duration": 44,
+          "encodedBodySize": 301800,
+          "transferSize": 302100
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "channel": "msedge",
+  "browser": "158.0.4370.61",
+  "capturedAt": "2026-12-07T06:31:45.431Z",
+  "backends": {
+    "webgpu": {
+      "loaded": {
+        "backend": "Native WebGPU",
+        "gpu": "intel gen-12lp",
+        "mode": "C",
+        "time": 8,
+        "quality": "review",
+        "pose": {
+          "position": [
+            3.3,
+            11.559999999999999,
+            62
+          ],
+          "yaw": -0.07485984771076692,
+          "pitch": -0.5232170419051146
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 137,
+        "triangles": 200842,
+        "firstRenderMs": 509,
+        "firstSubmitMs": 216.5,
+        "architectureReadyMs": 760.8999999761581,
+        "environment": {
+          "readyMs": 755.3999999761581,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 78.5,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "ground": {
+            "status": "ready",
+            "elapsedMs": 52.200000047683716,
+            "uniqueTextures": 4,
+            "textureBodyBytes": 776421,
+            "estimatedTextureBytes": 2446672,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 9314,
+            "elapsedMs": 245.19999992847443,
+            "bodyBytes": 347980,
+            "transferBytes": 348280
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 390,
+              "flowers": 81,
+              "stone": 57,
+              "poppy": 65,
+              "rosemary": 93,
+              "lavender": 28,
+              "wheat": 44,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 184,
+              "C": 58,
+              "D": 98,
+              "F": 41,
+              "G": 314,
+              "A": 48,
+              "E": 64
+            },
+            "materialCount": 2,
+            "total": 807,
+            "visible": 807,
+            "batches": 77,
+            "triangles": 121214,
+            "colliders": 45
+          }
+        }
+      },
+      "lowerPixelsChangedWithoutAtlas": 0.978795948203843
+    },
+    "tsl-webgl": {
+      "loaded": {
+        "backend": "WebGL 2 (TSL)",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "mode": "C",
+        "time": 8,
+        "quality": "review",
+        "pose": {
+          "position": [
+            3.3,
+            11.559999999999999,
+            62
+          ],
+          "yaw": -0.07485984771076692,
+          "pitch": -0.5232170419051146
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "cameraMode": "WALKING_VIEW",
+        "drawCalls": 137,
+        "triangles": 200842,
+        "firstRenderMs": 1298.0999999046326,
+        "firstSubmitMs": 1140.7999999523163,
+        "architectureReadyMs": 2578.2999999523163,
+        "environment": {
+          "readyMs": 2579.399999976158,
+          "materials": {
+            "status": "ready",
+            "elapsedMs": 413.60000002384186,
+            "houses": 26,
+            "texturedHouses": 26,
+            "materialCount": 14,
+            "roles": [
+              "limestone",
+              "plaster_weathered",
+              "roof_tile",
+              "timber",
+              "dark",
+              "stone_trim",
+              "shutter_blue",
+              "glass",
+              "plaster_ochre",
+              "plaster",
+              "shutter",
+              "shutter_oxblood",
+              "shutter_charcoal",
+              "glow"
+            ],
+            "batches": 16,
+            "uniqueTextures": 15,
+            "textureBodyBytes": 165941,
+            "estimatedTextureBytes": 1310700,
+            "missingTextures": []
+          },
+          "ground": {
+            "status": "ready",
+            "elapsedMs": 87.80000007152557,
+            "uniqueTextures": 4,
+            "textureBodyBytes": 776421,
+            "estimatedTextureBytes": 2446672,
+            "missingTextures": []
+          },
+          "cypress": {
+            "status": "detailed",
+            "triangles": 9314,
+            "elapsedMs": 1280.1000000238419,
+            "bodyBytes": 347980,
+            "transferBytes": 348280
+          },
+          "vegetation": {
+            "quality": "review",
+            "categories": {
+              "cypress": 6,
+              "olive": 32,
+              "grass": 390,
+              "flowers": 81,
+              "stone": 57,
+              "poppy": 65,
+              "rosemary": 93,
+              "lavender": 28,
+              "wheat": 44,
+              "flowerpot": 9,
+              "bench": 1,
+              "foreground-cypress": 1
+            },
+            "regions": {
+              "B": 184,
+              "C": 58,
+              "D": 98,
+              "F": 41,
+              "G": 314,
+              "A": 48,
+              "E": 64
+            },
+            "materialCount": 2,
+            "total": 807,
+            "visible": 807,
+            "batches": 77,
+            "triangles": 121214,
+            "colliders": 45
+          }
+        }
+      },
+      "lowerPixelsChangedWithoutAtlas": 0.9788024749373434
+    }
+  },
+  "review": {
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "mode": "C",
+    "time": 8,
+    "quality": "review",
+    "pose": {
+      "position": [
+        3.3,
+        11.559999999999999,
+        62
+      ],
+      "yaw": -0.07485984771076692,
+      "pitch": -0.5232170419051146
+    },
+    "fov": 62,
+    "aspect": 1.7777777777777777,
+    "res": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "cameraMode": "WALKING_VIEW",
+    "drawCalls": 136,
+    "triangles": 200841,
+    "firstRenderMs": 913.9000000953674,
+    "firstSubmitMs": 286.5,
+    "architectureReadyMs": 1238.2000000476837,
+    "environment": {
+      "readyMs": 1154.7000000476837,
+      "materials": {
+        "status": "ready",
+        "elapsedMs": 157.30000007152557,
+        "houses": 26,
+        "texturedHouses": 26,
+        "materialCount": 14,
+        "roles": [
+          "limestone",
+          "plaster_weathered",
+          "roof_tile",
+          "timber",
+          "dark",
+          "stone_trim",
+          "shutter_blue",
+          "glass",
+          "plaster_ochre",
+          "plaster",
+          "shutter",
+          "shutter_oxblood",
+          "shutter_charcoal",
+          "glow"
+        ],
+        "batches": 16,
+        "uniqueTextures": 15,
+        "textureBodyBytes": 165941,
+        "estimatedTextureBytes": 1310700,
+        "missingTextures": []
+      },
+      "ground": {
+        "status": "ready",
+        "elapsedMs": 52.59999990463257,
+        "uniqueTextures": 4,
+        "textureBodyBytes": 776421,
+        "estimatedTextureBytes": 2446672,
+        "missingTextures": []
+      },
+      "cypress": {
+        "status": "detailed",
+        "triangles": 9314,
+        "elapsedMs": 239.5,
+        "bodyBytes": 347980,
+        "transferBytes": 348280
+      },
+      "vegetation": {
+        "quality": "review",
+        "categories": {
+          "cypress": 6,
+          "olive": 32,
+          "grass": 390,
+          "flowers": 81,
+          "stone": 57,
+          "poppy": 65,
+          "rosemary": 93,
+          "lavender": 28,
+          "wheat": 44,
+          "flowerpot": 9,
+          "bench": 1,
+          "foreground-cypress": 1
+        },
+        "regions": {
+          "B": 184,
+          "C": 58,
+          "D": 98,
+          "F": 41,
+          "G": 314,
+          "A": 48,
+          "E": 64
+        },
+        "materialCount": 2,
+        "total": 807,
+        "visible": 807,
+        "batches": 77,
+        "triangles": 121214,
+        "colliders": 45
+      }
+    }
+  },
+  "collision": [
+    [
+      {
+        "position": [
+          -4.95,
+          12.652461551666256,
+          69.89000000000001
+        ],
+        "distance": 1.7099999999999795,
+        "shift": false
+      },
+      {
+        "position": [
+          -4.95,
+          12.652461551666256,
+          69.89000000000001
+        ],
+        "distance": 1.7099999999999795,
+        "shift": true
+      }
+    ],
+    [
+      {
+        "position": [
+          -2.2050000000000005,
+          12.390768966674806,
+          68
+        ],
+        "distance": 0.8550000000000004,
+        "shift": false
+      },
+      {
+        "position": [
+          -2.2050000000000005,
+          12.390768966674806,
+          68
+        ],
+        "distance": 0.8550000000000004,
+        "shift": true
+      }
+    ],
+    [
+      {
+        "position": [
+          -4.95,
+          12.207999855041498,
+          66.67999999999998
+        ],
+        "distance": 2.2799999999999727,
+        "shift": false
+      },
+      {
+        "position": [
+          -4.95,
+          12.207999855041498,
+          66.67999999999998
+        ],
+        "distance": 2.2799999999999727,
+        "shift": true
+      }
+    ],
+    [
+      {
+        "position": [
+          -7.504999999999999,
+          12.390768966674806,
+          68
+        ],
+        "distance": 1.0450000000000017,
+        "shift": false
+      },
+      {
+        "position": [
+          -7.504999999999999,
+          12.390768966674806,
+          68
+        ],
+        "distance": 1.0450000000000017,
+        "shift": true
+      }
+    ]
+  ],
+  "low": {
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "mode": "C",
+    "time": 8,
+    "quality": "low",
+    "pose": {
+      "position": [
+        0,
+        14.329230651855468,
+        82
+      ],
+      "yaw": -0.012,
+      "pitch": 0.18
+    },
+    "fov": 49.5,
+    "aspect": 1.7777777777777777,
+    "res": [
+      1382,
+      777
+    ],
+    "pixelRatio": 0.72,
+    "cameraMode": "PAINTING_VIEW",
+    "drawCalls": 142,
+    "triangles": 185706,
+    "firstRenderMs": 913.9000000953674,
+    "firstSubmitMs": 286.5,
+    "architectureReadyMs": 1238.2000000476837,
+    "environment": {
+      "readyMs": 1154.7000000476837,
+      "materials": {
+        "status": "ready",
+        "elapsedMs": 157.30000007152557,
+        "houses": 26,
+        "texturedHouses": 26,
+        "materialCount": 14,
+        "roles": [
+          "limestone",
+          "plaster_weathered",
+          "roof_tile",
+          "timber",
+          "dark",
+          "stone_trim",
+          "shutter_blue",
+          "glass",
+          "plaster_ochre",
+          "plaster",
+          "shutter",
+          "shutter_oxblood",
+          "shutter_charcoal",
+          "glow"
+        ],
+        "batches": 16,
+        "uniqueTextures": 15,
+        "textureBodyBytes": 165941,
+        "estimatedTextureBytes": 1310700,
+        "missingTextures": []
+      },
+      "ground": {
+        "status": "ready",
+        "elapsedMs": 52.59999990463257,
+        "uniqueTextures": 4,
+        "textureBodyBytes": 776421,
+        "estimatedTextureBytes": 2446672,
+        "missingTextures": []
+      },
+      "cypress": {
+        "status": "detailed",
+        "triangles": 9314,
+        "elapsedMs": 239.5,
+        "bodyBytes": 347980,
+        "transferBytes": 348280
+      },
+      "vegetation": {
+        "quality": "low",
+        "categories": {
+          "cypress": 6,
+          "olive": 32,
+          "grass": 390,
+          "flowers": 81,
+          "stone": 57,
+          "poppy": 65,
+          "rosemary": 93,
+          "lavender": 28,
+          "wheat": 44,
+          "flowerpot": 9,
+          "bench": 1,
+          "foreground-cypress": 1
+        },
+        "regions": {
+          "B": 184,
+          "C": 58,
+          "D": 98,
+          "F": 41,
+          "G": 314,
+          "A": 48,
+          "E": 64
+        },
+        "materialCount": 2,
+        "total": 807,
+        "visible": 418,
+        "batches": 75,
+        "triangles": 84239,
+        "colliders": 45
+      }
+    }
+  },
+  "fallbackSurfaceChangedFraction": 0.06830879281537176,
+  "fallback": {
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "mode": "C",
+    "time": 8,
+    "quality": "review",
+    "pose": {
+      "position": [
+        3.3,
+        11.559999999999999,
+        62
+      ],
+      "yaw": -0.07485984771076692,
+      "pitch": -0.5232170419051146
+    },
+    "fov": 62,
+    "aspect": 1.7777777777777777,
+    "res": [
+      1920,
+      1080
+    ],
+    "pixelRatio": 1,
+    "cameraMode": "WALKING_VIEW",
+    "drawCalls": 136,
+    "triangles": 200841,
+    "firstRenderMs": 285.39999997615814,
+    "firstSubmitMs": 194.5,
+    "architectureReadyMs": 411.2000000476837,
+    "environment": {
+      "readyMs": 383.2000000476837,
+      "materials": {
+        "status": "ready",
+        "elapsedMs": 97,
+        "houses": 26,
+        "texturedHouses": 26,
+        "materialCount": 14,
+        "roles": [
+          "limestone",
+          "plaster_weathered",
+          "roof_tile",
+          "timber",
+          "dark",
+          "stone_trim",
+          "shutter_blue",
+          "glass",
+          "plaster_ochre",
+          "plaster",
+          "shutter",
+          "shutter_oxblood",
+          "shutter_charcoal",
+          "glow"
+        ],
+        "batches": 16,
+        "uniqueTextures": 15,
+        "textureBodyBytes": 165941,
+        "estimatedTextureBytes": 1310700,
+        "missingTextures": []
+      },
+      "ground": {
+        "status": "degraded",
+        "elapsedMs": 20.700000047683716,
+        "uniqueTextures": 3,
+        "textureBodyBytes": 691341,
+        "estimatedTextureBytes": 2097152,
+        "missingTextures": [
+          "packed-earth.png"
+        ]
+      },
+      "cypress": {
+        "status": "proxy",
+        "triangles": 1436,
+        "reason": "HTTP 404",
+        "elapsedMs": 60.700000047683716,
+        "bodyBytes": null,
+        "transferBytes": null
+      },
+      "vegetation": {
+        "quality": "review",
+        "categories": {
+          "cypress": 6,
+          "olive": 32,
+          "grass": 390,
+          "flowers": 81,
+          "stone": 57,
+          "poppy": 65,
+          "rosemary": 93,
+          "lavender": 28,
+          "wheat": 44,
+          "flowerpot": 9,
+          "bench": 1,
+          "foreground-cypress": 1
+        },
+        "regions": {
+          "B": 184,
+          "C": 58,
+          "D": 98,
+          "F": 41,
+          "G": 314,
+          "A": 48,
+          "E": 64
+        },
+        "materialCount": 2,
+        "total": 807,
+        "visible": 807,
+        "batches": 77,
+        "triangles": 113336,
+        "colliders": 45
+      }
+    }
+  }
+}

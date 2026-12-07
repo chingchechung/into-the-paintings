@@ -1,0 +1,203 @@
+{
+  "revision": "6148c128a5a958ba78b14d851c4dbb3f7ee7c66c",
+  "method": "Imported the frozen Phase 4 static scene with Three.js r187 and removed only the five replaced architecture proxies. Counts describe all installed geometry before camera culling.",
+  "simplifiedHouses": 26,
+  "detailedBuildings": [
+    "church",
+    "west-branch-house",
+    "east-branch-house",
+    "first-cross-house",
+    "second-cross-house"
+  ],
+  "proceduralCypresses": 4,
+  "oliveTrees": 24,
+  "vegetation": {
+    "batches": 23,
+    "triangles": 18080,
+    "uniqueMaterials": 10,
+    "entries": [
+      {
+        "name": "Foreground cypress trunk",
+        "instances": 1,
+        "trianglesPerInstance": 28,
+        "triangles": 28
+      },
+      {
+        "name": "Foreground cypress crown 1",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Foreground cypress crown 2",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Foreground cypress crown 3",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Foreground cypress crown 4",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "East cypress trunk",
+        "instances": 1,
+        "trianglesPerInstance": 28,
+        "triangles": 28
+      },
+      {
+        "name": "East cypress crown 1",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "East cypress crown 2",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "East cypress crown 3",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "East cypress crown 4",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "West cypress trunk",
+        "instances": 1,
+        "trianglesPerInstance": 28,
+        "triangles": 28
+      },
+      {
+        "name": "West cypress crown 1",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "West cypress crown 2",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "West cypress crown 3",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "West cypress crown 4",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Outskirts cypress trunk",
+        "instances": 1,
+        "trianglesPerInstance": 28,
+        "triangles": 28
+      },
+      {
+        "name": "Outskirts cypress crown 1",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Outskirts cypress crown 2",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Outskirts cypress crown 3",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Outskirts cypress crown 4",
+        "instances": 1,
+        "trianglesPerInstance": 352,
+        "triangles": 352
+      },
+      {
+        "name": "Olive trunks",
+        "instances": 24,
+        "trianglesPerInstance": 24,
+        "triangles": 576
+      },
+      {
+        "name": "Olive crowns",
+        "instances": 96,
+        "trianglesPerInstance": 80,
+        "triangles": 7680
+      },
+      {
+        "name": "Field-edge brush",
+        "instances": 204,
+        "trianglesPerInstance": 20,
+        "triangles": 4080
+      }
+    ]
+  },
+  "simplifiedHouseParts": {
+    "batches": 4,
+    "triangles": 6772,
+    "uniqueMaterials": 2,
+    "entries": [
+      {
+        "name": "Village masonry and trim",
+        "instances": 479,
+        "trianglesPerInstance": 12,
+        "triangles": 5748
+      },
+      {
+        "name": "Warm village windows",
+        "instances": 68,
+        "trianglesPerInstance": 12,
+        "triangles": 816
+      },
+      {
+        "name": "Gabled village roofs",
+        "instances": 12,
+        "trianglesPerInstance": 8,
+        "triangles": 96
+      },
+      {
+        "name": "Hipped village roofs",
+        "instances": 14,
+        "trianglesPerInstance": 8,
+        "triangles": 112
+      }
+    ]
+  },
+  "existingFieldWalls": {
+    "batches": 1,
+    "triangles": 912,
+    "uniqueMaterials": 1,
+    "entries": [
+      {
+        "name": "Low field boundaries",
+        "instances": 76,
+        "trianglesPerInstance": 12,
+        "triangles": 912
+      }
+    ]
+  }
+}

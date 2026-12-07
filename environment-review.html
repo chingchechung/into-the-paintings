@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landscape plants · Into the Paintings</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/architecture-review.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+  <script type="module" src="./src/environment-review.js"></script>
+</head>
+<body>
+  <header>
+    <a class="return" href="./"><span aria-hidden="true">←</span> Walk the village</a>
+    <h1>Landscape plants</h1>
+  </header>
+  <main id="inspector">
+    <section class="tools" aria-label="Inspection controls">
+      <div class="view-controls">
+        <label for="asset">Plant or object</label>
+        <select id="asset"></select>
+      </div>
+      <fieldset>
+        <legend>Lighting</legend>
+        <select id="light" aria-label="Lighting">
+          <option value="neutral">Neutral</option>
+          <option value="night">Village night</option>
+        </select>
+      </fieldset>
+      <div class="view-controls">
+        <label for="angle">View</label>
+        <div class="view-inputs">
+          <select id="angle">
+            <option value="elevated">Elevated three-quarter</option>
+            <option value="front">Front</option>
+            <option value="side">Side</option>
+            <option value="rear">Rear</option>
+            <option value="low">Near the ground</option>
+          </select>
+          <button id="reset" type="button">Reset view</button>
+        </div>
+      </div>
+      <div class="stats"><output id="geometry" aria-label="Geometry statistics">—</output></div>
+    </section>
+    <section class="stage" aria-label="Vegetation preview">
+      <div class="image-area">
+        <canvas id="preview" tabindex="0" aria-label="3D landscape preview. Drag to orbit or scroll to zoom."></canvas>
+        <p id="status" role="status">Loading model…</p>
+      </div>
+      <p class="keyboard">Drag to orbit · Scroll to zoom · Arrow keys to pan</p>
+    </section>
+  </main>
+</body>
+</html>

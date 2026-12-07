@@ -1,9 +1,10 @@
 import { BackSide, MeshBasicNodeMaterial } from 'three/webgpu';
-import { atan, asin, dFdx, dFdy, max, positionLocal, smoothstep, texture, uniform, vec2, vec3 } from 'three/tsl';
+import { atan, asin, dFdx, dFdy, Fn, If, max, positionLocal, smoothstep, texture, uniform, vec2, vec3 } from 'three/tsl';
 import { motionAnchors } from './panorama.js';
 
 export function makeNodeHybrid(panorama) {
   const time = uniform(0);
+  const artStudy = uniform(0);
   const dir = positionLocal.normalize();
   const windHeight = dir.x.mul(2.8).sub(0.16).sin().mul(0.13).add(0.07);
   const band = smoothstep(0.025, 0.11, dir.y.sub(windHeight).abs()).oneMinus();
@@ -23,8 +24,22 @@ export function makeNodeHybrid(panorama) {
 
   const material = new MeshBasicNodeMaterial({ side: BackSide, depthWrite: false, toneMapped: false, fog: false });
   material.name = 'Hybrid sky · TSL';
-  material.colorNode = texture(panorama, uv)
-    .grad(vec2(dx.x.sub(dx.x.round()), dx.y), vec2(dy.x.sub(dy.x.round()), dy.y))
-    .rgb.mul(drift.mul(0.026).add(1));
-  return { material, setTime: (seconds) => { time.value = seconds; } };
+  material.colorNode = Fn(() => {
+    const paint = texture(panorama, uv)
+      .grad(vec2(dx.x.sub(dx.x.round()), dx.y), vec2(dy.x.sub(dy.x.round()), dy.y))
+      .rgb.mul(drift.mul(0.026).add(1)).toVar();
+    If(artStudy.greaterThan(.5), () => {
+      const gold = smoothstep(.035, .23, paint.r.sub(paint.b));
+      const moon = smoothstep(.056, .110, dir.sub(vec3(...motionAnchors.moon)).length()).oneMinus();
+      const venusDistance = dir.sub(vec3(...motionAnchors.venus)).length();
+      const halo = smoothstep(.016, .037, venusDistance).mul(smoothstep(.055, .103, venusDistance).oneMinus());
+      const farSky = max(smoothstep(.23, .82, dir.z), smoothstep(.60, .95, dir.y));
+      const stroke = smoothstep(.08, .35, paint.b);
+      const glaze = moon.mul(gold.mul(.14).sub(gold.oneMinus().mul(.032))).sub(halo.mul(.065))
+        .add(farSky.mul(stroke.mul(.073).sub(.020))).add(1);
+      paint.mulAssign(glaze);
+    });
+    return paint;
+  })();
+  return { material, setTime: (seconds) => { time.value = seconds; }, setArt: (value) => { artStudy.value = value; } };
 }

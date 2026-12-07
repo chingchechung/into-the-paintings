@@ -162,6 +162,7 @@ export function addRoads(group, groundHeight = groundY) {
   const positions = [];
   const colors = [];
   const uv = [];
+  const edgeDepths = [];
   const edgeColor = new THREE.Color();
   const roadColor = new THREE.Color();
 
@@ -176,6 +177,7 @@ export function addRoads(group, groundHeight = groundY) {
       positions.push(x, groundHeight(x, z) + roadLift, z);
       colors.push(color.r, color.g, color.b);
       uv.push(x / 4, z / 4);
+      edgeDepths.push(depth);
     }
   }
 
@@ -211,6 +213,7 @@ export function addRoads(group, groundHeight = groundY) {
   geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
   geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
   geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  geometry.setAttribute('groundEdge', new THREE.Float32BufferAttribute(edgeDepths, 1));
   geometry.computeVertexNormals();
   const roads = new THREE.Mesh(geometry, new THREE.MeshLambertMaterial({ vertexColors: true, map: gravelTexture() }));
   roads.name = 'Packed-earth descent and village streets';

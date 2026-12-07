@@ -1,5 +1,8 @@
 import * as THREE from 'three';
 import { groundY } from './terrain.js';
+import { environmentLayout, fieldWalls, foregroundCypress } from './landscape-layout.js';
+import { createPlantLibrary } from './plant-geometry.js';
+import { foregroundCypressUrl, loadForegroundTree } from './foreground-tree.js';
 
 const TAU = 2 * Math.PI;
 
@@ -38,6 +41,7 @@ function instanceBatch(scene, name, geometry, material, parts) {
   });
   mesh.computeBoundingSphere();
   scene.add(mesh);
+  return mesh;
 }
 
 function cypressGeometry(height, breadth, bend, phase) {
@@ -69,7 +73,7 @@ function cypressGeometry(height, breadth, bend, phase) {
   return gridGeometry(positions, indices, colors).toNonIndexed();
 }
 
-function addCypress(scene, x, z, height, breadth, seed, name) {
+function addCypress(scene, x, z, height, breadth, seed, name, motion) {
   const y = groundY(x, z);
   const trunk = addMesh(scene, `${name} trunk`, new THREE.CylinderGeometry(breadth * .13, breadth * .25, height * .41, 7), new THREE.MeshLambertMaterial({ color: 0x292839 }));
   trunk.position.set(x, y + height * .19, z);
@@ -85,56 +89,15 @@ function addCypress(scene, x, z, height, breadth, seed, name) {
     const leaves = addMesh(scene, `${name} crown ${index + 1}`,
       cypressGeometry(height * clump.size, breadth * clump.width, clump.bend, seed + index * 1.47), foliage);
     leaves.position.set(x + breadth * clump.x, y + height * clump.y, z + breadth * clump.z);
+    motion?.attach(leaves, 'proxy');
   });
 }
 
-const cypresses = [
-  [-4.95, 68, 12.25, 1.57, 0.35, 'Foreground cypress'],
-  [16.5, 64, 7.1, 0.91, 1.68, 'East cypress'],
-  [-36, -24, 6.5, 0.85, 0.85, 'West cypress'],
-  [31, -86, 7.4, 0.88, 4.82, 'Outskirts cypress'],
-];
-
-const grove = [
-  [-14, 76], [-22, 75], [-30, 72], [-37, 71], [-19, 63], [-29, 61], [-38, 59],
-  [25, 48], [35, 45], [44, 44], [29, 36], [38, 35], [47, 33],
-  [-39, -11], [-49, -11], [-43, -19], [-53, -20], [48, -31], [56, -33],
-  [-46, -118], [-33, -119], [-18, -120], [15, -119], [32, -123],
-];
-
-const walls = [
-  { id: 'upper-field-wall', x: 13, z: 81, halfWidth: 0.31, halfDepth: 9, yaw: 0.10 },
-  { id: 'lower-field-wall', x: -13.5, z: 26, halfWidth: 0.3, halfDepth: 6.5, yaw: -0.16 },
-];
-
-export const landscapeColliders = [
-  ...cypresses.map(([x, z, , breadth, , id]) => ({ id, x, z, radius: breadth * 0.25 })),
-  ...grove.map(([x, z], i) => ({ id: `olive-${i + 1}`, x, z, radius: 0.33 })),
-  ...walls,
-];
-
-function addOlives(group) {
-  const trunks = [], crowns = [];
-  const palette = [0x687f70, 0x526960, 0x425d59];
-  grove.forEach(([x, z], index) => {
-    const y = groundY(x, z);
-    const turn = index * 2.399963;
-    const size = 0.85 + 0.34 * (index % 6) / 5;
-    trunks.push({ position: [x, y + 1.05 * size, z], turn, scale: [size, size, size], tint: 0x594e56 });
-    for (let lobe = 0; lobe < 4; lobe += 1) {
-      const angle = turn + lobe * 1.75;
-      crowns.push({ position: [x + Math.cos(angle) * size, y + (2.02 + lobe * 0.20) * size, z + Math.sin(angle) * size],
-        turn: angle, scale: [1.16 * size, (0.67 + lobe * 0.07) * size, 0.95 * size], tint: palette[(index + lobe) % palette.length] });
-    }
-  });
-  const material = new THREE.MeshLambertMaterial({ flatShading: true });
-  instanceBatch(group, 'Olive trunks', new THREE.CylinderGeometry(0.19, 0.32, 2.13, 6), material, trunks);
-  instanceBatch(group, 'Olive crowns', new THREE.IcosahedronGeometry(1, 1), material, crowns);
-}
+export const landscapeColliders = environmentLayout.colliders;
 
 function addWalls(group) {
   const masonry = [];
-  for (const wall of walls) {
+  for (const wall of fieldWalls) {
     const count = Math.ceil(wall.halfDepth * 2 / 0.85);
     const spacing = wall.halfDepth * 2 / count;
     for (let index = 0; index < count; index += 1) {
@@ -152,26 +115,84 @@ function addWalls(group) {
   instanceBatch(group, 'Low field boundaries', new THREE.BoxGeometry(), new THREE.MeshLambertMaterial(), masonry);
 }
 
-function addFieldMargins(group) {
-  const parts = [];
-  const patches = [[-10, 111], [8, 108], [-12, 87], [12, 55], [-16, 41], [17, 10], [-31, -28], [32, -26], [-51, -58], [50, -76], [-85, 30], [78, 4]];
-  patches.forEach(([cx, cz], patch) => {
-    for (let i = 0; i < 17; i += 1) {
-      const spin = i * 2.399963 + patch * 0.73;
-      const radius = 4 * Math.sqrt(i / 17);
-      const x = cx + radius * Math.cos(spin);
-      const z = cz + radius * Math.sin(spin);
-      const scale = 0.13 + 0.25 * (i % 7) / 6;
-      parts.push({ position: [x, groundY(x, z) + scale * 0.28, z], turn: spin,
-        scale: [scale, scale * 0.68, scale * 1.28], tint: [0x60716e, 0x526068, 0x677265][(i + patch) % 3] });
-    }
-  });
-  instanceBatch(group, 'Field-edge brush', new THREE.IcosahedronGeometry(1, 0), new THREE.MeshLambertMaterial({ flatShading: true }), parts);
+function addPlants(group, motion) {
+  const library = createPlantLibrary();
+  const cells = new Map();
+  for (const plant of environmentLayout.plants) {
+    // The tree and undergrowth cells are separately frustum-culled without per-plant draws.
+    const size = 56;
+    const key = `${plant.kind}/${Math.floor(plant.x / size)}/${Math.floor(plant.z / size)}`;
+    if (!cells.has(key)) cells.set(key, []);
+    cells.get(key).push(plant);
+  }
+  const chunks = [];
+  for (const [key, items] of cells) {
+    const { geometry, material } = library[items[0].kind];
+    const itemsByDensity = items.toSorted((a, b) => Number(b.low) - Number(a.low));
+    const parts = itemsByDensity.map(({ x, y, z, yaw, scale, tone }) => ({
+      position: [x, y, z], turn: yaw, scale, tint: tone < .35 ? 0xdddfe2 : tone < .72 ? 0xffffff : 0xeceae1,
+    }));
+    const mesh = instanceBatch(group, `Plants ${key}`, geometry, material, parts);
+    motion?.attach(mesh, items[0].kind);
+    chunks.push({ mesh, count: items.length, low: items.filter((item) => item.low).length, triangles: geometry.getAttribute('position').count / 3 });
+  }
+  return { chunks, materialCount: new Set(Object.values(library).map(({ material }) => material)).size };
 }
 
-export function addLandscape(group) {
-  cypresses.forEach((args) => addCypress(group, ...args));
-  addOlives(group);
+export function addLandscape(group, motion) {
+  const proxy = new THREE.Group();
+  proxy.name = 'Foreground cypress fallback';
+  const { x, z, height, breadth, id } = foregroundCypress;
+  addCypress(proxy, x, z, height, breadth, .35, id, motion);
+  group.add(proxy);
+  const { chunks, materialCount } = addPlants(group, motion);
   addWalls(group);
-  addFieldMargins(group);
+  const countBy = (property) => Object.fromEntries([...Map.groupBy(environmentLayout.plants, (plant) => plant[property])]
+    .map(([key, items]) => [key, items.length]));
+  const categories = { ...countBy('kind'), 'foreground-cypress': 1 };
+  const regions = countBy('zone');
+  regions.A = (regions.A ?? 0) + 1;
+  const cypress = { status: 'proxy', triangles: 1436 };
+  let quality = 'review';
+  let promise;
+
+  function load() {
+    if (promise) return promise;
+    cypress.status = 'loading';
+    const started = performance.now();
+    promise = loadForegroundTree().then(({ scene, triangles }) => {
+      scene.name = 'Refined foreground cypress';
+      scene.position.set(x, groundY(x, z), z);
+      if (motion) scene.traverse((mesh) => {
+        if (mesh.isMesh && mesh.material.name === 'Cypress scale foliage') motion.attach(mesh, 'foreground');
+      });
+      group.add(scene);
+      proxy.visible = false;
+      Object.assign(cypress, { status: 'detailed', triangles });
+    }).catch((error) => {
+      cypress.status = 'proxy';
+      cypress.reason = error.response?.status ? `HTTP ${error.response.status}` : error.message;
+      console.warn(`Foreground cypress: using proxy. ${cypress.reason}`);
+    }).finally(() => {
+      cypress.elapsedMs = performance.now() - started;
+      const resource = performance.getEntriesByName(foregroundCypressUrl.href).at(-1);
+      cypress.bodyBytes = resource?.encodedBodySize ?? null;
+      cypress.transferBytes = resource?.transferSize ?? null;
+    });
+    return promise;
+  }
+
+  function setQuality(preset) {
+    if (quality === preset) return;
+    quality = preset;
+    for (const { mesh, count, low } of chunks) mesh.count = quality === 'low' ? low : count;
+  }
+
+  return { load, setQuality, state: () => ({ cypress: { ...cypress }, vegetation: {
+    quality, categories, regions, materialCount, total: environmentLayout.plants.length + 1,
+    visible: 1 + chunks.reduce((sum, { mesh }) => sum + mesh.count, 0),
+    batches: chunks.filter(({ mesh }) => mesh.count > 0).length,
+    triangles: cypress.triangles + chunks.reduce((sum, { mesh, triangles }) => sum + mesh.count * triangles, 0),
+    colliders: landscapeColliders.length,
+  } }) };
 }
