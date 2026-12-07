@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — FINAL PHASE 5 AUDIO REFINEMENT.** The instructor passed all thirteen Gate 5 manual checks at `f14cfcab8d9293f48274f28ccaadf28280b5cb07`. Remove all footstep audio and its runtime resources. Retain the accepted ambience, sound opt-in and volume, visibility and suspension behavior, environment art and gameplay. Continue `feature/phase-5-environment` and draft PR #6. Stop after the audio refinement and verification. Phase 6, Phase 7 and merging remain outside this authorization.
+**CURRENT SCOPE — PHASE 6 DIGITAL ELECTRONICS.** Gate 5 passed the final three audio checks, and the instructor merged PR #6 at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor authorizes compatible v1/v2 assignments, transactional loading, in-memory practice, five floating question anchors, the answer/Form workflows, pure art, provisional video-only and synthetic demos. Preserve the accepted Phase 5 world and ambience-only audio. Work on `feature/phase-6-education` and submit a draft PR. Stop at Gate 6. Production release, deployment, actual assignments and Phase 7 require separate authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -114,9 +114,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Final Phase 5 audio checklist
+## 10. Phase 6 checklist
 
-- Record all thirteen passes at the exact review revision. Preserve its visual evidence and assets, the L2 lighting, Hybrid C sky, model bytes, world configuration and gameplay.
-- Verify that the sound control starts silent and enables one unchanged ambience loop. Verify sound and volume controls, visibility, suspension, return, failure handling and movement on all three surfaces at both speeds.
-- Run unit, geographic and both browser channels' regressions. Record actual allocations, initialization, test counts and local retest steps. Update the description of existing draft PR #6 and stop after verification.
+- Verify reference revisions and component rights. Use only synthetic data in tests, preserve the Maze editor operational workflow and ship only the empty public manifest.
+- Verify the assignment validator, CLI, loader, session, five reachable markers, input locking, form gate, art and video-only behavior in Chrome and Edge. Confirm assets and geography against the merged Gate 5 build.
+- Record portably hosted browser evidence, performance, actual limitations and the Traditional Chinese instructor retest. Open a draft PR and stop at Gate 6.
 

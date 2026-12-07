@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, cp, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildingMaterialIds } from '../src/world/building-materials.js';
@@ -11,6 +11,17 @@ const manifest = JSON.parse(await readFile(resolve(three, 'package.json'), 'utf8
 if (manifest.version !== '0.187.0') {
   throw new Error(`Expected Three.js 0.187.0. Found ${manifest.version}. Run npm ci.`);
 }
+
+const assignmentManifest = await readFile(resolve(root, 'assignments/manifest.json'), 'utf8');
+const bootstrapAssignments = JSON.parse(assignmentManifest);
+if (bootstrapAssignments.schemaVersion !== 1 || !Array.isArray(bootstrapAssignments.units) || bootstrapAssignments.units.length
+  || Object.keys(bootstrapAssignments).length !== 2) throw new Error('The project bootstrap manifest must be empty. Stage approved course exports separately.');
+const assignmentOutput = resolve(dist, 'assignments');
+await mkdir(assignmentOutput, { recursive: true });
+if ((await readdir(assignmentOutput)).some((name) => name !== 'manifest.json')) {
+  throw new Error('dist/assignments contains extra files. Build in a clean copy so the practice build contains only the empty manifest.');
+}
+await writeFile(resolve(assignmentOutput, 'manifest.json'), assignmentManifest);
 
 const vendor = resolve(dist, 'vendor/three');
 await mkdir(vendor, { recursive: true });
