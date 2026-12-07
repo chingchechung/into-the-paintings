@@ -22,8 +22,10 @@ export function createWorld(group) {
 
   addTerrain(group);
   addRoads(group, groundY);
-  group.hideBuildingProxy = addVillage(group, groundY);
-  addLandscape(group);
+  const { hideProxy, materials } = addVillage(group, groundY);
+  group.hideBuildingProxy = hideProxy;
+  group.buildingMaterials = materials;
+  group.landscape = addLandscape(group);
   addRidges(group);
   return group;
 }

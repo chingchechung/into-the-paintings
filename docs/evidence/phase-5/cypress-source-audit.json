@@ -1,0 +1,34 @@
+{
+  "source": "blender/source/foreground-cypress.blend",
+  "bytes": 277596,
+  "sha256": "cda3ee381128961aff37c5b96ac9b944a12e68075297e10a43230f3d98912cfe",
+  "auditor": "blender/scripts/audit_source.py",
+  "method": "Open each editable Blender source independently and compare metric scene geometry, transforms, normals, UVs, material assignments and relative packed image bytes as a semantic snapshot.",
+  "id": "foreground-cypress",
+  "meshObjects": 69,
+  "vertices": 4039,
+  "packedImages": [
+    {
+      "name": "cypress-bark.png",
+      "path": "//packed-vegetation/cypress-bark.png",
+      "size": [
+        128,
+        128
+      ],
+      "colorSpace": "sRGB",
+      "sha256": "69c9fde63646c1b3f9c6f31427408c1244a691f94691e9664a60d4aecafabdb8"
+    },
+    {
+      "name": "cypress-foliage.png",
+      "path": "//packed-vegetation/cypress-foliage.png",
+      "size": [
+        128,
+        128
+      ],
+      "colorSpace": "sRGB",
+      "sha256": "a7ccf973f9f102e12188d094f202f27d8d66754cbb2b988e3250f95ec74637c2"
+    }
+  ],
+  "sceneSha256": "9a8fbcac19154330c2700baeb8cf966457ee81caa4fe2a7e68e02180f2e0dec8",
+  "repeatMatch": true
+}

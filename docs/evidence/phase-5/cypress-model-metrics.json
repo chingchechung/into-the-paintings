@@ -1,0 +1,86 @@
+{
+  "asset": "assets/vegetation/foreground-cypress.glb",
+  "generatorScript": "blender/scripts/generate_foreground_cypress.py",
+  "blender": {
+    "version": "4.5.17 LTS",
+    "buildHash": "2f5ec98689b8",
+    "python": "3.11.15"
+  },
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "terrain at the existing trunk centre"
+  },
+  "worldAnchor": {
+    "x": -4.95,
+    "y": 10.730768966674805,
+    "z": 68,
+    "yaw": 0,
+    "trunkColliderRadius": 0.3925
+  },
+  "method": "Read binary glTF 2.0 geometry directly, apply mesh-node transforms and clip triangles against local Y = 1.94 m before measuring low surface radius. Texture memory sums both RGBA8 images with the full mip chain. Compare complete GLB bytes from an independent export in a different output root.",
+  "version": "Khronos glTF Blender I/O v4.5.51",
+  "bytes": 301800,
+  "sha256": "54bd57e919f17e8a85c0ed8b84948570ef9e52b5805a5d2d5a1a73103d3ad95e",
+  "vertices": 5279,
+  "triangles": 7802,
+  "primitives": 2,
+  "materials": [
+    "Cypress bark and branchwood",
+    "Cypress scale foliage"
+  ],
+  "textures": [
+    {
+      "name": "cypress-bark",
+      "mimeType": "image/png",
+      "width": 128,
+      "height": 128,
+      "embeddedBytes": 20052,
+      "sha256": "69c9fde63646c1b3f9c6f31427408c1244a691f94691e9664a60d4aecafabdb8"
+    },
+    {
+      "name": "cypress-foliage",
+      "mimeType": "image/png",
+      "width": 128,
+      "height": 128,
+      "embeddedBytes": 20738,
+      "sha256": "a7ccf973f9f102e12188d094f202f27d8d66754cbb2b988e3250f95ec74637c2"
+    }
+  ],
+  "estimatedTextureBytes": 174760,
+  "bounds": {
+    "min": [
+      -2.0974907875061035,
+      -0.18000000715255737,
+      -0.9494569301605225
+    ],
+    "max": [
+      2.023117780685425,
+      12.25,
+      1.5471131801605225
+    ],
+    "apex": [
+      -0.1599999964237213,
+      12.25,
+      0
+    ],
+    "size": [
+      4.120608568191528,
+      12.430000007152557,
+      2.496570110321045
+    ]
+  },
+  "lowVertexRadius": 0.36450001472089727,
+  "lowSurfaceRadius": 0.36450001585226266,
+  "validatorVersion": "2.0.0-dev.3.10",
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "repeatedIdentical": true
+}

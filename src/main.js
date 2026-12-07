@@ -84,6 +84,7 @@ async function runStudy() {
   let nextLowFrame = null;
   let lastDiagnostics = 0;
   let firstRender;
+  let environmentReadyMs = null;
   let contextLost = false;
   let manualCamera = false;
   let measurement;
@@ -160,6 +161,7 @@ async function runStudy() {
       backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
       ...cameraView.state(),
       ...architecture.state(),
+      environment: { readyMs: environmentReadyMs, materials: ground.buildingMaterials.state(), ...ground.landscape.state() },
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, aspect: camera.aspect,
       res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
@@ -221,6 +223,9 @@ async function runStudy() {
       firstRender = { at: after, submit: after - before };
       stage.dataset.ready = 'true';
       void architecture.load();
+      void Promise.allSettled([ground.buildingMaterials.load({ useTSL }), ground.landscape.load()]).then(() => {
+        environmentReadyMs = performance.now() - started;
+      });
       setStatus(useTSL && requestedBackend === 'webgpu' && backend !== 'Native WebGPU'
         ? 'Native WebGPU is unavailable. This C preview is using the TSL WebGL 2 backend.' : '');
     }
@@ -236,10 +241,10 @@ async function runStudy() {
       }
     }
     if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
-      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings } = readState();
+      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings, environment } = readState();
       const [x, y, z] = pose.position;
       const modelStatus = buildings.map(({ id, status, reason }) => `${id}: ${status}${reason ? ` (${reason})` : ''}`).join('\n');
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\n${modelStatus}`;
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\nHouse materials · ${environment.materials.status}\nForeground cypress · ${environment.cypress.status}\n${modelStatus}`;
       lastDiagnostics = now;
     }
   }
@@ -259,7 +264,8 @@ async function runStudy() {
   });
   $('freeze').addEventListener('click', () => setFrozen(0));
   $('quality').value = quality;
-  $('quality').addEventListener('change', (event) => { quality = event.target.value; sizeFrame(); });
+  ground.landscape.setQuality(quality);
+  $('quality').addEventListener('change', (event) => { quality = event.target.value; ground.landscape.setQuality(quality); sizeFrame(); });
   $('composition').checked = composition;
   $('composition').addEventListener('change', (event) => { composition = event.target.checked; sizeFrame(); });
   $('diagnostics-toggle').addEventListener('change', (event) => { diagnostics = event.target.checked; showInterface(); });

@@ -3,7 +3,7 @@ An immersive 3D web-based learning experience that brings famous paintings to li
 
 ## Launch the immersive world
 
-Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root on `feature/phase-4-architecture-samples`.
+Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root.
 
 ```powershell
 npm.cmd ci
@@ -33,4 +33,8 @@ The preserved offline source is `research-data/IGN/RGE_ALTI/original-dem.bil`. M
 
 With the local server running, open the [architecture inspector](http://localhost:8080/architecture-review.html). Select the church or any of the four houses, choose a façade or detail angle, and switch between neutral and village night lighting. Drag to orbit, scroll to zoom, and use the reset and wireframe controls to check the model. The immersive world loads the same five self-contained GLBs and retains the corresponding proxy if an individual model fails. [Gate 4 review](docs/phase-4-instructor-review.md) · [Integration evidence](docs/phase-4.4-integration-results.md)
 
-Run `npm.cmd test` for unit checks and `npm.cmd run test:browser` after building for desktop Chrome and Edge. The Blender workflow regenerates each detailed model and exports the separate authoring palette. [Three-house generation and verification](docs/phase-4.2-results.md) · [Reusable material library](docs/phase-4.3-material-library.md)
+## Review the Phase 5.3 environment
+
+Open the [landscape inspector](http://localhost:8080/environment-review.html) to examine the same trees, grasses, flowers, shrubs, pots and stone objects in neutral light or the village night lighting. The immersive world uses shared surface materials for the 26 simplified houses. The Low preset reduces small-scale planting density while retaining the foreground cypress, tree positions and solid obstacles. [Teacher review](docs/phase-5.3-instructor-review.md) · [Vegetation models](docs/phase-5.2-vegetation-assets.md) · [Results and evidence](docs/phase-5.3-results.md)
+
+Run `npm.cmd test` for unit checks and `npm.cmd run test:browser` after building for desktop Chrome and Edge. Run `node tests/environment-review.mjs` for the materials, asset fallback and landscape checks. [Shared material build](docs/phase-5.1-building-materials.md) · [Zone layout](docs/phase-5.3-landscape-layout.md)

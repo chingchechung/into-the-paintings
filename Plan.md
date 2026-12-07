@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 4.1 samples accepted and Phase 4.2–4.4 authorized on 2026-12-07 (Asia/Taipei).
+**Status:** Phase 4 accepted at Gate 4. Phase 5.1–5.3 authorized on 2026-12-07 (Asia/Taipei).
 
-**Current review gate:** Gate 4 review of all five detailed buildings. See `AGENTS.md` for the active scope.
+**Current review checkpoint:** Phase 5.3 environmental review. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 4.2–4.4 in draft PR #5 after acceptance of the two Phase 4.1 samples.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 5.1–5.3 after final Phase 4 acceptance and the merge of PR #5.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -308,17 +308,17 @@ Tune camera, foreground cypress, mountain silhouettes, skyline and sky compositi
 
 **Gate 3:** instructor accepts composition and locks initial camera/major landmark layout. Later composition-altering changes need explicit review.
 
-### Phase 4 — Selected detailed Blender architecture (4.1 accepted, 4.2–4.4 authorized)
+### Phase 4 — Selected detailed Blender architecture (accepted)
 
 Phase 4.0 verified local Blender execution, metric source files, a portable GLB pipeline and a live r187 load. In Phase 4.1 the instructor passed all eleven manual checks on `church` and `west-branch-house`. Retain those exact models and their approved placement, collision footprints and P3 composition. [Acceptance record](docs/decision-log.md)
 
 Phase 4.2 authors `east-branch-house`, `first-cross-house` and `second-cross-house` at the existing anchors. Phase 4.3 extends and exports the reusable material library. Phase 4.4 integrates and compares all five detailed buildings while retaining the other 26 simplified houses. Continue the existing branch and draft PR.
 
-**Gate 4:** the instructor inspects all five models, their daytime inspection and village-night appearance, the locked painting view and the working streets. Review before proceeding to Phase 5. [Gate 4 checklist](docs/phase-4-instructor-review.md)
+**Gate 4:** the instructor passed all eleven final checks on the five buildings and merged PR #5. [Acceptance record](docs/decision-log.md)
 
-### Phase 5 — Complete village atmosphere and landscape (not authorized)
+### Phase 5 — Complete village atmosphere and landscape (5.1–5.3 authorized)
 
-Place approved detailed and simplified assets, refine roads, hillside vegetation, fields, lighting, optional audio and boundaries. Keep the original camera composition and road graph stable. Validate sky visibility throughout the outdoor world, no new clipping or excessive bloom, smooth navigation and the agreed visual contrast. Obtain permission before adding optional interiors, music, new roads or other large scope items.
+Phase 5.1 applies shared architectural materials to the 26 existing simplified houses. Phase 5.2 refines the principal cypress and creates reusable regional vegetation. Phase 5.3 arranges flowers, grass, shrubs and trees along roads and in landscape zones, verifies the accepted composition and preserves road, entrance and outdoor approach clearance. Stop at the Phase 5.3 review checkpoint. Phase 5.4 road and mountain surfaces, Phase 5.5 lighting and atmospheric finishing, and Phase 5.6 wind, audio and animation require separate authorization.
 
 **Gate 5:** approve complete non-educational world and real-browser visual/performance checks before adding learning UI.
 
@@ -362,9 +362,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 4.2–4.4 task
+## 11. Immediate Phase 5.1–5.3 task
 
-1. Verify the open draft PR #5 and the accepted Phase 4.1 revision, preserve its assets and evidence, and continue `feature/phase-4-architecture-samples`.
-2. Capture and measure both the two- and five-building worlds. Author and validate the three additional editable houses, export the reusable palette, and integrate each model with its own proxy fallback.
-3. Verify the immersive site and inspector, update draft PR #5, and hand off measured results and rendered evidence in Traditional Chinese at Gate 4.
+1. Verify merged PR #5, preserve its five accepted assets and evidence, and start `feature/phase-5-environment` from the verified merge.
+2. Measure the Phase 4 world first. Integrate shared house materials and the refined cypress with independent fallbacks, then verify deterministic vegetation zones, composition and walking clearance.
+3. Compare matched before and after views and speed, verify local portability, open a draft PR and stop at the Phase 5.3 checkpoint with Traditional Chinese results and review instructions.
 

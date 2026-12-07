@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 1,
+  "units": "metres",
+  "seed": 188906,
+  "layoutSha256": "88eed7c4b3e4fb501650b00f8609546c1f928a5cf9cd3b0e2638091afc97198d",
+  "summary": {
+    "review": 639,
+    "low": 346,
+    "collidable": 40,
+    "largeCollidables": 42
+  },
+  "categories": {
+    "foreground-cypress": {
+      "review": 1,
+      "low": 1,
+      "collidable": 1
+    },
+    "cypress": {
+      "review": 6,
+      "low": 6,
+      "collidable": 6
+    },
+    "olive": {
+      "review": 32,
+      "low": 32,
+      "collidable": 32
+    },
+    "grass": {
+      "review": 263,
+      "low": 120,
+      "collidable": 0
+    },
+    "wheat": {
+      "review": 39,
+      "low": 26,
+      "collidable": 0
+    },
+    "flowers": {
+      "review": 61,
+      "low": 31,
+      "collidable": 0
+    },
+    "poppy": {
+      "review": 58,
+      "low": 29,
+      "collidable": 0
+    },
+    "lavender": {
+      "review": 28,
+      "low": 17,
+      "collidable": 0
+    },
+    "rosemary": {
+      "review": 84,
+      "low": 47,
+      "collidable": 0
+    },
+    "flowerpot": {
+      "review": 9,
+      "low": 9,
+      "collidable": 0
+    },
+    "stone": {
+      "review": 57,
+      "low": 27,
+      "collidable": 0
+    },
+    "bench": {
+      "review": 1,
+      "low": 1,
+      "collidable": 1
+    }
+  },
+  "regions": {
+    "A": {
+      "label": "Painting hillside",
+      "review": 40,
+      "low": 22,
+      "collidable": 1,
+      "categories": {
+        "foreground-cypress": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        },
+        "grass": {
+          "review": 23,
+          "low": 14,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 3,
+          "low": 2,
+          "collidable": 0
+        },
+        "poppy": {
+          "review": 3,
+          "low": 2,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 4,
+          "low": 1,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 6,
+          "low": 2,
+          "collidable": 0
+        }
+      }
+    },
+    "B": {
+      "label": "Downhill margins",
+      "review": 132,
+      "low": 63,
+      "collidable": 2,
+      "categories": {
+        "cypress": {
+          "review": 2,
+          "low": 2,
+          "collidable": 2
+        },
+        "grass": {
+          "review": 61,
+          "low": 26,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 10,
+          "low": 6,
+          "collidable": 0
+        },
+        "poppy": {
+          "review": 23,
+          "low": 10,
+          "collidable": 0
+        },
+        "lavender": {
+          "review": 5,
+          "low": 1,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 22,
+          "low": 16,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 9,
+          "low": 2,
+          "collidable": 0
+        }
+      }
+    },
+    "C": {
+      "label": "Village entrance",
+      "review": 38,
+      "low": 23,
+      "collidable": 1,
+      "categories": {
+        "cypress": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        },
+        "grass": {
+          "review": 10,
+          "low": 3,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 9,
+          "low": 5,
+          "collidable": 0
+        },
+        "lavender": {
+          "review": 5,
+          "low": 4,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 4,
+          "low": 4,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 9,
+          "low": 6,
+          "collidable": 0
+        }
+      }
+    },
+    "D": {
+      "label": "Main branches",
+      "review": 78,
+      "low": 40,
+      "collidable": 1,
+      "categories": {
+        "cypress": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        },
+        "grass": {
+          "review": 26,
+          "low": 10,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 16,
+          "low": 8,
+          "collidable": 0
+        },
+        "poppy": {
+          "review": 6,
+          "low": 3,
+          "collidable": 0
+        },
+        "lavender": {
+          "review": 7,
+          "low": 5,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 16,
+          "low": 7,
+          "collidable": 0
+        },
+        "flowerpot": {
+          "review": 6,
+          "low": 6,
+          "collidable": 0
+        }
+      }
+    },
+    "E": {
+      "label": "Transverse streets",
+      "review": 55,
+      "low": 29,
+      "collidable": 0,
+      "categories": {
+        "grass": {
+          "review": 22,
+          "low": 8,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 12,
+          "low": 5,
+          "collidable": 0
+        },
+        "poppy": {
+          "review": 5,
+          "low": 3,
+          "collidable": 0
+        },
+        "lavender": {
+          "review": 4,
+          "low": 4,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 3,
+          "low": 2,
+          "collidable": 0
+        },
+        "flowerpot": {
+          "review": 2,
+          "low": 2,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 7,
+          "low": 5,
+          "collidable": 0
+        }
+      }
+    },
+    "F": {
+      "label": "Church clearing",
+      "review": 30,
+      "low": 13,
+      "collidable": 2,
+      "categories": {
+        "cypress": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        },
+        "grass": {
+          "review": 12,
+          "low": 6,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 5,
+          "low": 1,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 5,
+          "low": 1,
+          "collidable": 0
+        },
+        "flowerpot": {
+          "review": 1,
+          "low": 1,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 5,
+          "low": 2,
+          "collidable": 0
+        },
+        "bench": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        }
+      }
+    },
+    "G": {
+      "label": "Outskirts and orchards",
+      "review": 266,
+      "low": 156,
+      "collidable": 33,
+      "categories": {
+        "cypress": {
+          "review": 1,
+          "low": 1,
+          "collidable": 1
+        },
+        "olive": {
+          "review": 32,
+          "low": 32,
+          "collidable": 32
+        },
+        "grass": {
+          "review": 109,
+          "low": 53,
+          "collidable": 0
+        },
+        "wheat": {
+          "review": 39,
+          "low": 26,
+          "collidable": 0
+        },
+        "flowers": {
+          "review": 6,
+          "low": 4,
+          "collidable": 0
+        },
+        "poppy": {
+          "review": 21,
+          "low": 11,
+          "collidable": 0
+        },
+        "lavender": {
+          "review": 7,
+          "low": 3,
+          "collidable": 0
+        },
+        "rosemary": {
+          "review": 30,
+          "low": 16,
+          "collidable": 0
+        },
+        "stone": {
+          "review": 21,
+          "low": 10,
+          "collidable": 0
+        }
+      }
+    }
+  },
+  "roads": {
+    "requiredMargin": 0.4,
+    "closestNewAsset": {
+      "id": "F-rosemary-370",
+      "category": "rosemary",
+      "zone": "F",
+      "gap": 0.40576062596305496
+    }
+  },
+  "openAreas": [
+    {
+      "x": 0,
+      "z": 82,
+      "radius": 1.9
+    },
+    {
+      "x": 5,
+      "z": 34,
+      "radius": 1.8
+    },
+    {
+      "x": 0,
+      "z": -18,
+      "radius": 2.9
+    },
+    {
+      "x": 6.3,
+      "z": -60,
+      "radius": 2.2
+    },
+    {
+      "x": 0,
+      "z": -82,
+      "radius": 2.4
+    }
+  ],
+  "largeCollidables": [
+    {
+      "id": "Foreground cypress",
+      "x": -4.95,
+      "z": 68,
+      "radius": 0.3925,
+      "kind": "foreground-cypress"
+    },
+    {
+      "id": "upper-field-wall",
+      "x": 13,
+      "z": 81,
+      "halfWidth": 0.31,
+      "halfDepth": 9,
+      "yaw": 0.1,
+      "kind": "field-wall"
+    },
+    {
+      "id": "lower-field-wall",
+      "x": -13.5,
+      "z": 26,
+      "halfWidth": 0.3,
+      "halfDepth": 6.5,
+      "yaw": -0.16,
+      "kind": "field-wall"
+    },
+    {
+      "id": "East cypress",
+      "x": 16.5,
+      "z": 64,
+      "radius": 0.2275,
+      "kind": "cypress"
+    },
+    {
+      "id": "West cypress",
+      "x": -36,
+      "z": -24,
+      "radius": 0.2125,
+      "kind": "cypress"
+    },
+    {
+      "id": "Outskirts cypress",
+      "x": 31,
+      "z": -86,
+      "radius": 0.22,
+      "kind": "cypress"
+    },
+    {
+      "id": "Clearing rear cypress",
+      "x": 17.9,
+      "z": -75.2,
+      "radius": 0.155,
+      "kind": "cypress"
+    },
+    {
+      "id": "North verge cypress",
+      "x": -15.9,
+      "z": 31.6,
+      "radius": 0.1825,
+      "kind": "cypress"
+    },
+    {
+      "id": "Orchard boundary cypress",
+      "x": 67,
+      "z": -25.8,
+      "radius": 0.19,
+      "kind": "cypress"
+    },
+    {
+      "id": "olive-1",
+      "x": -14,
+      "z": 76,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-2",
+      "x": -22,
+      "z": 75,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-3",
+      "x": -30,
+      "z": 72,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-4",
+      "x": -37,
+      "z": 71,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-5",
+      "x": -19,
+      "z": 63,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-6",
+      "x": -29,
+      "z": 61,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-7",
+      "x": -38,
+      "z": 59,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-8",
+      "x": 25,
+      "z": 48,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-9",
+      "x": 35,
+      "z": 45,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-10",
+      "x": 44,
+      "z": 44,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-11",
+      "x": 29,
+      "z": 36,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-12",
+      "x": 38,
+      "z": 35,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-13",
+      "x": 47,
+      "z": 33,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-14",
+      "x": -39,
+      "z": -11,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-15",
+      "x": -49,
+      "z": -11,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-16",
+      "x": -43,
+      "z": -19,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-17",
+      "x": -53,
+      "z": -20,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-18",
+      "x": 48,
+      "z": -31,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-19",
+      "x": 56,
+      "z": -33,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-20",
+      "x": -46,
+      "z": -118,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-21",
+      "x": -33,
+      "z": -119,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-22",
+      "x": -18,
+      "z": -120,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-23",
+      "x": 15,
+      "z": -119,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-24",
+      "x": 32,
+      "z": -123,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-25",
+      "x": 49,
+      "z": -23.8,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-26",
+      "x": 57.5,
+      "z": -24.2,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-27",
+      "x": 64.4,
+      "z": -31.8,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-28",
+      "x": 61.9,
+      "z": -40.8,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-29",
+      "x": 68.6,
+      "z": -43.9,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-30",
+      "x": -63,
+      "z": -22.6,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-31",
+      "x": -58.5,
+      "z": -31.1,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "olive-32",
+      "x": -65.2,
+      "z": -34,
+      "radius": 0.33,
+      "kind": "olive"
+    },
+    {
+      "id": "clearing-stone-bench",
+      "x": 17.7,
+      "z": -56.2,
+      "yaw": -0.18,
+      "halfWidth": 0.81,
+      "halfDepth": 0.26,
+      "kind": "bench"
+    }
+  ]
+}

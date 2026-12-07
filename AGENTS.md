@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 4.2–4.4 ARCHITECTURE.** The instructor accepted all eleven Phase 4.1 manual checks on 2026-12-07 (Asia/Taipei). Preserve the approved church and west branch house and the accepted world, camera, five anchor IDs and IGN data. Author the remaining east branch and two cross-street houses, extend the reusable material library and integrate all five detailed buildings. Continue `feature/phase-4-architecture-samples` and update existing draft PR #5. Stop at Gate 4 for instructor review. Comprehensive materials for the other 26 houses belong to Phase 5 and require separate approval.
+**CURRENT SCOPE — PHASE 5.1–5.3 ENVIRONMENT.** The instructor passed all eleven final Phase 4 checks and merged PR #5. Apply shared architecture materials to the 26 simplified houses, refine the foreground cypress and reusable vegetation, and arrange flowers, grass, shrubs and trees along roads and in surrounding zones. Preserve the five detailed models, the accepted world and camera, road graph, existing sky and IGN data. Use `feature/phase-5-environment` and stop at the Phase 5.3 review checkpoint. Road and mountain surface work, lighting redesign, environmental animation and later phases require separate authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -114,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 4.2–4.4 checklist
+## 10. Phase 5.1–5.3 checklist
 
-- Verify draft PR #5 and freeze its accepted two-building revision `a48146810f2526253749bff0410e28094143df1d`. Record the accepted source and GLB hashes and geometry signatures before working on the new models.
-- Reuse verified Blender 4.5.17 LTS and the local r187 loader. Include all five editable sources and three separate repeat exports for verification. Record dimensions, materials, geometry, hashes, validation and provenance. Export material resources separately for future review and reuse.
-- Replace each proxy only after its GLB passes placement and material checks. Keep lightweight collision, accepted roads, paces, camera, sky and data exclusion. Run the unit, geography, browser, failure, portability and performance checks.
-- Extend the inspector to all five GLBs. Compare Phase 4.1 and Phase 4.4 renders and performance under matched conditions. Commit and push to the existing draft PR #5, update its description and stop at Gate 4 with the Traditional Chinese checklist.
+- Verify merged PR #5 and freeze its Phase 4 baseline `6148c128a5a958ba78b14d851c4dbb3f7ee7c66c`. Record the five accepted source and GLB hashes, run regression and capture matched world and performance values.
+- Reuse the Phase 4 authoring palette, verified Blender 4.5.17 LTS and pinned r187 loader. Keep shared runtime dependencies local and exclude authoring sources and raw geography from the build.
+- Use the current world for house anchors, vegetation grounding, road and doorway clearance, navigation and composition. Keep the foreground cypress at its accepted anchor with asset fallback and retain collision across quality settings.
+- Record editable sources, regeneration commands, vegetation provenance, zone statistics, actual visual and performance evidence, browser and geography results. Publish a draft PR and stop at Phase 5.3 with the Traditional Chinese checklist.
 

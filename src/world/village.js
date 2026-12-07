@@ -1,7 +1,8 @@
 import {
   BoxGeometry, BufferGeometry, Color, ConeGeometry, Float32BufferAttribute,
-  InstancedMesh, MeshBasicMaterial, MeshLambertMaterial, Object3D, Shape, ShapeGeometry,
+  InstancedBufferAttribute, InstancedMesh, MeshBasicMaterial, MeshLambertMaterial, Object3D, Shape, ShapeGeometry,
 } from 'three';
+import { createBuildingMaterials } from './building-materials.js';
 
 const eastFacing = Math.PI / 2;
 const westFacing = -Math.PI / 2;
@@ -65,8 +66,36 @@ const roofTints = [0x514953, 0x625366, 0x444b68, 0x5f4b58, 0x484f65, 0x67555a];
 const lightTints = [0xf5aa5a, 0xf1ba70, 0xe1a66c, 0xffcc7e];
 const trimStone = 0x71758b;
 const darkTimber = 0x35384c;
+const wallFinishes = ['plaster', 'plaster_weathered', 'plaster_ochre', 'limestone', 'plaster_weathered', 'plaster'];
+const shutterFinishes = ['shutter', 'shutter_blue', 'shutter_oxblood', 'shutter_charcoal'];
+const wallShades = [0xf4f0ec, 0xe6eaee, 0xfffbf0, 0xede8e7, 0xf5f6fa];
+const tileShades = [0xf6eee8, 0xe5dfdc, 0xf2dbc9, 0xe0d9da, 0xfff2df, 0xf0e6e8];
 
-function roofGeometry(ridgeEnd) {
+function surfacesFor(index) {
+  return { wall: wallFinishes[index % wallFinishes.length], roof: 'roof_tile', shutter: shutterFinishes[index % shutterFinishes.length] };
+}
+
+function addMetricAxes(geometry, u, v) {
+  geometry.setAttribute('buildingU', new Float32BufferAttribute(u, 3));
+  geometry.setAttribute('buildingV', new Float32BufferAttribute(v, 3));
+  // The node material aliases this input when replacing the default UV attribute.
+  geometry.setAttribute('buildingUv', geometry.getAttribute('uv'));
+  return geometry;
+}
+
+function metricBox() {
+  const geometry = new BoxGeometry(1, 1, 1);
+  const normals = geometry.getAttribute('normal');
+  const u = [];
+  const v = [];
+  for (let i = 0; i < normals.count; i += 1) {
+    u.push(...(normals.getX(i) ? [0, 0, 1] : [1, 0, 0]));
+    v.push(...(normals.getY(i) ? [0, 0, 1] : [0, 1, 0]));
+  }
+  return addMetricAxes(geometry, u, v);
+}
+
+function roofGeometry(ridgeEnd, metric = false) {
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new Float32BufferAttribute([
     -.5, 0, -.5,  .5, 0, -.5,  -.5, 0, .5,  .5, 0, .5,  0, 1, -ridgeEnd,  0, 1, ridgeEnd,
@@ -79,7 +108,35 @@ function roofGeometry(ridgeEnd) {
   ]);
   const faces = geometry.toNonIndexed();
   faces.computeVertexNormals();
-  return faces;
+  if (!metric) return faces;
+
+  const positions = faces.getAttribute('position');
+  const normals = faces.getAttribute('normal');
+  const uv = [];
+  const u = [];
+  const v = [];
+  for (let i = 0; i < positions.count; i += 1) {
+    const x = positions.getX(i);
+    const y = positions.getY(i);
+    const z = positions.getZ(i);
+    const nx = normals.getX(i);
+    const nz = normals.getZ(i);
+    if (nx) {
+      uv.push(.5 - Math.sign(nx) * z, y);
+      u.push(0, 0, 1);
+      v.push(.5, 1, 0);
+    } else if (nz) {
+      uv.push(.5 + Math.sign(nz) * x, y);
+      u.push(1, 0, 0);
+      v.push(0, 1, .5 - ridgeEnd);
+    } else {
+      uv.push(.5 + x, .5 + z);
+      u.push(1, 0, 0);
+      v.push(0, 0, 1);
+    }
+  }
+  faces.setAttribute('uv', new Float32BufferAttribute(uv, 2));
+  return addMetricAxes(faces, u, v);
 }
 
 function archedDoorGeometry() {
@@ -93,7 +150,16 @@ function archedDoorGeometry() {
   return new ShapeGeometry(arch, 4);
 }
 
-function addBatch(group, name, geometry, material, records) {
+function addBatch(group, name, geometry, material, records, role) {
+  let size;
+  if (role && geometry.hasAttribute('buildingU')) {
+    const batchGeometry = new BufferGeometry();
+    batchGeometry.setIndex(geometry.index);
+    Object.entries(geometry.attributes).forEach(([name, attribute]) => batchGeometry.setAttribute(name, attribute));
+    size = new InstancedBufferAttribute(new Float32Array(records.length * 3), 3);
+    batchGeometry.setAttribute('buildingSize', size);
+    geometry = batchGeometry;
+  }
   const mesh = new InstancedMesh(geometry, material, records.length);
   mesh.name = name;
   const transform = new Object3D();
@@ -107,19 +173,22 @@ function addBatch(group, name, geometry, material, records) {
       transform.scale.set(...scale);
       transform.updateMatrix();
       mesh.setMatrixAt(index, transform.matrix);
-      mesh.setColorAt(index, color.setHex(tint));
+      const applyTint = !role || role === 'roof_tile' || wallFinishes.includes(role);
+      mesh.setColorAt(index, color.setHex(applyTint ? tint : 0xffffff));
+      size?.setXYZ(index, ...scale);
       index += 1;
     }
     mesh.count = index;
     mesh.visible = index > 0;
     mesh.instanceMatrix.needsUpdate = true;
     if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+    if (size) size.needsUpdate = true;
     mesh.computeBoundingSphere();
     mesh.userData.proxyIds = [...new Set(records.filter((part) => !excluded.has(part.anchorId)).map((part) => part.anchorId))];
   }
   showProxies(new Set());
   group.add(mesh);
-  return showProxies;
+  return { mesh, showProxies };
 }
 
 function footprintPosition(anchor, dx, dz) {
@@ -140,33 +209,33 @@ function placeParts(anchor, groundY, solids) {
   const { id: anchorId, yaw, width, depth } = anchor;
   const { bottom: footingBottom, top: base } = buildingFoundation(anchor, groundY);
 
-  const add = (list, dx, dy, dz, sx, sy, sz, tint, turn = 0) => {
+  const add = (list, dx, dy, dz, sx, sy, sz, tint, turn = 0, role) => {
     const [worldX, worldZ] = footprintPosition(anchor, dx, dz);
-    list.push({ anchorId, x: worldX, y: base + dy, z: worldZ, yaw: yaw + turn, scale: [sx, sy, sz], tint });
+    list.push({ anchorId, x: worldX, y: base + dy, z: worldZ, yaw: yaw + turn, scale: [sx, sy, sz], tint, role });
   };
-  add(solids, 0, (footingBottom - base) / 2, 0, width, base - footingBottom, depth, 0x666979);
+  add(solids, 0, (footingBottom - base) / 2, 0, width, base - footingBottom, depth, anchor.replacementCandidate ? 0x666979 : 0xf0eeea, 0, 'limestone');
   return add;
 }
 
 function face(add, faceX, faceZ, yaw = 0) {
   const cos = Math.cos(yaw);
   const sin = Math.sin(yaw);
-  return (list, offset, y, projection, width, height, thickness, tint) => add(
+  return (list, offset, y, projection, width, height, thickness, tint, role) => add(
     list, faceX + offset * cos + projection * sin, y, faceZ - offset * sin + projection * cos,
-    width, height, thickness, tint, yaw,
+    width, height, thickness, tint, yaw, role,
   );
 }
 
-function addWindow(parts, wall, x, y, width, height, light, shutters = false) {
-  wall(parts.solids, x, y, .029, width + .13, height + .12, .076, darkTimber);
-  wall(light ? parts.panes : parts.solids, x, y, .075, width, height, .025, light || 0x535b72);
-  wall(parts.solids, x, y, .095, .045, height, .022, darkTimber);
-  wall(parts.solids, x, y - height * .13, .096, width, .045, .022, darkTimber);
-  wall(parts.solids, x, y - height / 2 - .09, .074, width + .23, .079, .18, trimStone);
+function addWindow(parts, wall, x, y, width, height, light, shutters = false, shutterRole = 'shutter') {
+  wall(parts.solids, x, y, .029, width + .13, height + .12, .076, darkTimber, 'timber');
+  wall(light ? parts.panes : parts.solids, x, y, .075, width, height, .025, light || 0x535b72, light ? 'glow' : 'glass');
+  wall(parts.solids, x, y, .095, .045, height, .022, darkTimber, 'dark');
+  wall(parts.solids, x, y - height * .13, .096, width, .045, .022, darkTimber, 'dark');
+  wall(parts.solids, x, y - height / 2 - .09, .074, width + .23, .079, .18, trimStone, 'stone_trim');
   if (shutters) {
     const side = width * .69;
-    wall(parts.solids, x - side, y, .035, width * .36, height + .065, .068, 0x4a565f);
-    wall(parts.solids, x + side, y, .035, width * .36, height + .065, .068, 0x525764);
+    wall(parts.solids, x - side, y, .035, width * .36, height + .065, .068, 0x4a565f, shutterRole);
+    wall(parts.solids, x + side, y, .035, width * .36, height + .065, .068, 0x525764, shutterRole);
   }
 }
 
@@ -174,8 +243,11 @@ function addHouse(parts, anchor, index, groundY) {
   const { width, depth, wallHeight, roofRise, roof, kind } = anchor;
   const add = placeParts(anchor, groundY, parts.solids);
   const simpler = kind === 'background';
-  const wallTint = walls[index % walls.length];
-  const roofTint = roofTints[(index * 5 + 2) % roofTints.length];
+  const wallPalette = anchor.replacementCandidate ? walls : wallShades;
+  const roofPalette = anchor.replacementCandidate ? roofTints : tileShades;
+  const wallTint = wallPalette[index % wallPalette.length];
+  const roofTint = roofPalette[(index * 5 + 2) % roofPalette.length];
+  const surfaces = surfacesFor(index);
   const roofPieces = roof === 'hip' ? parts.hips : parts.gables;
   const front = face(add, 0, depth / 2);
   const side = face(add, width / 2, 0, eastFacing);
@@ -183,19 +255,21 @@ function addHouse(parts, anchor, index, groundY) {
   const spareWindow = lightTints[(index + 2) % lightTints.length];
   const doorX = (index % 2 ? .13 : -.13) * width;
 
-  add(parts.solids, 0, wallHeight / 2, 0, width, wallHeight, depth, wallTint);
-  add(roofPieces, 0, wallHeight, 0, width + .36, roofRise, depth + .33, roofTint);
-  add(parts.solids, 0, wallHeight - .045, 0, width + .25, .13, depth + .22, roofTint);
-  addWindow(parts, front, -width * .24, wallHeight * .77, .64, .94, streetWindow, !simpler && width > 7.9);
+  add(parts.solids, 0, wallHeight / 2, 0, width, wallHeight, depth, wallTint, 0, surfaces.wall);
+  add(roofPieces, 0, wallHeight, 0, width + .36, roofRise, depth + .33, roofTint, 0, surfaces.roof);
+  add(parts.solids, 0, wallHeight - .045, 0, width + .25, .13, depth + .22, roofTint, 0, surfaces.roof);
+  addWindow(parts, front, -width * .24, wallHeight * .77, .64, .94, streetWindow, !simpler && width > 7.9, surfaces.shutter);
   addWindow(parts, side, depth * .11, wallHeight * .7, .60, .94, spareWindow);
 
   if (!simpler) {
-    front(parts.solids, doorX, 1.15, .039, 1.21, 2.30, .08, trimStone);
-    front(parts.solids, doorX, 1.075, .086, .98, 2.15, .027, darkTimber);
+    front(parts.solids, doorX, 1.15, .039, 1.21, 2.30, .08, trimStone, 'stone_trim');
+    front(parts.solids, doorX, 1.075, .086, .98, 2.15, .027, darkTimber, 'timber');
     addWindow(parts, front, width * .24, wallHeight * .77, .62, .91, index % 5 ? spareWindow : 0);
-    if (wallHeight > 4.5) addWindow(parts, front, -doorX * 2.05, 1.67, .60, .89, index % 3 ? 0 : spareWindow, index % 4 === 0);
-    add(parts.solids, width * .22, wallHeight + roofRise * .61, -depth * .15, .6, 1.26, .64, wallTint);
-    add(parts.solids, width * .22, wallHeight + roofRise * .61 + .63, -depth * .15, .73, .13, .77, roofTint);
+    if (wallHeight > 4.5) {
+      addWindow(parts, front, -doorX * 2.05, 1.67, .60, .89, index % 3 ? 0 : spareWindow, index % 4 === 0, surfaces.shutter);
+    }
+    add(parts.solids, width * .22, wallHeight + roofRise * .61, -depth * .15, .6, 1.26, .64, wallTint, 0, surfaces.wall);
+    add(parts.solids, width * .22, wallHeight + roofRise * .61 + .63, -depth * .15, .73, .13, .77, roofTint, 0, surfaces.roof);
   }
 }
 
@@ -236,25 +310,43 @@ function addChurch(parts, anchor, groundY) {
 }
 
 export function addVillage(group, groundY) {
-  const parts = { solids: [], panes: [], gables: [], hips: [], spires: [], arches: [] };
+  const proxies = { solids: [], panes: [], gables: [], hips: [], spires: [], arches: [] };
+  const houses = { solids: [], panes: [], gables: [], hips: [] };
+  const finishes = [];
   buildingAnchors.forEach((anchor, index) => {
-    if (anchor.kind === 'church') addChurch(parts, anchor, groundY);
-    else addHouse(parts, anchor, index, groundY);
+    if (anchor.kind === 'church') addChurch(proxies, anchor, groundY);
+    else if (anchor.replacementCandidate) addHouse(proxies, anchor, index, groundY);
+    else {
+      addHouse(houses, anchor, index, groundY);
+      finishes.push(surfacesFor(index));
+    }
   });
 
   const masonry = new MeshLambertMaterial();
   const box = new BoxGeometry(1, 1, 1);
   const batches = [
-    addBatch(group, 'Village masonry and trim', box, masonry, parts.solids),
-    addBatch(group, 'Warm village windows', box, new MeshBasicMaterial(), parts.panes),
-    addBatch(group, 'Gabled village roofs', roofGeometry(.5), masonry, parts.gables),
-    addBatch(group, 'Hipped village roofs', roofGeometry(.23), masonry, parts.hips),
-    addBatch(group, 'Church portal', archedDoorGeometry(), masonry, parts.arches),
-    addBatch(group, 'Pointed church steeple', new ConeGeometry(.5, 1, 4).rotateY(Math.PI / 4), masonry, parts.spires),
+    addBatch(group, 'Village masonry and trim', box, masonry, proxies.solids),
+    addBatch(group, 'Warm village windows', box, new MeshBasicMaterial(), proxies.panes),
+    addBatch(group, 'Gabled village roofs', roofGeometry(.5), masonry, proxies.gables),
+    addBatch(group, 'Hipped village roofs', roofGeometry(.23), masonry, proxies.hips),
+    addBatch(group, 'Church portal', archedDoorGeometry(), masonry, proxies.arches),
+    addBatch(group, 'Pointed church steeple', new ConeGeometry(.5, 1, 4).rotateY(Math.PI / 4), masonry, proxies.spires),
   ];
+
+  const materials = createBuildingMaterials(finishes);
+  const texturedBox = metricBox();
+  const geometries = { solids: texturedBox, panes: texturedBox, gables: roofGeometry(.5, true), hips: roofGeometry(.23, true) };
+  for (const [shape, records] of Object.entries(houses)) {
+    for (const [role, parts] of Map.groupBy(records, ({ role }) => role)) {
+      const { mesh } = addBatch(group, `Village ${shape} · ${role}`, geometries[shape], masonry, parts, role);
+      materials.bind(role, mesh);
+    }
+  }
+
   const excluded = new Set();
-  return (id) => {
+  function hideProxy(id) {
     excluded.add(id);
-    for (const update of batches) update(excluded);
-  };
+    for (const { showProxies } of batches) showProxies(excluded);
+  }
+  return { hideProxy, materials };
 }

@@ -1,0 +1,19 @@
+# Phase 5 vegetation and material provenance
+
+Research references were consulted on 2026-12-07 (Asia/Taipei) for growth habit, season and regional setting. The source pages provide historical context. The GLB textures, encoded geometry and rendered evidence are original project work. See the existing research register for the site's geography and earlier art and architecture references. [Phase 0 source register](research/SOURCE_REGISTER.md)
+
+| Reference | Evidence class and use |
+| --- | --- |
+| The Metropolitan Museum of Art, Vincent van Gogh, *Cypresses*, Rogers Fund 1949, 49.30, late June 1889 | Saint-Rémy-period composition and silhouette context. The tree's asymmetry, dark mass and existing P3 placement inform a new three-dimensional interpretation. [Collection record](https://www.metmuseum.org/art/collection/search/437980) |
+| MoMA, Vincent van Gogh, *The Olive Trees*, June–July 1889, 581.1998 | Contemporary artistic observation of olive trees and the Alpilles, and evidence of deliberate composition. Original procedural trees use forks, twisting stems and grey-green crowns. [Collection record](https://www.moma.org/collection/works/80013) |
+| The Met, *Wheat Field with Cypresses*, 1993.132, 1889, and Van Gogh's letter 784 to Theo, 2 July 1889 | Contemporary grounds for small wheat and poppy groups alongside cypresses, within the project's fictional landscape. [Collection record](https://www.metmuseum.org/art/collection/search/436535) · [Van Gogh Letters scholarly edition](https://vangoghletters.org/vg/letters/let784/letter.html) |
+| Parc naturel régional des Alpilles, Natura 2000 objectives FR 9312013, January 2011, pp. 26–27 | Regional ecological context for rosemary scrub, dry grasslands, limestone ground, peripheral crops and olives. The modern inventory guides the plant vocabulary. [Natura 2000 objectives](https://www.parc-alpilles.fr/wp-content/uploads/sites/2/2022/02/Document-d_objectifs-N2000_ZPSAlpilles_TOME1.pdf#page=27) |
+| Tela Botanica, eFlore, *Papaver rhoeas* | The May–July flowering entry supports muted scattered poppy groups in June. [Botanical account](https://www.tela-botanica.org/eflore/?action=pdf-export&module=pdf-export&niveau=2&num_nom=75277&referentiel=bdtfx) |
+| Provence-Alpes-Côte d'Azur Tourism, lavender flowering guide | Reports variation by location and altitude and highlights late June onward. The modest lavender-like stems, pale flowering groundcover, pots and bench are landscape design choices. [Regional tourism guide](https://provence-alpes-cotedazur.com/en/provence/things-to-do/outdoor-activities/5-spots-to-admire-lavender-in-bloom/) |
+
+| Shipped asset | Provenance and distribution |
+| --- | --- |
+| Foreground cypress | Original Blender geometry and two deterministic 128² colour maps authored in this repository. Geometry and image resources travel inside the GLB. The editable `.blend` and Python generator stay outside the static build. [Regeneration](phase-5.2-vegetation-assets.md#reproduce-and-inspect) |
+| Procedural trees, grass, flowers, shrubs, wheat, pots, stone and bench | Original JavaScript geometry, vertex colours and deterministic placement. Bundled Three.js r187 and its MIT notice follow the existing build. [Geometry and materials](../src/world/plant-geometry.js) · [Landscape placements](../src/world/landscape-layout.js) |
+| Simplified house materials | Runtime subset of the original Phase 4 palette. Each file is traceable by authoring catalog role and SHA-256, including shared normal maps. All five detailed Blender and GLB binaries match the accepted Phase 4 hashes. [Phase 5.1 reuse](phase-5.1-building-materials.md) · [Phase 4 provenance](phase-4-provenance.md) |
+| IGN and sky | Existing Phase 2 IGN derivative and authored sky resources retain their earlier provenance. Geographic source stays local and ignored. [Geography](phase-2-geographic-data.md) · [Sky](phase-1-provenance.md) |

@@ -97,7 +97,10 @@ async function settle(page) {
 }
 
 async function settleArchitecture(page) {
-  await page.waitForFunction(() => Number.isFinite(window.__skyReview.state().architectureReadyMs));
+  await page.waitForFunction(() => {
+    const { architectureReadyMs, environment } = window.__skyReview.state();
+    return Number.isFinite(architectureReadyMs) && Number.isFinite(environment?.readyMs);
+  });
   const { architecture } = await state(page);
   assert.deepEqual(architecture.map(({ id }) => id), detailedBuildingIds);
   assert(architecture.every(({ status }) => status === 'detailed'));
