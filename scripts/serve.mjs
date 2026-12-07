@@ -10,6 +10,7 @@ const mediaTypes = {
   '.js': 'application/javascript; charset=utf-8',
   '.webp': 'image/webp',
   '.png': 'image/png',
+  '.glb': 'model/gltf-binary',
 };
 
 const builtSite = fileURLToPath(new URL('../dist/', import.meta.url));

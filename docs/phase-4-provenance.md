@@ -1,0 +1,12 @@
+# Phase 4.1 asset provenance
+
+| Asset | Authoring or source | Distribution |
+| --- | --- | --- |
+| Church editable source and GLB | Original Phase 4.1 composite authored in Blender 4.5.17. The art-led spire and regional masonry references inform geometry. [Church sources and sizes](phase-4-church.md) | Tracked editable `blender/source/church.blend` and runtime `assets/models/church.glb` |
+| West branch house editable source and GLB | Original Phase 4.1 dwelling authored in Blender 4.5.17. Documented regional render, stone trim, canal tiles and joinery inform the model. [House sources and sizes](phase-4-house-sample.md) | Tracked editable `blender/source/west-branch-house.blend` and runtime `assets/models/west-branch-house.glb` |
+| Architecture material maps | Original deterministic PNGs from the project material generator. Packed in the editable source and used maps embedded in the exported binary. [Palette, image rules and estimates](phase-4-material-library.md) | Self-contained GLB resources, with no externally sourced texture or model files |
+| Three.js r187 and addons | npm `three@0.187.0`; `GLTFLoader`, `BufferGeometryUtils`, `SkeletonUtils` and inspector-only `OrbitControls` come from the same package. The build copies the upstream MIT notice. [Three.js r187 licence](https://github.com/mrdoob/three.js/blob/r187/LICENSE) | Local pinned runtime files, with no CDN |
+| Blender Foundation Blender and Khronos validator | Verified portable Blender 4.5.17 LTS and separately obtained Khronos glTF Validator 2.0.0-dev.3.10. [Blender licence](https://www.blender.org/about/license/) · [Khronos tool source and licence](https://github.com/KhronosGroup/glTF-Validator) | Development tools remain in ignored scratch storage |
+| Original sky and IGN derivative | Approved authored panorama and exact Phase 2 IGN-derived far ridge, with prior licences and attribution carried forward. [Sky provenance](phase-1-provenance.md) · [IGN source and processing](phase-2-geographic-data.md) | Existing small runtime assets; the raw DEM stays local |
+
+The evidence consists of actual project renderings, model statistics and test results. Museum artwork, heritage photographs and regional guide illustrations remain in their published sources. The recorded SHA-256 values for editable sources and exported GLBs identify the exact reviewed bytes. The instructor remains the project's licence decision owner. [Asset hash record](evidence/phase-4/model-metrics.json)

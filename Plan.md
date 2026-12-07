@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 2 and 2.1 accepted at Gate 2. Phase 3 authorized on 2026-12-07 (Asia/Taipei).
+**Status:** Phase 3 accepted at Gate 3. Phase 4.0 toolchain and Phase 4.1 architecture samples authorized on 2026-12-07 (Asia/Taipei).
 
-**Current review gate:** Gate 3. See `AGENTS.md` for the active scope.
+**Current review gate:** Phase 4.1 sample review. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 3 composition and camera work.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes the Phase 4.0 Blender pipeline and Phase 4.1 two samples.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -302,17 +302,17 @@ Phase 2.1 adds the approved movement paces and preserves the verified IGN source
 
 **Gate 2:** approve layout, walkability, scale, road simplicity, and terrain/sky integration via actual browser traversal. No extensive detailed buildings before this gate.
 
-### Phase 3 — Original Painting View and artistic composition (current)
+### Phase 3 — Original Painting View and artistic composition (accepted)
 
 Tune camera, foreground cypress, mountain silhouettes, skyline and sky composition using a reference artwork and approved rights. Apply the approved camera strategy C described in Section 6.1. Preserve future education state via clear interfaces, compare screenshots at reference aspect ratio and other supported layouts, and test starting movement and reset from multiple street/hill points.
 
 **Gate 3:** instructor accepts composition and locks initial camera/major landmark layout. Later composition-altering changes need explicit review.
 
-### Phase 4 — Selected detailed Blender architecture (not authorized)
+### Phase 4 — Selected detailed Blender architecture (4.0 and 4.1 authorized)
 
-Use the five approved candidates in Section 5.1. Author and inspect the church and one representative house sample first. Use approved Blender workflow, materials, exports and collision proxies. Review near/far angles and source/provenance. After sample approval, create the remaining approved models. Keep the other 26 houses simplified and measure asset size and performance.
+Phase 4.0 verifies local Blender execution, metric source files, a portable GLB pipeline and a live r187 load. Phase 4.1 authors and integrates `church` and `west-branch-house`, with shared materials, original editable sources, static GLBs and performance and visual evidence. Retain the approved anchors, collision footprints and P3 composition. The other three detailed house anchors remain pending instructor sample approval and separate authorization. Keep the other 26 houses simplified.
 
-**Gate 4:** approve selected hero models, visual ground style, placement, performance and exported asset checks. Document actual model count and rationale.
+**Phase 4.1 review:** the instructor inspects the two sample models under neutral and nighttime lighting, close up and from the accepted composition, and reviews performance and portability. Stop here. A later Gate 4 review covers the remaining approved detailed models and overall placement.
 
 ### Phase 5 — Complete village atmosphere and landscape (not authorized)
 
@@ -360,9 +360,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 3 task
+## 11. Immediate Phase 4.0 and 4.1 task
 
-1. Verify merged PR #3 and current `main`, preserve local work and the IGN snapshot, and use `feature/phase-3-composition`.
-2. Capture the Phase 2.1 baseline, compare at least three rendered studies and implement camera strategy C. Preserve the accepted navigation and sky. Record proposed composition, camera and replacement transforms for instructor review.
-3. Verify the site, publish a draft PR and stop at Gate 3. Include the detailed visual comparison, camera behavior and test results in the Traditional Chinese handoff.
+1. Verify merged PR #4 and current `main`, preserve local work and the IGN snapshot, and use `feature/phase-4-architecture-samples`.
+2. Capture and measure the accepted P3 world before replacement. Verify Blender, author and validate two editable samples, and integrate them with safe per-asset proxy fallback.
+3. Verify the immersive site and separate inspector, publish a draft PR and stop at the Phase 4.1 sample review. Include visual evidence, validation and performance in the Traditional Chinese handoff.
 

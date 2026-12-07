@@ -98,30 +98,51 @@ function addBatch(group, name, geometry, material, records) {
   mesh.name = name;
   const transform = new Object3D();
   const color = new Color();
-  records.forEach(({ x, y, z, yaw, scale, tint }, index) => {
-    transform.position.set(x, y, z);
-    transform.rotation.y = yaw;
-    transform.scale.set(...scale);
-    transform.updateMatrix();
-    mesh.setMatrixAt(index, transform.matrix);
-    mesh.setColorAt(index, color.setHex(tint));
-  });
-  mesh.computeBoundingSphere();
+  function showProxies(excluded) {
+    let index = 0;
+    for (const { anchorId, x, y, z, yaw, scale, tint } of records) {
+      if (excluded.has(anchorId)) continue;
+      transform.position.set(x, y, z);
+      transform.rotation.y = yaw;
+      transform.scale.set(...scale);
+      transform.updateMatrix();
+      mesh.setMatrixAt(index, transform.matrix);
+      mesh.setColorAt(index, color.setHex(tint));
+      index += 1;
+    }
+    mesh.count = index;
+    mesh.visible = index > 0;
+    mesh.instanceMatrix.needsUpdate = true;
+    if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+    mesh.computeBoundingSphere();
+    mesh.userData.proxyIds = [...new Set(records.filter((part) => !excluded.has(part.anchorId)).map((part) => part.anchorId))];
+  }
+  showProxies(new Set());
   group.add(mesh);
+  return showProxies;
+}
+
+function footprintPosition(anchor, dx, dz) {
+  const { x, z, yaw } = anchor;
+  const cos = Math.cos(yaw);
+  const sin = Math.sin(yaw);
+  return [x + dx * cos + dz * sin, z - dx * sin + dz * cos];
+}
+
+export function buildingFoundation(anchor, groundY) {
+  const { width, depth } = anchor;
+  const heights = [-.5, 0, .5].flatMap((u) => [-.5, 0, .5].map((v) =>
+    groundY(...footprintPosition(anchor, u * width, v * depth))));
+  return { bottom: Math.min(...heights) - .21, top: Math.max(...heights) + .12 };
 }
 
 function placeParts(anchor, groundY, solids) {
-  const { x, z, yaw, width, depth } = anchor;
-  const cos = Math.cos(yaw);
-  const sin = Math.sin(yaw);
-  const toWorld = (dx, dz) => [x + dx * cos + dz * sin, z - dx * sin + dz * cos];
-  const heights = [-.5, 0, .5].flatMap((u) => [-.5, 0, .5].map((v) => groundY(...toWorld(u * width, v * depth))));
-  const footingBottom = Math.min(...heights) - .21;
-  const base = Math.max(...heights) + .12;
+  const { id: anchorId, yaw, width, depth } = anchor;
+  const { bottom: footingBottom, top: base } = buildingFoundation(anchor, groundY);
 
   const add = (list, dx, dy, dz, sx, sy, sz, tint, turn = 0) => {
-    const [worldX, worldZ] = toWorld(dx, dz);
-    list.push({ x: worldX, y: base + dy, z: worldZ, yaw: yaw + turn, scale: [sx, sy, sz], tint });
+    const [worldX, worldZ] = footprintPosition(anchor, dx, dz);
+    list.push({ anchorId, x: worldX, y: base + dy, z: worldZ, yaw: yaw + turn, scale: [sx, sy, sz], tint });
   };
   add(solids, 0, (footingBottom - base) / 2, 0, width, base - footingBottom, depth, 0x666979);
   return add;
@@ -223,11 +244,17 @@ export function addVillage(group, groundY) {
 
   const masonry = new MeshLambertMaterial();
   const box = new BoxGeometry(1, 1, 1);
-  addBatch(group, 'Village masonry and trim', box, masonry, parts.solids);
-  addBatch(group, 'Warm village windows', box, new MeshBasicMaterial(), parts.panes);
-  addBatch(group, 'Gabled village roofs', roofGeometry(.5), masonry, parts.gables);
-  addBatch(group, 'Hipped village roofs', roofGeometry(.23), masonry, parts.hips);
-  addBatch(group, 'Church portal', archedDoorGeometry(), masonry, parts.arches);
-  addBatch(group, 'Pointed church steeple', new ConeGeometry(.5, 1, 4).rotateY(Math.PI / 4), masonry, parts.spires);
-  return group;
+  const batches = [
+    addBatch(group, 'Village masonry and trim', box, masonry, parts.solids),
+    addBatch(group, 'Warm village windows', box, new MeshBasicMaterial(), parts.panes),
+    addBatch(group, 'Gabled village roofs', roofGeometry(.5), masonry, parts.gables),
+    addBatch(group, 'Hipped village roofs', roofGeometry(.23), masonry, parts.hips),
+    addBatch(group, 'Church portal', archedDoorGeometry(), masonry, parts.arches),
+    addBatch(group, 'Pointed church steeple', new ConeGeometry(.5, 1, 4).rotateY(Math.PI / 4), masonry, parts.spires),
+  ];
+  const excluded = new Set();
+  return (id) => {
+    excluded.add(id);
+    for (const update of batches) update(excluded);
+  };
 }

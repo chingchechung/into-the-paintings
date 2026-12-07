@@ -95,6 +95,13 @@ async function settle(page) {
   await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
 }
 
+async function settleArchitecture(page) {
+  await page.waitForFunction(() => Number.isFinite(window.__skyReview.state().architectureReadyMs));
+  const { architecture } = await state(page);
+  assert.deepEqual(architecture.map(({ status }) => status), ['detailed', 'detailed']);
+  await settle(page);
+}
+
 async function frame(page, options = {}) {
   await settle(page);
   return page.locator('#world').screenshot({ animations: 'disabled', ...options });
@@ -700,6 +707,8 @@ async function verify(browser, url) {
   const session = await openPage(browser, url);
   try {
     const { page } = session;
+    // Architecture swaps after the first frame; compare world transforms after that intentional load.
+    await settleArchitecture(page);
     const liveCamera = await checkLiveCamera(page);
     const sampledCamera = await checkDeterministicCamera(page);
     await checkTransitionResizeAndReduction(page);
@@ -738,11 +747,11 @@ async function checkTslPreviews(browser, url, baselinePage, baseline) {
         review.setCapture(true);
         review.setTime(8);
       });
-      await settle(page);
+      await settleArchitecture(page);
       const actual = await state(page);
       assert.equal(actual.mode, 'C');
       assert(backend === 'webgpu' || actual.backend === 'WebGL 2 (TSL)');
-      assert(actual.drawCalls > 1 && actual.triangles > 2592, `${actual.backend} draws the sky and proxy geometry`);
+      assert(actual.drawCalls > 1 && actual.triangles > 2592, `${actual.backend} draws the sky and village geometry`);
       await page.evaluate(() => window.__skyReview.showGround(false));
       const parity = await measurePixels(baselinePage, baseline, await frame(page), projectedSkyPoints(actual));
       assert(parity.mean < 12 && parity.anchors.every((difference) => difference < 15), `${actual.backend} TSL sky parity ${JSON.stringify(parity)}`);

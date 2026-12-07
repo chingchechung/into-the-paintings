@@ -1,4 +1,5 @@
 import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
+import { createArchitecture } from './architecture.js';
 import { createCameraView } from './camera-view.js';
 import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
 import { createNavigation } from './navigation.js';
@@ -62,6 +63,7 @@ async function runStudy() {
   const ground = createWorld(new Group());
   scene.fog = ground.fog;
   scene.add(ground);
+  const architecture = createArchitecture(ground, ground.hideBuildingProxy, started);
   const camera = new PerspectiveCamera(PAINTING_CAMERA.fov, 1, 0.08, 3600);
   const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
   const cameraView = createCameraView(camera, PAINTING_CAMERA, WALKING_CAMERA);
@@ -157,6 +159,7 @@ async function runStudy() {
     return {
       backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
       ...cameraView.state(),
+      ...architecture.state(),
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, aspect: camera.aspect,
       res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
@@ -217,6 +220,7 @@ async function runStudy() {
     if (!firstRender) {
       firstRender = { at: after, submit: after - before };
       stage.dataset.ready = 'true';
+      void architecture.load();
       setStatus(useTSL && requestedBackend === 'webgpu' && backend !== 'Native WebGPU'
         ? 'Native WebGPU is unavailable. This C preview is using the TSL WebGL 2 backend.' : '');
     }
@@ -232,9 +236,10 @@ async function runStudy() {
       }
     }
     if (diagnostics && !clean && !capture && now - lastDiagnostics > 330) {
-      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed } = readState();
+      const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings } = readState();
       const [x, y, z] = pose.position;
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s`;
+      const modelStatus = buildings.map(({ id, status, reason }) => `${id}: ${status}${reason ? ` (${reason})` : ''}`).join('\n');
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\n${modelStatus}`;
       lastDiagnostics = now;
     }
   }
@@ -306,6 +311,16 @@ async function runStudy() {
         cameraView.update(seconds, moving, reducedMotion.matches);
       },
       resumeCamera: () => { manualCamera = false; },
+      renderedArchitecture: () => {
+        const proxies = new Set();
+        const details = [];
+        for (const object of ground.children) {
+          if (!object.visible) continue;
+          for (const id of object.userData.proxyIds ?? []) proxies.add(id);
+          if (object.name.startsWith('Detailed ')) details.push(object.name.slice(9));
+        }
+        return { details, proxies: [...proxies] };
+      },
       worldTransforms: () => {
         ground.updateWorldMatrix(true, true);
         const transforms = [];

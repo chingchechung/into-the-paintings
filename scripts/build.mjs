@@ -12,11 +12,19 @@ if (manifest.version !== '0.187.0') {
 
 const vendor = resolve(dist, 'vendor/three');
 await mkdir(vendor, { recursive: true });
-for (const entry of ['index.html', 'src', 'assets']) {
+for (const entry of ['index.html', 'architecture-review.html', 'src', 'assets']) {
   await cp(resolve(root, entry), resolve(dist, entry), { recursive: true });
 }
 for (const module of ['three.module.js', 'three.core.js', 'three.webgpu.js', 'three.tsl.js']) {
   await copyFile(resolve(three, 'build', module), resolve(vendor, module));
+}
+for (const addon of [
+  'loaders/GLTFLoader.js', 'controls/OrbitControls.js',
+  'utils/BufferGeometryUtils.js', 'utils/SkeletonUtils.js',
+]) {
+  const destination = resolve(vendor, 'addons', addon);
+  await mkdir(resolve(destination, '..'), { recursive: true });
+  await copyFile(resolve(three, 'examples/jsm', addon), destination);
 }
 await copyFile(resolve(three, 'LICENSE'), resolve(vendor, 'LICENSE'));
 console.log('Built dist/ with Three.js r187 and its MIT notice.');
