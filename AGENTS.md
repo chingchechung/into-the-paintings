@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 6 DIGITAL ELECTRONICS.** Gate 5 passed the final three audio checks, and the instructor merged PR #6 at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor authorizes compatible v1/v2 assignments, transactional loading, in-memory practice, five floating question anchors, the answer/Form workflows, pure art, provisional video-only and synthetic demos. Preserve the accepted Phase 5 world and ambience-only audio. Work on `feature/phase-6-education` and submit a draft PR. Stop at Gate 6. Production release, deployment, actual assignments and Phase 7 require separate authorization.
+**CURRENT SCOPE — PHASE 6 REFINEMENT.** Gate 5 passed the final three audio checks, and the instructor merged PR #6 at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor passed thirteen of fifteen synthetic-demo checks at `4297c5a` and approved the Phase 6 refinements on 2026-12-08 (Asia/Taipei). Remove the provisional video mode, add terrain-conforming circles, relocate Q01 on the existing descent and fix the delayed replacement race. Preserve the accepted Phase 5 world and Phase 6 learning behavior. Use `feature/phase-6-education` and update the existing draft PR #7. Stop for the refinement review. Production release, deployment, actual assignments and Phase 7 require separate authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -117,6 +117,6 @@ At the end of each authorized work package, report:
 ## 10. Phase 6 checklist
 
 - Verify reference revisions and component rights. Use only synthetic data in tests, preserve the Maze editor operational workflow and ship only the empty public manifest.
-- Verify the assignment validator, CLI, loader, session, five reachable markers, input locking, form gate, art and video-only behavior in Chrome and Edge. Confirm assets and geography against the merged Gate 5 build.
-- Record portably hosted browser evidence, performance, actual limitations and the Traditional Chinese instructor retest. Open a draft PR and stop at Gate 6.
+- Verify the validator, CLI, loader, session, input locking, Form gate and pure art. Verify five reachable markers, circle visibility and state, the unchanged painting composition and delayed replacement in Chrome and Edge. Confirm assets and geography against the merged Gate 5 build.
+- Keep the first Phase 6 evidence and record refinement screenshots, timings, actual limitations and the Traditional Chinese instructor retest separately. Update the existing draft PR #7 and stop at the refinement review.
 

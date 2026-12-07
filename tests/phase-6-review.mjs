@@ -13,7 +13,7 @@ import { markerWalkRoutes } from './marker-route.mjs';
 
 const { values: options } = parseArgs({ options: {
   root: { type: 'string', default: 'dist' }, output: { type: 'string', default: '.review-output/phase-6' },
-  browser: { type: 'string' }, capture: { type: 'boolean' }, 'painting-baseline': { type: 'string' },
+  browser: { type: 'string' }, capture: { type: 'boolean' }, 'painting-baseline': { type: 'string', multiple: true },
 } });
 const mount = '/course/digital-electronics/into-the-paintings/';
 const output = resolve(options.output);
@@ -221,9 +221,13 @@ async function workflow(session, capture) {
   await id(page, 'sound').check();
   await page.waitForFunction(() => window.__skyReview.state().audio.playing);
   await page.evaluate(() => { document.getElementById('learning').open = false; document.getElementById('settings').open = false; });
+  await walk(page);
+  assert.deepEqual((await state(page)).markers.circles.visibleIds, ['Q01', 'Q02', 'Q03', 'Q04']);
+  assert(!(await id(page, 'question-prompt').isVisible()));
+  assert(await travel(page, markerWalkRoutes[0].points) < .12);
+  await id(page, 'question-prompt').waitFor({ state: 'visible' });
   await id(page, 'world').focus();
   await page.keyboard.down('w');
-  await page.waitForFunction(() => window.__skyReview.state().markers.nearestId === 'Q01');
   await page.keyboard.press('x');
   await page.waitForFunction(() => document.getElementById('question-dialog').open);
   const locked = (await state(page)).pose;
@@ -288,16 +292,15 @@ async function workflow(session, capture) {
   assert.deepEqual((await state(page)).markers.visibleIds, ['Q01', 'Q02', 'Q03', 'Q04']);
   await panel(page);
 
-  await id(page, 'learning-mode').selectOption('video');
+  assert.deepEqual(await id(page, 'learning-mode').locator('option').evaluateAll((nodes) => nodes.map(({ value }) => value)), ['practice', 'art']);
   await id(page, 'assignment-select').selectOption('S02');
-  await id(page, 'assignment-start').click();
-  await page.waitForFunction(() => window.__skyReview.state().learning.videoUnitId === 'S02');
-  assert.equal(await page.locator('#assignment-videos a').count(), 5);
+  await id(page, 'learning-mode').selectOption('art');
+  await frames(page);
   assert.equal(await id(page, 'assignment-form').isVisible(), false);
   assert.deepEqual((await state(page)).markers.visibleIds, []);
-  await shot('video-only');
   await id(page, 'learning-mode').selectOption('practice');
   assert.equal((await state(page)).learning.passedCount, 4);
+  assert(await id(page, 'assignment-form').isVisible());
   await id(page, 'assignment-start').click();
   await page.getByRole('button', { name: 'Keep current attempt' }).click();
   assert.equal((await state(page)).learning.passedCount, 4);
@@ -367,7 +370,6 @@ async function workflow(session, capture) {
   assert(await id(page, 'assignment-start').isDisabled());
   assert(await id(page, 'assignment-form').isVisible());
   assert.equal((await state(page)).learning.passedCount, 5);
-  assert.equal((await state(page)).learning.videoUnitId, null);
 
   await page.evaluate(() => window.__skyReview.setView('canonical'));
   await walk(page);
@@ -464,7 +466,10 @@ async function comparePainting(browser, baseline, final) {
 
 await mkdir(output, { recursive: true });
 const { url, server } = await serveSite({ port: 0, mount, root });
-const baseline = options['painting-baseline'] ? await serveSite({ port: 0, mount, root: resolve(options['painting-baseline']) }) : null;
+const baselines = [];
+for (const path of options['painting-baseline'] ?? []) {
+  baselines.push({ path, ...await serveSite({ port: 0, mount, root: resolve(path) }) });
+}
 try {
   for (const channel of channels) {
     const browser = await chromium.launch({ channel, args: [
@@ -475,7 +480,9 @@ try {
       const session = await open(browser, url);
       try { result.functional = await workflow(session, options.capture && channel === channels[0]); }
       finally { await session.context.close(); }
-      if (baseline) result.painting = await comparePainting(browser, baseline.url, url);
+      for (const baseline of baselines) {
+        (result.painting ??= []).push({ baseline: baseline.path, frames: await comparePainting(browser, baseline.url, url) });
+      }
       for (const backend of ['webgpu', 'tsl-webgl']) {
         const trial = await open(browser, url, backend);
         try {
@@ -485,6 +492,7 @@ try {
           await near(trial.page, 'Q01');
           const snapshot = await state(trial.page);
           assert.equal(snapshot.markers.visibleIds.length, 5);
+          assert.equal(snapshot.markers.circles.visibleIds.length, 5);
           assert.equal(snapshot.contextLost, false);
           assert.deepEqual(trial.errors, []);
           result[backend] = { backend: snapshot.backend, markers: snapshot.markers };
@@ -495,5 +503,5 @@ try {
     } finally { await browser.close(); }
   }
 } finally {
-  await Promise.all([server, ...(baseline ? [baseline.server] : [])].map((active) => new Promise((done) => active.close(done))));
+  await Promise.all([server, ...baselines.map(({ server }) => server)].map((active) => new Promise((done) => active.close(done))));
 }

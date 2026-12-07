@@ -1,6 +1,6 @@
-# Gate 6 教師驗收
+# Gate 6 修整複驗
 
-本次以 Gate 5 合併版 `ef5c6ec` 為基準。請先用合成示範驗收，再以您匯出的教材在私下副本確認題文、影片及表單流程。 [Phase 6 結果](phase-6-results.md) · [教師發佈](phase-6-teacher-publishing.md)
+教師已在 `4297c5a` 通過十五項合成示範檢查中的十三項。本次請複驗移除獨立影片模式、題標下方的魔法圓陣、Q01 新位置與延遲替換。 [已通過項目與修整證據](phase-6-refinement.md) · [PR #7](https://github.com/chingchechung/into-the-paintings/pull/7)
 
 ## 本機啟動
 
@@ -11,16 +11,15 @@ npm.cmd ci
 npm.cmd run dev
 ```
 
-以桌面 Chrome 或 Edge 開啟世界，點選 **Digital Electronics**，展開 **Synthetic practice demo**，選擇 **4 questions · v1** 或 **5 questions · v2**。 [本機世界](http://localhost:8080/)
+使用桌面 Chrome 或 Edge 開啟世界，在 **Digital Electronics** 展開 **Synthetic practice demo**，選擇 **4 questions · v1** 或 **5 questions · v2**。 [本機世界](http://localhost:8080/)
 
 ## 複驗清單
 
-- [ ] 清單空白時可正常欣賞及行走。選擇示範後，初始原畫視角沒有題標。走動後出現 Q01，沿下坡、村口、教堂空地與第二橫街找其餘題標。四題只顯示 Q01–Q04。
-- [ ] 以 **X** 或近距離提示開題。視窗開啟時嘗試 WASD、Shift、滑鼠與 **V**，再按 Escape 返回。確認人物、取景及作答進度正常。
-- [ ] 試答錯誤並重試，確認通過後才出現解析。v1 四選一，v2 三或四選一，教師接受多個答案時任一選項可通過。已通過題標轉綠並可重看。
-- [ ] 在四題示範完成 **4/4**，在五題示範完成 **5/5**。示範顯示本機完成訊息。使用私下測試用的正式格式匯出確認少一題時 Form 仍鎖住，全數通過後才顯示 Form。
-- [ ] 開啟經確認的問題影片或解析影片後，原世界留在原分頁。啟用環境音並切換分頁，確認回到世界時保留音量及題目狀態。測試表單請使用您自己的測試目的地。
-- [ ] 已作答後取消替換，確認保留進度。確認成功更換才開新嘗試。試用 **Pure art exploration**、**Video only · preview**、原畫返景、Review／Low、全螢幕與 Clean View，切回練習確認原進度。
-- [ ] 在原 Maze Lab 工作目錄使用 `py -3.12 tools\assignment_editor.py` 匯出合成教材，再以 Phase 6 的驗證 CLI 檢查。請在私下副本驗證正式教材與手動上傳順序。 [契約與教師編輯器](phase-6-assignment-compatibility.md)
+- [ ] 學習選單只有 **World practice** 和 **Pure art exploration**。從練習切到純欣賞再切回，確認原有答題進度保留。
+- [ ] 啟動示範時，靜止原畫沒有題標。動身後，下坡右彎處出現 Q01。以一般速度及 Shift 各走一次，確認有時間看到原畫轉場，接近後才出現 **X** 提示。 [題點地圖](evidence/phase-6-refinement/marker-layout.svg)
+- [ ] 沿途比較砂礫路、Q02 草坡、村口、教堂旁及第二橫街的圓陣。檢查近看不閃爍、箭頭和編號易讀、教堂牆可遮住題標。四題沒有 Q05，五題有 Q05。關閉 **Environment motion** 或啟用系統減少動態效果時，圓陣仍可辨認。另試 Light／Review 與 Clean View。 [實拍圖](phase-6-refinement.md#rendered-evidence)
+- [ ] 在 Q01 先答錯再答對。答錯時維持金色。答對後箭頭與圓陣轉綠、標籤出現勾選，仍可用 **X** 或提示重看解析。返回原畫，再走回時確認通過狀態保留。
+- [ ] 有測試格式教材時，用瀏覽器網路節流延遲 S02。保留 S01 已作答或已解鎖表單的狀態，確認更換後請求期間仍可走路，按 **X** 無法開啟舊題。試 **Cancel request**、載入失敗、切到純欣賞及成功替換。確認取消和失敗恢復舊題，成功才顯示新題與新進度。 [自動重現與修復證據](phase-6-refinement.md#assignment-replacement)
+- [ ] 以既有 Maze Lab Python 編輯器私下匯出測試教材，驗證問題影片、解析影片、表單的實際目的地及回到世界的行為。合成示範本身使用世界內的完成訊息。 [教師工作流程](phase-6-teacher-publishing.md)
 
-請確認題標尺寸與分布、作答介面和 Video-only 試案，再決定是否通過 Gate 6。Phase 7 與正式發佈須另行授權。
+實際課程匯出、YouTube 播放和 Google Forms 提交仍待教師自行複驗。

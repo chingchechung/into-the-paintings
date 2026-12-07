@@ -1,26 +1,66 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { Group, PerspectiveCamera } from 'three';
-import { createQuestionMarkers, markerAnchors, markerRange, nearestEligibleMarker } from '../src/education/markers.js';
+import { createQuestionMarkers, markerAnchors, markerAreas, markerRange, nearestEligibleMarker, q01RoadStation } from '../src/education/markers.js';
+import { circleDivisions, circleRadius, createCircleSurface } from '../src/education/magic-circles.js';
 import { walkingSurface } from '../src/scene.js';
 import { PLAYER } from '../src/world/config.js';
-import { environmentLayout, openAreas } from '../src/world/landscape-layout.js';
+import { environmentLayout, openAreas, roadGap } from '../src/world/landscape-layout.js';
+import { roadLift } from '../src/world/roads.js';
 import { bounds, groundY } from '../src/world/terrain.js';
 import { createWalkingSurface, walkingSpeed } from '../src/world/walking.js';
 import { markerWalkRoutes } from './marker-route.mjs';
 
 const standing = (x, z) => ({ x, y: groundY(x, z) + PLAYER.eyeHeight, z });
 
-test('five markers preserve the original reservations, collision inventory and start access', () => {
+test('Q01 is clear on the downhill road after the opening, with the other four anchors and colliders preserved', () => {
   assert.deepEqual(markerAnchors.map(({ id }) => id), ['Q01', 'Q02', 'Q03', 'Q04', 'Q05']);
   assert.equal(environmentLayout.colliders.length, 45);
   markerAnchors.forEach(({ x, y, z }, index) => {
-    const area = openAreas[index];
+    const area = markerAreas[index];
     assert(Math.hypot(x - area.x, z - area.z) < area.radius);
     assert.equal(y, groundY(x, z));
     assert(walkingSurface.canStand(x, z));
   });
-  assert.equal(nearestEligibleMarker(standing(0, 82), markerAnchors, walkingSurface), 'Q01');
+  assert.deepEqual(markerAreas.slice(1), openAreas.slice(1));
+  assert.equal(nearestEligibleMarker(standing(0, 82), markerAnchors, walkingSurface), null);
+  const route = markerWalkRoutes[0].points;
+  const distance = route.slice(1).reduce((sum, [x, z], i) => sum + Math.hypot(x - route[i][0], z - route[i][1]), 0);
+  assert(Math.abs(distance - q01RoadStation) < .00001);
+  assert(roadGap(markerAnchors[0].x, markerAnchors[0].z) < -1.69);
+  const [q01] = markerAnchors;
+  assert(environmentLayout.plants.every(({ x, z, footprint }) =>
+    Math.hypot(x - q01.x, z - q01.z) - footprint > markerAreas[0].radius));
+  for (let angle = 0; angle < Math.PI * 2; angle += Math.PI / 12) {
+    const distance = markerRange - .01;
+    const from = standing(q01.x + Math.cos(angle) * distance, q01.z + Math.sin(angle) * distance);
+    assert.equal(nearestEligibleMarker(from, [q01], walkingSurface), 'Q01');
+  }
+});
+
+test('all terrain-conforming circle faces keep clearance over the sampled terrain and lifted road', () => {
+  const width = 2 * circleRadius / circleDivisions;
+  for (const anchor of markerAnchors) {
+    const { height, pavement } = createCircleSurface(anchor);
+    for (let row = 0; row < circleDivisions; row += 1) {
+      for (let col = 0; col < circleDivisions; col += 1) {
+        const x = anchor.x - circleRadius + col * width;
+        const z = anchor.z - circleRadius + row * width;
+        const a = height(x, z), b = height(x, z + width);
+        const c = height(x + width, z), d = height(x + width, z + width);
+        for (let j = 0; j <= 8; j += 1) {
+          for (let i = 0; i <= 8; i += 1) {
+            const u = i / 8, v = j / 8;
+            const xx = x + u * width, zz = z + v * width;
+            assert.equal(roadGap(xx, zz) < 0, pavement, anchor.id);
+            const interpolated = u + v <= 1 ? a * (1 - u - v) + b * v + c * u : d * (u + v - 1) + b * (1 - u) + c * (1 - v);
+            const clearance = interpolated - groundY(xx, zz) - (pavement ? roadLift : 0);
+            assert(clearance > .01 && clearance < .014, `${anchor.id} circle clearance ${clearance}`);
+          }
+        }
+      }
+    }
+  }
 });
 
 test('the continuous road and clearing route reaches every marker at both accepted paces', () => {

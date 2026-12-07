@@ -4,7 +4,7 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Gate 5 accepted and PR #6 merged at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor confirmed the final three ambience-only checks and authorized Phase 6 on 2026-12-07 (Asia/Taipei).
+**Status:** Gate 5 accepted and PR #6 merged at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor passed thirteen of fifteen Phase 6 synthetic-demo checks at `4297c5a` and authorized the Phase 6 refinement in draft PR #7 on 2026-12-08 (Asia/Taipei). [Decision log](docs/decision-log.md)
 
 **Current review checkpoint:** Gate 6 Digital Electronics and compatible teacher workflow. See `AGENTS.md` for the active scope.
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 6 only.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current instruction authorizes only the Phase 6 refinement on the existing branch and PR.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -328,6 +328,8 @@ After rights/source checks, implement or adapt the verified assignment contract,
 
 **Gate 6:** instructor accepts learning flow and compatibility; verify all markers can be reached and returning to original view does not reset progress.
 
+**Refinement review:** World practice and Pure art exploration are the two learning modes. Question and explanation video links remain in World practice. Add matching ground circles, move Q01 to a clear location on the existing downhill route and keep the active attempt intact during delayed replacement. Retest the new visual and transactional behavior in the existing draft PR. [Refinement](docs/phase-6-refinement.md)
+
 ### Phase 7 — Optimization, regression and release candidate (not authorized)
 
 Profile and optimize within agreed budgets, verify dependencies are pinned/local where feasible, test target browsers/real hardware and nested HTTP paths. Produce a clean reproducible static website ZIP and SHA-256 checksum file, preserve an empty manifest and no true course assets. Validate archive contents, licensing and download integrity. Document deployment, teacher content update, rollback and known limitations.
@@ -362,9 +364,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 6 task
+## 11. Immediate Phase 6 refinement
 
-1. Start from the verified Gate 5 merge on `feature/phase-6-education` and preserve the approved scene.
-2. Verify the Maze editor and City public contracts. Implement independently where copying rights are unestablished. Exercise synthetic and published flows with no provider submissions or real coursework.
-3. Document the workflow, regressions and actual evidence. Submit a draft PR and stop at Gate 6.
+1. Continue on `feature/phase-6-education` from the teacher-reviewed Phase 6 revision. Preserve the approved scene, contract compatibility and historical evidence.
+2. Compare original circle designs at all five sites and retest the relocated approach, practice modes and delayed assignment replacement.
+3. Record the separate refinement evidence and update draft PR #7. Stop for instructor review.
 

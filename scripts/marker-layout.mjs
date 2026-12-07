@@ -1,12 +1,12 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { markerAnchors, markerRange } from '../src/education/markers.js';
-import { openAreas } from '../src/world/landscape-layout.js';
+import { markerAnchors, markerAreas, markerRange } from '../src/education/markers.js';
+import { circleRadius } from '../src/education/magic-circles.js';
 import { routes } from '../src/world/roads.js';
 import { buildingAnchors } from '../src/world/village.js';
 import { markerWalkRoutes } from '../tests/marker-route.mjs';
 
-const output = resolve(process.argv[2] ?? 'docs/evidence/phase-6');
+const output = resolve(process.argv[2] ?? 'docs/evidence/phase-6-refinement');
 await mkdir(output, { recursive: true });
 const number = (value) => value.toFixed(2);
 const color = { descent: '#d2ae69', left: '#75aabd', right: '#75aabd', cross1: '#c38e80', cross2: '#c38e80' };
@@ -37,14 +37,19 @@ function plan({ id, minX, minZ, x, y, width, height, scale, labels, show }) {
   markerAnchors.forEach((anchor, index) => {
     if (!show.includes(anchor.id)) return;
     const cx = chartX(anchor.x), cy = chartY(anchor.z);
-    const area = openAreas[index];
+    const area = markerAreas[index];
     const accent = index === 4 ? '#a6c3ed' : '#f4ce83';
     const [offsetX, offsetY] = labels[index];
     shapes.push(`<circle cx="${number(chartX(area.x))}" cy="${number(chartY(area.z))}" r="${area.radius * scale}" fill="none" stroke="#9cb59e" stroke-dasharray="1 2"/>`);
     shapes.push(`<circle cx="${number(cx)}" cy="${number(cy)}" r="${markerRange * scale}" fill="none" stroke="${accent}" stroke-dasharray="3 2" opacity=".8"/>`);
-    shapes.push(`<circle cx="${number(cx)}" cy="${number(cy)}" r="3.8" fill="${accent}" stroke="#0d1629" stroke-width="1.5"/>`);
+    shapes.push(`<circle cx="${number(cx)}" cy="${number(cy)}" r="${circleRadius * scale}" fill="none" stroke="${accent}" stroke-width="1.2"/>`);
+    shapes.push(`<circle cx="${number(cx)}" cy="${number(cy)}" r="1.2" fill="${accent}"/>`);
     shapes.push(`<text class="point" x="${number(cx + offsetX)}" y="${number(cy + offsetY)}">${anchor.id} · ${anchor.region}</text>`);
   });
+  if (show.includes('Q01')) {
+    const [startX, startZ] = routes.descent.points[0];
+    shapes.push(`<text class="point" x="${number(chartX(startX) + 11)}" y="${number(chartY(startZ) + 4)}">Painting start</text>`);
+  }
   const church = buildingAnchors.find(({ id: buildingId }) => buildingId === 'church');
   if (id === 'village') shapes.push(`<text class="place" x="${number(chartX(church.x))}" y="${number(chartY(church.z) + 3)}" text-anchor="middle">Church</text>`);
   return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${width}" height="${height}" rx="4"/></clipPath>
@@ -66,10 +71,10 @@ ${plan({ id: 'overview', minX: -57, minZ: -115, x: 30, y: 113, width: 342, heigh
 ${plan({ id: 'village', minX: -56, minZ: -112, x: 409, y: 113, width: 491, height: 394, scale: 4.38, labels: rightLabels, show: ids.slice(2) })}
 <path d="M41 704h54.6m-54.6-5v10m54.6-10v10 M420 530h43.8m-43.8-5v10m43.8-10v10" stroke="#e6dfca"/>
 <text class="muted" x="104" y="709">20 m</text><text class="muted" x="473" y="535">10 m</text>
-<circle cx="424" cy="572" r="4" fill="#f4ce83"/><text x="442" y="577">Practice marker</text>
+<circle cx="424" cy="572" r="5" fill="none" stroke="#f4ce83"/><text x="442" y="577">Practice marker and ground circle</text>
 <circle cx="424" cy="603" r="4" fill="#a6c3ed"/><text x="442" y="608">Q05 · five-question units</text>
 <circle cx="424" cy="635" r="9" fill="none" stroke="#f4ce83" stroke-dasharray="3 2"/><text x="442" y="640">2.65 m interaction range, subject to clearance</text>
-<circle cx="424" cy="666" r="7" fill="none" stroke="#9cb59e" stroke-dasharray="1 2"/><text x="442" y="671">Existing landscape reservation</text>
+<circle cx="424" cy="666" r="7" fill="none" stroke="#9cb59e" stroke-dasharray="1 2"/><text x="442" y="671">Audited marker reserve</text>
 <path d="M416 697h17" stroke="#fff3d0" stroke-width="1.5" stroke-dasharray="5 4"/><text x="442" y="702">Verified walking route</text>
 </svg>`;
 await writeFile(resolve(output, 'marker-layout.svg'), `${svg}\n`);

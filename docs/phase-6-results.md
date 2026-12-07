@@ -1,4 +1,6 @@
-# Phase 6 Digital Electronics results
+# Phase 6 Digital Electronics baseline results
+
+This report and its captures describe the instructor-reviewed revision `4297c5aa083a9dd6e873bfa072e5faa58467b06d`. For current behavior, performance and the new instructor review, see the [Phase 6 refinement report](phase-6-refinement.md).
 
 The Phase 6 branch starts from the instructor's Gate 5 merge `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`, which includes the final ambience-only revision. This build adds practice to the same Starry Night world. The public manifest is empty by default. The review material consists of synthetic examples. [Decisions D34–D35](decision-log.md) · [Instructor checklist](phase-6-instructor-review.md)
 
@@ -6,7 +8,7 @@ The Phase 6 branch starts from the instructor's Gate 5 merge `ef5c6ec04bd1e936fd
 
 Engineering Maze Lab was inspected at `70cc35d9ce828bcd5357f16fe85f303aa2d30cd9` and Engineering City Lab `main` at `27d620cd7e8d9a6b56f4428ee5f2cc2eca2aee3f`. The browser and offline validators were independently implemented. The 92 synthetic vectors agree with the original pinned Maze JavaScript and Python validators. All 22 accepted vectors normalize identically and all 70 rejected vectors fail. The original Maze authoring model exported v1/4 and v2/5 units in a path with spaces and Unicode, and the new browser rules and CLI accepted the exact exports without conversion. Native Tk operation, Python 3.12 execution on this host and any actual course export remain for the instructor's private review. [Contract and actual parity](phase-6-assignment-compatibility.md) · [Inspected components and reuse boundaries](phase-6-component-provenance.md) · [Publishing and rollback](phase-6-teacher-publishing.md)
 
-Local URL resolution uses the current validated manifest. Refresh clears stale selection eligibility and keeps a running practice attempt. Network and validation failures, cancellation and out-of-order responses preserve the active unit and progress. A confirmed and validated replacement starts a fresh attempt. The video-only preview follows the current list and keeps practice state separate. The public files are readable by clients and their answers are exposed. The Form is the external submission system. [Student workflow](phase-6-learning-workflow.md)
+Local URL resolution uses the current validated manifest. Refresh clears stale selection eligibility and keeps a running practice attempt. Network and validation failures, cancellation and out-of-order responses preserve the active unit and progress. A confirmed and validated replacement starts a fresh attempt. The public files are readable by clients and their answers are exposed. The Form is the external submission system. [Current student workflow](phase-6-learning-workflow.md)
 
 ## Actual rendered review
 
@@ -50,7 +52,7 @@ The static build grew from 76 files and 10,723,164 bytes to **84 files and 10,76
 
 ## Reproduce
 
-Use Node.js 22 or later and desktop Chrome/Edge. The default site is served locally with `npm.cmd run dev`. Open **Digital Electronics** and select **Synthetic practice demo**. Use an independent build from the Gate 5 merge for matched comparisons. [Exact local retest steps](phase-6-instructor-review.md)
+Reproduce these historical results from `4297c5a` using Node.js 22 or later and desktop Chrome/Edge. Serve the site locally with `npm.cmd run dev`, open **Digital Electronics** and select **Synthetic practice demo**. Use an independent build from the Gate 5 merge for matched comparisons. [Current retest steps](phase-6-instructor-review.md)
 
 ```powershell
 npm.cmd ci
@@ -68,4 +70,4 @@ node scripts/marker-layout.mjs .review-output/phase-6-map
 python -X utf8 tools/validate_assignments.py assignments/manifest.json
 ```
 
-Gate 6 remains pending instructor validation of placement, controls, accessibility, audio when viewing media, real private exports and the provisional video-only policy. The Phase 7 review should repeat the production browser targets with the instructor's supported devices and verify a clean nested static package with a bootstrap manifest. Phase 6 does not publish that package.
+The instructor passed thirteen of fifteen synthetic-demo checks on this revision. The next review covers the circles, relocated Q01 and replacement race. Real private exports and provider checks remain pending. [Instructor decision](decision-log.md) · [Refinement retest](phase-6-instructor-review.md)

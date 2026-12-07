@@ -17,8 +17,6 @@
 #assignment-status, .demo-note, #question-course { color: var(--muted); }
 #assignment-status[data-error], #question-feedback[data-incorrect] { color: #ffc4aa; }
 #assignment-progress, #assignment-complete, #question-feedback:not([data-incorrect]) { color: #d7ebba; }
-#assignment-videos { padding-inline-start: 1.4rem; }
-#assignment-videos li { margin: .4rem 0; }
 .learning-demo .learning-row { margin-top: .35rem; }
 .learning-link { display: inline-block; color: #ffe6a8; text-underline-offset: .18em; }
 .question-prompt { position: absolute; bottom: 6.5rem; inset-inline: 0; text-align: center; pointer-events: none; }
@@ -35,7 +33,7 @@
 .small-dialog { max-width: 27rem; }
 .small-dialog form { margin-top: .9rem; justify-content: flex-end; }
 .teacher-text { white-space: pre-wrap; overflow-wrap: anywhere; }
-#question-course, #assignment-title, #video-unit-title { overflow-wrap: anywhere; }
+#question-course, #assignment-title { overflow-wrap: anywhere; }
 #question-answer { margin-top: .8rem; }
 #question-answer fieldset { border: 0; margin: 0 0 .7rem; padding: 0; min-width: 0; }
 #question-answer legend { color: var(--muted); font-size: .86rem; }

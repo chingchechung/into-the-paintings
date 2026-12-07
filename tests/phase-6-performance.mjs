@@ -12,7 +12,7 @@ import { PLAYER } from '../src/world/config.js';
 const { values: options } = parseArgs({ options: {
   'baseline-root': { type: 'string', default: '.review-output/phase-6-baseline-dist' },
   root: { type: 'string', default: 'dist' },
-  output: { type: 'string', default: 'docs/evidence/phase-6' },
+  output: { type: 'string', default: '.review-output/phase-6-performance' },
   stage: { type: 'string', default: 'both' },
   browser: { type: 'string' },
   'duration-ms': { type: 'string', default: '2000' },
@@ -85,7 +85,13 @@ async function prepareDemo(page, test) {
     }
     await setPose(page);
   }
-  if (test.dialog) await openNearest(page, 'Q01');
+  if (test.dialog) {
+    const { markers } = await state(page);
+    const { x, y, z } = markers.anchors[0];
+    await setPose(page, { ...viewpoints.canonical, position: [x, y + PLAYER.eyeHeight, z] });
+    await openNearest(page, 'Q01');
+    await setPose(page);
+  }
 }
 
 function observed(render) {

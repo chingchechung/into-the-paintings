@@ -12,14 +12,14 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   const confirmation = $('assignment-confirm');
   const prompt = $('question-prompt');
   let mode = 'practice';
-  let videoUnit;
   let nearest;
-  let busy = false;
+  let requestKind = null;
   let generation = 0;
   let listStatus = 'idle';
   let loadedAt = null;
   let returnFocus;
   let confirmationResult;
+  let displayedQuestion;
 
   const modalOpen = () => questionDialog.open || confirmation.open;
 
@@ -35,40 +35,16 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   function updateRequestControls() {
-    selector.disabled = busy || !loader.manifest?.units.length;
+    selector.disabled = requestKind !== null || !loader.manifest?.units.length;
     $('assignment-start').disabled = selector.disabled;
-    $('assignment-start').textContent = mode === 'video' ? 'Show question videos' : 'Start assignment';
-    $('assignment-cancel').hidden = !busy;
+    $('assignment-cancel').hidden = requestKind === null;
+    updatePrompt();
   }
 
   function populateList() {
     const choice = selector.value;
     selector.replaceChildren(...(loader.manifest?.units ?? []).map(({ unitId, title }) => new Option(`${unitId} · ${title}`, unitId)));
     if ([...selector.options].some(({ value }) => value === choice)) selector.value = choice;
-  }
-
-  function renderVideos() {
-    $('video-unit-title').textContent = videoUnit?.title ?? '';
-    const videos = (videoUnit?.questions ?? []).map((question) => {
-      const row = document.createElement('li');
-      const link = document.createElement('a');
-      link.className = 'learning-link';
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.referrerPolicy = 'no-referrer';
-      link.textContent = `${question.id}${question.title ? ` · ${question.title}` : ' · Watch Question Video'}`;
-      setLink(link, question.questionVideoUrl);
-      row.append(link);
-      return row;
-    });
-    $('assignment-videos').replaceChildren(...videos);
-  }
-
-  function reconcileVideoPreview() {
-    if (videoUnit && !loader.manifest?.units.some(({ unitId, title }) => unitId === videoUnit.unitId && title === videoUnit.title)) {
-      videoUnit = undefined;
-      renderVideos();
-    }
   }
 
   function renderProgress() {
@@ -99,16 +75,14 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   function renderMode() {
     $('learning-mode').value = mode;
     $('learning-published').hidden = mode === 'art';
-    $('learning-videos').hidden = mode !== 'video';
     $('learning-demo').hidden = mode !== 'practice';
-    if (mode === 'video') renderVideos();
     updateRequestControls();
     renderProgress();
   }
 
   async function refresh() {
     const token = ++generation;
-    busy = true;
+    requestKind = 'manifest';
     listStatus = 'loading';
     message('Loading the assignment list…');
     updateRequestControls();
@@ -125,8 +99,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
       message(`${error.message} Refresh list to retry.`, true);
     } finally {
       if (token === generation) {
-        busy = false;
-        reconcileVideoPreview();
+        requestKind = null;
         populateList();
         updateRequestControls();
       }
@@ -134,18 +107,18 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   function cancelRequest() {
-    if (!busy) return;
+    if (!requestKind) return;
     generation += 1;
     loader.cancel();
-    busy = false;
+    requestKind = null;
     if (listStatus === 'loading') listStatus = 'cancelled';
     message('Request cancelled.');
-    reconcileVideoPreview();
     populateList();
     updateRequestControls();
   }
 
   function askReplacement(assignment) {
+    if (modalOpen()) return Promise.resolve(false);
     if (!session.snapshot().assignment) return Promise.resolve(true);
     $('assignment-confirm-text').textContent = `Start ${assignment} and reset the current practice progress?`;
     confirmation.returnValue = 'cancel';
@@ -157,35 +130,29 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   async function loadSelected() {
     const unitId = selector.value;
     const entry = loader.manifest?.units.find((unit) => unit.unitId === unitId);
-    if (!entry || busy) return;
-    const video = mode === 'video';
-    if (!video && !await askReplacement(entry.title)) return;
+    if (!entry || requestKind || mode !== 'practice' || !await askReplacement(entry.title)) return;
     const token = ++generation;
-    busy = true;
+    requestKind = 'practice';
     message(`Loading ${unitId}…`);
     updateRequestControls();
+    canvas.focus({ preventScroll: true });
     try {
-      const unit = await loader.load(unitId, (assignment) => {
-        if (token !== generation) return;
-        if (video) videoUnit = assignment;
-        else session.activate(assignment);
-      });
+      const unit = await loader.load(unitId);
       if (!unit || token !== generation) return;
-      message(video ? 'Question videos loaded.' : 'Practice ready. Walk toward a floating question marker.');
-      renderMode();
-      if (!video) canvas.focus({ preventScroll: true });
+      activate(unit);
+      message('Practice ready. Walk toward a floating question marker.');
     } catch (error) {
       if (token === generation) message(error.message, true);
     } finally {
       if (token === generation) {
-        busy = false;
+        requestKind = null;
         updateRequestControls();
       }
     }
   }
 
   function updatePrompt() {
-    const available = mode === 'practice' && nearest && !modalOpen();
+    const available = mode === 'practice' && requestKind !== 'practice' && nearest && !modalOpen();
     prompt.hidden = !available;
     if (available) {
       const verb = session.snapshot().passedIds.includes(nearest) ? 'Review' : 'Open';
@@ -200,10 +167,28 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     setLink($('question-explanation-video'), passed ? question.explanationVideoUrl : null);
   }
 
+  function clearQuestion() {
+    displayedQuestion = undefined;
+    setLink($('question-video'), null);
+    explain({}, false);
+    $('question-options').replaceChildren();
+    $('question-feedback').hidden = true;
+    $('question-submit').disabled = true;
+  }
+
+  function activate(assignment, demo = false) {
+    if (questionDialog.open) questionDialog.close();
+    clearQuestion();
+    session.activate(assignment, { demo });
+    nearest = null;
+    renderProgress();
+  }
+
   function openQuestion() {
-    if (mode !== 'practice' || !nearest || modalOpen() || !session.open(nearest)) return false;
+    if (mode !== 'practice' || requestKind === 'practice' || !nearest || modalOpen() || !session.open(nearest)) return false;
     const { assignment, demo, questionId, passedIds } = session.snapshot();
     const question = assignment.questions.find(({ id }) => questionId === id);
+    displayedQuestion = { assignment, question };
     returnFocus = document.activeElement === prompt ? prompt : canvas;
     $('question-course').textContent = assignment.title;
     $('question-heading').textContent = `${questionId}${question.title ? ` · ${question.title}` : ''}`;
@@ -239,6 +224,8 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   $('question-answer').addEventListener('submit', (event) => {
     event.preventDefault();
     const current = session.snapshot();
+    if (!questionDialog.open || requestKind === 'practice' || !displayedQuestion
+      || displayedQuestion.assignment !== current.assignment || displayedQuestion.question.id !== current.questionId) return;
     const selected = new FormData(event.currentTarget).get('answer');
     const result = session.submit(selected);
     if (result !== 'correct' && result !== 'incorrect') return;
@@ -246,14 +233,15 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     $('question-feedback').textContent = correct ? 'Correct. This question is passed.' : 'Incorrect. Choose an answer and try again.';
     $('question-feedback').toggleAttribute('data-incorrect', !correct);
     $('question-feedback').hidden = false;
-    const question = current.assignment.questions.find(({ id }) => id === current.questionId);
-    explain(question, correct || current.passedIds.includes(current.questionId));
+    explain(displayedQuestion.question, correct || current.passedIds.includes(current.questionId));
     renderProgress();
   });
 
   $('question-close').addEventListener('click', () => questionDialog.close());
   questionDialog.addEventListener('close', () => {
+    if (questionDialog.open) return;
     session.close();
+    clearQuestion();
     setInputEnabled(!modalOpen());
     updatePrompt();
     (returnFocus?.hidden ? canvas : returnFocus)?.focus({ preventScroll: true });
@@ -266,6 +254,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   $('learning-mode').addEventListener('change', (event) => {
     cancelRequest();
     mode = event.target.value;
+    nearest = null;
     renderMode();
   });
   $('assignment-refresh').addEventListener('click', refresh);
@@ -277,8 +266,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
       const assignment = demoAssignments[button.dataset.demo];
       if (!await askReplacement(assignment.title)) return;
       cancelRequest();
-      session.activate(assignment, { demo: true });
-      renderMode();
+      activate(assignment, true);
       canvas.focus({ preventScroll: true });
     });
   }
@@ -295,9 +283,10 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     },
     state() {
       const { assignment, demo, activeIds, passedIds, questionId, passedCount, total, formEligible } = session.snapshot();
-      return { mode, listStatus, availableUnits: loader.manifest?.units.length ?? 0, loadedAt, busy,
+      return { mode, listStatus, availableUnits: loader.manifest?.units.length ?? 0, loadedAt,
+        busy: requestKind !== null, pendingPractice: requestKind === 'practice',
         unitId: assignment?.unitId ?? null, demo, activeIds, passedIds, questionId, passedCount, total, formEligible,
-        videoUnitId: videoUnit?.unitId ?? null, modalOpen: modalOpen() };
+        modalOpen: modalOpen() };
     },
   };
 }

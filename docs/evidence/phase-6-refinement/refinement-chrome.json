@@ -1,0 +1,691 @@
+{
+  "channel": "chrome",
+  "browser": "158.0.8127.108",
+  "visual": {
+    "modes": [
+      "practice",
+      "art"
+    ],
+    "selected": "rosette",
+    "animation": [
+      {
+        "time": 0,
+        "glow": 0.72
+      },
+      {
+        "time": 1.7,
+        "glow": 0.7868900061797061
+      },
+      {
+        "time": 3.4,
+        "glow": 0.6805670901129741
+      }
+    ],
+    "five": {
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1828.7000000476837,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S02",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "passedIds": [],
+        "questionId": null,
+        "passedCount": 0,
+        "total": 5,
+        "formEligible": false,
+        "modalOpen": false
+      },
+      "circles": {
+        "style": "rosette",
+        "time": 0,
+        "glow": 0.72,
+        "triangles": 680,
+        "accents": 20,
+        "textureBytes": 174764,
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "completedIds": []
+      },
+      "pose": {
+        "position": [
+          0,
+          1.65399513021647,
+          -79.27
+        ],
+        "yaw": 0,
+        "pitch": -0.28
+      },
+      "links": {
+        "question": null,
+        "explanation": null,
+        "form": null
+      },
+      "promptVisible": false
+    },
+    "occlusion": {
+      "behindChurch": true,
+      "besideChurch": false,
+      "crop": {
+        "x": 704,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "pose": {
+        "position": [
+          19,
+          1.4816431379318236,
+          -62
+        ],
+        "yaw": 1.7269938366335655,
+        "pitch": -0.06
+      }
+    }
+  },
+  "race": {
+    "partial": {
+      "pending": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 485.40000009536743,
+          "busy": true,
+          "pendingPractice": true,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01"
+          ],
+          "questionId": null,
+          "passedCount": 1,
+          "total": 4,
+          "formEligible": false,
+          "modalOpen": false
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.339112038782405,
+            74.84914362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": null,
+          "explanation": null,
+          "form": null
+        },
+        "promptVisible": false
+      },
+      "moved": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 485.40000009536743,
+          "busy": true,
+          "pendingPractice": true,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01"
+          ],
+          "questionId": null,
+          "passedCount": 1,
+          "total": 4,
+          "formEligible": false,
+          "modalOpen": false
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.222727005335145,
+            74.00858362408188
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": null,
+          "explanation": null,
+          "form": null
+        },
+        "promptVisible": false
+      },
+      "afterCancellation": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 485.40000009536743,
+          "busy": false,
+          "pendingPractice": false,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01"
+          ],
+          "questionId": "Q01",
+          "passedCount": 1,
+          "total": 4,
+          "formEligible": false,
+          "modalOpen": true
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.222727005335145,
+            74.00858362408188
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": "https://www.youtube.com/watch?v=aB3dE5fG7hI",
+          "explanation": "https://www.youtube.com/watch?v=mN4pQ6rS8tU",
+          "form": null
+        },
+        "promptVisible": false
+      }
+    },
+    "complete": {
+      "pending": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 3515.9000000953674,
+          "busy": true,
+          "pendingPractice": true,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "questionId": null,
+          "passedCount": 4,
+          "total": 4,
+          "formEligible": true,
+          "modalOpen": false
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.339112038782405,
+            74.84914362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": null,
+          "explanation": null,
+          "form": "https://forms.gle/ApprovedUnitA1"
+        },
+        "promptVisible": false
+      },
+      "afterValidationError": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 485.40000009536743,
+          "busy": false,
+          "pendingPractice": false,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "questionId": "Q01",
+          "passedCount": 4,
+          "total": 4,
+          "formEligible": true,
+          "modalOpen": true
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.230408838465022,
+            74.06406362408185
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": "https://www.youtube.com/watch?v=aB3dE5fG7hI",
+          "explanation": "https://www.youtube.com/watch?v=mN4pQ6rS8tU",
+          "form": "https://forms.gle/ApprovedUnitA1"
+        },
+        "promptVisible": false
+      },
+      "artState": {
+        "learning": {
+          "mode": "art",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 485.40000009536743,
+          "busy": false,
+          "pendingPractice": false,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "questionId": null,
+          "passedCount": 4,
+          "total": 4,
+          "formEligible": true,
+          "modalOpen": false
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 174764,
+          "visibleIds": [],
+          "completedIds": []
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.223989772424977,
+            74.01770362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": null,
+          "explanation": null,
+          "form": null
+        },
+        "promptVisible": false
+      },
+      "duringRefresh": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "loading",
+          "availableUnits": 0,
+          "loadedAt": 485.40000009536743,
+          "busy": true,
+          "pendingPractice": false,
+          "unitId": "S01",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "passedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "questionId": "Q01",
+          "passedCount": 4,
+          "total": 4,
+          "formEligible": true,
+          "modalOpen": true
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 544,
+          "accents": 16,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ]
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.223989772424977,
+            74.01770362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": "https://www.youtube.com/watch?v=aB3dE5fG7hI",
+          "explanation": "https://www.youtube.com/watch?v=mN4pQ6rS8tU",
+          "form": "https://forms.gle/ApprovedUnitA1"
+        },
+        "promptVisible": false
+      },
+      "afterActivation": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 3515.9000000953674,
+          "busy": false,
+          "pendingPractice": false,
+          "unitId": "S02",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05"
+          ],
+          "passedIds": [],
+          "questionId": null,
+          "passedCount": 0,
+          "total": 5,
+          "formEligible": false,
+          "modalOpen": false
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 680,
+          "accents": 20,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05"
+          ],
+          "completedIds": []
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.234986369165705,
+            74.09712362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": null,
+          "explanation": null,
+          "form": null
+        },
+        "promptVisible": true
+      },
+      "newQuestion": {
+        "learning": {
+          "mode": "practice",
+          "listStatus": "ready",
+          "availableUnits": 2,
+          "loadedAt": 3515.9000000953674,
+          "busy": false,
+          "pendingPractice": false,
+          "unitId": "S02",
+          "demo": false,
+          "activeIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05"
+          ],
+          "passedIds": [],
+          "questionId": "Q01",
+          "passedCount": 0,
+          "total": 5,
+          "formEligible": false,
+          "modalOpen": true
+        },
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 680,
+          "accents": 20,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05"
+          ],
+          "completedIds": []
+        },
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.234986369165705,
+            74.09712362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.22
+        },
+        "links": {
+          "question": "https://www.youtube.com/watch?v=iJ6fK8rL4nP",
+          "explanation": null,
+          "form": null
+        },
+        "promptVisible": false
+      }
+    }
+  },
+  "reducedMotion": {
+    "style": "rosette",
+    "time": 0,
+    "glow": 0.72,
+    "triangles": 544,
+    "accents": 16,
+    "textureBytes": 174764,
+    "visibleIds": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04"
+    ],
+    "completedIds": []
+  },
+  "backends": {
+    "webgpu": {
+      "backend": "Native WebGPU",
+      "circles": {
+        "style": "rosette",
+        "time": 0,
+        "glow": 0.72,
+        "triangles": 544,
+        "accents": 16,
+        "textureBytes": 174764,
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "completedIds": []
+      }
+    },
+    "tsl-webgl": {
+      "backend": "WebGL 2 (TSL)",
+      "circles": {
+        "style": "rosette",
+        "time": 0,
+        "glow": 0.72,
+        "triangles": 544,
+        "accents": 16,
+        "textureBytes": 174764,
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "completedIds": []
+      }
+    }
+  }
+}

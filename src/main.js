@@ -264,8 +264,11 @@ async function runStudy() {
       }
       probe.timer?.begin();
     }
-    const walkingMarkers = !clean && learning.walkingMarkers && cameraView.state().cameraMode !== CAMERA_MODE.PAINTING_VIEW;
-    learning.setNearest(markers.update({ camera, walking: walkingMarkers, reducedMotion: reducedMotion.matches, delta }));
+    const cameraMode = cameraView.state().cameraMode;
+    const walkingMarkers = !clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
+    const nearest = markers.update({ camera, walking: walkingMarkers, reducedMotion: reducedMotion.matches, delta,
+      environmentTime: motion.time, quality });
+    learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     sky.update(camera, seconds, preset.detail);
     renderer.info.reset();
     const before = performance.now();
@@ -392,6 +395,7 @@ async function runStudy() {
       state: readState, setMode: (mode) => selectMode(mode, true), setView,
       setPose: (pose) => navigation.setPose(pose, { grounded: false }),
       setLighting, setSkyArt, setEnvironmentMotion, setEnvironmentTime,
+      setCircleStyle: markers.setCircleStyle,
       orient: navigation.orient, walk: navigation.walk,
       stepCamera: (seconds, forward = 0, right = 0, accelerated = false) => {
         manualCamera = true;

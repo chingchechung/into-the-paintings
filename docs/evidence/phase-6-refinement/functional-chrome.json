@@ -1,0 +1,749 @@
+{
+  "browser": "158.0.8127.108",
+  "channel": "chrome",
+  "recordedAt": "2026-12-07T23:14:41.612Z",
+  "functional": {
+    "visibility": "intercepted tab with controlled visibility",
+    "travelled": [
+      {
+        "question": "Q01",
+        "maximumError": 1.1371805845725668e-13
+      },
+      {
+        "question": "Q02",
+        "maximumError": 9.951166234788443e-14
+      },
+      {
+        "question": "Q03",
+        "maximumError": 2.8464178426024444e-14
+      },
+      {
+        "question": "Q04",
+        "maximumError": 8.015287401035548e-14
+      },
+      {
+        "question": "Q05",
+        "maximumError": 1.3126447729949545e-12
+      }
+    ],
+    "providers": [
+      "https://www.youtube.com/watch?v=aB3dE5fG7hI",
+      "https://www.youtube.com/watch?v=mN4pQ6rS8tU",
+      "https://docs.google.com/forms/d/e/AbcUnit619/viewform",
+      "https://docs.google.com/forms/d/e/AbcUnit619/viewform"
+    ],
+    "fixtureRequests": 2,
+    "final": {
+      "learning": {
+        "mode": "practice",
+        "listStatus": "error",
+        "availableUnits": 0,
+        "loadedAt": 4155.700000047684,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "demo-four",
+        "demo": true,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "passedIds": [],
+        "questionId": null,
+        "passedCount": 0,
+        "total": 4,
+        "formEligible": false,
+        "modalOpen": false
+      },
+      "markers": {
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "completedIds": [],
+        "nearestId": "Q01",
+        "anchors": [
+          {
+            "id": "Q01",
+            "x": 3.6068912637712547,
+            "y": 11.395266366174981,
+            "z": 72.79914362408186,
+            "region": "Hillside"
+          },
+          {
+            "id": "Q02",
+            "x": 5,
+            "y": 6.036635208129881,
+            "z": 34,
+            "region": "Downhill approach"
+          },
+          {
+            "id": "Q03",
+            "x": 0,
+            "y": -0.06605886667966857,
+            "z": -18,
+            "region": "Village entrance"
+          },
+          {
+            "id": "Q04",
+            "x": 6.3,
+            "y": -0.25127364277839653,
+            "z": -60,
+            "region": "Church clearing"
+          },
+          {
+            "id": "Q05",
+            "x": 0,
+            "y": 0.01333259501261632,
+            "z": -82,
+            "region": "Second transverse street"
+          }
+        ],
+        "range": 2.65,
+        "drawCalls": 3,
+        "triangles": 744,
+        "circles": {
+          "style": "rosette",
+          "time": 0,
+          "glow": 0.72,
+          "triangles": 528,
+          "accents": 8,
+          "textureBytes": 174764,
+          "visibleIds": [
+            "Q01",
+            "Q02",
+            "Q03",
+            "Q04"
+          ],
+          "completedIds": []
+        }
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "low",
+      "composition": false,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 235.70000004768372,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 237.5,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 238.20000004768372,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 238.70000004768372,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 239.39999997615814,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 1928.3999999761581,
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 53
+      },
+      "environment": {
+        "readyMs": 1932.8999999761581,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 108.19999992847443,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 15.700000047683716,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 243.19999992847443,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "low",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 418,
+          "batches": 75,
+          "triangles": 84239,
+          "colliders": 45
+        }
+      },
+      "pose": {
+        "position": [
+          3.6068912637712547,
+          13.339112038782405,
+          74.84914362408186
+        ],
+        "yaw": 0,
+        "pitch": 0.38
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.6666666666666667,
+      "res": [
+        1152,
+        691
+      ],
+      "pixelRatio": 0.72,
+      "drawCalls": 145,
+      "triangles": 183912,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 465.7000000476837,
+      "assetsReadyMs": 556.6000000238419,
+      "firstRenderMs": 1687.8999999761581,
+      "firstSubmitMs": 990.5,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    }
+  },
+  "painting": [
+    {
+      "baseline": ".review-output/phase-6-refinement-baseline-dist",
+      "frames": [
+        {
+          "viewport": {
+            "width": 1250,
+            "height": 1000
+          },
+          "pose": {
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "aspect": 1.25,
+            "res": [
+              1250,
+              1000
+            ],
+            "skyArt": "original",
+            "time": 8,
+            "cameraMode": "PAINTING_VIEW"
+          },
+          "hashes": {
+            "baseline": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+            "assigned": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c"
+          },
+          "pixels": {
+            "width": 1250,
+            "height": 1000,
+            "any": 0,
+            "aboveTwo": 0,
+            "maximum": 0
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "pose": {
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "aspect": 1.7777777777777777,
+            "res": [
+              1920,
+              1080
+            ],
+            "skyArt": "original",
+            "time": 8,
+            "cameraMode": "PAINTING_VIEW"
+          },
+          "hashes": {
+            "baseline": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+            "assigned": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9"
+          },
+          "pixels": {
+            "width": 1920,
+            "height": 1080,
+            "any": 0,
+            "aboveTwo": 0,
+            "maximum": 0
+          }
+        }
+      ]
+    },
+    {
+      "baseline": ".review-output/phase-6-baseline-dist",
+      "frames": [
+        {
+          "viewport": {
+            "width": 1250,
+            "height": 1000
+          },
+          "pose": {
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "aspect": 1.25,
+            "res": [
+              1250,
+              1000
+            ],
+            "skyArt": "original",
+            "time": 8,
+            "cameraMode": "PAINTING_VIEW"
+          },
+          "hashes": {
+            "baseline": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+            "assigned": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c"
+          },
+          "pixels": {
+            "width": 1250,
+            "height": 1000,
+            "any": 0,
+            "aboveTwo": 0,
+            "maximum": 0
+          }
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "pose": {
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "aspect": 1.7777777777777777,
+            "res": [
+              1920,
+              1080
+            ],
+            "skyArt": "original",
+            "time": 8,
+            "cameraMode": "PAINTING_VIEW"
+          },
+          "hashes": {
+            "baseline": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+            "assigned": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9"
+          },
+          "pixels": {
+            "width": 1920,
+            "height": 1080,
+            "any": 0,
+            "aboveTwo": 0,
+            "maximum": 0
+          }
+        }
+      ]
+    }
+  ],
+  "webgpu": {
+    "backend": "Native WebGPU",
+    "markers": {
+      "visibleIds": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05"
+      ],
+      "completedIds": [],
+      "nearestId": "Q01",
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": 3.6068912637712547,
+          "y": 11.395266366174981,
+          "z": 72.79914362408186,
+          "region": "Hillside"
+        },
+        {
+          "id": "Q02",
+          "x": 5,
+          "y": 6.036635208129881,
+          "z": 34,
+          "region": "Downhill approach"
+        },
+        {
+          "id": "Q03",
+          "x": 0,
+          "y": -0.06605886667966857,
+          "z": -18,
+          "region": "Village entrance"
+        },
+        {
+          "id": "Q04",
+          "x": 6.3,
+          "y": -0.25127364277839653,
+          "z": -60,
+          "region": "Church clearing"
+        },
+        {
+          "id": "Q05",
+          "x": 0,
+          "y": 0.01333259501261632,
+          "z": -82,
+          "region": "Second transverse street"
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 3,
+      "triangles": 950,
+      "circles": {
+        "style": "rosette",
+        "time": 0,
+        "glow": 0.72,
+        "triangles": 680,
+        "accents": 20,
+        "textureBytes": 174764,
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "completedIds": []
+      }
+    }
+  },
+  "tsl-webgl": {
+    "backend": "WebGL 2 (TSL)",
+    "markers": {
+      "visibleIds": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05"
+      ],
+      "completedIds": [],
+      "nearestId": "Q01",
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": 3.6068912637712547,
+          "y": 11.395266366174981,
+          "z": 72.79914362408186,
+          "region": "Hillside"
+        },
+        {
+          "id": "Q02",
+          "x": 5,
+          "y": 6.036635208129881,
+          "z": 34,
+          "region": "Downhill approach"
+        },
+        {
+          "id": "Q03",
+          "x": 0,
+          "y": -0.06605886667966857,
+          "z": -18,
+          "region": "Village entrance"
+        },
+        {
+          "id": "Q04",
+          "x": 6.3,
+          "y": -0.25127364277839653,
+          "z": -60,
+          "region": "Church clearing"
+        },
+        {
+          "id": "Q05",
+          "x": 0,
+          "y": 0.01333259501261632,
+          "z": -82,
+          "region": "Second transverse street"
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 3,
+      "triangles": 950,
+      "circles": {
+        "style": "rosette",
+        "time": 0,
+        "glow": 0.72,
+        "triangles": 680,
+        "accents": 20,
+        "textureBytes": 174764,
+        "visibleIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "completedIds": []
+      }
+    }
+  }
+}

@@ -1,9 +1,11 @@
 import {
   BufferAttribute, BufferGeometry, CanvasTexture, Color, DynamicDrawUsage, ExtrudeGeometry,
-  Group, InstancedMesh, Mesh, MeshBasicMaterial, Object3D, Shape, SRGBColorSpace,
+  Group, InstancedMesh, MathUtils, Mesh, MeshBasicMaterial, Object3D, Shape, SRGBColorSpace,
 } from 'three';
 import { openAreas } from '../world/landscape-layout.js';
+import { routes } from '../world/roads.js';
 import { groundY } from '../world/terrain.js';
+import { circleStyles, createMagicCircles, defaultCircleStyle } from './magic-circles.js';
 
 export const markerRange = 2.65;
 const arrowHeight = 1.82;
@@ -14,12 +16,26 @@ const tileWidth = 128;
 const tileHeight = 52;
 const regions = ['Hillside', 'Downhill approach', 'Village entrance', 'Church clearing', 'Second transverse street'];
 
-export const markerAnchors = Object.freeze(openAreas.map(({ x, z }, index) => {
-  // Put Q01 just ahead along the opening sightline, inside its existing reserve.
-  const markerX = x + (index === 0 ? .25 : 0);
-  const markerZ = z - (index === 0 ? 1.72 : 0);
-  return Object.freeze({ id: `Q0${index + 1}`, x: markerX, y: groundY(markerX, markerZ), z: markerZ, region: regions[index] });
-}));
+function pointAlongRoad(points, distance) {
+  const last = points.at(-1);
+  for (let i = 1; i < points.length; i += 1) {
+    const [x, z] = points[i - 1];
+    const [endX, endZ] = points[i];
+    const length = Math.hypot(endX - x, endZ - z);
+    if (distance <= length) return { x: MathUtils.lerp(x, endX, distance / length), z: MathUtils.lerp(z, endZ, distance / length) };
+    distance -= length;
+  }
+  return { x: last[0], z: last[1] };
+}
+
+export const q01RoadStation = 10;
+export const markerAreas = Object.freeze([
+  // This education reserve audits an already-clear spot without affecting landscape placement.
+  Object.freeze({ ...pointAlongRoad(routes.descent.points, q01RoadStation), radius: 1.35 }),
+  ...openAreas.slice(1),
+]);
+export const markerAnchors = Object.freeze(markerAreas.map(({ x, z }, index) =>
+  Object.freeze({ id: `Q0${index + 1}`, x, y: groundY(x, z), z, region: regions[index] })));
 
 export function nearestEligibleMarker(position, activeAnchors, walkingSurface) {
   let nearest = null;
@@ -140,6 +156,8 @@ export function createQuestionMarkers(scene, walkingSurface) {
   let active = [];
   let completed = new Set();
   let batches;
+  let circles;
+  let circleStyle = defaultCircleStyle;
   let stylesDirty = true;
   let seconds = 0;
   let nearestId = null;
@@ -152,29 +170,32 @@ export function createQuestionMarkers(scene, walkingSurface) {
     if (!active.length) group.visible = false;
   }
 
-  function update({ camera, walking, reducedMotion, delta }) {
+  function update({ camera, walking, reducedMotion, delta, environmentTime = 0, quality }) {
     group.visible = walking && active.length > 0;
     if (!group.visible) {
       nearestId = null;
       return nearestId;
     }
     batches ??= createBatches(group);
+    circles ??= createMagicCircles(group, markerAnchors, circleStyle);
     const { arrows, quads, positions, coordinates } = batches;
     seconds += Number.isFinite(delta) ? Math.max(0, delta) : 0;
     active.forEach((anchor, slot) => {
       const x = camera.position.x - anchor.x;
       const z = camera.position.z - anchor.z;
       const turn = Math.abs(x) + Math.abs(z) < .005 ? camera.rotation.y : Math.atan2(x, z);
+      const scale = .68 + .32 * MathUtils.smoothstep(Math.hypot(x, z), .85, 3.4);
       const y = anchor.y + arrowHeight + (reducedMotion ? 0 : .082 * Math.sin(1.85 * seconds + slot * .83));
       transform.position.set(anchor.x, y, anchor.z);
       transform.rotation.y = turn;
+      transform.scale.setScalar(scale);
       transform.updateMatrix();
       arrows.setMatrixAt(slot, transform.matrix);
 
-      const acrossX = .5 * labelWidth * Math.cos(turn);
-      const acrossZ = -.5 * labelWidth * Math.sin(turn);
-      const floor = y + labelBottom;
-      const top = floor + labelHeight;
+      const acrossX = .5 * labelWidth * scale * Math.cos(turn);
+      const acrossZ = -.5 * labelWidth * scale * Math.sin(turn);
+      const floor = y + labelBottom * scale;
+      const top = floor + labelHeight * scale;
       const start = slot * 4;
       positions.setXYZ(start, anchor.x - acrossX, floor, anchor.z - acrossZ);
       positions.setXYZ(start + 1, anchor.x + acrossX, floor, anchor.z + acrossZ);
@@ -198,16 +219,30 @@ export function createQuestionMarkers(scene, walkingSurface) {
       coordinates.needsUpdate = arrows.instanceColor.needsUpdate = true;
       arrows.count = active.length;
       quads.setDrawRange(0, active.length * 6);
+      circles.setAttempt(active.map(({ id }) => id), completed);
       stylesDirty = false;
     }
+    circles.update(reducedMotion ? 0 : environmentTime, quality);
     nearestId = nearestEligibleMarker(camera.position, active, walkingSurface);
     return nearestId;
   }
 
   return {
     setAttempt, update,
-    state: () => ({ visibleIds: group.visible ? active.map(({ id }) => id) : [],
-      completedIds: active.filter(({ id }) => completed.has(id)).map(({ id }) => id), nearestId, anchors: markerAnchors,
-      range: markerRange, drawCalls: group.visible ? 2 : 0, triangles: group.visible ? active.length * batches.trianglesPerMarker : 0 }),
+    setCircleStyle(value) {
+      if (!circleStyles.includes(value)) return;
+      circleStyle = value;
+      circles?.setStyle(value);
+    },
+    state() {
+      const visibleIds = group.visible ? active.map(({ id }) => id) : [];
+      const completedIds = active.filter(({ id }) => completed.has(id)).map(({ id }) => id);
+      const circle = circles?.state();
+      const triangles = group.visible ? circle.triangles : 0;
+      return { visibleIds, completedIds, nearestId, anchors: markerAnchors, range: markerRange,
+        drawCalls: group.visible ? 3 : 0, triangles: group.visible ? active.length * batches.trianglesPerMarker + triangles : 0,
+        circles: { ...circle, visibleIds, completedIds: group.visible ? completedIds : [], style: circleStyle,
+          triangles, accents: group.visible ? circle.accents : 0, textureBytes: circle?.textureBytes ?? 0 } };
+    },
   };
 }
