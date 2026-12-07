@@ -38,6 +38,8 @@ For the angular profile, the script sets the town-center observer at 58.29 m IGN
 
 ## Geographic-to-artistic transformation
 
+Phase 3 adjusts only the nearest authored ridge band for the opening composition. The 81 IGN-derived samples, far ridge transform and source hash are retained and pass the existing derivation and ridge comparison. [Phase 3 fixed composition adjustments](phase-3-world-layout.md#fixed-composition-adjustments)
+
 The measurements and both source drawings retain north-up Lambert-93 geography. In the fictional world, local metres use +Y up and a provisional painting view toward −Z. Source bearings from geographic southeast through southwest are ordered left to right when looking south. This order is carried into the −Z view, where left is negative X. The composition changes the apparent facing direction and distance proportions. No georeferencing applies to the village meshes, road network, player collision or Original Painting View.
 
 The profile generator applies the symmetric five-sample weight sequence `1, 2, 3, 2, 1`, renormalized near endpoints. The smoothed angles span 2.55°–5.38°. It converts bearing to `x = (bearing − 180°) / 40°` and linearly normalizes smoothed height to 0–1. The 81 normalized pairs are rounded for storage. [Derived profile module](../src/world/alpilles-profile.js)

@@ -1,5 +1,4 @@
-import { FRAME } from './sky/directions.js';
-import { HILLSIDE_START, PLAYER, VILLAGE_ENTRY } from './world/config.js';
+import { HILLSIDE_START, PAINTING_CAMERA, PLAYER, VILLAGE_ENTRY } from './world/config.js';
 import { routes } from './world/roads.js';
 import { groundY } from './world/terrain.js';
 
@@ -18,8 +17,8 @@ function approachAt(z) {
 }
 
 export const viewpoints = {
-  canonical: standing('Original Painting View', HILLSIDE_START.x, HILLSIDE_START.z, HILLSIDE_START.yaw, FRAME.pitch),
-  path: standing('Downhill road', approachAt(76), 76, 0.01, 0.09),
+  canonical: standing('Original Painting View', HILLSIDE_START.x, HILLSIDE_START.z, HILLSIDE_START.yaw, PAINTING_CAMERA.pitch),
+  path: standing('Downhill road', approachAt(62), 62, 0.01, 0.09),
   uphill: standing('Looking uphill', approachAt(25), 25, Math.PI, 0.10),
   entry: standing('Village entry', VILLAGE_ENTRY.x, VILLAGE_ENTRY.z, 0, 0.13),
   left: standing('Left branch', -22, -60, -0.10, 0.13),

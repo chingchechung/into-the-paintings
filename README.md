@@ -1,16 +1,16 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Launch the Phase 2 walkable world
+## Launch the Phase 3 composition
 
-Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root on `feature/phase-2-terrain`.
+Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root on `feature/phase-3-composition`.
 
 ```powershell
 npm.cmd ci
 npm.cmd run dev
 ```
 
-At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Follow the descending gravel road to the fork, then explore both branches and the two connecting streets. Drag the canvas to look around. Use **WASD** or the arrow keys to walk at **3.8 m/s**. Hold either **Shift** key to move at **5.7 m/s**. **Original Painting View** returns to the starting pose and clears held input. Open the prototype at [localhost:8080](http://localhost:8080/).
+At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the painting lens, starting pose and orientation and clears held input. Open the prototype at [localhost:8080](http://localhost:8080/).
 
 The **A Authored texture** and **B Procedural shader** controls remain available. **Settings** offers the fixed 1250 × 1000 frame, motion, quality and optional diagnostics. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them.
 
@@ -29,8 +29,8 @@ Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static
 
 The preserved offline source is `research-data/IGN/RGE_ALTI/original-dem.bil`. Move the local `research-data/` directory with the checkout if you plan to regenerate geographic evidence. Git and the static build exclude it. The website uses the tracked derived profile. With Python on PATH and the preserved raster available, run `python scripts/geography/derive_alpilles.py --check`. After building, `npm.cmd run test:geography` verifies the data, derivation and exclusions. [Source and reproduction](docs/phase-2-geographic-data.md)
 
-## Gate 2 review
+## Gate 3 review
 
-See the [instructor checklist](docs/phase-2-instructor-review.md), [Phase 2.1 results](docs/phase-2.1-results.md), [world overview](docs/phase-2-world-layout.md) and [Phase 2 screenshots and performance baseline](docs/phase-2-results.md).
+See the [instructor checklist](docs/phase-3-instructor-review.md), [composition analysis](docs/phase-3-composition-analysis.md), [camera transition](docs/phase-3-camera-transition.md) and [Phase 3 evidence and results](docs/phase-3-results.md).
 
-Run `npm.cmd test` for unit checks. After building, use `npm.cmd run test:browser` to run the desktop Chrome and Edge regressions, or `npm.cmd run review:capture -- --output .review-output/phase-2` to record the Phase 2 screenshots. The authored panorama is already included. To regenerate it, use local Chrome and `node scripts/generate-sky.mjs`. [Phase 1 comparison](docs/sky-rendering-comparison.md)
+Run `npm.cmd test` for unit checks. After building, use `npm.cmd run test:browser` for the desktop Chrome and Edge regressions and `node tests/composition-review.mjs --stage final --capture --output .review-output/phase-3` for the Phase 3 screenshots and transition sequence. The authored panorama is included. [Phase 1 sky comparison](docs/sky-rendering-comparison.md)

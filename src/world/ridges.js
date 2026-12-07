@@ -20,7 +20,11 @@ export function ridgeHeight(angle, layer) {
   const composedRise = 12 * Math.exp(-((Math.sin(angle) - 0.47) ** 2) / 0.08) * front;
   const foothills = 13 + layer * 8 + front * (12 + layer * 6) + composedRise
     + 4 * Math.sin(angle * 6 + 0.7 * layer) + 2 * Math.cos(angle * 13 - layer);
-  return foothills + (layer === 2 ? taper * (sampleProfile(angle / RIDGE_SECTOR) - 0.33) * 74 : 0);
+  const sideRidge = layer === 0
+    ? front * (17 * Math.exp(-((Math.sin(angle) - 0.55) ** 2) / 0.05)
+      - 9 * Math.exp(-(Math.sin(angle) ** 2) / 0.065))
+    : 0;
+  return foothills + sideRidge + (layer === 2 ? taper * (sampleProfile(angle / RIDGE_SECTOR) - 0.33) * 74 : 0);
 }
 
 export function addRidges(group) {

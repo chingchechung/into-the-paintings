@@ -9,8 +9,8 @@ const westFacing = -Math.PI / 2;
 // Coordinates and dimensions are in metres. Local +Z is the front facade.
 // Each house row is id, x, z, width, depth, yaw, wall height, roof rise and roof type.
 const streetHouses = [
-  ['approach-west-house', -18, -20, 8.2, 6.7, .45, 5.5, 2.0, 'gable'],
-  ['approach-east-house', 17, -22, 6.6, 7.6, -.37, 4.0, 1.9, 'hip'],
+  ['approach-west-house', -18, -16.5, 8.2, 6.7, .45, 5.5, 2.5, 'gable'],
+  ['approach-east-house', 17, -18.5, 6.6, 7.6, -.37, 4.0, 2.3, 'hip'],
   ['west-branch-house', -30.0, -41.1, 8.5, 7.4, eastFacing - .17, 5.8, 2.0, 'gable'],
   ['east-branch-house', 30.7, -40.6, 7.5, 7.9, westFacing + .09, 6.4, 2.15, 'hip'],
   ['fork-west-house', -8.1, -39.5, 6.3, 6.9, westFacing + .38, 4.7, 1.65, 'hip'],
@@ -34,8 +34,8 @@ const backgroundHouses = [
   ['west-back-2', -44.9, -64.8, 7.3, 7.1, .26, 6.2, 2.1, 'gable'],
   ['west-back-3', -41.8, -81.5, 7.4, 8.0, .34, 5.7, 2.25, 'gable'],
   ['west-back-4', -43.6, -96.7, 8.1, 7.3, -.39, 4.8, 1.9, 'hip'],
-  ['east-back-1', 42.8, -49.1, 7.5, 8.0, .28, 6.2, 2.1, 'gable'],
-  ['east-back-2', 44.0, -65.5, 8.7, 7.6, -.23, 5.25, 1.95, 'hip'],
+  ['east-back-1', 50, -40, 7.5, 8.0, .28, 6.2, 2.4, 'gable'],
+  ['east-back-2', 49.5, -56, 8.7, 7.6, -.23, 5.25, 2.3, 'hip'],
   ['east-back-3', 41.4, -80.5, 7.3, 7.7, .47, 6.3, 1.9, 'gable'],
   ['east-back-4', 44.2, -96.1, 7.6, 7.3, -.35, 4.85, 1.65, 'hip'],
   ['ridge-back-1', -10.6, -103.6, 6.9, 6.9, -.06, 5.3, 2.0, 'gable'],
@@ -51,7 +51,7 @@ function houseAnchor([id, x, z, width, depth, yaw, wallHeight, roofRise, roof], 
 }
 
 export const buildingAnchors = [
-  { id: 'church', x: 12, z: -64, width: 8.8, depth: 14, yaw: -.035, wallHeight: 7.0, roofRise: 2.6, roof: 'gable', towerHeight: 13.1, spireHeight: 5.7, kind: 'church', replacementCandidate: true },
+  { id: 'church', x: 12, z: -64, width: 8.8, depth: 14, yaw: -.035, wallHeight: 7.0, roofRise: 2.6, roof: 'gable', towerHeight: 13.3, spireHeight: 7.0, kind: 'church', replacementCandidate: true },
   ...streetHouses.map((row) => houseAnchor(row, 'house')),
   ...backgroundHouses.map((row) => houseAnchor(row, 'background')),
 ];

@@ -89,7 +89,7 @@ function addCypress(scene, x, z, height, breadth, seed, name) {
 }
 
 const cypresses = [
-  [-5.55, 101.8, 12.1, 1.85, 0.35, 'Foreground cypress'],
+  [-4.95, 68, 12.25, 1.57, 0.35, 'Foreground cypress'],
   [16.5, 64, 7.1, 0.91, 1.68, 'East cypress'],
   [-36, -24, 6.5, 0.85, 0.85, 'West cypress'],
   [31, -86, 7.4, 0.88, 4.82, 'Outskirts cypress'],

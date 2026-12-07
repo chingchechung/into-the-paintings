@@ -37,15 +37,16 @@ export function createNavigation(camera, canvas, walkingSurface, groundY) {
   function accelerating() { return held(...shiftKeys); }
 
   function walk(delta, forward, right, accelerated = false) {
-    if (!forward && !right) return;
+    if (!forward && !right) return false;
     const [dx, dz] = walkingDelta(yaw, forward, right, delta, accelerated);
     camera.position.fromArray(walkingSurface.move(camera.position.x, camera.position.z, dx, dz));
+    return true;
   }
 
   function update(delta) {
     const forward = Number(held('KeyW', 'ArrowUp')) - Number(held('KeyS', 'ArrowDown'));
     const right = Number(held('KeyD', 'ArrowRight')) - Number(held('KeyA', 'ArrowLeft'));
-    walk(delta, forward, right, accelerating());
+    return walk(delta, forward, right, accelerating());
   }
 
   window.addEventListener('keydown', (event) => {

@@ -6,7 +6,7 @@ import { HILLSIDE_START, PLAYER, VILLAGE_ENTRY } from '../src/world/config.js';
 import { landscapeColliders } from '../src/world/landscape.js';
 import { addRoads, roadEdges, roadLift, roadNodes, routes } from '../src/world/roads.js';
 import { addTerrain, bounds, groundY, terrainGrid } from '../src/world/terrain.js';
-import { buildingColliders } from '../src/world/village.js';
+import { buildingAnchors, buildingColliders } from '../src/world/village.js';
 import { createWalkingSurface, walkingDelta, walkingSpeed } from '../src/world/walking.js';
 
 const close = (actual, expected, tolerance = 1e-6) => assert.ok(Math.abs(actual - expected) < tolerance, `${actual} ≈ ${expected}`);
@@ -59,6 +59,32 @@ test('the road graph is connected with two branches and exactly two transverse s
   }
   assert.equal(connected.size, Object.keys(roadNodes).length);
   assert.equal(roadEdges.length, 9);
+});
+
+test('the composition preserves five replacement candidates and clear road shoulders', () => {
+  assert.equal(buildingAnchors.length, 31);
+  assert.deepEqual(buildingAnchors.filter((anchor) => anchor.replacementCandidate).map((anchor) => anchor.id).sort(), [
+    'church', 'east-branch-house', 'first-cross-house', 'second-cross-house', 'west-branch-house',
+  ]);
+  for (const [name, { points, width }] of Object.entries(routes)) {
+    const shoulder = width / 2 - PLAYER.radius;
+    for (let index = 1; index < points.length; index += 1) {
+      const [x, z] = points[index - 1];
+      const [nextX, nextZ] = points[index];
+      const dx = nextX - x;
+      const dz = nextZ - z;
+      const length = Math.hypot(dx, dz);
+      const samples = Math.max(1, Math.ceil(length / 0.5));
+      for (let sample = 0; sample <= samples; sample += 1) {
+        const fraction = sample / samples;
+        for (const offset of [-shoulder, shoulder]) {
+          const sampleX = x + fraction * dx + offset * dz / length;
+          const sampleZ = z + fraction * dz - offset * dx / length;
+          assert(walkingSurface.canStand(sampleX, sampleZ), `${name} shoulder at ${sampleX},${sampleZ}`);
+        }
+      }
+    }
+  }
 });
 
 test('the player can walk every route in both directions, grounded throughout each traverse', () => {
@@ -119,7 +145,7 @@ test('ordinary and Shift paces normalize diagonals and give the expected descent
   const points = routes.descent.points;
   const length = points.slice(1).reduce((sum, [x, z], index) =>
     sum + Math.hypot(x - points[index][0], z - points[index][1]), 0);
-  for (const [accelerated, speed, seconds] of [[false, 3.8, 35.5], [true, 5.7, 23.7]]) {
+  for (const [accelerated, speed, seconds] of [[false, 3.8, 26.8], [true, 5.7, 17.9]]) {
     close(walkingSpeed(accelerated), speed);
     for (const right of [0, 1]) {
       close(Math.hypot(...walkingDelta(0.6, 1, right, 0.1, accelerated)), speed * 0.1);

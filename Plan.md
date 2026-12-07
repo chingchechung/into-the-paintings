@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 1 accepted. Phase 2 authorized on 2026-12-06 and the Phase 2.1 navigation and data refinements authorized on 2026-12-07 (Asia/Taipei).
+**Status:** Phase 2 and 2.1 accepted at Gate 2. Phase 3 authorized on 2026-12-07 (Asia/Taipei).
 
-**Current review gate:** Gate 2. See `AGENTS.md` for the active scope.
+**Current review gate:** Gate 3. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -212,7 +212,7 @@ Keep the ground readable at night with a coherent cool blue ambient environment 
 - The fixed view should be repeatable within the agreed aspect ratio. Decide how to handle marker/UI visibility during composition viewing; do not silently disable educational functionality.
 - Optional original painting comparison: only a rights-cleared file, credit and dismissible overlay; not a prerequisite for initial camera functionality.
 
-**Future Phase 3 camera strategy C.** Use one continuous 3D world. Start with a composed 3D Original Painting View that closely resembles *The Starry Night*, then blend smoothly to a distinct Walking View camera on the first deliberate movement input. Start moving immediately and use a provisional camera blend of about 1–2 seconds, subject to visual review. Original Painting View return restores the canonical position, orientation, FOV and painting-view state. Keep the same world, buildings, terrain scale and celestial directions throughout the transition. Phase 3 will review village proportions, church visibility, cypress placement, camera parameters and composition.
+**Phase 3 camera strategy C.** Use one continuous 3D world. Start with a composed 3D Original Painting View that closely resembles *The Starry Night*, then blend smoothly to a distinct Walking View camera on the first deliberate movement input. Start moving immediately and use a provisional camera blend of about 1–2 seconds, subject to visual review. Original Painting View return restores the canonical position, orientation, FOV and painting-view state. Keep the same world, buildings, terrain scale and celestial directions throughout the transition. Phase 3 reviews village proportions, church visibility, cypress placement, camera parameters and composition.
 
 ### 6.2 Navigation and accessibility
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The 2026-12-07 instruction authorizes Phase 2.1 refinements on the existing PR #3 branch.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 3 composition and camera work.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -294,7 +294,7 @@ Build a single local static comparison site for A/B/C using the decisions in Sec
 
 **Gate 1:** approve a sky implementation and renderer, appearance/motion targets and measurable performance budget; unresolved options are documented.
 
-### Phase 2 — Terrain, road graph, simplified town and navigation (current)
+### Phase 2 — Terrain, road graph, simplified town and navigation (accepted)
 
 Create a coherent metric world from approved terrain approach, continuous downhill path, two branches and two cross streets. Add simplified volume proxies for town/landmarks, collision and player/camera controls. Integrate the accepted sky. Validate road slopes, grounding, walking route timing, hill-to-town travel and upward viewing, accessible terrain boundaries and safe reset. Use versioned layouts/config; distinguish visual background and walkable mesh.
 
@@ -302,7 +302,7 @@ Phase 2.1 adds the approved movement paces and preserves the verified IGN source
 
 **Gate 2:** approve layout, walkability, scale, road simplicity, and terrain/sky integration via actual browser traversal. No extensive detailed buildings before this gate.
 
-### Phase 3 — Original Painting View and artistic composition (not authorized)
+### Phase 3 — Original Painting View and artistic composition (current)
 
 Tune camera, foreground cypress, mountain silhouettes, skyline and sky composition using a reference artwork and approved rights. Apply the approved camera strategy C described in Section 6.1. Preserve future education state via clear interfaces, compare screenshots at reference aspect ratio and other supported layouts, and test starting movement and reset from multiple street/hill points.
 
@@ -360,9 +360,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 2.1 task
+## 11. Immediate Phase 3 task
 
-1. Verify the existing draft PR #3 and its branch `feature/phase-2-terrain`. Preserve local work.
-2. Verify the approved walking paces, continuous navigation, camera reset, exact local IGN copy and portability. Record the future camera and modeling decisions.
-3. Push to the same branch and update draft PR #3. Report measured results in Traditional Chinese and stop at Gate 2 for instructor review of the complete walk.
+1. Verify merged PR #3 and current `main`, preserve local work and the IGN snapshot, and use `feature/phase-3-composition`.
+2. Capture the Phase 2.1 baseline, compare at least three rendered studies and implement camera strategy C. Preserve the accepted navigation and sky. Record proposed composition, camera and replacement transforms for instructor review.
+3. Verify the site, publish a draft PR and stop at Gate 3. Include the detailed visual comparison, camera behavior and test results in the Traditional Chinese handoff.
 
