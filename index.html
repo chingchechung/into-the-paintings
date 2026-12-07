@@ -49,8 +49,8 @@
           <details id="settings">
             <summary>Settings</summary>
             <div class="settings-panel">
-              <label><input id="animate" type="checkbox"> Animation on</label>
-              <label class="stack" for="speed"><span>Animation speed <output id="speed-value" for="speed">1×</output></span>
+              <label><input id="animate" type="checkbox"> Sky animation</label>
+              <label class="stack" for="speed"><span>Sky animation speed <output id="speed-value" for="speed">1×</output></span>
                 <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
               </label>
               <button type="button" id="freeze">Freeze at first frame</button>
@@ -61,6 +61,26 @@
               </select>
               <label><input id="composition" type="checkbox"> 1250 × 1000 frame</label>
               <label><input id="diagnostics-toggle" type="checkbox"> Show diagnostics</label>
+              <label><input id="environment-motion" type="checkbox"> Environment motion</label>
+              <label><input id="sound" type="checkbox"> Environment sound</label>
+              <label class="stack" for="volume"><span>Volume <output id="volume-value" for="volume">55%</output></span>
+                <input id="volume" type="range" min="0" max="100" step="1" value="55">
+              </label>
+              <p id="sound-status" role="status" hidden></p>
+              <div id="art-review-controls" hidden>
+                <label for="lighting">Lighting comparison</label>
+                <select id="lighting">
+                  <option value="baseline">Phase 5.4</option>
+                  <option value="l1">L1 · Subtle Night</option>
+                  <option value="l2">L2 · Warm Village</option>
+                  <option value="l3">L3 · Artistic Night</option>
+                </select>
+                <label for="sky-art">Hybrid C sky comparison</label>
+                <select id="sky-art">
+                  <option value="original">Accepted panorama</option>
+                  <option value="study">Crescent and upper sky study</option>
+                </select>
+              </div>
               <a id="backend-link" href="?backend=webgpu">Try C / WebGPU</a>
             </div>
           </details>

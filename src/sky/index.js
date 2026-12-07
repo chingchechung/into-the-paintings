@@ -7,6 +7,7 @@ export async function createSky(scene, { useTSL, initialMode }) {
   let hybrid;
   let panoramaRequest;
   let mode = initialMode;
+  let art = 'original';
   let selection = 0;
   const materials = useTSL ? {} : { B: makeProceduralMaterial() };
   const control = new MeshBasicMaterial({ color: 0x182951, side: BackSide, depthWrite: false, toneMapped: false, fog: false });
@@ -38,14 +39,25 @@ export async function createSky(scene, { useTSL, initialMode }) {
     if (request !== selection) return false;
     dome.material = nextMode === 'solid' ? control : materials[nextMode];
     mode = nextMode;
+    setArt(art);
+    return true;
+  }
+
+  function setArt(value) {
+    if (value !== 'original' && value !== 'study') return false;
+    art = value;
+    const enabled = Number(art === 'study');
+    if (materials.C?.uniforms) materials.C.uniforms.uArtStudy.value = enabled;
+    hybrid?.setArt(enabled);
     return true;
   }
 
   await setMode(initialMode);
   return {
     get mode() { return mode; },
+    get art() { return art; },
     get textureSize() { return texture ? [texture.image.width, texture.image.height] : [0, 0]; },
-    setMode,
+    setMode, setArt,
     update(camera, seconds, detail) {
       dome.position.copy(camera.position);
       const uniforms = dome.material.uniforms;

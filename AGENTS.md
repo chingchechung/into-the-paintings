@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 5.3 CORRECTIONS AND PHASE 5.4 SURFACES.** The instructor passed eleven of twelve Phase 5.3 checks, with the foreground cypress still pending. Shorten its exposed trunk with reviewed lower-crown geometry, increase grass and flower coverage with ground materials and selective instancing, and refine ground, road, farmland and mountain surfaces. Preserve the five detailed buildings, accepted general vegetation, camera, road graph, terrain heights, sky, lighting and IGN data. Continue `feature/phase-5-environment` and draft PR #6. Stop at Phase 5.4. Phase 5.5 lighting, Phase 5.6 animation and sound, and Phase 6 require separate authorization.
+**CURRENT SCOPE — PHASE 5.5–5.6 ENVIRONMENT FINISHING.** The instructor accepted all eleven Phase 5.4 checks at `d6450752644a9892560c0a205adaf58f8512eb95`, including the previous cypress and vegetation-coverage requests. Compare bounded night-lighting and sky studies, add historically inspired village lanterns, and integrate subtle environmental animation and optional audio. Preserve the accepted model bytes, vegetation placements, terrain, roads, camera, sky architecture, IGN ridge data and five open areas. Continue `feature/phase-5-environment` and draft PR #6. Stop at Gate 5 for instructor review. Phase 6, Phase 7 and merging remain outside this authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -114,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 5.3 correction and Phase 5.4 checklist
+## 10. Phase 5.5–5.6 checklist
 
-- Verify draft PR #6 and archive the reviewed baseline `e2cb9ce2956a01103fcd7ead8fb5b72b04874004`. Record the eleven passed checks and the unresolved cypress correction.
-- Keep the cypress anchor, upper crown and apex. Compare two or three original lower crowns, audit low-height geometry and protect movement outside the dense foliage.
-- Apply original, local, shared ground materials with a usable fallback and retained coverage in Low. Verify road alignment and heights, doorway and paving clearance, both experimental backends, and unmodified accepted model and DEM hashes.
-- Record regeneration, composition and material comparisons, counts and performance for both quality settings. Update existing draft PR #6 and stop at Phase 5.4 with the Traditional Chinese checklist.
+- Freeze the accepted Phase 5.4 build and run the matched baseline checks. Record all eleven passes and resolution of the earlier cypress and vegetation requests.
+- Compare L1–L3 with Phase 5.4. Verify fixture clearance, bounded local-light cost, stable camera and celestial directions, and preservation of the accepted panorama. Record references and artistic choices.
+- Verify shared environmental motion, opt-in sound and movement-only footsteps independently of gameplay collision. Test both quality settings and the existing experimental renderer paths. Check the five detailed model pairs, foreground tree pair, four ground textures, and DEM SHA-256.
+- Capture paired real scenes, resource and movement measurements and the final Traditional Chinese checklist. Update the title and body of draft PR #6 and stop at Gate 5.
 

@@ -1,5 +1,5 @@
 import { DoubleSide, MeshBasicNodeMaterial, MeshLambertNodeMaterial } from 'three/webgpu';
-import { attribute, cameraPosition, distance, float, max, mix, positionLocal, sin, smoothstep, texture, vec2, vec3, vec4 } from 'three/tsl';
+import { attribute, cameraPosition, distance, float, materialColor, max, mix, positionLocal, sin, smoothstep, texture, vec2, vec3, vec4 } from 'three/tsl';
 
 export function nodeSurfaces(textures, bounds, images) {
   const { minX, minZ, width, depth } = bounds;
@@ -35,6 +35,6 @@ export function nodeSurfaces(textures, bounds, images) {
   const ridgeTone = float(.965).add(stratum.mul(.026)).add(rock.mul(.060));
   const ridge = new MeshBasicNodeMaterial({ vertexColors: true, fog: false, side: DoubleSide });
   ridge.name = 'Ground materials · ridge (TSL)';
-  ridge.colorNode = vec4(vec3(ridgeTone), 1);
+  ridge.colorNode = vec4(vec3(ridgeTone).mul(materialColor.rgb), 1);
   return { ground, road, ridge };
 }

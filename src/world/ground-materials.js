@@ -137,6 +137,7 @@ export function createGroundMaterials({ terrain, roads, ridges }, {
       // Paint only, with the same mesh instances, terrain query, and road clip.
       terrain.material = materials.ground;
       roads.material = materials.road;
+      materials.ridge.color.copy(ridges[0].material.color);
       for (const ridge of ridges) ridge.material = materials.ridge;
       for (const material of original) {
         material.map?.dispose();

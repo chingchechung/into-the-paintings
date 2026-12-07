@@ -1,16 +1,18 @@
 import {
   Box3, Color, DirectionalLight, Group, HemisphereLight, Mesh, MeshBasicMaterial, PerspectiveCamera,
-  PlaneGeometry, Scene, Vector3, WebGLRenderer,
+  PlaneGeometry, PointLight, Scene, Vector3, WebGLRenderer,
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { loadForegroundTree } from './world/foreground-tree.js';
 import { addNightLights } from './world/lighting.js';
+import { createLanternModel } from './world/lanterns.js';
 import { createPlantLibrary } from './world/plant-geometry.js';
 
 const names = {
   'foreground-cypress': 'Foreground cypress', cypress: 'General cypress', olive: 'Olive tree', grass: 'Grass tuft',
   poppy: 'Field poppies', flowers: 'Pale flowering groundcover', lavender: 'Lavender-like plant', rosemary: 'Rosemary-like shrub',
   flowerpot: 'Terracotta flowers', wheat: 'Wheat stems', stone: 'Limestone rubble', bench: 'Stone bench',
+  lantern: 'Village wall lantern',
 };
 const views = {
   elevated: [.63, .51, .74], front: [0, .06, 1], side: [1, .06, 0], rear: [0, .06, -1], low: [.38, -.20, .91],
@@ -42,7 +44,11 @@ function start() {
   const controls = new OrbitControls(camera, canvas);
   controls.listenToKeyEvents(canvas);
   const library = createPlantLibrary();
+  const lampLight = new PointLight(0xffc486, .72, 3.2, 2);
+  lampLight.position.set(.12, .035, .68);
+  night.add(lampLight);
   let foreground;
+  let lantern;
   let bounds;
   let request = 0;
   let frame;
@@ -73,6 +79,7 @@ function start() {
   function illuminate() {
     night.visible = lighting.value === 'night';
     neutral.visible = !night.visible;
+    lampLight.visible = select.value === 'lantern';
     scene.background = new Color(night.visible ? 0x354460 : 0x7b8585);
     floor.material.color.copy(scene.background);
     render();
@@ -96,6 +103,16 @@ function start() {
       if (selected === 'foreground-cypress') {
         foreground ??= loadForegroundTree();
         ({ scene: object, triangles } = await foreground);
+      } else if (selected === 'lantern') {
+        if (!lantern) {
+          const { frame, pane, ironMaterial, glassMaterial } = createLanternModel();
+          lantern = new Group();
+          lantern.add(new Mesh(frame, ironMaterial), new Mesh(pane, glassMaterial));
+          lantern.position.y = .427;
+        }
+        object = lantern;
+        triangles = lantern.children.reduce((sum, { geometry }) =>
+          sum + (geometry.index?.count ?? geometry.getAttribute('position').count) / 3, 0);
       } else {
         const { geometry, material } = library[selected];
         object = new Mesh(geometry, material);
@@ -109,10 +126,11 @@ function start() {
       $('geometry').textContent = `${triangles.toLocaleString('en')} triangles`;
       status.hidden = true;
       inspector.dataset.ready = 'true';
+      lampLight.visible = selected === 'lantern';
     } catch (error) {
       foreground = undefined;
       if (token !== request) return;
-      status.textContent = 'The cypress could not be loaded. Choose another plant or reload to try again.';
+      status.textContent = 'This asset could not be opened. Choose another asset or reload to try again.';
       status.setAttribute('data-error', '');
       console.warn(error.message);
     }

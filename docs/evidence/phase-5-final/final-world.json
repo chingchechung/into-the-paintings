@@ -1,0 +1,4438 @@
+{
+  "stage": "final",
+  "capturedAt": "2026-12-07T09:01:11.637Z",
+  "browser": "158.0.8127.108",
+  "shots": {
+    "painting-1250": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "fov": 49.5,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "PAINTING_VIEW",
+      "drawCalls": 144,
+      "triangles": 219125,
+      "firstRenderMs": 1130.3999999761581,
+      "firstSubmitMs": 532.5,
+      "architectureReadyMs": 1691.3999999761581,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 1373.5,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 112.39999997615814,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 15.300000071525574,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 241.89999997615814,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "painting-1920": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "fov": 49.5,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "PAINTING_VIEW",
+      "drawCalls": 146,
+      "triangles": 224809,
+      "firstRenderMs": 308.3000000715256,
+      "firstSubmitMs": 218.10000002384186,
+      "architectureReadyMs": 556.6000000238419,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 440.89999997615814,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 58.90000009536743,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 29.899999976158142,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 131.39999997615814,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "painting-1920-low": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "fov": 49.5,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1382,
+        777
+      ],
+      "pixelRatio": 0.72,
+      "cameraMode": "PAINTING_VIEW",
+      "drawCalls": 144,
+      "triangles": 188758,
+      "firstRenderMs": 455.5,
+      "firstSubmitMs": 288.60000002384186,
+      "architectureReadyMs": 670.3999999761581,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 629.2999999523163,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 156.29999995231628,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 50.89999997615814,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 172.59999990463257,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "low",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 418,
+          "batches": 75,
+          "triangles": 84239,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "downhill": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          3.700129458509706,
+          11.559999999999999,
+          62
+        ],
+        "yaw": 0.01,
+        "pitch": 0.09
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 138,
+      "triangles": 203893,
+      "firstRenderMs": 448.2999999523163,
+      "firstSubmitMs": 295.2999999523163,
+      "architectureReadyMs": 739.5999999046326,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 732.5,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 149.90000009536743,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 36.700000047683716,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 282.60000002384186,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "entry": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          0,
+          1.5939411333203313,
+          -18
+        ],
+        "yaw": 0,
+        "pitch": 0.13
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 99,
+      "triangles": 156606,
+      "firstRenderMs": 479.2999999523163,
+      "firstSubmitMs": 268.59999990463257,
+      "architectureReadyMs": 1029.2000000476837,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 747.3999999761581,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 167.39999997615814,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 111.10000002384186,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 266.6999999284744,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "left": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -22,
+          1.5961006692051884,
+          -60
+        ],
+        "yaw": -0.1,
+        "pitch": 0.13
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 57,
+      "triangles": 109107,
+      "firstRenderMs": 389.7999999523163,
+      "firstSubmitMs": 280.7999999523163,
+      "architectureReadyMs": 595.7000000476837,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 588.7999999523163,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 90.60000002384186,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 38.10000002384186,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 197.69999992847443,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "right": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          22,
+          1.4969535833597183,
+          -60
+        ],
+        "yaw": 0.2,
+        "pitch": 0.13
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 60,
+      "triangles": 117832,
+      "firstRenderMs": 425.5,
+      "firstSubmitMs": 293.2999999523163,
+      "architectureReadyMs": 684.2000000476837,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 638.6000000238419,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 109.60000002384186,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 47.699999928474426,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 211.70000004768372,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "cross1": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -12,
+          1.3047895169258117,
+          -49
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.15
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 72,
+      "triangles": 136842,
+      "firstRenderMs": 517,
+      "firstSubmitMs": 364.2999999523163,
+      "architectureReadyMs": 925,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 895.1000000238419,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 221.69999992847443,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 105.39999997615814,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 376.7999999523163,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "cross2": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          12,
+          1.6231676785647868,
+          -82
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": 0.15
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 81,
+      "triangles": 126852,
+      "firstRenderMs": 368.7000000476837,
+      "firstSubmitMs": 253,
+      "architectureReadyMs": 568.6000000238419,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 561.4000000953674,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 118.69999992847443,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 54.60000002384186,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 191.39999997615814,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "church": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          25.6,
+          1.5524366676807402,
+          -48
+        ],
+        "yaw": 0.85,
+        "pitch": 0.42
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 86,
+      "triangles": 140593,
+      "firstRenderMs": 388.2000000476837,
+      "firstSubmitMs": 279.7000000476837,
+      "architectureReadyMs": 578,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 574.3999999761581,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 91.20000004768372,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 40,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 184.89999997615814,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "church-entry": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          12.6,
+          1.3786490273475644,
+          -50.7
+        ],
+        "yaw": 0.0949517063427563,
+        "pitch": 0.11314059443029267
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 64,
+      "triangles": 121790,
+      "firstRenderMs": 466.2000000476837,
+      "firstSubmitMs": 301,
+      "architectureReadyMs": 992.2000000476837,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 670.1000000238419,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 117.19999992847443,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 50.799999952316284,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 202.60000002384186,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "church-entry-low": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          12.6,
+          1.3786490273475644,
+          -50.7
+        ],
+        "yaw": 0.0949517063427563,
+        "pitch": 0.11314059443029267
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1382,
+        777
+      ],
+      "pixelRatio": 0.72,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 64,
+      "triangles": 108305,
+      "firstRenderMs": 418.2000000476837,
+      "firstSubmitMs": 264,
+      "architectureReadyMs": 677.5,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 646.7000000476837,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 220.30000007152557,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 36.700000047683716,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 227.10000002384186,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "low",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 418,
+          "batches": 75,
+          "triangles": 84239,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "detailed-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -20.8,
+          1.2835648822784425,
+          -42.5
+        ],
+        "yaw": 1.9225106625708965,
+        "pitch": 0.11159471545840054
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 42,
+      "triangles": 89741,
+      "firstRenderMs": 345.5,
+      "firstSubmitMs": 241.09999990463257,
+      "architectureReadyMs": 483,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 476.40000009536743,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 48.799999952316284,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 15.600000023841858,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 129.39999997615814,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "simplified-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -21.9,
+          1.7529906668514013,
+          -70.05
+        ],
+        "yaw": 1.7000713308430382,
+        "pitch": 0.05596353223213596
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 36,
+      "triangles": 86269,
+      "firstRenderMs": 300.7999999523163,
+      "firstSubmitMs": 193.10000002384186,
+      "architectureReadyMs": 433.09999990463257,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 425.7999999523163,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 50.699999928474426,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 13.699999928474426,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 123.60000002384186,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "windows-and-paving": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -23,
+          1.763086416721344,
+          -68.4
+        ],
+        "yaw": 1.194835372923591,
+        "pitch": -0.09300689403270959
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 33,
+      "triangles": 85998,
+      "firstRenderMs": 344.10000002384186,
+      "firstSubmitMs": 234.5,
+      "architectureReadyMs": 491.40000009536743,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 483,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 90.19999992847443,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 16.600000023841858,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 137.5,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "olive-grove": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -13,
+          14.228786811828616,
+          81
+        ],
+        "yaw": 0.8760580505981934,
+        "pitch": -0.02409131196484535
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 71,
+      "triangles": 131285,
+      "firstRenderMs": 299.2999999523163,
+      "firstSubmitMs": 207.69999992847443,
+      "architectureReadyMs": 463.7000000476837,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 462.60000002384186,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 97.10000002384186,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 15.300000071525574,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 161.79999995231628,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "olive-grove-low": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          -13,
+          14.228786811828616,
+          81
+        ],
+        "yaw": 0.8760580505981934,
+        "pitch": -0.02409131196484535
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1382,
+        777
+      ],
+      "pixelRatio": 0.72,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 70,
+      "triangles": 112355,
+      "firstRenderMs": 283.5,
+      "firstSubmitMs": 198.70000004768372,
+      "architectureReadyMs": 399.7999999523163,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 401.60000002384186,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 41.5,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 12.099999904632568,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 116.80000007152557,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "low",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 418,
+          "batches": 75,
+          "triangles": 84239,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "wildflowers": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          3,
+          10.867692337036132,
+          57
+        ],
+        "yaw": 0.5191461142465229,
+        "pitch": -0.3873657166896551
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 128,
+      "triangles": 192365,
+      "firstRenderMs": 320.5,
+      "firstSubmitMs": 208.5,
+      "architectureReadyMs": 438.1999999284744,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 433,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 58.59999990463257,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 14.399999976158142,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 111.30000007152557,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "outskirts": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          53,
+          2.1373228347301483,
+          -30
+        ],
+        "yaw": 0.85,
+        "pitch": 0.085
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 112,
+      "triangles": 171843,
+      "firstRenderMs": 287.60000002384186,
+      "firstSubmitMs": 200.39999997615814,
+      "architectureReadyMs": 411,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 412.3000000715256,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 46.299999952316284,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 15.200000047683716,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 123.29999995231628,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "rear": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          3.9231393722735968,
+          8.931712657349534,
+          43
+        ],
+        "yaw": 3.141592653589793,
+        "pitch": 0.52
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 29,
+      "triangles": 97438,
+      "firstRenderMs": 303.5,
+      "firstSubmitMs": 195.39999997615814,
+      "architectureReadyMs": 418.39999997615814,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 412.7999999523163,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 43.10000002384186,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 14.399999976158142,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 108.09999990463257,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    },
+    "zenith": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "time": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          0,
+          1.2901234245300293,
+          -49
+        ],
+        "yaw": 0,
+        "pitch": 1.5702963267948966
+      },
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "cameraMode": "WALKING_VIEW",
+      "drawCalls": 41,
+      "triangles": 104112,
+      "firstRenderMs": 274.7999999523163,
+      "firstSubmitMs": 189.29999995231628,
+      "architectureReadyMs": 484.59999990463257,
+      "textureMiB": 42.666666666666664,
+      "environment": {
+        "readyMs": 485.7999999523163,
+        "materials": {
+          "status": "ready",
+          "elapsedMs": 48,
+          "houses": 26,
+          "texturedHouses": 26,
+          "materialCount": 14,
+          "roles": [
+            "limestone",
+            "plaster_weathered",
+            "roof_tile",
+            "timber",
+            "dark",
+            "stone_trim",
+            "shutter_blue",
+            "glass",
+            "plaster_ochre",
+            "plaster",
+            "shutter",
+            "shutter_oxblood",
+            "shutter_charcoal",
+            "glow"
+          ],
+          "batches": 16,
+          "uniqueTextures": 15,
+          "textureBodyBytes": 165941,
+          "estimatedTextureBytes": 1310700,
+          "missingTextures": []
+        },
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "ground": {
+          "status": "ready",
+          "elapsedMs": 14.299999952316284,
+          "uniqueTextures": 4,
+          "textureBodyBytes": 776421,
+          "estimatedTextureBytes": 2446672,
+          "missingTextures": []
+        },
+        "cypress": {
+          "status": "detailed",
+          "triangles": 9314,
+          "elapsedMs": 209.70000004768372,
+          "bodyBytes": 347980,
+          "transferBytes": 348280
+        },
+        "vegetation": {
+          "quality": "review",
+          "categories": {
+            "cypress": 6,
+            "olive": 32,
+            "grass": 390,
+            "flowers": 81,
+            "stone": 57,
+            "poppy": 65,
+            "rosemary": 93,
+            "lavender": 28,
+            "wheat": 44,
+            "flowerpot": 9,
+            "bench": 1,
+            "foreground-cypress": 1
+          },
+          "regions": {
+            "B": 184,
+            "C": 58,
+            "D": 98,
+            "F": 41,
+            "G": 314,
+            "A": 48,
+            "E": 64
+          },
+          "materialCount": 2,
+          "total": 807,
+          "visible": 807,
+          "batches": 77,
+          "triangles": 121214,
+          "colliders": 45
+        }
+      },
+      "lighting": {
+        "preset": "l2",
+        "fogDensity": 0.00403,
+        "globalLights": 3,
+        "totalLights": 9,
+        "activeLights": 9,
+        "activeLocalLights": 6,
+        "lanterns": 7,
+        "lanternTriangles": 3052,
+        "lanternDraws": 2,
+        "shadows": 0,
+        "local": [
+          {
+            "id": "approach-west-house",
+            "position": [
+              -15.128015797321122,
+              2.7891424777098703,
+              -13.267399384464117
+            ],
+            "color": 16761990,
+            "intensity": 12,
+            "range": 8.1
+          },
+          {
+            "id": "west-branch-house",
+            "position": [
+              -25.272478178295998,
+              2.694206377506657,
+              -41.98291416644681
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-branch-house",
+            "position": [
+              25.81186417017817,
+              2.706833080531433,
+              -41.80554058795714
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "church",
+            "position": [
+              13.35570753245342,
+              2.85827928405878,
+              -56.137744783686486
+            ],
+            "color": 16760709,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "cross-east-house",
+            "position": [
+              10.651598556920204,
+              2.6960617227236736,
+              -85.57214883793162
+            ],
+            "color": 16761990,
+            "intensity": 10.5,
+            "range": 8.1
+          },
+          {
+            "id": "east-lane-house window",
+            "position": [
+              25.845144584847997,
+              1.708380076645207,
+              -57.537331484316475
+            ],
+            "color": 16759935,
+            "intensity": 5.5,
+            "range": 5.4
+          }
+        ]
+      },
+      "audio": {
+        "enabled": false,
+        "volume": 0.55,
+        "visible": true,
+        "suspended": false,
+        "playing": false,
+        "status": "off",
+        "footsteps": 0,
+        "lastSurface": null,
+        "ambienceSources": 0,
+        "activeSteps": 0,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 0,
+        "startupMs": null
+      }
+    }
+  }
+}

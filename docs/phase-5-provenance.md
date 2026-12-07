@@ -1,4 +1,4 @@
-# Phase 5 vegetation and material provenance
+# Phase 5 environment asset provenance
 
 Research references were consulted on 2026-12-07 (Asia/Taipei) for growth habit, season and regional setting. The source pages provide historical context. The GLB textures, encoded geometry and rendered evidence are original project work. See the existing research register for the site's geography and earlier art and architecture references. [Phase 0 source register](research/SOURCE_REGISTER.md)
 
@@ -21,3 +21,6 @@ Research references were consulted on 2026-12-07 (Asia/Taipei) for growth habit,
 | IGN and sky | Existing Phase 2 IGN derivative and authored sky resources retain their earlier provenance. Geographic source stays local and ignored. [Geography](phase-2-geographic-data.md) · [Sky](phase-1-provenance.md) |
 | Phase 5.4 ground surfaces | Original generated texture pixels and authored regional masks. No museum or planning document pixels enter the terrain textures. [Texture generator, roles and hashes](phase-5.4-ground-materials.md) |
 | Revised cypress and supplemental vegetation | Candidate lower crowns derive from the original Phase 5.3 Blender pipeline and packed local maps. Supplemental plants reuse the approved procedural assets. [Cypress candidate and transition record](phase-5.3-refinement.md) |
+| Wall lantern and local light | Original procedural iron framework and graded pane geometry. Research uses MuMa's historical survey and the Cnam atlas catalogue as references. No reference pixels or models ship. [Historical sources, model signatures and placements](phase-5.5-lighting-atmosphere.md#wall-lantern-design-placement-and-light) |
+| Wind and sky study | Original render code applied to accepted plant geometry and the unchanged panorama. The existing sky asset retains its provenance and SHA-256. [Motion](phase-5.6-environment-animation.md) · [Sky study](phase-5.5-lighting-atmosphere.md#bounded-sky-study) |
+| Environmental sound | Original deterministic synthesis of wind, insects, foliage and three surface classes of footsteps. The browser produces all samples locally. No recordings, music or external sound services are used. [Synthesis and redistribution basis](phase-5.6-audio.md) |

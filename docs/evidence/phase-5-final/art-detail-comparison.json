@@ -1,0 +1,163 @@
+{
+  "browser": "158.0.8127.108",
+  "capturedAt": "2026-12-07T09:01:39.629Z",
+  "motion": [
+    {
+      "view": "wildflowers",
+      "times": [
+        {
+          "time": 0,
+          "differenceFromZero": {
+            "fraction": 0,
+            "averageMaxChannel": 0
+          }
+        },
+        {
+          "time": 1.7,
+          "differenceFromZero": {
+            "fraction": 0.009669174382716049,
+            "averageMaxChannel": 0.16182002314814814
+          }
+        },
+        {
+          "time": 3.6,
+          "differenceFromZero": {
+            "fraction": 0.01128954475308642,
+            "averageMaxChannel": 0.20265817901234567
+          }
+        }
+      ]
+    },
+    {
+      "view": "olive-grove",
+      "times": [
+        {
+          "time": 0,
+          "differenceFromZero": {
+            "fraction": 0,
+            "averageMaxChannel": 0
+          }
+        },
+        {
+          "time": 1.7,
+          "differenceFromZero": {
+            "fraction": 0.006424575617283951,
+            "averageMaxChannel": 0.14142988040123458
+          }
+        },
+        {
+          "time": 3.6,
+          "differenceFromZero": {
+            "fraction": 0.008765914351851851,
+            "averageMaxChannel": 0.20647328317901234
+          }
+        }
+      ]
+    },
+    {
+      "view": "painting-1250",
+      "times": [
+        {
+          "time": 0,
+          "differenceFromZero": {
+            "fraction": 0,
+            "averageMaxChannel": 0
+          }
+        },
+        {
+          "time": 1.7,
+          "differenceFromZero": {
+            "fraction": 0.0046136,
+            "averageMaxChannel": 0.0878304
+          }
+        },
+        {
+          "time": 3.6,
+          "differenceFromZero": {
+            "fraction": 0.0061488,
+            "averageMaxChannel": 0.1222728
+          }
+        }
+      ]
+    },
+    {
+      "view": "lantern-church",
+      "times": [
+        {
+          "time": 0,
+          "differenceFromZero": {
+            "fraction": 0,
+            "averageMaxChannel": 0
+          }
+        },
+        {
+          "time": 1.7,
+          "differenceFromZero": {
+            "fraction": 0.00004243827160493827,
+            "averageMaxChannel": 0.6660498649691358
+          }
+        },
+        {
+          "time": 3.6,
+          "differenceFromZero": {
+            "fraction": 0,
+            "averageMaxChannel": 0.1351514274691358
+          }
+        }
+      ]
+    }
+  ],
+  "sky": [
+    {
+      "view": "painting-1250",
+      "difference": {
+        "fraction": 0.0206552,
+        "averageMaxChannel": 0.1959976
+      }
+    },
+    {
+      "view": "painting-1920",
+      "difference": {
+        "fraction": 0.014578510802469136,
+        "averageMaxChannel": 0.1384399112654321
+      }
+    },
+    {
+      "view": "rear",
+      "difference": {
+        "fraction": 0.0000390625,
+        "averageMaxChannel": 0.5634630594135802
+      }
+    },
+    {
+      "view": "zenith",
+      "difference": {
+        "fraction": 0,
+        "averageMaxChannel": 0.5516859567901234
+      }
+    }
+  ],
+  "lantern": [
+    {
+      "view": "lantern-west",
+      "difference": {
+        "fraction": 0.8395187114197531,
+        "averageMaxChannel": 53.75862461419753
+      }
+    },
+    {
+      "view": "lantern-church",
+      "difference": {
+        "fraction": 0.917004726080247,
+        "averageMaxChannel": 51.568519483024694
+      }
+    },
+    {
+      "view": "lantern-entry",
+      "difference": {
+        "fraction": 0.798993537808642,
+        "averageMaxChannel": 25.029221161265433
+      }
+    }
+  ]
+}

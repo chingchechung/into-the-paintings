@@ -27,6 +27,7 @@ export function makePanoramaMaterial(texture, hybrid) {
     uniforms: {
       uPanorama: { value: texture },
       uTime: { value: 0 },
+      uArtStudy: { value: 0 },
       uMoon: { value: new Vector3(...motionAnchors.moon) },
       uVenus: { value: new Vector3(...motionAnchors.venus) },
       uEddy: { value: new Vector3(...motionAnchors.eddy) },
@@ -37,6 +38,7 @@ export function makePanoramaMaterial(texture, hybrid) {
       varying vec3 vSkyDirection;
       uniform sampler2D uPanorama;
       uniform float uTime;
+      uniform float uArtStudy;
       uniform vec3 uMoon, uVenus, uEddy;
 
       vec2 samplePosition(vec3 direction) {
@@ -47,6 +49,7 @@ export function makePanoramaMaterial(texture, hybrid) {
 
       void main() {
         vec3 direction = normalize(vSkyDirection);
+        vec3 sightline = direction;
         float glaze = 1.0;
 
         #ifdef HYBRID
@@ -70,7 +73,20 @@ export function makePanoramaMaterial(texture, hybrid) {
         // Unwrap only the gradients. Hardware RepeatWrapping filters across longitude.
         dx.x -= round(dx.x);
         dy.x -= round(dy.x);
-        gl_FragColor = vec4(textureGrad(uPanorama, uv, dx, dy).rgb * glaze, 1.0);
+        vec3 paint = textureGrad(uPanorama, uv, dx, dy).rgb * glaze;
+        #ifdef HYBRID
+          if (uArtStudy > .5) {
+            float gold = smoothstep(.035, .23, paint.r - paint.b);
+            float moon = 1.0 - smoothstep(.056, .110, distance(sightline, uMoon));
+            float venusDistance = distance(sightline, uVenus);
+            float halo = smoothstep(.016, .037, venusDistance) * (1.0 - smoothstep(.055, .103, venusDistance));
+            float farSky = max(smoothstep(.23, .82, sightline.z), smoothstep(.60, .95, sightline.y));
+            float stroke = smoothstep(.08, .35, paint.b);
+            paint *= 1.0 + moon * (.14 * gold - .032 * (1.0 - gold)) - halo * .065
+              + farSky * (.073 * stroke - .020);
+          }
+        #endif
+        gl_FragColor = vec4(paint, 1.0);
         #include <colorspace_fragment>
       }
     `,

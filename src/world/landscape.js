@@ -73,7 +73,7 @@ function cypressGeometry(height, breadth, bend, phase) {
   return gridGeometry(positions, indices, colors).toNonIndexed();
 }
 
-function addCypress(scene, x, z, height, breadth, seed, name) {
+function addCypress(scene, x, z, height, breadth, seed, name, motion) {
   const y = groundY(x, z);
   const trunk = addMesh(scene, `${name} trunk`, new THREE.CylinderGeometry(breadth * .13, breadth * .25, height * .41, 7), new THREE.MeshLambertMaterial({ color: 0x292839 }));
   trunk.position.set(x, y + height * .19, z);
@@ -89,6 +89,7 @@ function addCypress(scene, x, z, height, breadth, seed, name) {
     const leaves = addMesh(scene, `${name} crown ${index + 1}`,
       cypressGeometry(height * clump.size, breadth * clump.width, clump.bend, seed + index * 1.47), foliage);
     leaves.position.set(x + breadth * clump.x, y + height * clump.y, z + breadth * clump.z);
+    motion?.attach(leaves, 'proxy');
   });
 }
 
@@ -114,7 +115,7 @@ function addWalls(group) {
   instanceBatch(group, 'Low field boundaries', new THREE.BoxGeometry(), new THREE.MeshLambertMaterial(), masonry);
 }
 
-function addPlants(group) {
+function addPlants(group, motion) {
   const library = createPlantLibrary();
   const cells = new Map();
   for (const plant of environmentLayout.plants) {
@@ -132,18 +133,19 @@ function addPlants(group) {
       position: [x, y, z], turn: yaw, scale, tint: tone < .35 ? 0xdddfe2 : tone < .72 ? 0xffffff : 0xeceae1,
     }));
     const mesh = instanceBatch(group, `Plants ${key}`, geometry, material, parts);
+    motion?.attach(mesh, items[0].kind);
     chunks.push({ mesh, count: items.length, low: items.filter((item) => item.low).length, triangles: geometry.getAttribute('position').count / 3 });
   }
   return { chunks, materialCount: new Set(Object.values(library).map(({ material }) => material)).size };
 }
 
-export function addLandscape(group) {
+export function addLandscape(group, motion) {
   const proxy = new THREE.Group();
   proxy.name = 'Foreground cypress fallback';
   const { x, z, height, breadth, id } = foregroundCypress;
-  addCypress(proxy, x, z, height, breadth, .35, id);
+  addCypress(proxy, x, z, height, breadth, .35, id, motion);
   group.add(proxy);
-  const { chunks, materialCount } = addPlants(group);
+  const { chunks, materialCount } = addPlants(group, motion);
   addWalls(group);
   const countBy = (property) => Object.fromEntries([...Map.groupBy(environmentLayout.plants, (plant) => plant[property])]
     .map(([key, items]) => [key, items.length]));
@@ -161,6 +163,9 @@ export function addLandscape(group) {
     promise = loadForegroundTree().then(({ scene, triangles }) => {
       scene.name = 'Refined foreground cypress';
       scene.position.set(x, groundY(x, z), z);
+      if (motion) scene.traverse((mesh) => {
+        if (mesh.isMesh && mesh.material.name === 'Cypress scale foliage') motion.attach(mesh, 'foreground');
+      });
       group.add(scene);
       proxy.visible = false;
       Object.assign(cypress, { status: 'detailed', triangles });
