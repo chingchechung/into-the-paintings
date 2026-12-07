@@ -4,6 +4,8 @@ import { release, version as osVersion } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
+import { PerspectiveCamera, Vector3 } from 'three';
+import { inspectGlb } from '../scripts/architecture/inspect-glb.mjs';
 import { serveSite } from '../scripts/serve.mjs';
 import { walkingSurface } from '../src/scene.js';
 import { groundY } from '../src/world/terrain.js';
@@ -12,8 +14,8 @@ import { buildingAnchors, buildingFoundation } from '../src/world/village.js';
 
 const { values: options } = parseArgs({ options: {
   stage: { type: 'string', default: 'final' }, root: { type: 'string' },
-  baseline: { type: 'string', default: 'docs/evidence/phase-4' },
-  output: { type: 'string', default: 'docs/evidence/phase-4' },
+  baseline: { type: 'string', default: 'docs/evidence/phase-4-final' },
+  output: { type: 'string', default: 'docs/evidence/phase-4-final' },
   browser: { type: 'string' }, headed: { type: 'boolean' },
   capture: { type: 'boolean' }, measure: { type: 'boolean' },
 } });
@@ -21,11 +23,18 @@ assert(['baseline', 'final'].includes(options.stage));
 assert(!options.capture || !options.measure, 'Choose one of --capture and --measure.');
 assert(!options.browser || ['chrome', 'msedge'].includes(options.browser));
 const baseline = options.stage === 'baseline';
-const root = resolve(options.root ?? (baseline ? '.review-output/phase-4-baseline-dist' : 'dist'));
+const root = resolve(options.root ?? (baseline ? '.review-output/phase-4.4-baseline-dist' : 'dist'));
 const output = resolve(options.output);
 const fixed = { width: 1250, height: 1000 };
 const desktop = { width: 1920, height: 1080 };
-const ids = ['church', 'west-branch-house'];
+const names = {
+  church: 'Church',
+  'west-branch-house': 'West branch house',
+  'east-branch-house': 'East branch house',
+  'first-cross-house': 'First transverse-street house',
+  'second-cross-house': 'Second transverse-street house',
+};
+const ids = baseline ? Object.keys(names).slice(0, 2) : Object.keys(names);
 const mount = '/review/architecture/samples/';
 const state = (page) => page.evaluate(() => window.__skyReview.state());
 
@@ -39,8 +48,11 @@ const views = [
   { name: 'painting-1920', label: 'Original Painting View, 16:9', view: 'canonical', viewport: desktop },
   { name: 'downhill', label: 'Downhill approach', view: 'path', viewport: fixed },
   { name: 'church-side', label: 'Church side', view: 'church', viewport: fixed },
-  { name: 'roadside-house', label: 'Roadside house', view: 'left', viewport: fixed, pose: eyeLevel(-18, -39, 1.397, 0.22) },
-  { name: 'village-street', label: 'Village street', view: 'entry', viewport: desktop, pose: eyeLevel(-14, -19, -0.039, 0.16) },
+  { name: 'west-branch-house', label: names['west-branch-house'], view: 'left', viewport: fixed, pose: eyeLevel(-18, -39, 1.397, .22) },
+  { name: 'east-branch-house', label: names['east-branch-house'], view: 'right', viewport: fixed, pose: eyeLevel(19, -38, -1.352, .24) },
+  { name: 'first-cross-house', label: names['first-cross-house'], view: 'cross1', viewport: fixed, pose: eyeLevel(-14.8, -45.5, -.209, .25) },
+  { name: 'second-cross-house', label: names['second-cross-house'], view: 'cross2', viewport: fixed, pose: eyeLevel(-16.4, -79.3, -.373, .25) },
+  { name: 'village-street', label: 'Village street', view: 'entry', viewport: desktop, pose: eyeLevel(-9.5, -19, -.06, .16) },
 ];
 
 async function frame(page) {
@@ -105,17 +117,15 @@ async function openWorld(browser, url, view, viewport, intercept, backend) {
 }
 
 async function settledWorld(page) {
-  if (!baseline) {
-    await page.waitForFunction(() => window.__skyReview.state().architecture?.length === 2 &&
-      window.__skyReview.state().architecture.every((entry) => entry.status !== 'loading'));
-  }
+  await page.waitForFunction((count) => {
+    const { architecture, architectureReadyMs } = window.__skyReview.state();
+    return architecture?.length === count && Number.isFinite(architectureReadyMs);
+  }, ids.length);
   await frame(page);
   const settled = await state(page);
   assert.equal(settled.contextLost, false);
-  if (!baseline) {
-    assert.deepEqual(settled.architecture.map((entry) => entry.id).sort(), [...ids].sort());
-    assert(settled.architecture.every((entry) => entry.status === 'detailed'), JSON.stringify(settled.architecture));
-  }
+  assert.deepEqual(settled.architecture.map((entry) => entry.id).sort(), [...ids].sort());
+  assert(settled.architecture.every((entry) => entry.status === 'detailed'), JSON.stringify(settled.architecture));
   return settled;
 }
 
@@ -167,35 +177,119 @@ async function imageGrid(page, filename, panes, { columns = 2, width = 674, heig
   await writeFile(join(output, filename), Buffer.from(image, 'base64'));
 }
 
+async function inspectModels() {
+  return Promise.all(ids.map(async (id) => ({
+    id,
+    ...inspectGlb(await readFile(join(root, 'assets', 'models', `${id}.glb`))),
+  })));
+}
+
+async function compareCanonicalPixels(page, before, after) {
+  return page.evaluate(async (sources) => {
+    const [baseline, final] = await Promise.all(sources.map(async (source) => {
+      const image = new Image();
+      image.src = `data:image/jpeg;base64,${source}`;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = image.width;
+      canvas.height = image.height;
+      const context = canvas.getContext('2d');
+      context.drawImage(image, 0, 0);
+      return context.getImageData(0, 0, canvas.width, canvas.height);
+    }));
+    const { width, height } = baseline;
+    const threshold = 16;
+    const upperRows = Math.floor(height * .58);
+    let upperChanged = 0;
+    let changed = 0;
+    const bounds = [width, height, -1, -1];
+    for (let index = 0; index < width * height; index += 1) {
+      const offset = index * 4;
+      const difference = Math.max(
+        Math.abs(baseline.data[offset] - final.data[offset]),
+        Math.abs(baseline.data[offset + 1] - final.data[offset + 1]),
+        Math.abs(baseline.data[offset + 2] - final.data[offset + 2]),
+      );
+      if (difference <= threshold) continue;
+      const x = index % width;
+      const y = Math.floor(index / width);
+      changed += 1;
+      if (y < upperRows) upperChanged += 1;
+      bounds[0] = Math.min(bounds[0], x);
+      bounds[1] = Math.min(bounds[1], y);
+      bounds[2] = Math.max(bounds[2], x);
+      bounds[3] = Math.max(bounds[3], y);
+    }
+    return { threshold, width, height, upperRows, upperChanged, changed, bounds: changed ? bounds : null };
+  }, [before, after].map((data) => data.toString('base64')));
+}
+
+function rooflineProjections(frameState, models) {
+  const { pose, aspect, fov, res } = frameState;
+  const camera = new PerspectiveCamera(fov, aspect, .08, 3600);
+  camera.position.fromArray(pose.position);
+  camera.rotation.set(pose.pitch, pose.yaw, 0, 'YXZ');
+  camera.updateMatrixWorld();
+  return Object.fromEntries(Object.keys(names).map((id) => {
+    const anchor = buildingAnchors.find((item) => item.id === id);
+    const foundation = buildingFoundation(anchor, groundY);
+    const model = models.find((item) => item.id === id);
+    // A proxy's midpoint on the ridge gives its reference roof height. For a
+    // detailed roof, use the highest exported vertex, including chimney and trim.
+    const world = model
+      ? new Vector3().fromArray(model.bounds.apex)
+        .applyAxisAngle(new Vector3(0, 1, 0), anchor.yaw)
+        .add(new Vector3(anchor.x, foundation.bottom, anchor.z))
+      : new Vector3(anchor.x, foundation.top + anchor.wallHeight + anchor.roofRise, anchor.z);
+    const { x, y } = world.clone().project(camera);
+    const normalized = [(x + 1) / 2, (1 - y) / 2];
+    return [id, {
+      feature: model ? 'highest exported vertex' : 'proxy ridge midpoint',
+      world: world.toArray(), normalized, pixels: normalized.map((value, axis) => value * res[axis]),
+    }];
+  }));
+}
+
 async function captureWorld(browser, url) {
   const camera = {};
-  const comparisons = [];
+  const roofline = {};
+  const visibleDifferences = {};
+  const comparisons = { painting: [], village: [], placement: [] };
   const referencePath = resolve(options.baseline);
   const reference = baseline ? null : JSON.parse(await readFile(join(referencePath, 'baseline-world.json'), 'utf8'));
+  const models = await inspectModels();
   for (const view of views) {
     const session = await openWorld(browser, url, view, view.viewport);
     try {
       camera[view.name] = await settledWorld(session.page);
       const image = await screenshot(session.page, '#world', `${options.stage}-${view.name}.jpg`);
+      if (view.view === 'canonical') roofline[view.name] = rooflineProjections(camera[view.name], models);
       if (reference) {
-        for (const key of ['pose', 'fov', 'aspect', 'res', 'mode', 'time', 'quality']) {
+        for (const key of ['pose', 'fov', 'aspect', 'res', 'mode', 'time', 'quality', 'cameraMode']) {
           assert.deepEqual(camera[view.name][key], reference.camera[view.name][key], `${view.name}: matched ${key}`);
         }
-        comparisons.push(
-          { title: `${view.label} · Phase 3 proxy`, image: await readFile(join(referencePath, `baseline-${view.name}.jpg`)) },
-          { title: `${view.label} · Phase 4 detailed`, image },
-        );
-        if (comparisons.length === 4 && view.name === 'painting-1920') {
-          await imageGrid(session.page, 'painting-before-after.webp', comparisons.splice(0), { width: 760, height: 610 });
+        const before = await readFile(join(referencePath, `baseline-${view.name}.jpg`));
+        if (roofline[view.name]) {
+          assert.deepEqual(roofline[view.name].church, reference.roofline[view.name].church);
+          visibleDifferences[view.name] = await compareCanonicalPixels(session.page, before, image);
         }
-        if (view.name === 'village-street') await imageGrid(session.page, 'village-before-after.webp', comparisons);
+        const category = view.view === 'canonical' ? 'painting' : Object.hasOwn(names, view.name) ? 'placement' : 'village';
+        comparisons[category].push(
+          { title: `${view.label} · Phase 4.1`, image: before },
+          { title: `${view.label} · Phase 4.4`, image },
+        );
+        if (view === views.at(-1)) {
+          await imageGrid(session.page, 'painting-before-after.webp', comparisons.painting, { width: 760, height: 610 });
+          await imageGrid(session.page, 'village-before-after.webp', comparisons.village);
+          await imageGrid(session.page, 'houses-in-world-before-after.webp', comparisons.placement);
+        }
       }
       assertNoErrors(session);
     } finally {
       await session.context.close();
     }
   }
-  await json(`${options.stage}-world.json`, { capturedAt: timestamp(), browser: browser.version(), camera });
+  await json(`${options.stage}-world.json`, { capturedAt: timestamp(), browser: browser.version(), camera, roofline, visibleDifferences });
   console.log(`${options.stage}: captured ${views.length} matched world views`);
 }
 
@@ -218,6 +312,7 @@ async function captureInspector(browser, url) {
   const session = await openInspector(browser, url);
   const { page } = session;
   const samples = {};
+  const overview = [];
   try {
     async function panels(angles) {
       const result = [];
@@ -232,17 +327,26 @@ async function captureInspector(browser, url) {
       await page.locator(`input[name="building"][value="${id}"]`).check();
       await page.waitForSelector(`#inspector[data-ready="true"][data-model="${id}"]`);
       await page.getByRole('radio', { name: 'Neutral' }).check();
-      const name = id === 'church' ? 'church' : 'house';
-      await imageGrid(page, `${name}-facades.webp`, await panels(['front', 'rear', 'left', 'right']));
-      await imageGrid(page, `${name}-details.webp`, await panels(['portal', 'windows', 'roof', 'tower']));
-      const lighting = await panels(id === 'church' ? ['elevated'] : ['elevated', 'eye', 'low']);
+      const lighting = await panels(['elevated']);
+      overview.push({ title: names[id], image: lighting[0].image });
+      if (id === 'church' || id === 'west-branch-house') {
+        samples[id] = (await inspectorState(page)).stats;
+        continue;
+      }
+      await imageGrid(page, `${id}-facades.webp`, await panels(['front', 'rear', 'left', 'right']));
+      const detailAngles = ['portal', 'windows', 'roof', 'tower'];
+      if (id === 'second-cross-house') detailAngles.push('masonry');
+      await imageGrid(page, `${id}-details.webp`, await panels(detailAngles));
       lighting[0].title = 'Neutral · elevated';
       await page.getByRole('radio', { name: 'Village night' }).check();
       const [night] = await panels(['elevated']);
-      lighting.splice(1, 0, { title: 'Village night · elevated', image: night.image });
-      await imageGrid(page, `${name}-lighting.webp`, lighting);
+      lighting.push({ title: 'Village night · elevated', image: night.image });
+      await imageGrid(page, `${id}-lighting.webp`, lighting);
+      await screenshot(page, 'body', `inspector-${id}.jpg`);
       samples[id] = (await inspectorState(page)).stats;
     }
+    await imageGrid(page, 'four-houses.webp', overview.slice(1));
+    await imageGrid(page, 'five-buildings.webp', overview);
     assertNoErrors(session);
   } finally {
     await session.context.close();
@@ -258,6 +362,7 @@ async function verifyWorld(browser, url) {
     const ready = await settledWorld(page);
     const rendered = await page.evaluate(() => window.__skyReview.renderedArchitecture());
     assert.deepEqual([...rendered.details].sort(), [...ids].sort());
+    assert.equal(rendered.proxies.length, 26, 'Twenty-six simplified houses remain after all five replacements');
     assert.deepEqual([...rendered.proxies].sort(), buildingAnchors.map(({ id }) => id).filter((id) => !ids.includes(id)).sort());
     assert(ready.architectureReadyMs >= ready.firstRenderMs, 'Model completion is recorded after the first world render');
     for (const { id, placement, elapsedMs, assetBodyBytes, assetTransferBytes } of ready.architecture) {
@@ -279,6 +384,9 @@ async function verifyWorld(browser, url) {
   for (const { id, status, body } of [
     { id: 'church', status: 404, body: 'Missing architecture test fixture' },
     { id: 'west-branch-house', status: 200, body: 'Invalid GLB test fixture' },
+    { id: 'east-branch-house', status: 404, body: 'Missing architecture test fixture' },
+    { id: 'first-cross-house', status: 200, body: 'Invalid GLB test fixture' },
+    { id: 'second-cross-house', status: 200, body: await readFile(join(root, 'assets', 'models', 'east-branch-house.glb')) },
   ]) {
     const suffix = `/assets/models/${id}.glb`;
     let unblock;
@@ -292,6 +400,16 @@ async function verifyWorld(browser, url) {
       assert.equal(scene.first.architecture.find((item) => item.id === id).status, 'loading');
       const initial = await page.evaluate(() => window.__skyReview.renderedArchitecture());
       assert(initial.proxies.includes(id) && !initial.details.includes(id), 'The first frame renders the proxy while the GLB is still loading');
+      const walked = await page.evaluate(() => {
+        const review = window.__skyReview;
+        const before = review.state().pose.position;
+        review.walk(.1, 1, 0);
+        const after = review.state().pose.position;
+        return Math.hypot(after[0] - before[0], after[2] - before[2]);
+      });
+      assert(Math.abs(walked - PLAYER.walkSpeed * .1) < 1e-6, 'The world accepts ordinary movement while a GLB is held');
+      await page.waitForFunction((held) => window.__skyReview.state().architecture
+        .every(({ id, status }) => status === (id === held ? 'loading' : 'detailed')), id);
       unblock();
       await page.waitForFunction(() => Number.isFinite(window.__skyReview.state().architectureReadyMs));
       await frame(page);
@@ -300,8 +418,9 @@ async function verifyWorld(browser, url) {
       const rendered = await page.evaluate(() => window.__skyReview.renderedArchitecture());
       assert.equal(fallback.status, 'proxy');
       assert(fallback.reason.length > 0);
-      assert.deepEqual(rendered.details, ids.filter((item) => item !== id));
-      assert(rendered.proxies.includes(id) && !rendered.proxies.includes(rendered.details[0]));
+      assert.deepEqual([...rendered.details].sort(), ids.filter((item) => item !== id).sort());
+      assert.deepEqual([...rendered.proxies].sort(), buildingAnchors
+        .map((item) => item.id).filter((name) => !rendered.details.includes(name)).sort());
       assert.equal(failed.contextLost, false);
       assert(failed.drawCalls > 1 && failed.triangles > 2592);
       assertNoErrors(scene, status === 404 ? suffix : undefined);
@@ -310,6 +429,26 @@ async function verifyWorld(browser, url) {
       await scene.context.close();
     }
   }
+}
+
+async function verifyTslArchitecture(browser, url) {
+  const outcomes = {};
+  for (const requested of ['webgpu', 'tsl-webgl']) {
+    const session = await openWorld(browser, url, views[0], fixed, undefined, requested);
+    try {
+      const ready = await settledWorld(session.page);
+      assert(ready.backend === 'WebGL 2 (TSL)' || requested === 'webgpu' && ready.backend === 'Native WebGPU');
+      const rendered = await session.page.evaluate(() => window.__skyReview.renderedArchitecture());
+      assert.deepEqual([...rendered.details].sort(), [...ids].sort());
+      assert.equal(rendered.proxies.length, 26);
+      assert(ready.drawCalls > 1 && ready.triangles > 2592);
+      assertNoErrors(session);
+      outcomes[requested] = ready.backend;
+    } finally {
+      await session.context.close();
+    }
+  }
+  return outcomes;
 }
 
 async function verifyInspector(browser, url) {
@@ -334,6 +473,10 @@ async function verifyInspector(browser, url) {
       for (const angle of ['left', 'right', 'elevated', 'portal', 'windows', 'roof', 'tower']) {
         await page.locator('#angle').selectOption(angle);
         assert.equal((await inspectorState(page)).angle, angle);
+      }
+      if (id === 'second-cross-house') {
+        await page.locator('#angle').selectOption('masonry');
+        assert.equal((await inspectorState(page)).angle, 'masonry');
       }
       await page.locator('#angle').selectOption('eye');
       assert(Math.abs((await inspectorState(page)).position[1] - 1.66) < .001, 'Eye-level view is physically scaled');
@@ -369,6 +512,8 @@ async function verifyInspector(browser, url) {
     await page.keyboard.press('ArrowLeft');
     assert.notDeepEqual((await inspectorState(page)).target, reset.target, 'The focused canvas supports keyboard pan');
     assert.equal(reset.contextLost, false);
+    const models = session.responses.map(({ url }) => new URL(url).pathname.split('/').at(-1)).filter((name) => name.endsWith('.glb'));
+    assert.deepEqual([...new Set(models)].sort(), ids.map((id) => `${id}.glb`).sort(), 'Inspector uses the world GLBs');
     assertNoErrors(session);
   } finally {
     await session.context.close();
@@ -396,13 +541,16 @@ async function measureWorld(browser, url, channel) {
   const cdp = await browser.newBrowserCDPSession();
   const { gpu } = await cdp.send('SystemInfo.getInfo');
   await cdp.detach();
+  const models = (await inspectModels()).map(({ id, bytes, estimatedTextureBytes }) => ({ id, bytes, estimatedTextureBytes }));
   const data = {
     capturedAt: timestamp(), stage: options.stage, channel, browserVersion: browser.version(),
     headless: !options.headed, os: osVersion(), osRelease: release(), renderer: gpu.auxAttributes.glRenderer,
     gpuCompositing: gpu.featureStatus.gpu_compositing,
     gpu: gpu.devices.map(({ deviceString, driverVendor, driverVersion }) => ({ deviceString, driverVendor, driverVersion })),
-    build: await packageSize(root), viewport: desktop, deviceScaleFactor: 1, durationMs: 3000, runs: 2,
-    method: 'WebGL 2, Hybrid C, frozen t=8 s, Review, five unchanged fixed viewpoints. Each has a fresh context, then waits for models and 1200 ms warm-up before the two timed trials. Resource transfers from Resource Timing on nested loopback with browser HTTP cache disabled by routing.', tests: [],
+    build: await packageSize(root), viewport: desktop, deviceScaleFactor: 1, durationMs: 5000, runs: 2,
+    models, glbBytes: models.reduce((total, model) => total + model.bytes, 0),
+    estimatedTextureBytes: models.reduce((total, model) => total + model.estimatedTextureBytes, 0),
+    method: 'WebGL 2, Hybrid C, frozen t=8 s, Review, eight identically configured camera poses. Each has a fresh context, then waits for models and 1200 ms warm-up before the two timed trials. Resource transfers from Resource Timing on nested loopback with browser HTTP cache disabled by routing.', tests: [],
   };
   for (const view of views.slice(1)) {
     const session = await openWorld(browser, url, view, desktop);
@@ -417,6 +565,8 @@ async function measureWorld(browser, url, channel) {
           responseEndMs: resource.responseEnd, durationMs: resource.duration,
           encodedBodyBytes: resource.encodedBodySize, transferBytes: resource.transferSize,
         })));
+      assert.deepEqual(resources.map(({ name }) => name).sort(), ids.map((id) => `${id}.glb`).sort());
+      assert.equal(resources.reduce((total, resource) => total + resource.encodedBodyBytes, 0), data.glbBytes);
       const trials = [];
       for (let run = 0; run < data.runs; run += 1) {
         const result = await page.evaluate((durationMs) => window.__skyReview.measure({ durationMs, sweep: false }), data.durationMs);
@@ -425,7 +575,8 @@ async function measureWorld(browser, url, channel) {
         console.log(`${channel} ${view.name} ${run + 1}/${data.runs}: ${result.medianMs.toFixed(2)} ms, ${result.drawCalls} draws`);
       }
       assertNoErrors(session);
-      data.tests.push({ view: view.name, first, settled, resources, trials });
+      const glbTransferBytes = resources.reduce((total, resource) => total + resource.transferBytes, 0);
+      data.tests.push({ view: view.name, first, settled, resources, glbTransferBytes, trials });
       await json(`${options.stage}-metrics-${channel}.json`, data);
     } finally {
       await session.context.close();
@@ -448,7 +599,8 @@ try {
         assert(!baseline, 'Run architecture regression against the integrated build.');
         await verifyWorld(browser, url);
         await verifyInspector(browser, url);
-        console.log(`${channel} ${browser.version()} passed architecture browser regression`);
+        const backends = await verifyTslArchitecture(browser, url);
+        console.log(`${channel} ${browser.version()} passed architecture browser regression (${backends.webgpu}, ${backends['tsl-webgl']})`);
       }
     } finally {
       await browser.close();

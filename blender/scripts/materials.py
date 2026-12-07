@@ -1,4 +1,4 @@
-"""Deterministic, packed PBR materials for the Phase 4 architectural samples."""
+"""Deterministic PBR materials shared by the detailed village buildings."""
 
 import math
 from pathlib import Path
@@ -23,6 +23,18 @@ PALETTE = {
     "spire": ("Blue-gray slate spire", (58, 70, 98), .71, "slate", .22),
     "dark": ("Dark iron and shadow", (42, 44, 52), .73, None, 0),
 }
+VARIANTS = {
+    "plaster_ochre": ("Warm ochre lime plaster", (186, 156, 111), .90, "plaster", .19),
+    "plaster_weathered": ("Weathered pale lime plaster", (166, 149, 130), .92, "plaster", .21),
+    "shutter_blue": ("Painted blue-gray timber", (77, 100, 121), .79, "grain", .17),
+    "shutter_oxblood": ("Painted oxblood timber", (114, 69, 60), .79, "grain", .17),
+    "shutter_charcoal": ("Charcoal-stained timber", (65, 64, 58), .84, "grain", .19),
+}
+MATERIALS = {**PALETTE, **VARIANTS}
+REPEAT_METRES = 1.65
+GLOW_SRGB = (248, 166, 93)
+GLOW_STRENGTH = .78
+IRON_METALLIC = .12
 
 
 def linear(value):
@@ -81,7 +93,8 @@ def png_rgb(pixels):
     return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(scanlines, 9)) + chunk(b"IEND", b"")
 
 
-def material_images(name, color, kind, folder):
+def texture_pngs(color, kind):
+    """Generate the exact PNG bytes used in packed scenes and standalone exports."""
     values = [[pattern(kind, y, x) for x in range(SIZE)] for y in range(SIZE)]
     colors = bytearray()
     normals = bytearray()
@@ -97,10 +110,14 @@ def material_images(name, color, kind, folder):
             length = math.sqrt(1 + nx * nx + ny * ny)
             normals.extend(byte(127.5 * (1 + direction / length)) for direction in (nx, ny, 1))
 
+    return (("albedo", png_rgb(colors), "sRGB"), ("normal", png_rgb(normals), "Non-Color"))
+
+
+def material_images(name, color, kind, folder):
     images = []
-    for label, pixels, space in (("albedo", colors, "sRGB"), ("normal", normals, "Non-Color")):
+    for label, pixels, space in texture_pngs(color, kind):
         path = Path(folder) / f"{name}-{label}.png"
-        path.write_bytes(png_rgb(pixels))
+        path.write_bytes(pixels)
         image = bpy.data.images.load(str(path))
         image.colorspace_settings.name = space
         image.pack()
@@ -109,11 +126,12 @@ def material_images(name, color, kind, folder):
     return images
 
 
-def material_library():
-    """Create materials once per authored scene, sharing identical roles."""
+def material_library(keys=None):
+    """Create each selected role once. Keep the original palette as the sample default."""
     library = {}
     with tempfile.TemporaryDirectory(prefix="paintings-pbr-") as folder:
-        for key, (name, srgb, roughness, pattern_name, strength) in PALETTE.items():
+        for key in PALETTE if keys is None else keys:
+            name, srgb, roughness, pattern_name, strength = MATERIALS[key]
             material = bpy.data.materials.get(name)
             if material is None:
                 material = bpy.data.materials.new(name)
@@ -123,10 +141,10 @@ def material_library():
                 shader = material.node_tree.nodes.get("Principled BSDF")
                 shader.inputs["Base Color"].default_value = color
                 shader.inputs["Roughness"].default_value = roughness
-                shader.inputs["Metallic"].default_value = .12 if key == "dark" else 0
+                shader.inputs["Metallic"].default_value = IRON_METALLIC if key == "dark" else 0
                 if key == "glow":
-                    shader.inputs["Emission Color"].default_value = (*map(linear, (248, 166, 93)), 1)
-                    shader.inputs["Emission Strength"].default_value = .78
+                    shader.inputs["Emission Color"].default_value = (*map(linear, GLOW_SRGB), 1)
+                    shader.inputs["Emission Strength"].default_value = GLOW_STRENGTH
                 if pattern_name:
                     albedo, normal = material_images(key, srgb, pattern_name, folder)
                     nodes = material.node_tree.nodes

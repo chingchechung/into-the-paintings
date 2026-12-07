@@ -1,0 +1,7 @@
+# Phase 4.2 east branch house
+
+The east branch dwelling uses two storeys of exposed limestone, dressed quoins, muted blue-gray paired shutter boards, a recessed timber entrance and three warm bays across the elevations. A four-pitch hipped terracotta roof follows the accepted east branch ridge axis. Cut tile courses narrow toward each hip. Short rounded hip caps, an eave apron and the low stone chimney give the roof depth in roadside and overhead views. This is an original interpretation of Provençal construction vocabulary. [Regional references and rights](research/03-architecture-and-assets.md)
+
+The model uses the `east-branch-house` anchor at X 30.7 m, Z −40.6 m, yaw −1.48079633 rad. The 7.5 × 7.9 m footprint, 6.4 m wall and 2.15 m roof rise come from the shared world layout. The origin sits at the footing bottom Y −0.42413621 m. The wall begins at Y 0.05683308 m. The street entry is at local X −0.83 m on the +Z face. Its bottom tread projects 0.085 m. The highest rounded cap is 0.054 m above the proxy ridge. [Anchor baseline](phase-3-world-layout.md#five-replacement-anchors)
+
+The exported 7.938 × 9.085 × 8.412 m envelope includes hip caps and eaves. Eight batched primitives contain 7,046 triangles. The GLB is 573,608 bytes and carries ten 128² PNGs. Four roof pitches, ridge and hip caps, and dimensional stone quoins account for the extra geometry over the 6,000-triangle reference. [Editable source](../blender/source/east-branch-house.blend) · [GLB](../assets/models/east-branch-house.glb) · [Generation and validation](phase-4.2-results.md)

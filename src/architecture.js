@@ -2,7 +2,8 @@ import { Box3, Vector3 } from 'three';
 import { groundY } from './world/terrain.js';
 import { buildingAnchors, buildingFoundation } from './world/village.js';
 
-export const sampleIds = Object.freeze(['church', 'west-branch-house']);
+const detailedAnchors = buildingAnchors.filter(({ replacementCandidate }) => replacementCandidate);
+export const detailedBuildingIds = Object.freeze(detailedAnchors.map(({ id }) => id));
 export const modelUrl = (id) => new URL(`../assets/models/${id}.glb`, import.meta.url);
 
 export function prepareBuilding(model, anchor) {
@@ -53,19 +54,19 @@ export function prepareBuilding(model, anchor) {
 }
 
 export function createArchitecture(world, hideProxy, moduleStarted) {
-  const records = sampleIds.map((id) => ({ id, status: 'loading' }));
+  const records = detailedBuildingIds.map((id) => ({ id, status: 'loading' }));
   let readyMs = null;
   let promise;
 
   function load() {
     if (promise) return promise;
     const loader = import('three/addons/loaders/GLTFLoader.js').then(({ GLTFLoader }) => new GLTFLoader());
-    promise = Promise.all(records.map(async (record) => {
+    promise = Promise.all(records.map(async (record, index) => {
       const started = performance.now();
+      const url = modelUrl(record.id).href;
       try {
-        const asset = await (await loader).loadAsync(modelUrl(record.id).href);
-        const anchor = buildingAnchors.find(({ id }) => id === record.id);
-        record.placement = prepareBuilding(asset.scene, anchor);
+        const asset = await (await loader).loadAsync(url);
+        record.placement = prepareBuilding(asset.scene, detailedAnchors[index]);
         hideProxy(record.id);
         world.add(asset.scene);
         record.status = 'detailed';
@@ -75,7 +76,7 @@ export function createArchitecture(world, hideProxy, moduleStarted) {
         console.warn(`Architecture ${record.id}: using proxy. ${record.reason}`);
       }
       record.elapsedMs = performance.now() - started;
-      const resource = performance.getEntriesByName(modelUrl(record.id).href).at(-1);
+      const resource = performance.getEntriesByName(url).at(-1);
       record.assetBodyBytes = resource?.encodedBodySize ?? null;
       record.assetTransferBytes = resource?.transferSize ?? null;
     })).then(() => { readyMs = performance.now() - moduleStarted; });

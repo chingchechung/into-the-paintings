@@ -45,7 +45,8 @@ export function inspectGlb(bytes, walkingBandHeight = 2.2) {
     assert.equal(mimeType, 'image/png');
     const pixels = bufferView(view);
     assert.equal(pixels.toString('ascii', 12, 16), 'IHDR');
-    return { name, mimeType, width: pixels.readUInt32BE(16), height: pixels.readUInt32BE(20), bytes: pixels.length };
+    return { name, mimeType, width: pixels.readUInt32BE(16), height: pixels.readUInt32BE(20), bytes: pixels.length,
+      sha256: createHash('sha256').update(pixels).digest('hex') };
   });
   const digest = createHash('sha256');
   const min = new Vector3(Infinity, Infinity, Infinity);
@@ -58,6 +59,17 @@ export function inspectGlb(bytes, walkingBandHeight = 2.2) {
   let vertices = 0;
   let anchor;
   let front;
+
+  function measureLowPoint(x, z) {
+    nearGroundX = Math.max(nearGroundX, Math.abs(x));
+    nearGroundZ = Math.max(nearGroundZ, Math.abs(z));
+  }
+
+  function measureBandEdge(a, b) {
+    if ((a.y <= walkingBandHeight) === (b.y <= walkingBandHeight)) return;
+    const t = (walkingBandHeight - a.y) / (b.y - a.y);
+    measureLowPoint(a.x + (b.x - a.x) * t, a.z + (b.z - a.z) * t);
+  }
 
   function visit(index, parent) {
     const node = json.nodes[index];
@@ -76,21 +88,34 @@ export function inspectGlb(bytes, walkingBandHeight = 2.2) {
         assert.equal(position.type, 'VEC3');
         const stride = json.bufferViews[position.bufferView].byteStride ?? 12;
         const data = bufferView(position.bufferView);
-        const vertex = new Vector3();
+        const points = [];
         for (let i = 0; i < position.count; i += 1) {
           const offset = (position.byteOffset ?? 0) + i * stride;
-          vertex.set(data.readFloatLE(offset), data.readFloatLE(offset + 4), data.readFloatLE(offset + 8)).applyMatrix4(matrix);
+          const vertex = new Vector3(data.readFloatLE(offset), data.readFloatLE(offset + 4), data.readFloatLE(offset + 8)).applyMatrix4(matrix);
+          points.push(vertex);
           min.min(vertex);
           if (vertex.y > max.y) apex.copy(vertex);
           max.max(vertex);
-          if (vertex.y <= walkingBandHeight) {
-            nearGroundX = Math.max(nearGroundX, Math.abs(vertex.x));
-            nearGroundZ = Math.max(nearGroundZ, Math.abs(vertex.z));
-          }
+          if (vertex.y <= walkingBandHeight) measureLowPoint(vertex.x, vertex.z);
         }
         const indexAccessor = json.accessors[primitive.indices];
         const elements = indexAccessor?.count ?? position.count;
         assert.equal(elements % 3, 0);
+        let indexAt = (element) => element;
+        if (indexAccessor) {
+          const indexData = bufferView(indexAccessor.bufferView);
+          const componentBytes = { 5121: 1, 5123: 2, 5125: 4 }[indexAccessor.componentType];
+          assert(componentBytes, 'Expected unsigned triangle indices.');
+          indexAt = (element) => indexData.readUIntLE((indexAccessor.byteOffset ?? 0) + element * componentBytes, componentBytes);
+        }
+        for (let element = 0; element < elements; element += 3) {
+          const a = points[indexAt(element)];
+          const b = points[indexAt(element + 1)];
+          const c = points[indexAt(element + 2)];
+          measureBandEdge(a, b);
+          measureBandEdge(b, c);
+          measureBandEdge(c, a);
+        }
         triangles += elements / 3;
         vertices += position.count;
         primitives += 1;

@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 3 accepted at Gate 3. Phase 4.0 toolchain and Phase 4.1 architecture samples authorized on 2026-12-07 (Asia/Taipei).
+**Status:** Phase 4.1 samples accepted and Phase 4.2–4.4 authorized on 2026-12-07 (Asia/Taipei).
 
-**Current review gate:** Phase 4.1 sample review. See `AGENTS.md` for the active scope.
+**Current review gate:** Gate 4 review of all five detailed buildings. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes the Phase 4.0 Blender pipeline and Phase 4.1 two samples.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 4.2–4.4 in draft PR #5 after acceptance of the two Phase 4.1 samples.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -308,11 +308,13 @@ Tune camera, foreground cypress, mountain silhouettes, skyline and sky compositi
 
 **Gate 3:** instructor accepts composition and locks initial camera/major landmark layout. Later composition-altering changes need explicit review.
 
-### Phase 4 — Selected detailed Blender architecture (4.0 and 4.1 authorized)
+### Phase 4 — Selected detailed Blender architecture (4.1 accepted, 4.2–4.4 authorized)
 
-Phase 4.0 verifies local Blender execution, metric source files, a portable GLB pipeline and a live r187 load. Phase 4.1 authors and integrates `church` and `west-branch-house`, with shared materials, original editable sources, static GLBs and performance and visual evidence. Retain the approved anchors, collision footprints and P3 composition. The other three detailed house anchors remain pending instructor sample approval and separate authorization. Keep the other 26 houses simplified.
+Phase 4.0 verified local Blender execution, metric source files, a portable GLB pipeline and a live r187 load. In Phase 4.1 the instructor passed all eleven manual checks on `church` and `west-branch-house`. Retain those exact models and their approved placement, collision footprints and P3 composition. [Acceptance record](docs/decision-log.md)
 
-**Phase 4.1 review:** the instructor inspects the two sample models under neutral and nighttime lighting, close up and from the accepted composition, and reviews performance and portability. Stop here. A later Gate 4 review covers the remaining approved detailed models and overall placement.
+Phase 4.2 authors `east-branch-house`, `first-cross-house` and `second-cross-house` at the existing anchors. Phase 4.3 extends and exports the reusable material library. Phase 4.4 integrates and compares all five detailed buildings while retaining the other 26 simplified houses. Continue the existing branch and draft PR.
+
+**Gate 4:** the instructor inspects all five models, their daytime inspection and village-night appearance, the locked painting view and the working streets. Review before proceeding to Phase 5. [Gate 4 checklist](docs/phase-4-instructor-review.md)
 
 ### Phase 5 — Complete village atmosphere and landscape (not authorized)
 
@@ -360,9 +362,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 4.0 and 4.1 task
+## 11. Immediate Phase 4.2–4.4 task
 
-1. Verify merged PR #4 and current `main`, preserve local work and the IGN snapshot, and use `feature/phase-4-architecture-samples`.
-2. Capture and measure the accepted P3 world before replacement. Verify Blender, author and validate two editable samples, and integrate them with safe per-asset proxy fallback.
-3. Verify the immersive site and separate inspector, publish a draft PR and stop at the Phase 4.1 sample review. Include visual evidence, validation and performance in the Traditional Chinese handoff.
+1. Verify the open draft PR #5 and the accepted Phase 4.1 revision, preserve its assets and evidence, and continue `feature/phase-4-architecture-samples`.
+2. Capture and measure both the two- and five-building worlds. Author and validate the three additional editable houses, export the reusable palette, and integrate each model with its own proxy fallback.
+3. Verify the immersive site and inspector, update draft PR #5, and hand off measured results and rendered evidence in Traditional Chinese at Gate 4.
 

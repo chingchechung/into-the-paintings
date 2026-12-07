@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "church",
+    "filename": "assets/models/church.glb",
+    "editableFile": "blender/source/church.blend",
+    "editableBytes": 421208,
+    "editableSha256": "d0c0d511db4b034572d86b2e98b67f275ec607f9420e79a63f525e1c050420ce",
+    "bytes": 1130712,
+    "sha256": "8604852e4acdca4a5116b3c437ebb7768394b9116f305c1119b3c8ae09d0fc67",
+    "geometrySha256": "989a4c5ab2936042a497d6365711e7cd096710ed543adcee7eb2b270cf4f4145",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "bounds": {
+      "min": [
+        -4.570000171661377,
+        0,
+        -7.171999931335449
+      ],
+      "max": [
+        4.570000171661377,
+        20.707056045532227,
+        7.182000160217285
+      ],
+      "size": [
+        9.140000343322754,
+        20.707056045532227,
+        14.354000091552734
+      ],
+      "apex": [
+        0,
+        20.707056045532227,
+        5.539999961853027
+      ]
+    },
+    "nearGroundX": 4.447999954223633,
+    "nearGroundZ": 7.125,
+    "anchor": {
+      "anchorId": "church",
+      "frontAxis": "+Z",
+      "footprintWidth": 8.8,
+      "footprintDepth": 14,
+      "foundationDepth": 0.5070552217960358,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front": [
+      0,
+      0.5070552229881287,
+      7
+    ],
+    "meshCount": 8,
+    "primitives": 8,
+    "triangles": 14658,
+    "vertices": 27900,
+    "materialCount": 8,
+    "materials": [
+      {
+        "name": "Amber lit glazing",
+        "hasNormal": false,
+        "hasAlbedo": false,
+        "emissiveFactor": [
+          0.7321748309988294,
+          0.29743428450605336,
+          0.08538013055672522
+        ]
+      },
+      {
+        "name": "Blue-gray slate spire",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Blue-gray window glass",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dark iron and shadow",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dressed limestone trim",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Limestone masonry",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Terracotta canal tile",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      }
+    ],
+    "textureCount": 10,
+    "images": [
+      {
+        "name": "spire-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 19142,
+        "sha256": "738f6f1ccd0cb8b27b3ce112268bbf6b661ae610df34a2243d631ec6da792f35"
+      },
+      {
+        "name": "spire-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 9409,
+        "sha256": "cb7077276d0bc52e137e7a15a7847c4dc6c3d223dd86e058c4f59917006ca8e6"
+      },
+      {
+        "name": "stone_trim-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "stone_trim-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7782,
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "limestone-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 16069,
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "limestone-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 11479,
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "roof_tile-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 21162,
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "roof_tile-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 10386,
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "timber-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "timber-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 6897,
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      }
+    ],
+    "estimatedTextureBytes": 873814,
+    "placement": {
+      "id": "church",
+      "x": 12,
+      "z": -64,
+      "width": 8.8,
+      "depth": 14,
+      "yaw": -0.035,
+      "wallHeight": 7,
+      "roofRise": 2.6,
+      "roof": "gable",
+      "towerHeight": 13.3,
+      "spireHeight": 7,
+      "kind": "church",
+      "replacementCandidate": true,
+      "foundation": {
+        "bottom": -0.4887759377701245,
+        "top": 0.01827928405878025
+      }
+    },
+    "clearance": {
+      "walkingBandHeight": 2.4870552218289044,
+      "overrunX": 0.04799995422363246,
+      "overrunZ": 0.125,
+      "minCenterGap": 0.18610080057942538,
+      "closestRoad": {
+        "route": "right",
+        "lowerBound": 3.26042124991411
+      },
+      "footingBelowLowestSample": 0.20999999999999996,
+      "wallBaseAboveHighestSample": 0.12
+    },
+    "regenerated": null,
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 5,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/1/primitives/0/material"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        }
+      ]
+    }
+  },
+  {
+    "id": "west-branch-house",
+    "filename": "assets/models/west-branch-house.glb",
+    "editableFile": "blender/source/west-branch-house.blend",
+    "editableBytes": 387488,
+    "editableSha256": "51732644ec5dff53d315e42455fd297602d71ac6d8171ca84b6252e678a56d6b",
+    "bytes": 502784,
+    "sha256": "2ba47d08ff0c832a9f624e4bf6bfa1445aaaa5e2146c4f1316f5d90be31ca2f8",
+    "geometrySha256": "b33dd8758aa5c7acd7d69828901a3e3ef014b5e0038e49a96ab845b663120b79",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "bounds": {
+      "min": [
+        -4.420000076293945,
+        0,
+        -3.869999885559082
+      ],
+      "max": [
+        4.420000076293945,
+        8.48128604888916,
+        3.869999885559082
+      ],
+      "size": [
+        8.84000015258789,
+        8.48128604888916,
+        7.739999771118164
+      ],
+      "apex": [
+        -8.57252763722393e-18,
+        8.48128604888916,
+        3.869999885559082
+      ]
+    },
+    "nearGroundX": 4.386000156402588,
+    "nearGroundZ": 3.8359999656677246,
+    "anchor": {
+      "anchorId": "west-branch-house",
+      "frontAxis": "+Z",
+      "footprintWidth": 8.5,
+      "footprintDepth": 7.4,
+      "foundationDepth": 0.6392863103,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front": [
+      -1.0800000429153442,
+      0.6392863392829895,
+      3.700000047683716
+    ],
+    "meshCount": 9,
+    "primitives": 9,
+    "triangles": 5808,
+    "vertices": 9110,
+    "materialCount": 9,
+    "materials": [
+      {
+        "name": "Aged lime plaster",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Amber lit glazing",
+        "hasNormal": false,
+        "hasAlbedo": false,
+        "emissiveFactor": [
+          0.7321748309988294,
+          0.29743428450605336,
+          0.08538013055672522
+        ]
+      },
+      {
+        "name": "Blue-gray window glass",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dark iron and shadow",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dressed limestone trim",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Limestone masonry",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Painted sage timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Terracotta canal tile",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      }
+    ],
+    "textureCount": 12,
+    "images": [
+      {
+        "name": "plaster-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "plaster-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7993,
+        "sha256": "8c2e89bbf80bf7d44a2c87ed558755ef1671b8a8e7e198f8990f4b1ea274adf7"
+      },
+      {
+        "name": "stone_trim-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "stone_trim-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7782,
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "limestone-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 16069,
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "limestone-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 11479,
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "shutter-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "shutter-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 8678,
+        "sha256": "7b6e2302c87ccce5ecf5157615dcb915cd306dcb09ac41f0ca3b4af4e22142c4"
+      },
+      {
+        "name": "roof_tile-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 21162,
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "roof_tile-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 10386,
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "timber-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "timber-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 6897,
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      }
+    ],
+    "estimatedTextureBytes": 1048576,
+    "placement": {
+      "id": "west-branch-house",
+      "x": -30,
+      "z": -41.1,
+      "width": 8.5,
+      "depth": 7.4,
+      "yaw": 1.4007963267948966,
+      "wallHeight": 5.8,
+      "roofRise": 2,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true,
+      "foundation": {
+        "bottom": -0.575079932786836,
+        "top": 0.0642063775066571
+      }
+    },
+    "clearance": {
+      "walkingBandHeight": 2.619286310293493,
+      "overrunX": 0.1360001564025879,
+      "overrunZ": 0.13599996566772443,
+      "minCenterGap": 0.12766686920046616,
+      "closestRoad": {
+        "route": "left",
+        "lowerBound": 1.4323444482022514
+      },
+      "footingBelowLowestSample": 0.20874865104572515,
+      "wallBaseAboveHighestSample": 0.12
+    },
+    "regenerated": null,
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 6,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/0/primitives/0/material"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        }
+      ]
+    }
+  },
+  {
+    "id": "east-branch-house",
+    "filename": "assets/models/east-branch-house.glb",
+    "editableFile": "blender/source/east-branch-house.blend",
+    "editableBytes": 371546,
+    "editableSha256": "9479106f2e36458b7516924c53ec435d795d98230356f08a00dfd0573aae432b",
+    "bytes": 573608,
+    "sha256": "d3b161e88de86f480c8bb6b12e8182283289a6ac05d3c1bfe0e94396eb0ecf00",
+    "geometrySha256": "a88d794e0485d2125743dd848a829a5b57cc760f57989adc8244cd1a349d9624",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "bounds": {
+      "min": [
+        -3.9688658714294434,
+        0,
+        -4.206099510192871
+      ],
+      "max": [
+        3.9688658714294434,
+        9.084969520568848,
+        4.206099510192871
+      ],
+      "size": [
+        7.937731742858887,
+        9.084969520568848,
+        8.412199020385742
+      ],
+      "apex": [
+        -6.062001804491295e-18,
+        9.084969520568848,
+        1.8952000141143799
+      ]
+    },
+    "nearGroundX": 3.885999917984009,
+    "nearGroundZ": 4.085999965667725,
+    "anchor": {
+      "anchorId": "east-branch-house",
+      "frontAxis": "+Z",
+      "footprintWidth": 7.5,
+      "footprintDepth": 7.9,
+      "foundationDepth": 0.4809692941854289,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front": [
+      -0.8299999833106995,
+      0.48096928000450134,
+      3.950000047683716
+    ],
+    "meshCount": 8,
+    "primitives": 8,
+    "triangles": 7046,
+    "vertices": 11782,
+    "materialCount": 8,
+    "materials": [
+      {
+        "name": "Amber lit glazing",
+        "hasNormal": false,
+        "hasAlbedo": false,
+        "emissiveFactor": [
+          0.7321748309988294,
+          0.29743428450605336,
+          0.08538013055672522
+        ]
+      },
+      {
+        "name": "Blue-gray window glass",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dark iron and shadow",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dressed limestone trim",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Limestone masonry",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Painted blue-gray timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Terracotta canal tile",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      }
+    ],
+    "textureCount": 10,
+    "images": [
+      {
+        "name": "stone_trim-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "stone_trim-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7782,
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "limestone-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 16069,
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "limestone-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 11479,
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "shutter_blue-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "shutter_blue-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 8724,
+        "sha256": "29729deef890e638e64f033d11d2f1fc666f129551e5d190c3b9d1a94466666d"
+      },
+      {
+        "name": "roof_tile-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 21162,
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "roof_tile-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 10386,
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "timber-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "timber-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 6897,
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      }
+    ],
+    "estimatedTextureBytes": 873814,
+    "placement": {
+      "id": "east-branch-house",
+      "x": 30.7,
+      "z": -40.6,
+      "width": 7.5,
+      "depth": 7.9,
+      "yaw": -1.4807963267948965,
+      "wallHeight": 6.4,
+      "roofRise": 2.15,
+      "roof": "hip",
+      "kind": "house",
+      "replacementCandidate": true,
+      "foundation": {
+        "bottom": -0.42413621365399556,
+        "top": 0.05683308053143331
+      }
+    },
+    "clearance": {
+      "walkingBandHeight": 2.460969294185429,
+      "overrunX": 0.1359999179840088,
+      "overrunZ": 0.13599996566772443,
+      "minCenterGap": 0.12766703778790456,
+      "closestRoad": {
+        "route": "right",
+        "lowerBound": 2.2362702034427846
+      },
+      "footingBelowLowestSample": 0.20389973807583148,
+      "wallBaseAboveHighestSample": 0.12
+    },
+    "regenerated": {
+      "sha256": "d3b161e88de86f480c8bb6b12e8182283289a6ac05d3c1bfe0e94396eb0ecf00",
+      "geometrySha256": "a88d794e0485d2125743dd848a829a5b57cc760f57989adc8244cd1a349d9624"
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 5,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/3/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        }
+      ]
+    }
+  },
+  {
+    "id": "first-cross-house",
+    "filename": "assets/models/first-cross-house.glb",
+    "editableFile": "blender/source/first-cross-house.blend",
+    "editableBytes": 361041,
+    "editableSha256": "fbb57b3fe715416ca7f6527dc7ccbd8bc0e4570e38d2e0e86c209df856dc1374",
+    "bytes": 478804,
+    "sha256": "0fc424ed0ad3e94f50afbdd55852102473e02ec74fc9a394fa2d4b633b059607",
+    "geometrySha256": "0b1f5c8c74c8f57249269a1420c1ec01be438cc3c1516410a1cc2d57310e29c2",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "bounds": {
+      "min": [
+        -4.320000171661377,
+        0,
+        -3.7200000286102295
+      ],
+      "max": [
+        4.320000171661377,
+        9.489381790161133,
+        3.7200000286102295
+      ],
+      "size": [
+        8.640000343322754,
+        9.489381790161133,
+        7.440000057220459
+      ],
+      "apex": [
+        -6.062001804491295e-18,
+        9.489381790161133,
+        3.7200000286102295
+      ]
+    },
+    "nearGroundX": 4.150000095367432,
+    "nearGroundZ": 3.686000108718872,
+    "anchor": {
+      "anchorId": "first-cross-house",
+      "frontAxis": "+Z",
+      "footprintWidth": 8.3,
+      "footprintDepth": 7.1,
+      "foundationDepth": 0.4853818306072885,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front": [
+      0,
+      0.4853818416595459,
+      3.549999952316284
+    ],
+    "meshCount": 9,
+    "primitives": 9,
+    "triangles": 5274,
+    "vertices": 8502,
+    "materialCount": 9,
+    "materials": [
+      {
+        "name": "Amber lit glazing",
+        "hasNormal": false,
+        "hasAlbedo": false,
+        "emissiveFactor": [
+          0.7321748309988294,
+          0.29743428450605336,
+          0.08538013055672522
+        ]
+      },
+      {
+        "name": "Blue-gray window glass",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dark iron and shadow",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dressed limestone trim",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Limestone masonry",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Painted oxblood timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Terracotta canal tile",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Warm ochre lime plaster",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      }
+    ],
+    "textureCount": 12,
+    "images": [
+      {
+        "name": "stone_trim-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "stone_trim-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7782,
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "limestone-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 16069,
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "limestone-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 11479,
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "shutter_oxblood-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "shutter_oxblood-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7647,
+        "sha256": "f2ee724367e78f3b88c1bc0bd483a9145ce3eb529ca5509c8bf18823ec65bd6c"
+      },
+      {
+        "name": "roof_tile-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 21162,
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "roof_tile-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 10386,
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "plaster_ochre-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "plaster_ochre-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 8021,
+        "sha256": "c5b3ef80ea5eb5b704bd3163c05b08f2af511aadb041d5d86cbc2f14901b250a"
+      },
+      {
+        "name": "timber-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "timber-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 6897,
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      }
+    ],
+    "estimatedTextureBytes": 1048576,
+    "placement": {
+      "id": "first-cross-house",
+      "x": -12.1,
+      "z": -58.2,
+      "width": 8.3,
+      "depth": 7.1,
+      "yaw": 0.13,
+      "wallHeight": 6.9,
+      "roofRise": 2.05,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true,
+      "foundation": {
+        "bottom": -0.5106600137921866,
+        "top": -0.025278183184898106
+      }
+    },
+    "clearance": {
+      "walkingBandHeight": 2.465381830607288,
+      "overrunX": 9.536743128535363e-8,
+      "overrunZ": 0.13600010871887225,
+      "minCenterGap": 0.18399989128109434,
+      "closestRoad": {
+        "route": "cross1",
+        "lowerBound": 3.0621375352139037
+      },
+      "footingBelowLowestSample": 0.21000000000000002,
+      "wallBaseAboveHighestSample": 0.12
+    },
+    "regenerated": {
+      "sha256": "0fc424ed0ad3e94f50afbdd55852102473e02ec74fc9a394fa2d4b633b059607",
+      "geometrySha256": "0b1f5c8c74c8f57249269a1420c1ec01be438cc3c1516410a1cc2d57310e29c2"
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 6,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/3/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        }
+      ]
+    }
+  },
+  {
+    "id": "second-cross-house",
+    "filename": "assets/models/second-cross-house.glb",
+    "editableFile": "blender/source/second-cross-house.blend",
+    "editableBytes": 326986,
+    "editableSha256": "481012bf0dd0f0a0c1602f7b10a2270efc45fe6a8209d5d803123f29b7ed9a22",
+    "bytes": 443180,
+    "sha256": "1ceacfae9383210ef78abe8df13b17b9d23e299406c32c080b73ec02efa76ef9",
+    "geometrySha256": "5028d5f0d5724ef2dcccbc759091a5e71b97344c00f588eb41e69580fb45fe41",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "bounds": {
+      "min": [
+        -4.170000076293945,
+        0,
+        -3.569999933242798
+      ],
+      "max": [
+        4.170000076293945,
+        9.314573287963867,
+        3.569999933242798
+      ],
+      "size": [
+        8.34000015258789,
+        9.314573287963867,
+        7.139999866485596
+      ],
+      "apex": [
+        -6.062001804491295e-18,
+        9.314573287963867,
+        3.569999933242798
+      ]
+    },
+    "nearGroundX": 4.136000156402588,
+    "nearGroundZ": 3.5360000133514404,
+    "anchor": {
+      "anchorId": "second-cross-house",
+      "frontAxis": "+Z",
+      "footprintWidth": 8,
+      "footprintDepth": 6.8,
+      "foundationDepth": 0.41057350060797304,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front": [
+      1.7599999904632568,
+      0.4105735123157501,
+      3.4000000953674316
+    ],
+    "meshCount": 9,
+    "primitives": 9,
+    "triangles": 4759,
+    "vertices": 7523,
+    "materialCount": 9,
+    "materials": [
+      {
+        "name": "Amber lit glazing",
+        "hasNormal": false,
+        "hasAlbedo": false,
+        "emissiveFactor": [
+          0.7321748309988294,
+          0.29743428450605336,
+          0.08538013055672522
+        ]
+      },
+      {
+        "name": "Blue-gray window glass",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Charcoal-stained timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Dark iron and shadow",
+        "hasNormal": false,
+        "hasAlbedo": false
+      },
+      {
+        "name": "Dressed limestone trim",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Limestone masonry",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Terracotta canal tile",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered pale lime plaster",
+        "hasNormal": true,
+        "hasAlbedo": true
+      },
+      {
+        "name": "Weathered timber",
+        "hasNormal": true,
+        "hasAlbedo": true
+      }
+    ],
+    "textureCount": 12,
+    "images": [
+      {
+        "name": "shutter_charcoal-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "shutter_charcoal-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 5884,
+        "sha256": "1bea70bb38e7be8fba9b5bdb9c87ddbe189478dc5b06c7025e39f026ee0b92d7"
+      },
+      {
+        "name": "stone_trim-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "stone_trim-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 7782,
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "limestone-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 16069,
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "limestone-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 11479,
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "roof_tile-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 21162,
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "roof_tile-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 10386,
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "plaster_weathered-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 12900,
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "plaster_weathered-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 8169,
+        "sha256": "0631aa41e746b3819dfd1ad39f149fa6aec4df621b0b7a75f7999bb04d9e2732"
+      },
+      {
+        "name": "timber-normal",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 24150,
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "timber-albedo",
+        "mimeType": "image/png",
+        "width": 128,
+        "height": 128,
+        "bytes": 6897,
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      }
+    ],
+    "estimatedTextureBytes": 1048576,
+    "placement": {
+      "id": "second-cross-house",
+      "x": -11.9,
+      "z": -90.8,
+      "width": 8,
+      "depth": 6.8,
+      "yaw": -0.12,
+      "wallHeight": 6.5,
+      "roofRise": 2.35,
+      "roof": "gable",
+      "kind": "house",
+      "replacementCandidate": true,
+      "foundation": {
+        "bottom": -0.10105874818699537,
+        "top": 0.3095147524209777
+      }
+    },
+    "clearance": {
+      "walkingBandHeight": 2.3905735006079727,
+      "overrunX": 0.1360001564025879,
+      "overrunZ": 0.13600001335144052,
+      "minCenterGap": 0.12766683548300786,
+      "closestRoad": {
+        "route": "cross2",
+        "lowerBound": 2.8493292444047706
+      },
+      "footingBelowLowestSample": 0.21,
+      "wallBaseAboveHighestSample": 0.11909342321729108
+    },
+    "regenerated": {
+      "sha256": "1ceacfae9383210ef78abe8df13b17b9d23e299406c32c080b73ec02efa76ef9",
+      "geometrySha256": "5028d5f0d5724ef2dcccbc759091a5e71b97344c00f588eb41e69580fb45fe41"
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 6,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/2/primitives/0/material"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        }
+      ]
+    }
+  }
+]

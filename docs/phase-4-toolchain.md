@@ -36,7 +36,7 @@ node scripts/architecture/smoke-browser.mjs
 Append `-- --output-root .review-output/phase-4-repro` to each generator to produce an independent copy. The verified Khronos validator was downloaded with `npm.cmd pack gltf-validator@2.0.0-dev.3.10 --pack-destination .review-output/phase-4-validator --ignore-scripts` and extracted under the same ignored directory. Use the validator's extracted package directory with the CLI below. Omit `--validator` for the independent project-side structural check.
 
 ```powershell
-node scripts/architecture/verify-models.mjs --validator .review-output/phase-4-validator/package --compare-root .review-output/phase-4-repro
+node scripts/architecture/verify-models.mjs --phase-4.1 --validator .review-output/phase-4-validator/package --compare-root .review-output/phase-4-repro
 ```
 
 Both shipped GLBs matched their independent build byte-for-byte in this run. Geometry checks compare world-node transforms, positions, normals, UVs and indices separately from serialized file hashes. Editable sources reopened in Blender with packed image resources. [Model measurements](evidence/phase-4/model-metrics.json) · [Modeling conventions](phase-4-modeling-guidelines.md)

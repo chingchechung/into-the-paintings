@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "materials": {
+    "limestone": {
+      "name": "Limestone masonry",
+      "sourceSrgb8": [
+        144,
+        133,
+        124
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.22,
+      "roughnessFactor": 0.86,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "blocks",
+      "maps": {
+        "albedo": {
+          "file": "limestone-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 11479,
+          "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "limestone-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 16069,
+          "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "plaster": {
+      "name": "Aged lime plaster",
+      "sourceSrgb8": [
+        160,
+        143,
+        128
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.17,
+      "roughnessFactor": 0.89,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "plaster",
+      "maps": {
+        "albedo": {
+          "file": "plaster-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 7993,
+          "sha256": "8c2e89bbf80bf7d44a2c87ed558755ef1671b8a8e7e198f8990f4b1ea274adf7",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "plaster-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 12900,
+          "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "roof_tile": {
+      "name": "Terracotta canal tile",
+      "sourceSrgb8": [
+        126,
+        76,
+        59
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.25,
+      "roughnessFactor": 0.82,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "tile",
+      "maps": {
+        "albedo": {
+          "file": "roof_tile-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 10386,
+          "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "roof_tile-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 21162,
+          "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "timber": {
+      "name": "Weathered timber",
+      "sourceSrgb8": [
+        88,
+        64,
+        52
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.22,
+      "roughnessFactor": 0.76,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "grain",
+      "maps": {
+        "albedo": {
+          "file": "timber-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 6897,
+          "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "timber-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 24150,
+          "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "shutter": {
+      "name": "Painted sage timber",
+      "sourceSrgb8": [
+        86,
+        107,
+        101
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.17,
+      "roughnessFactor": 0.78,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "grain",
+      "maps": {
+        "albedo": {
+          "file": "shutter-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 8678,
+          "sha256": "7b6e2302c87ccce5ecf5157615dcb915cd306dcb09ac41f0ca3b4af4e22142c4",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "shutter-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 24150,
+          "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "stone_trim": {
+      "name": "Dressed limestone trim",
+      "sourceSrgb8": [
+        158,
+        151,
+        139
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.14,
+      "roughnessFactor": 0.84,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "plaster",
+      "maps": {
+        "albedo": {
+          "file": "stone_trim-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 7782,
+          "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "stone_trim-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 12900,
+          "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "glass": {
+      "name": "Blue-gray window glass",
+      "sourceSrgb8": [
+        62,
+        70,
+        89
+      ],
+      "baseColorFactorLinear": [
+        0.04817182,
+        0.06124605,
+        0.09989873
+      ],
+      "normalScale": 0,
+      "roughnessFactor": 0.31,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": null,
+      "pattern": null,
+      "maps": {}
+    },
+    "glow": {
+      "name": "Amber lit glazing",
+      "sourceSrgb8": [
+        209,
+        146,
+        88
+      ],
+      "baseColorFactorLinear": [
+        0.63759687,
+        0.28744084,
+        0.09758735
+      ],
+      "normalScale": 0,
+      "roughnessFactor": 0.38,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0.93868573,
+        0.38132601,
+        0.10946171
+      ],
+      "emissiveStrength": 0.78,
+      "repeatMetres": null,
+      "pattern": null,
+      "maps": {}
+    },
+    "spire": {
+      "name": "Blue-gray slate spire",
+      "sourceSrgb8": [
+        58,
+        70,
+        98
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.22,
+      "roughnessFactor": 0.71,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "slate",
+      "maps": {
+        "albedo": {
+          "file": "spire-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 9409,
+          "sha256": "cb7077276d0bc52e137e7a15a7847c4dc6c3d223dd86e058c4f59917006ca8e6",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "spire-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 19142,
+          "sha256": "738f6f1ccd0cb8b27b3ce112268bbf6b661ae610df34a2243d631ec6da792f35",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "dark": {
+      "name": "Dark iron and shadow",
+      "sourceSrgb8": [
+        42,
+        44,
+        52
+      ],
+      "baseColorFactorLinear": [
+        0.02315337,
+        0.02518686,
+        0.03433981
+      ],
+      "normalScale": 0,
+      "roughnessFactor": 0.73,
+      "metallicFactor": 0.12,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": null,
+      "pattern": null,
+      "maps": {}
+    },
+    "plaster_ochre": {
+      "name": "Warm ochre lime plaster",
+      "sourceSrgb8": [
+        186,
+        156,
+        111
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.19,
+      "roughnessFactor": 0.9,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "plaster",
+      "maps": {
+        "albedo": {
+          "file": "plaster_ochre-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 8021,
+          "sha256": "c5b3ef80ea5eb5b704bd3163c05b08f2af511aadb041d5d86cbc2f14901b250a",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "plaster_ochre-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 12900,
+          "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "plaster_weathered": {
+      "name": "Weathered pale lime plaster",
+      "sourceSrgb8": [
+        166,
+        149,
+        130
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.21,
+      "roughnessFactor": 0.92,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "plaster",
+      "maps": {
+        "albedo": {
+          "file": "plaster_weathered-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 8169,
+          "sha256": "0631aa41e746b3819dfd1ad39f149fa6aec4df621b0b7a75f7999bb04d9e2732",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "plaster_weathered-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 12900,
+          "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "shutter_blue": {
+      "name": "Painted blue-gray timber",
+      "sourceSrgb8": [
+        77,
+        100,
+        121
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.17,
+      "roughnessFactor": 0.79,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "grain",
+      "maps": {
+        "albedo": {
+          "file": "shutter_blue-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 8724,
+          "sha256": "29729deef890e638e64f033d11d2f1fc666f129551e5d190c3b9d1a94466666d",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "shutter_blue-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 24150,
+          "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "shutter_oxblood": {
+      "name": "Painted oxblood timber",
+      "sourceSrgb8": [
+        114,
+        69,
+        60
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.17,
+      "roughnessFactor": 0.79,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "grain",
+      "maps": {
+        "albedo": {
+          "file": "shutter_oxblood-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 7647,
+          "sha256": "f2ee724367e78f3b88c1bc0bd483a9145ce3eb529ca5509c8bf18823ec65bd6c",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "shutter_oxblood-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 24150,
+          "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    },
+    "shutter_charcoal": {
+      "name": "Charcoal-stained timber",
+      "sourceSrgb8": [
+        65,
+        64,
+        58
+      ],
+      "baseColorFactorLinear": [
+        1,
+        1,
+        1
+      ],
+      "normalScale": 0.19,
+      "roughnessFactor": 0.84,
+      "metallicFactor": 0,
+      "emissiveFactorLinear": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 0,
+      "repeatMetres": 1.65,
+      "pattern": "grain",
+      "maps": {
+        "albedo": {
+          "file": "shutter_charcoal-albedo.png",
+          "colorSpace": "sRGB",
+          "width": 128,
+          "height": 128,
+          "bytes": 5884,
+          "sha256": "1bea70bb38e7be8fba9b5bdb9c87ddbe189478dc5b06c7025e39f026ee0b92d7",
+          "estimatedRgba8MipBytes": 87380
+        },
+        "normal": {
+          "file": "shutter_charcoal-normal.png",
+          "colorSpace": "Non-Color",
+          "width": 128,
+          "height": 128,
+          "bytes": 24150,
+          "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb",
+          "estimatedRgba8MipBytes": 87380
+        }
+      }
+    }
+  }
+}

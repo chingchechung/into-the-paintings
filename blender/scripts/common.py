@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 import bpy
-from materials import material_library
+from materials import REPEAT_METRES, material_library
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,7 +22,7 @@ def begin_asset(anchor_id):
     return scene
 
 
-def project_uv(obj, metres=1.65):
+def project_uv(obj, metres=REPEAT_METRES):
     """Map each face in metric planar coordinates using its dominant normal."""
     bpy.context.view_layer.update()
     matrix = obj.matrix_world

@@ -1,0 +1,1525 @@
+{
+  "capturedAt": "2026-12-07T03:37:39.491Z",
+  "browser": "158.0.8127.108",
+  "camera": {
+    "painting-1250": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "PAINTING_VIEW",
+      "cameraProgress": 0,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 79.5,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 75.80000007152557,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 77,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 77.80000007152557,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 78.60000002384186,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 961.8999999761581,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "walkSpeed": 3.8,
+      "fov": 49.5,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 73,
+      "triangles": 119497,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 353.10000002384186,
+      "assetsReadyMs": 432.10000002384186,
+      "firstRenderMs": 881.8999999761581,
+      "firstSubmitMs": 279.59999990463257,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "painting-1920": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": false,
+      "cameraMode": "PAINTING_VIEW",
+      "cameraProgress": 0,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 85.10000002384186,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 87.70000004768372,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 89.10000002384186,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 143.10000002384186,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 142.10000002384186,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 397.7000000476837,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "walkSpeed": 3.8,
+      "fov": 49.5,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 77,
+      "triangles": 120905,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 9.300000071525574,
+      "assetsReadyMs": 62.60000002384186,
+      "firstRenderMs": 254,
+      "firstSubmitMs": 180.79999995231628,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "downhill": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 105.89999997615814,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 108.20000004768372,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 109.20000004768372,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 110.30000007152557,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 111,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 394,
+      "pose": {
+        "position": [
+          3.700129458509706,
+          11.559999999999999,
+          62
+        ],
+        "yaw": 0.01,
+        "pitch": 0.09
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 68,
+      "triangles": 118061,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 8.400000095367432,
+      "assetsReadyMs": 62.200000047683716,
+      "firstRenderMs": 282.3000000715256,
+      "firstSubmitMs": 206.10000002384186,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "church-side": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 80,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 78.29999995231628,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 95.29999995231628,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 97,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 97.69999992847443,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 345.89999997615814,
+      "pose": {
+        "position": [
+          25.6,
+          1.5524366676807402,
+          -48
+        ],
+        "yaw": 0.85,
+        "pitch": 0.42
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 40,
+      "triangles": 101423,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10,
+      "assetsReadyMs": 66.70000004768372,
+      "firstRenderMs": 247.70000004768372,
+      "firstSubmitMs": 167.80000007152557,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "west-branch-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 92.30000007152557,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 89.30000007152557,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 93.80000007152557,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 94.70000004768372,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 96.10000002384186,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 380.10000002384186,
+      "pose": {
+        "position": [
+          -18,
+          1.2828607177734375,
+          -39
+        ],
+        "yaw": 1.397,
+        "pitch": 0.22
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 23,
+      "triangles": 82540,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 9.600000023841858,
+      "assetsReadyMs": 68.89999997615814,
+      "firstRenderMs": 283.39999997615814,
+      "firstSubmitMs": 185.09999990463257,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "east-branch-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 94.10000002384186,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 91.09999990463257,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 94.89999997615814,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 96.19999992847443,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 97.39999997615814,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 389.3000000715256,
+      "pose": {
+        "position": [
+          19,
+          1.5527504435181614,
+          -38
+        ],
+        "yaw": -1.352,
+        "pitch": 0.24
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 22,
+      "triangles": 83778,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 13.300000071525574,
+      "assetsReadyMs": 84.80000007152557,
+      "firstRenderMs": 291.3000000715256,
+      "firstSubmitMs": 195.70000004768372,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "first-cross-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 104.60000002384186,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 106.20000004768372,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 108.20000004768372,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 109.10000002384186,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 107.30000007152557,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 371.60000002384186,
+      "pose": {
+        "position": [
+          -14.8,
+          1.2842481160163879,
+          -45.5
+        ],
+        "yaw": -0.209,
+        "pitch": 0.25
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 43,
+      "triangles": 102673,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10.799999952316284,
+      "assetsReadyMs": 70.29999995231628,
+      "firstRenderMs": 261.7999999523163,
+      "firstSubmitMs": 179.69999992847443,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "second-cross-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 90,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 94.39999997615814,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 92.70000004768372,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 96.30000007152557,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 97.60000002384186,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 362.89999997615814,
+      "pose": {
+        "position": [
+          -16.4,
+          1.8071609425544737,
+          -79.3
+        ],
+        "yaw": -0.373,
+        "pitch": 0.25
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 23,
+      "triangles": 81491,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10.399999976158142,
+      "assetsReadyMs": 73.5,
+      "firstRenderMs": 264.7999999523163,
+      "firstSubmitMs": 180.79999995231628,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "village-street": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": false,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 94.79999995231628,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 98.59999990463257,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        },
+        {
+          "id": "east-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              30.7,
+              -0.42413621365399556,
+              -40.6
+            ],
+            "yaw": -1.4807963267948965,
+            "height": 9.084969520568848,
+            "foundation": {
+              "bottom": -0.42413621365399556,
+              "top": 0.05683308053143331
+            }
+          },
+          "elapsedMs": 100.39999997615814,
+          "assetBodyBytes": 573608,
+          "assetTransferBytes": 573908
+        },
+        {
+          "id": "first-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -12.1,
+              -0.5106600137921866,
+              -58.2
+            ],
+            "yaw": 0.13,
+            "height": 9.489381790161133,
+            "foundation": {
+              "bottom": -0.5106600137921866,
+              "top": -0.025278183184898106
+            }
+          },
+          "elapsedMs": 102.69999992847443,
+          "assetBodyBytes": 478804,
+          "assetTransferBytes": 479104
+        },
+        {
+          "id": "second-cross-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -11.9,
+              -0.10105874818699537,
+              -90.8
+            ],
+            "yaw": -0.12,
+            "height": 9.314573287963867,
+            "foundation": {
+              "bottom": -0.10105874818699537,
+              "top": 0.3095147524209777
+            }
+          },
+          "elapsedMs": 101.69999992847443,
+          "assetBodyBytes": 443180,
+          "assetTransferBytes": 443480
+        }
+      ],
+      "architectureReadyMs": 384.1999999284744,
+      "pose": {
+        "position": [
+          -9.5,
+          1.4953679895401002,
+          -19
+        ],
+        "yaw": -0.06,
+        "pitch": 0.16
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 54,
+      "triangles": 108667,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10.899999976158142,
+      "assetsReadyMs": 69.39999997615814,
+      "firstRenderMs": 280.89999997615814,
+      "firstSubmitMs": 198.30000007152557,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    }
+  },
+  "roofline": {
+    "painting-1250": {
+      "church": {
+        "feature": "highest exported vertex",
+        "world": [
+          11.806139586826848,
+          20.2182801077621,
+          -58.463392941743486
+        ],
+        "normalized": [
+          0.5629985017702236,
+          0.650782365743029
+        ],
+        "pixels": [
+          703.7481272127795,
+          650.7823657430289
+        ]
+      },
+      "west-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -26.185787064851226,
+          7.906206116102324,
+          -40.44526432847211
+        ],
+        "normalized": [
+          0.29837036567649744,
+          0.7568633126292182
+        ],
+        "pixels": [
+          372.9629570956218,
+          756.8633126292183
+        ]
+      },
+      "east-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          28.812470366338413,
+          8.660833306914853,
+          -40.42966217229135
+        ],
+        "normalized": [
+          0.6980751139078877,
+          0.7495353560953251
+        ],
+        "pixels": [
+          872.5938923848596,
+          749.535356095325
+        ]
+      },
+      "first-cross-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -11.617760985745873,
+          8.978721776368946,
+          -54.51138972701218
+        ],
+        "normalized": [
+          0.41365730216214847,
+          0.7416428984261354
+        ],
+        "pixels": [
+          517.0716277026855,
+          741.6428984261354
+        ]
+      },
+      "second-cross-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -12.327372572029791,
+          9.213514539776872,
+          -87.25567323627882
+        ],
+        "normalized": [
+          0.42470411528032137,
+          0.7314477281082368
+        ],
+        "pixels": [
+          530.8801441004017,
+          731.4477281082368
+        ]
+      }
+    },
+    "painting-1920": {
+      "church": {
+        "feature": "highest exported vertex",
+        "world": [
+          11.806139586826848,
+          20.2182801077621,
+          -58.463392941743486
+        ],
+        "normalized": [
+          0.5442958215571885,
+          0.650782365743029
+        ],
+        "pixels": [
+          1045.0479773898019,
+          702.8449550024712
+        ]
+      },
+      "west-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -26.185787064851226,
+          7.906206116102324,
+          -40.44526432847211
+        ],
+        "normalized": [
+          0.35822916336628724,
+          0.7568633126292182
+        ],
+        "pixels": [
+          687.7999936632715,
+          817.4123776395558
+        ]
+      },
+      "east-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          28.812470366338413,
+          8.660833306914853,
+          -40.42966217229135
+        ],
+        "normalized": [
+          0.6392715644664836,
+          0.7495353560953251
+        ],
+        "pixels": [
+          1227.4014037756485,
+          809.4981845829511
+        ]
+      },
+      "first-cross-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -11.617760985745873,
+          8.978721776368946,
+          -54.51138972701218
+        ],
+        "normalized": [
+          0.4392902905827606,
+          0.7416428984261354
+        ],
+        "pixels": [
+          843.4373579189004,
+          800.9743303002263
+        ]
+      },
+      "second-cross-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -12.327372572029791,
+          9.213514539776872,
+          -87.25567323627882
+        ],
+        "normalized": [
+          0.44705758105647597,
+          0.7314477281082368
+        ],
+        "pixels": [
+          858.3505556284339,
+          789.9635463568957
+        ]
+      }
+    }
+  },
+  "visibleDifferences": {
+    "painting-1250": {
+      "threshold": 16,
+      "width": 1250,
+      "height": 1000,
+      "upperRows": 580,
+      "upperChanged": 0,
+      "changed": 8971,
+      "bounds": [
+        480,
+        731,
+        940,
+        836
+      ]
+    },
+    "painting-1920": {
+      "threshold": 16,
+      "width": 1920,
+      "height": 1080,
+      "upperRows": 626,
+      "upperChanged": 0,
+      "changed": 10460,
+      "bounds": [
+        804,
+        788,
+        1300,
+        903
+      ]
+    }
+  }
+}

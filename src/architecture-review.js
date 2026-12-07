@@ -21,6 +21,25 @@ const samples = {
     ['roof', 'Canal tiles and eaves', [3.3, 6.7, 2.1], [6, 3.9, 4.3]],
     ['tower', 'Roof and chimney', [1.86, 7.9, -1.13], [5.6, 5.4, -5.5]],
   ],
+  'east-branch-house': [
+    ['portal', 'Recessed limestone entrance', [-.83, 1.545, 3.95], [2, .8, 4.6]],
+    ['windows', 'Blue-gray shutters and masonry', [-1.88, 4.866, 3.95], [1.4, .2, 3.7]],
+    ['roof', 'Hip and terracotta eaves', [0, 7.55, 2.95], [5.6, 4.8, 5.9]],
+    ['tower', 'Hipped roof and chimney', [.65, 8.86, -1.34], [5.7, 5.4, -5.4]],
+  ],
+  'first-cross-house': [
+    ['portal', 'Central door and steps', [0, 1.60, 3.55], [2, .8, 4.6]],
+    ['windows', 'Louvred shutters and lintels', [0, 5.24, 3.55], [1.4, .2, 3.6]],
+    ['roof', 'Gable and terracotta eaves', [3.18, 7.7, 1.9], [6, 3.9, 4.3]],
+    ['tower', 'Raised-rim chimney', [1.21, 8.9, -1.76], [5.6, 5.4, -5.5]],
+  ],
+  'second-cross-house': [
+    ['portal', 'Offset doorway and ironwork', [1.76, 1.43, 3.4], [2, .8, 4.6]],
+    ['windows', 'Asymmetric timber window', [-2.33, 4.93, 3.4], [1.4, .2, 3.6]],
+    ['masonry', 'Exposed stone and worn plaster', [3.17, 3.2, 3.4], [2.3, .7, 4.1]],
+    ['roof', 'Canal tiles and older gable', [-2.55, 7.7, 2.12], [-5.6, 3.9, 4.8]],
+    ['tower', 'Low masonry chimney', [-1.38, 8.82, 1.06], [-5.6, 5.4, 4.7]],
+  ],
 };
 
 const sharedAngles = [
@@ -224,7 +243,7 @@ function start() {
     } catch {
       cache.delete(id);
       if (loadRequest !== request) return;
-      showStatus('This model could not be loaded. Choose the other building or reload to retry.', true);
+      showStatus('This model could not be loaded. Choose another building or reload to retry.', true);
     }
   }
 

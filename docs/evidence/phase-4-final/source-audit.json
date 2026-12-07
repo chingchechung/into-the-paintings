@@ -1,0 +1,665 @@
+[
+  {
+    "id": "church",
+    "meshObjects": 67,
+    "vertices": 9307,
+    "packedImages": [
+      {
+        "name": "limestone-albedo.png",
+        "path": "//packed-materials\\limestone-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "limestone-normal.png",
+        "path": "//packed-materials\\limestone-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "plaster-albedo.png",
+        "path": "//packed-materials\\plaster-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "8c2e89bbf80bf7d44a2c87ed558755ef1671b8a8e7e198f8990f4b1ea274adf7"
+      },
+      {
+        "name": "plaster-normal.png",
+        "path": "//packed-materials\\plaster-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "roof_tile-albedo.png",
+        "path": "//packed-materials\\roof_tile-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "roof_tile-normal.png",
+        "path": "//packed-materials\\roof_tile-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "shutter-albedo.png",
+        "path": "//packed-materials\\shutter-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "7b6e2302c87ccce5ecf5157615dcb915cd306dcb09ac41f0ca3b4af4e22142c4"
+      },
+      {
+        "name": "shutter-normal.png",
+        "path": "//packed-materials\\shutter-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "spire-albedo.png",
+        "path": "//packed-materials\\spire-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "cb7077276d0bc52e137e7a15a7847c4dc6c3d223dd86e058c4f59917006ca8e6"
+      },
+      {
+        "name": "spire-normal.png",
+        "path": "//packed-materials\\spire-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "738f6f1ccd0cb8b27b3ce112268bbf6b661ae610df34a2243d631ec6da792f35"
+      },
+      {
+        "name": "stone_trim-albedo.png",
+        "path": "//packed-materials\\stone_trim-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "stone_trim-normal.png",
+        "path": "//packed-materials\\stone_trim-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "timber-albedo.png",
+        "path": "//packed-materials\\timber-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      },
+      {
+        "name": "timber-normal.png",
+        "path": "//packed-materials\\timber-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      }
+    ],
+    "sceneSha256": "19d3ebd8b604310dc260f9f03fe81ee91238accc00236895fc3d9886507bd25d"
+  },
+  {
+    "id": "east-branch-house",
+    "meshObjects": 318,
+    "vertices": 6392,
+    "packedImages": [
+      {
+        "name": "limestone-albedo.png",
+        "path": "//packed-materials\\limestone-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "limestone-normal.png",
+        "path": "//packed-materials\\limestone-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "roof_tile-albedo.png",
+        "path": "//packed-materials\\roof_tile-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "roof_tile-normal.png",
+        "path": "//packed-materials\\roof_tile-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "shutter_blue-albedo.png",
+        "path": "//packed-materials\\shutter_blue-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "29729deef890e638e64f033d11d2f1fc666f129551e5d190c3b9d1a94466666d"
+      },
+      {
+        "name": "shutter_blue-normal.png",
+        "path": "//packed-materials\\shutter_blue-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "stone_trim-albedo.png",
+        "path": "//packed-materials\\stone_trim-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "stone_trim-normal.png",
+        "path": "//packed-materials\\stone_trim-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "timber-albedo.png",
+        "path": "//packed-materials\\timber-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      },
+      {
+        "name": "timber-normal.png",
+        "path": "//packed-materials\\timber-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      }
+    ],
+    "sceneSha256": "978a4fa4984f84c1c20ab388e94351df85daeba71cd810c624bb8f9858c2bce0",
+    "repeatMatch": true
+  },
+  {
+    "id": "first-cross-house",
+    "meshObjects": 259,
+    "vertices": 5220,
+    "packedImages": [
+      {
+        "name": "limestone-albedo.png",
+        "path": "//packed-materials\\limestone-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "limestone-normal.png",
+        "path": "//packed-materials\\limestone-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "plaster_ochre-albedo.png",
+        "path": "//packed-materials\\plaster_ochre-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "c5b3ef80ea5eb5b704bd3163c05b08f2af511aadb041d5d86cbc2f14901b250a"
+      },
+      {
+        "name": "plaster_ochre-normal.png",
+        "path": "//packed-materials\\plaster_ochre-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "roof_tile-albedo.png",
+        "path": "//packed-materials\\roof_tile-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "roof_tile-normal.png",
+        "path": "//packed-materials\\roof_tile-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "shutter_oxblood-albedo.png",
+        "path": "//packed-materials\\shutter_oxblood-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f2ee724367e78f3b88c1bc0bd483a9145ce3eb529ca5509c8bf18823ec65bd6c"
+      },
+      {
+        "name": "shutter_oxblood-normal.png",
+        "path": "//packed-materials\\shutter_oxblood-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "stone_trim-albedo.png",
+        "path": "//packed-materials\\stone_trim-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "stone_trim-normal.png",
+        "path": "//packed-materials\\stone_trim-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "timber-albedo.png",
+        "path": "//packed-materials\\timber-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      },
+      {
+        "name": "timber-normal.png",
+        "path": "//packed-materials\\timber-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      }
+    ],
+    "sceneSha256": "e1c1c7ecc03de1552f1264bdd9cda57f4eb4007b45c26a77facad478afaa5fec",
+    "repeatMatch": true
+  },
+  {
+    "id": "second-cross-house",
+    "meshObjects": 181,
+    "vertices": 4699,
+    "packedImages": [
+      {
+        "name": "limestone-albedo.png",
+        "path": "//packed-materials\\limestone-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "limestone-normal.png",
+        "path": "//packed-materials\\limestone-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "plaster_weathered-albedo.png",
+        "path": "//packed-materials\\plaster_weathered-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "0631aa41e746b3819dfd1ad39f149fa6aec4df621b0b7a75f7999bb04d9e2732"
+      },
+      {
+        "name": "plaster_weathered-normal.png",
+        "path": "//packed-materials\\plaster_weathered-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "roof_tile-albedo.png",
+        "path": "//packed-materials\\roof_tile-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "roof_tile-normal.png",
+        "path": "//packed-materials\\roof_tile-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "shutter_charcoal-albedo.png",
+        "path": "//packed-materials\\shutter_charcoal-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "1bea70bb38e7be8fba9b5bdb9c87ddbe189478dc5b06c7025e39f026ee0b92d7"
+      },
+      {
+        "name": "shutter_charcoal-normal.png",
+        "path": "//packed-materials\\shutter_charcoal-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "stone_trim-albedo.png",
+        "path": "//packed-materials\\stone_trim-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "stone_trim-normal.png",
+        "path": "//packed-materials\\stone_trim-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "timber-albedo.png",
+        "path": "//packed-materials\\timber-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      },
+      {
+        "name": "timber-normal.png",
+        "path": "//packed-materials\\timber-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      }
+    ],
+    "sceneSha256": "24e96246425005d3926d83aede9a395a6cd7dca8f4d1316727e378ed754d5da2",
+    "repeatMatch": true
+  },
+  {
+    "id": "west-branch-house",
+    "meshObjects": 206,
+    "vertices": 5958,
+    "packedImages": [
+      {
+        "name": "limestone-albedo.png",
+        "path": "//packed-materials\\limestone-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "f0b59caa7fb899418b5bc77691375553ece6683a78381efde2db35e3b15a2914"
+      },
+      {
+        "name": "limestone-normal.png",
+        "path": "//packed-materials\\limestone-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "8bde235dce7c95beb9b05d4d6cf73db19b9718f8c82afabb61df078ac193b316"
+      },
+      {
+        "name": "plaster-albedo.png",
+        "path": "//packed-materials\\plaster-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "8c2e89bbf80bf7d44a2c87ed558755ef1671b8a8e7e198f8990f4b1ea274adf7"
+      },
+      {
+        "name": "plaster-normal.png",
+        "path": "//packed-materials\\plaster-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "roof_tile-albedo.png",
+        "path": "//packed-materials\\roof_tile-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "a6ac7daaa589d11ef3cc8723d4ffab7599d2f2558dac51ec336b27617528ef63"
+      },
+      {
+        "name": "roof_tile-normal.png",
+        "path": "//packed-materials\\roof_tile-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "31063486c48c48344a382e7ad9b132d05cabc4baae3c4f800a08013b6c78038d"
+      },
+      {
+        "name": "shutter-albedo.png",
+        "path": "//packed-materials\\shutter-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "7b6e2302c87ccce5ecf5157615dcb915cd306dcb09ac41f0ca3b4af4e22142c4"
+      },
+      {
+        "name": "shutter-normal.png",
+        "path": "//packed-materials\\shutter-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      },
+      {
+        "name": "spire-albedo.png",
+        "path": "//packed-materials\\spire-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "cb7077276d0bc52e137e7a15a7847c4dc6c3d223dd86e058c4f59917006ca8e6"
+      },
+      {
+        "name": "spire-normal.png",
+        "path": "//packed-materials\\spire-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "738f6f1ccd0cb8b27b3ce112268bbf6b661ae610df34a2243d631ec6da792f35"
+      },
+      {
+        "name": "stone_trim-albedo.png",
+        "path": "//packed-materials\\stone_trim-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "470c5414a4c2d7938d287b239e5ab3f5aa196a286472a2bb8705b0483b88f6c1"
+      },
+      {
+        "name": "stone_trim-normal.png",
+        "path": "//packed-materials\\stone_trim-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "e4ae7c0704ecab6607a3b925ab45e4e6b48234c025784fa58e8cfe521faaeac1"
+      },
+      {
+        "name": "timber-albedo.png",
+        "path": "//packed-materials\\timber-albedo.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "sRGB",
+        "sha256": "6c4a7035f748c28a76627f17d156f96ff9c7c93a5a89585d6a8b72adaee4fe6d"
+      },
+      {
+        "name": "timber-normal.png",
+        "path": "//packed-materials\\timber-normal.png",
+        "size": [
+          128,
+          128
+        ],
+        "colorSpace": "Non-Color",
+        "sha256": "00e218572b274b50c6bf43fdc98bc019d276a0a61cc530168037f45a164625bb"
+      }
+    ],
+    "sceneSha256": "e3e98078cc93fd5d969476240bbb681e8d36fcd6900d0c6eceefb1098978ec18"
+  }
+]
