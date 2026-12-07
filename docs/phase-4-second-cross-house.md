@@ -1,0 +1,7 @@
+# Phase 4.2 second cross-street house
+
+The second cross-street dwelling combines weathered lime render, irregular exposed masonry patches and one predominantly limestone side. Its offset door, staggered casements and dark single-leaf shutters give it a different street rhythm. One upper sash is tall and lit, while the smaller asymmetric upper opening stays dark. A lower stone chimney and slightly steeper terracotta gable distinguish the roof. The age and wear are artistic choices informed by regional construction guidance. [Regional references and rights](research/03-architecture-and-assets.md)
+
+The model uses `second-cross-house` at X −11.9 m, Z −90.8 m, yaw −0.12 rad. The footprint is 8.0 × 6.8 m, the walls are 6.5 m tall, and the roof rise is 2.35 m. Its footing bottom is Y −0.10105875 m and the wall base is Y 0.30951475 m. The entry is at local X +1.76 m on the +Z façade. Low extensions include the 0.085 m door tread and the existing vocabulary of shallow drip sills. [Anchor baseline](phase-3-world-layout.md#five-replacement-anchors)
+
+The exported 8.340 × 9.315 × 7.140 m envelope includes the eaves and rounded ridge cap. Nine batched primitives contain 4,759 triangles. The GLB is 443,180 bytes and carries twelve 128² PNGs. [Editable source](../blender/source/second-cross-house.blend) · [GLB](../assets/models/second-cross-house.glb) · [Generation and validation](phase-4.2-results.md)

@@ -1,9 +1,9 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Launch the Phase 3 composition
+## Launch the immersive world
 
-Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root on `feature/phase-3-composition`.
+Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root on `feature/phase-4-architecture-samples`.
 
 ```powershell
 npm.cmd ci
@@ -29,8 +29,8 @@ Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static
 
 The preserved offline source is `research-data/IGN/RGE_ALTI/original-dem.bil`. Move the local `research-data/` directory with the checkout if you plan to regenerate geographic evidence. Git and the static build exclude it. The website uses the tracked derived profile. With Python on PATH and the preserved raster available, run `python scripts/geography/derive_alpilles.py --check`. After building, `npm.cmd run test:geography` verifies the data, derivation and exclusions. [Source and reproduction](docs/phase-2-geographic-data.md)
 
-## Gate 3 review
+## Review the five Phase 4 buildings
 
-See the [instructor checklist](docs/phase-3-instructor-review.md), [composition analysis](docs/phase-3-composition-analysis.md), [camera transition](docs/phase-3-camera-transition.md) and [Phase 3 evidence and results](docs/phase-3-results.md).
+With the local server running, open the [architecture inspector](http://localhost:8080/architecture-review.html). Select the church or any of the four houses, choose a façade or detail angle, and switch between neutral and village night lighting. Drag to orbit, scroll to zoom, and use the reset and wireframe controls to check the model. The immersive world loads the same five self-contained GLBs and retains the corresponding proxy if an individual model fails. [Gate 4 review](docs/phase-4-instructor-review.md) · [Integration evidence](docs/phase-4.4-integration-results.md)
 
-Run `npm.cmd test` for unit checks. After building, use `npm.cmd run test:browser` for the desktop Chrome and Edge regressions and `node tests/composition-review.mjs --stage final --capture --output .review-output/phase-3` for the Phase 3 screenshots and transition sequence. The authored panorama is included. [Phase 1 sky comparison](docs/sky-rendering-comparison.md)
+Run `npm.cmd test` for unit checks and `npm.cmd run test:browser` after building for desktop Chrome and Edge. The Blender workflow regenerates each detailed model and exports the separate authoring palette. [Three-house generation and verification](docs/phase-4.2-results.md) · [Reusable material library](docs/phase-4.3-material-library.md)

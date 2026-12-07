@@ -1,0 +1,956 @@
+{
+  "capturedAt": "2026-12-07T03:37:30.024Z",
+  "browser": "158.0.8127.108",
+  "camera": {
+    "painting-1250": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "PAINTING_VIEW",
+      "cameraProgress": 0,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 139.30000007152557,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 61,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 1020.5999999046326,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "walkSpeed": 3.8,
+      "fov": 49.5,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 47,
+      "triangles": 103486,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 353.59999990463257,
+      "assetsReadyMs": 426.09999990463257,
+      "firstRenderMs": 880.6999999284744,
+      "firstSubmitMs": 283.10000002384186,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "painting-1920": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": false,
+      "cameraMode": "PAINTING_VIEW",
+      "cameraProgress": 0,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 60.89999997615814,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 63,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 329.90000009536743,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "walkSpeed": 3.8,
+      "fov": 49.5,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 51,
+      "triangles": 104894,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 9.900000095367432,
+      "assetsReadyMs": 64.80000007152557,
+      "firstRenderMs": 266.3000000715256,
+      "firstSubmitMs": 190.39999997615814,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "downhill": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 55.199999928474426,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 57.299999952316284,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 324.89999997615814,
+      "pose": {
+        "position": [
+          3.700129458509706,
+          11.559999999999999,
+          62
+        ],
+        "yaw": 0.01,
+        "pitch": 0.09
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 42,
+      "triangles": 102050,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 8.100000023841858,
+      "assetsReadyMs": 61.10000002384186,
+      "firstRenderMs": 266.89999997615814,
+      "firstSubmitMs": 183.89999997615814,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "church-side": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 63.799999952316284,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 61.5,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 309.2999999523163,
+      "pose": {
+        "position": [
+          25.6,
+          1.5524366676807402,
+          -48
+        ],
+        "yaw": 0.85,
+        "pitch": 0.42
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 22,
+      "triangles": 92458,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10.5,
+      "assetsReadyMs": 66.5,
+      "firstRenderMs": 245,
+      "firstSubmitMs": 170.20000004768372,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "west-branch-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 57.60000002384186,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 61.300000071525574,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 334.89999997615814,
+      "pose": {
+        "position": [
+          -18,
+          1.2828607177734375,
+          -39
+        ],
+        "yaw": 1.397,
+        "pitch": 0.22
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 23,
+      "triangles": 83608,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 10.5,
+      "assetsReadyMs": 67.39999997615814,
+      "firstRenderMs": 272.89999997615814,
+      "firstSubmitMs": 191.39999997615814,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "east-branch-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 50.90000009536743,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 49,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 292.5,
+      "pose": {
+        "position": [
+          19,
+          1.5527504435181614,
+          -38
+        ],
+        "yaw": -1.352,
+        "pitch": 0.24
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 14,
+      "triangles": 77800,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 7.899999976158142,
+      "assetsReadyMs": 60.799999952316284,
+      "firstRenderMs": 241,
+      "firstSubmitMs": 169.10000002384186,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "first-cross-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 55.5,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 57.10000002384186,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 295.2000000476837,
+      "pose": {
+        "position": [
+          -14.8,
+          1.2842481160163879,
+          -45.5
+        ],
+        "yaw": -0.209,
+        "pitch": 0.25
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 25,
+      "triangles": 93708,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 8.100000023841858,
+      "assetsReadyMs": 59.10000002384186,
+      "firstRenderMs": 237.60000002384186,
+      "firstSubmitMs": 163.5,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "second-cross-house": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": true,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 53.60000002384186,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 46.39999997615814,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 289.60000002384186,
+      "pose": {
+        "position": [
+          -16.4,
+          1.8071609425544737,
+          -79.3
+        ],
+        "yaw": -0.373,
+        "pitch": 0.25
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.25,
+      "res": [
+        1250,
+        1000
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 14,
+      "triangles": 77800,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 11,
+      "assetsReadyMs": 65.19999992847443,
+      "firstRenderMs": 235.39999997615814,
+      "firstSubmitMs": 161.29999995231628,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    },
+    "village-street": {
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "playing": false,
+      "speed": 1,
+      "time": 8,
+      "quality": "review",
+      "composition": false,
+      "cameraMode": "WALKING_VIEW",
+      "cameraProgress": 1,
+      "architecture": [
+        {
+          "id": "church",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              12,
+              -0.4887759377701245,
+              -64
+            ],
+            "yaw": -0.035,
+            "height": 20.707056045532227,
+            "foundation": {
+              "bottom": -0.4887759377701245,
+              "top": 0.01827928405878025
+            }
+          },
+          "elapsedMs": 57.799999952316284,
+          "assetBodyBytes": 1130712,
+          "assetTransferBytes": 1131012
+        },
+        {
+          "id": "west-branch-house",
+          "status": "detailed",
+          "placement": {
+            "position": [
+              -30,
+              -0.575079932786836,
+              -41.1
+            ],
+            "yaw": 1.4007963267948966,
+            "height": 8.48128604888916,
+            "foundation": {
+              "bottom": -0.575079932786836,
+              "top": 0.0642063775066571
+            }
+          },
+          "elapsedMs": 55.10000002384186,
+          "assetBodyBytes": 502784,
+          "assetTransferBytes": 503084
+        }
+      ],
+      "architectureReadyMs": 308.6999999284744,
+      "pose": {
+        "position": [
+          -9.5,
+          1.4953679895401002,
+          -19
+        ],
+        "yaw": -0.06,
+        "pitch": 0.16
+      },
+      "walkSpeed": 3.8,
+      "fov": 62,
+      "aspect": 1.7777777777777777,
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 36,
+      "triangles": 99702,
+      "textureSize": [
+        4096,
+        2048
+      ],
+      "textureMiB": 42.666666666666664,
+      "assetBodyBytes": 1308796,
+      "assetTransferBytes": 1309096,
+      "initMs": 9.799999952316284,
+      "assetsReadyMs": 61,
+      "firstRenderMs": 250.5,
+      "firstSubmitMs": 178.40000009536743,
+      "contextLost": false,
+      "gpuTimerAvailable": true
+    }
+  },
+  "roofline": {
+    "painting-1250": {
+      "church": {
+        "feature": "highest exported vertex",
+        "world": [
+          11.806139586826848,
+          20.2182801077621,
+          -58.463392941743486
+        ],
+        "normalized": [
+          0.5629985017702236,
+          0.650782365743029
+        ],
+        "pixels": [
+          703.7481272127795,
+          650.7823657430289
+        ]
+      },
+      "west-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -26.185787064851226,
+          7.906206116102324,
+          -40.44526432847211
+        ],
+        "normalized": [
+          0.29837036567649744,
+          0.7568633126292182
+        ],
+        "pixels": [
+          372.9629570956218,
+          756.8633126292183
+        ]
+      },
+      "east-branch-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          30.7,
+          8.606833080531434,
+          -40.6
+        ],
+        "normalized": [
+          0.711415543826892,
+          0.7499532711812511
+        ],
+        "pixels": [
+          889.269429783615,
+          749.9532711812511
+        ]
+      },
+      "first-cross-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          -12.1,
+          8.9247218168151,
+          -58.2
+        ],
+        "normalized": [
+          0.41259888011360246,
+          0.7409084887502027
+        ],
+        "pixels": [
+          515.748600142003,
+          740.9084887502027
+        ]
+      },
+      "second-cross-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          -11.9,
+          9.159514752420979,
+          -90.8
+        ],
+        "normalized": [
+          0.4282326928522521,
+          0.7310974842152179
+        ],
+        "pixels": [
+          535.2908660653151,
+          731.097484215218
+        ]
+      }
+    },
+    "painting-1920": {
+      "church": {
+        "feature": "highest exported vertex",
+        "world": [
+          11.806139586826848,
+          20.2182801077621,
+          -58.463392941743486
+        ],
+        "normalized": [
+          0.5442958215571885,
+          0.650782365743029
+        ],
+        "pixels": [
+          1045.0479773898019,
+          702.8449550024712
+        ]
+      },
+      "west-branch-house": {
+        "feature": "highest exported vertex",
+        "world": [
+          -26.185787064851226,
+          7.906206116102324,
+          -40.44526432847211
+        ],
+        "normalized": [
+          0.35822916336628724,
+          0.7568633126292182
+        ],
+        "pixels": [
+          687.7999936632715,
+          817.4123776395558
+        ]
+      },
+      "east-branch-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          30.7,
+          8.606833080531434,
+          -40.6
+        ],
+        "normalized": [
+          0.6486515542532835,
+          0.7499532711812511
+        ],
+        "pixels": [
+          1245.4109841663042,
+          809.9495328757512
+        ]
+      },
+      "first-cross-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          -12.1,
+          8.9247218168151,
+          -58.2
+        ],
+        "normalized": [
+          0.43854608757987673,
+          0.7409084887502027
+        ],
+        "pixels": [
+          842.0084881533634,
+          800.1811678502189
+        ]
+      },
+      "second-cross-house": {
+        "feature": "proxy ridge midpoint",
+        "world": [
+          -11.9,
+          9.159514752420979,
+          -90.8
+        ],
+        "normalized": [
+          0.44953861216173974,
+          0.7310974842152179
+        ],
+        "pixels": [
+          863.1141353505403,
+          789.5852829524354
+        ]
+      }
+    }
+  },
+  "visibleDifferences": {}
+}

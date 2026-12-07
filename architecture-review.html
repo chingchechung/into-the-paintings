@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151921">
+  <title>Village Architecture · Into the Paintings</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/architecture-review.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    } }
+  </script>
+  <script type="module" src="./src/architecture-review.js"></script>
+</head>
+<body>
+  <header>
+    <a class="return" href="./"><span aria-hidden="true">←</span> Walk the village</a>
+    <h1>Village architecture</h1>
+  </header>
+  <main id="inspector">
+    <section class="tools" aria-label="Inspection controls">
+      <fieldset>
+        <legend>Building</legend>
+        <div class="segments">
+          <label><input type="radio" name="building" value="church" checked> Church</label>
+          <label><input type="radio" name="building" value="west-branch-house"> West branch</label>
+          <label><input type="radio" name="building" value="east-branch-house"> East branch</label>
+          <label><input type="radio" name="building" value="first-cross-house"> First cross street</label>
+          <label><input type="radio" name="building" value="second-cross-house"> Second cross street</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Lighting</legend>
+        <div class="segments">
+          <label><input type="radio" name="lighting" value="neutral" checked> Neutral</label>
+          <label><input type="radio" name="lighting" value="night"> Village night</label>
+        </div>
+      </fieldset>
+      <div class="view-controls">
+        <label for="angle">View</label>
+        <div class="view-inputs">
+          <select id="angle"></select>
+          <button id="reset" type="button">Reset view</button>
+        </div>
+      </div>
+      <label class="wireframe"><input id="wireframe" type="checkbox"> Wireframe</label>
+      <div class="stats">
+        <h2>Model dimensions</h2>
+        <output id="dimensions">—</output>
+        <p>Width × depth × height</p>
+        <output id="geometry" aria-label="Geometry statistics">—</output>
+      </div>
+    </section>
+    <section class="stage" aria-label="Building preview">
+      <div class="image-area">
+        <canvas id="preview" tabindex="0" aria-label="3D building model. Drag to orbit, scroll to zoom, and use the arrow keys to pan."></canvas>
+        <p id="status" role="status">Loading model…</p>
+      </div>
+      <p class="keyboard">Drag to orbit · Scroll to zoom · Arrow keys to pan</p>
+    </section>
+  </main>
+</body>
+</html>

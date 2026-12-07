@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 3 COMPOSITION AND CAMERA TRANSITION.** The instructor merged PR #3, reported all nine Gate 2 checks passed and authorized Phase 3 on 2026-12-07 (Asia/Taipei). Keep one walkable world, the accepted navigation and Hybrid sky. Compare three bounded composition studies and implement strategy C. The proposed composition and camera stop for review at Gate 3.
+**CURRENT SCOPE — PHASE 4.2–4.4 ARCHITECTURE.** The instructor accepted all eleven Phase 4.1 manual checks on 2026-12-07 (Asia/Taipei). Preserve the approved church and west branch house and the accepted world, camera, five anchor IDs and IGN data. Author the remaining east branch and two cross-street houses, extend the reusable material library and integrate all five detailed buildings. Continue `feature/phase-4-architecture-samples` and update existing draft PR #5. Stop at Gate 4 for instructor review. Comprehensive materials for the other 26 houses belong to Phase 5 and require separate approval.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -75,7 +75,7 @@ Use metric world scale (proposed Three.js convention Y-up), document axis/coordi
 
 Use the Gate 1 decision of C Hybrid on WebGL 2/GLSL with local Three.js r187. Preserve A as the static fallback, B in the comparison, and the WebGPU/TSL experiment with the actual backend shown. Keep directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Preserve the provisional 1250 × 1000 frame and responsive desktop view. Phase 1 manual acceptance covers actual interaction smoothness. A quantitative FPS target is still provisional.
 
-During Phase 3, centralize canonical location, orientation, FOV, player anchor and aspect handling. Keep the camera grounded, animate the transition on first deliberate movement, and test start and return from both camera modes. Proposed values remain subject to Gate 3. Keep the user able to look up at the sky throughout the village.
+Preserve the Gate 3 P3 composition, grounded canonical anchor, 49.5° painting FOV and 62° walking FOV. Keep the 1.5 s transition on first deliberate movement and both returning paths. Confirm building silhouette and placement against the accepted views.
 
 ### 6.3 Blender and assets
 
@@ -114,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 3 checklist
+## 10. Phase 4.2–4.4 checklist
 
-- Read the Phase 3 scope, referenced reports, runtime and regressions. Verify merged PR #3 and use `feature/phase-3-composition` from verified `main`.
-- Freeze the Phase 2.1 baseline before changing the composition. Compare three actual 3D studies, retain one world configuration and record the screen-space evidence and transforms.
-- Implement strategy C. Run existing and new Chrome and Edge, geographic, portability and unit checks. Preserve the accepted roads, 3.8/5.7 m/s speeds, 0.10 m collision substeps, renderer, sky and local raw-data exclusion.
-- Commit and push, open a draft PR and stop at Gate 3 with the Traditional Chinese instructor review. Detailed Blender models, materials, landscape completion, education and release require their own phases.
+- Verify draft PR #5 and freeze its accepted two-building revision `a48146810f2526253749bff0410e28094143df1d`. Record the accepted source and GLB hashes and geometry signatures before working on the new models.
+- Reuse verified Blender 4.5.17 LTS and the local r187 loader. Include all five editable sources and three separate repeat exports for verification. Record dimensions, materials, geometry, hashes, validation and provenance. Export material resources separately for future review and reuse.
+- Replace each proxy only after its GLB passes placement and material checks. Keep lightweight collision, accepted roads, paces, camera, sky and data exclusion. Run the unit, geography, browser, failure, portability and performance checks.
+- Extend the inspector to all five GLBs. Compare Phase 4.1 and Phase 4.4 renders and performance under matched conditions. Commit and push to the existing draft PR #5, update its description and stop at Gate 4 with the Traditional Chinese checklist.
 
