@@ -118,7 +118,6 @@ async function runStudy() {
   function setView(id) {
     if (!Object.hasOwn(viewpoints, id)) return;
     navigation.setPose(viewpoints[id]);
-    audio.resetWalking();
     cameraView.reset(id === 'canonical');
     manualCamera = false;
     $('viewpoint').value = id;
@@ -242,10 +241,7 @@ async function runStudy() {
     const delta = Math.min(PLAYER.maxDelta, elapsed);
     lastFrame = now;
     if (playing) seconds += delta * speed;
-    const startX = camera.position.x;
-    const startZ = camera.position.z;
     const moving = navigation.update(delta);
-    if (moving) audio.update(Math.hypot(camera.position.x - startX, camera.position.z - startZ), camera.position.x, camera.position.z);
     if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
     if (!document.hidden) motion.advance(elapsed, quality);
     ground.lighting.update(motion.time, motion.time > 0);
@@ -382,7 +378,7 @@ async function runStudy() {
   if (review) {
     window.__skyReview = {
       state: readState, setMode: (mode) => selectMode(mode, true), setView,
-      setPose: (pose) => { audio.resetWalking(); navigation.setPose(pose, { grounded: false }); },
+      setPose: (pose) => navigation.setPose(pose, { grounded: false }),
       setLighting, setSkyArt, setEnvironmentMotion, setEnvironmentTime,
       orient: navigation.orient, walk: navigation.walk,
       stepCamera: (seconds, forward = 0, right = 0, accelerated = false) => {

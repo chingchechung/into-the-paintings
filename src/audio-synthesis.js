@@ -14,7 +14,7 @@ function smoothing(frequency) {
   return 1 - Math.exp(-TAU * frequency / audioSampleRate);
 }
 
-function synthesizeAmbience() {
+export function synthesizeAmbience() {
   const frameCount = ambienceSeconds * audioSampleRate;
   const overlap = crossfadeSeconds * audioSampleRate;
   const scene = new Float32Array(frameCount + overlap);
@@ -60,55 +60,4 @@ function synthesizeAmbience() {
     scene[index] = scene[frameCount + index] * (1 - blend) + scene[index] * blend;
   }
   return scene.slice(0, frameCount);
-}
-
-const surfaceSounds = {
-  grass: { duration: .253, bass: .14, brush: .56, low: 220, high: 2700, decay: .114 },
-  gravel: { duration: .277, bass: .25, brush: .79, low: 265, high: 4580, decay: .078 },
-  stone: { duration: .230, bass: .42, brush: .50, low: 385, high: 3630, decay: .044 },
-};
-
-function contactEnvelope(seconds, attack, decay) {
-  return (1 - Math.exp(-seconds / attack)) * Math.exp(-seconds / decay);
-}
-
-function synthesizeStep(surface, seed) {
-  const { duration, bass: weight, brush, low, high, decay } = surfaceSounds[surface];
-  const random = randomSequence(seed);
-  const samples = new Float32Array(Math.round(audioSampleRate * duration));
-  const lowSmoothing = smoothing(low);
-  const highSmoothing = smoothing(high);
-  const lowerNote = 66 + (random() - .5) * 16;
-  const harderNote = 430 + random() * 92;
-  const gravelBits = Array.from({ length: surface === 'gravel' ? 8 : 0 }, (_, index) => .014 + index * .015 + random() * .012);
-  let floor = 0;
-  let contact = 0;
-  for (let index = 0; index < samples.length; index += 1) {
-    const seconds = index / audioSampleRate;
-    const noise = random() * 2 - 1;
-    floor += lowSmoothing * (noise - floor);
-    contact += highSmoothing * (noise - contact);
-    const heel = contactEnvelope(seconds, .003, decay);
-    const roll = contactEnvelope(Math.max(0, seconds - .055), .009, decay * .63);
-    const lowImpact = weight * (floor + .35 * Math.sin(TAU * lowerNote * seconds)) * heel;
-    const shoe = brush * (contact - floor) * (.63 * heel + .38 * roll);
-    let texture = 0;
-    for (const start of gravelBits) {
-      const time = seconds - start;
-      if (time > 0 && time < .021) texture += .21 * (contact - floor) * contactEnvelope(time, .001, .005);
-    }
-    if (surface === 'stone') {
-      texture = .13 * Math.sin(TAU * harderNote * seconds) * contactEnvelope(seconds, .002, .022);
-    }
-    const tail = Math.min(1, (samples.length - 1 - index) / (audioSampleRate * .027));
-    samples[index] = (lowImpact + shoe + texture) * tail;
-  }
-  return samples;
-}
-
-export function synthesizeEnvironmentAudio() {
-  const ambience = synthesizeAmbience();
-  const footsteps = Object.fromEntries(Object.keys(surfaceSounds).map((surface, index) => [surface,
-    Array.from({ length: 3 }, (_, variant) => synthesizeStep(surface, 18890656 + index * 719 + variant * 113))]));
-  return { ambience, footsteps };
 }

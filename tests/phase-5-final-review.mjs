@@ -79,13 +79,42 @@ async function frames(page) {
 }
 
 async function openWorld(browser, url, view, { quality = 'review', backend, reducedMotion = 'no-preference',
-  audioFault = false, interactive = false } = {}) {
+  audioFault = false, auditAudio = false, interactive = false } = {}) {
   const context = await browser.newContext({ viewport: view.viewport, deviceScaleFactor: 1, reducedMotion });
   try {
     if (audioFault) await context.addInitScript(() => {
       class UnavailableAudioContext { constructor() { throw new Error('Simulated unavailable audio device'); } }
       window.AudioContext = UnavailableAudioContext;
       window.webkitAudioContext = UnavailableAudioContext;
+    });
+    if (auditAudio) await context.addInitScript(() => {
+      const contexts = [], buffers = [], sources = [];
+      class AuditedAudioContext extends window.AudioContext {
+        constructor(...args) {
+          super(...args);
+          contexts.push(this);
+        }
+        createBuffer(...args) {
+          const buffer = super.createBuffer(...args);
+          buffers.push(buffer);
+          return buffer;
+        }
+        createBufferSource() {
+          const source = super.createBufferSource();
+          const record = { source, starts: 0 };
+          const start = source.start.bind(source);
+          source.start = (...args) => { start(...args); record.starts += 1; };
+          sources.push(record);
+          return source;
+        }
+      }
+      window.AudioContext = AuditedAudioContext;
+      window.webkitAudioContext = AuditedAudioContext;
+      window.__audioAudit = () => ({
+        contexts: contexts.length, state: contexts.at(-1)?.state ?? null, time: contexts.at(-1)?.currentTime ?? 0,
+        buffers: buffers.map(({ length, sampleRate, numberOfChannels }) => ({ length, sampleRate, numberOfChannels })),
+        sources: sources.map(({ source, starts }) => ({ loop: source.loop, starts, buffer: buffers.indexOf(source.buffer) })),
+      });
     });
     const page = await context.newPage();
     const errors = [], resources = [];
@@ -463,7 +492,7 @@ async function measureWorld(browser, url, channel) {
   const filename = `${stage}-metrics-${channel}.json`;
   for (const test of benchmarkCases()) {
     const view = byId[test.id];
-    const session = await openWorld(browser, url, view, { quality: test.quality, interactive: test.audio === true });
+    const session = await openWorld(browser, url, view, { quality: test.quality, interactive: test.audio === true, auditAudio: test.audio === true });
     try {
       if (!baseline) {
         await session.page.evaluate(({ motion, lighting }) => {
@@ -493,7 +522,10 @@ async function measureWorld(browser, url, channel) {
         trials.push(trial);
       }
       const audioAfter = test.audio ? (await state(session.page)).audio : undefined;
-      if (audioAfter) assert(audioAfter.playing && audioAfter.footsteps > 0);
+      if (audioAfter) {
+        assert(audioAfter.playing);
+        assertSingleAmbience(await audioGraph(session.page));
+      }
       const assets = await session.page.evaluate(() => performance.getEntriesByType('resource')
         .filter(({ name }) => name.includes('/assets/')).map(({ name, responseEnd, duration, encodedBodySize, transferSize }) =>
           ({ path: new URL(name).pathname, responseEnd, duration, encodedBodySize, transferSize })));
@@ -546,16 +578,29 @@ async function holdWalk(page, milliseconds, shift = false) {
   await page.locator('#world').focus();
   if (shift) await page.keyboard.down('Shift');
   await page.keyboard.down('w');
-  try { await page.waitForTimeout(milliseconds); }
+  let speed;
+  try {
+    await page.waitForTimeout(milliseconds);
+    speed = (await state(page)).walkSpeed;
+  }
   finally {
     await page.keyboard.up('w');
     if (shift) await page.keyboard.up('Shift');
   }
   await frames(page);
+  return speed;
 }
 
 function horizontalTravel(before, after) {
   return Math.hypot(before.position[0] - after.position[0], before.position[2] - after.position[2]);
+}
+
+const audioGraph = (page) => page.evaluate(() => window.__audioAudit());
+
+function assertSingleAmbience(graph) {
+  assert.equal(graph.contexts, 1);
+  assert.deepEqual(graph.buffers, [{ length: 384000, sampleRate: 24000, numberOfChannels: 1 }]);
+  assert.deepEqual(graph.sources, [{ loop: true, starts: 1, buffer: 0 }]);
 }
 
 async function checkAudio(page) {
@@ -564,39 +609,49 @@ async function checkAudio(page) {
   assert.equal(initial.playing, false);
   assert.equal(initial.ambienceSources, 0);
   assert.equal(initial.generatedPCMBytes, 0);
+  assert.deepEqual(await audioGraph(page), { contexts: 0, state: null, time: 0, buffers: [], sources: [] });
   const noAudioStart = await state(page);
   await holdWalk(page, 600);
   assert(horizontalTravel(noAudioStart.pose, (await state(page)).pose) > 1.2);
-  assert.equal((await state(page)).audio.footsteps, 0);
+  assert.equal((await audioGraph(page)).contexts, 0, 'Movement with sound off does not initialize Web Audio');
   await page.evaluate(() => window.__skyReview.setView('path'));
   await page.locator('#sound').click();
   await page.waitForFunction(() => window.__skyReview.state().audio.playing);
   const start = (await state(page)).audio;
   assert.equal(start.ambienceSources, 1);
   assert.equal(start.audioAssetBytes, 0);
-  assert(start.generatedPCMBytes > 0);
+  assert.equal(start.generatedPCMBytes, 1536000);
+  assert(Number.isFinite(start.startupMs));
+  const graphAtStart = await audioGraph(page);
+  assertSingleAmbience(graphAtStart);
   await page.locator('#volume').fill('31');
   assert.equal((await state(page)).audio.volume, .31);
   await page.waitForTimeout(350);
-  assert.equal((await state(page)).audio.footsteps, 0, 'Stationary audio contains no steps');
+  const stationary = await audioGraph(page);
+  assertSingleAmbience(stationary);
+  assert(stationary.time > graphAtStart.time && stationary.state === 'running', 'Ambience plays while stationary');
 
   const surfaceCases = [
-    ['gravel', viewpoints.path, false],
-    ['grass', lookAt(6.1, 66, 8, 66, PLAYER.eyeHeight), false],
-    ['stone', viewpoints.cross1, true],
+    ['gravel', viewpoints.path],
+    ['grass', lookAt(6.1, 66, 8, 66, PLAYER.eyeHeight)],
+    ['stone', viewpoints.cross1],
   ];
   const walks = [];
-  for (const [surface, pose, shift] of surfaceCases) {
-    await page.evaluate((position) => window.__skyReview.setPose(position), pose);
-    const before = await state(page);
-    await holdWalk(page, 470, shift);
-    const after = await state(page);
-    const travelled = horizontalTravel(before.pose, after.pose);
-    assert(travelled > 1.0, `${surface}: player actually moves (${travelled} m)`);
-    assert(after.audio.footsteps > before.audio.footsteps, `${surface}: distance produced footstep playback`);
-    assert.equal(after.audio.lastSurface, surface);
-    assert(after.audio.activeSteps <= 2, 'No accumulation of concurrent footstep voices');
-    walks.push({ surface, travelled, shift, steps: after.audio.footsteps - before.audio.footsteps });
+  for (const [surface, pose] of surfaceCases) {
+    for (const shift of [false, true]) {
+      await page.evaluate((position) => window.__skyReview.setPose(position), pose);
+      const before = await state(page);
+      const audioBefore = await audioGraph(page);
+      const speed = await holdWalk(page, 550, shift);
+      const after = await state(page);
+      const graph = await audioGraph(page);
+      const travelled = horizontalTravel(before.pose, after.pose);
+      assert.equal(speed, shift ? PLAYER.walkSpeed * PLAYER.sprintMultiplier : PLAYER.walkSpeed);
+      assert(travelled > speed * .3, `${surface}: player actually moves (${travelled} m)`);
+      assert(after.audio.playing && graph.time > audioBefore.time, `${surface}: ambience keeps playing while walking`);
+      assertSingleAmbience(graph);
+      walks.push({ surface, travelled, shift, speed, clockAdvance: graph.time - audioBefore.time });
+    }
   }
 
   const blocked = lookAt(-22, -41.1, -30, -41.1, PLAYER.eyeHeight);
@@ -609,39 +664,61 @@ async function checkAudio(page) {
   await holdWalk(page, 470, true);
   const afterWall = await state(page);
   assert(horizontalTravel(beforeWall.pose, afterWall.pose) < .12);
-  assert.equal(afterWall.audio.footsteps, beforeWall.audio.footsteps, 'Held keys at a solid facade produce no step');
+  assert(afterWall.audio.playing);
+  assertSingleAmbience(await audioGraph(page));
 
-  // Headless pages do not reliably become hidden when another target is selected. Exercise the real listener with a controlled visibility value.
-  async function visibility(hidden) {
+  async function controlVisibility(hidden) {
     await page.evaluate((value) => {
       if (value) Object.defineProperty(document, 'hidden', { configurable: true, value: true });
       else delete document.hidden;
       document.dispatchEvent(new Event('visibilitychange'));
     }, hidden);
   }
-  await visibility(true);
-  await page.waitForFunction(() => {
-    const { audio } = window.__skyReview.state();
-    return !audio.visible && !audio.playing && audio.status === 'paused';
-  });
-  const paused = (await state(page)).audio;
-  await holdWalk(page, 250);
-  assert.equal((await state(page)).audio.footsteps, paused.footsteps);
-  await visibility(false);
+  const secondTab = await page.context().newPage();
+  let nativeVisibility = false;
+  let paused;
+  try {
+    await secondTab.bringToFront();
+    nativeVisibility = await page.waitForFunction(() => document.hidden, null, { polling: 50, timeout: 800 })
+      .then(() => true, () => false);
+    if (!nativeVisibility) await controlVisibility(true);
+    await page.waitForFunction(() => {
+      const { audio } = window.__skyReview.state();
+      return !audio.visible && !audio.playing && audio.status === 'paused' && window.__audioAudit().state === 'suspended';
+    }, null, { polling: 50 });
+    paused = (await state(page)).audio;
+    const pauseTime = (await audioGraph(page)).time;
+    await page.waitForTimeout(250);
+    assert.equal((await audioGraph(page)).time, pauseTime, 'The hidden tab does not advance the audio clock');
+  } finally {
+    await page.bringToFront();
+    await secondTab.close();
+    if (!nativeVisibility) await controlVisibility(false);
+  }
   await page.waitForFunction(() => window.__skyReview.state().audio.playing);
   await page.locator('#restore').click();
   const restored = await state(page);
   assert.equal(restored.fov, 49.5);
   assert.equal(restored.cameraMode, 'PAINTING_VIEW');
-  assert.equal(restored.audio.ambienceSources, 1);
-  assert.equal(restored.audio.footsteps, paused.footsteps);
+  assert(restored.audio.playing);
+  assert.equal(restored.audio.volume, .31);
+  assertSingleAmbience(await audioGraph(page));
+  for (let cycle = 0; cycle < 3; cycle += 1) {
+    await page.locator('#sound').click();
+    await page.waitForFunction(() => window.__audioAudit().state === 'suspended');
+    await page.locator('#sound').click();
+    await page.waitForFunction(() => window.__skyReview.state().audio.playing);
+    assertSingleAmbience(await audioGraph(page));
+  }
   await page.locator('#sound').click();
-  await page.waitForFunction(() => window.__skyReview.state().audio.status === 'off');
+  await page.waitForFunction(() => window.__skyReview.state().audio.status === 'off' && window.__audioAudit().state === 'suspended');
   const off = (await state(page)).audio;
   assert.equal(off.playing, false);
-  assert.equal(off.activeSteps, 0);
-  return { initial, start, walks, wallTravel: horizontalTravel(beforeWall.pose, afterWall.pose), paused, restored: restored.audio, off,
-    visibilityMethod: 'Controlled document.hidden and real visibilitychange handler in headless Chromium' };
+  const finalGraph = await audioGraph(page);
+  assertSingleAmbience(finalGraph);
+  return { initial, start, stationary, walks, wallTravel: horizontalTravel(beforeWall.pose, afterWall.pose), paused,
+    restored: restored.audio, off, finalGraph,
+    visibilityMethod: nativeVisibility ? 'Browser switched to another tab' : 'Second tab with controlled document.hidden and real visibilitychange handler' };
 }
 
 async function compareMotion(page) {
@@ -712,7 +789,7 @@ async function collideTree(page, seconds) {
 
 async function verifyWorld(browser, url, channel) {
   const data = { channel, browser: browser.version(), capturedAt: timestamp(), backends: {} };
-  const session = await openWorld(browser, url, byId['church-entry'], { interactive: true });
+  const session = await openWorld(browser, url, byId['church-entry'], { interactive: true, auditAudio: true });
   try {
     const { page } = session;
     const initial = record(await state(page));
@@ -760,6 +837,7 @@ async function verifyWorld(browser, url, channel) {
     await page.locator('#quality').selectOption('review');
     await page.evaluate(() => window.__skyReview.setView('path'));
     data.audio = await checkAudio(page);
+    assert(session.resources.every(({ type }) => !type?.startsWith('audio/')));
 
     await page.locator('#settings summary').click();
     await page.locator('#clean').click();
@@ -793,7 +871,9 @@ async function verifyWorld(browser, url, channel) {
     await holdWalk(page, 560);
     const after = await state(page);
     assert(horizontalTravel(beforeWalk.pose, after.pose) > 1.2);
-    assert.equal(after.audio.footsteps, 0);
+    assert.equal(after.audio.playing, false);
+    assert.equal(after.audio.ambienceSources, 0);
+    assert.equal(after.audio.generatedPCMBytes, 0);
     data.reducedMotion = before.environment.motion;
     data.audioFailure = after.audio;
     checkPage(reduced);

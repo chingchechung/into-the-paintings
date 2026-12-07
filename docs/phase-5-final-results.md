@@ -1,6 +1,37 @@
 # Phase 5 final environment results
 
-The instructor passed all eleven Phase 5.4 checks at `d6450752644a9892560c0a205adaf58f8512eb95`. The approval includes the Full cypress from front, side and rear, cypress clearance, the increased vegetation coverage, both kinds of paving and the established composition and browser navigation. No additional issues were reported. L2 Warm Village, the original accepted Hybrid C panorama, subtle wind and optional sound are the Gate 5 review proposal. [Acceptance and scope](decision-log.md) · [Teacher checklist](phase-5-instructor-review.md)
+The instructor passed all thirteen Gate 5 manual checks at `f14cfcab8d9293f48274f28ccaadf28280b5cb07`, including L2 Warm Village, the original Hybrid C panorama, composition, assets, navigation, controls and desktop exploration. The instructor requested removal of the distracting ground footsteps as the final audio refinement. The reported visual evidence and rendering timings below remain the historical comparison for the accepted revision. [Acceptance and scope](decision-log.md) · [Teacher checklist](phase-5-instructor-review.md)
+
+## Final audio refinement
+
+The runtime now creates one mono 24 kHz ambience buffer containing the same 384,000 samples of wind, insects and foliage heard during the manual review. The PCM digest matches the accepted loop. Toggling sound reuses the same looping source and volume settings. Position, surface and pace no longer have an audio path. [Audio implementation, PCM hash and resource table](phase-5.6-audio.md)
+
+| Audio check | Observed result |
+| --- | --- |
+| Initial page load and walk with sound off | Zero native contexts, buffers and sources |
+| First opt-in after environment loads | Chrome **67.5 ms**, Edge **67.2 ms** on this headless test run, measured from enable request to starting the loop |
+| Retained PCM after opt-in | **1,536,000 B (1.46 MiB)**, down from 1,754,880 B. Zero audio downloads |
+| Standing, both speeds on gravel, stone and grass, and blocked against a wall | The same loop kept playing, exactly one native buffer and one source with one start across the session |
+| Volume, tab lifecycle, view reset and three off/on cycles | The master volume stayed at the selected value. The loop clock paused while hidden and resumed with the same native source. Both headless and headed Playwright runs used a second tab and a controlled `document.hidden` value with the application's real visibility handler. Switching tabs under automation did not emit a native visibility change. Native tab switching and subjective listening remain on the local retest list. |
+| Audio failure and temporary suspension | Unavailable native audio kept the world playable. The unit suite verified that visibility restoration respects `setSuspended()` and that releasing suspension respects opt-in. |
+
+The unit suite passed **59/59** and the geography suite passed **4/4**. The original 60-test count belongs to the reviewed build with footsteps. Chrome 158.0.8127.108 and Edge 158.0.4370.61 passed the four existing browser suites and the updated final Phase 5 suite, including native WebGPU and forced WebGL 2 TSL. Each browser exercised actual keyboard movement at 3.8 and 5.7 m/s on all three surfaces with the running loop as the sole source. Both builds contain 76 runtime files. The current build is **10,721,428 bytes**, down from 10,726,500. A SHA-256 comparison found changes in only `src/audio-synthesis.js`, `src/environment-audio.js` and `src/main.js`. All art, terrain, navigation, sky, environmental motion and earlier evidence match the accepted revision.
+
+Commands for the refinement's checks are below. Existing functional and visual evidence stays under `docs/evidence/phase-5-final/`.
+
+```powershell
+npm.cmd run build
+npm.cmd test
+npm.cmd run test:geography
+npm.cmd run test:browser
+node tests/architecture-review.mjs --output .review-output/phase-5-audio-refinement/architecture
+node tests/environment-review.mjs --output .review-output/phase-5-audio-refinement/environment
+node tests/phase-5.4-review.mjs --output .review-output/phase-5-audio-refinement/surface
+node tests/phase-5-final-review.mjs --output .review-output/phase-5-audio-refinement
+node tests/phase-5-final-review.mjs --headed --output .review-output/phase-5-audio-refinement/headed
+```
+
+## Accepted Gate 5 visual and functional results
 
 ![Phase 5.4 and the proposed Phase 5 Original Painting View at two sizes](evidence/phase-5-final/painting-before-after.webp)
 
@@ -10,7 +41,7 @@ The same P3 eye position and yaw/pitch use the 49.5° opening lens and 62° walk
 
 Seven wall lanterns reuse two instance batches. Five fixtures and one existing window add a bounded local warm contribution to adjacent surfaces. Exponential fog softens the cool distance and a subdued tint holds the ridge layers below the sky’s highlights. L1 retains global lighting only. L3 increases the cold-to-warm contrast and makes the wall pools more prominent. L2 retains more detail across the street and hill views. The separate sky study sharpens gold in the crescent and grades existing lines toward the rear and zenith. The projected directions, accepted panorama hash, A/B and existing C roll remain fixed. [Lighting designs and selections](phase-5.5-lighting-atmosphere.md)
 
-The independent environment clock bends existing plants in GLSL and TSL, pauses in its current phase and respects the initial reduced-motion preference. Geometry positions, the Full cypress apex, collision and grass density follow the accepted data. Sound is silent until explicitly enabled. It uses one generated wind, foliage and insect bed plus surface-dependent footsteps driven by the measured movement after collision. Settings exposes motion, sound and a master volume slider. The Clean View restores its controls via **V** or **Show controls**. [Wind implementation](phase-5.6-environment-animation.md) · [Audio, generation and lifecycle](phase-5.6-audio.md)
+The independent environment clock bends existing plants in GLSL and TSL, pauses in its current phase and respects the initial reduced-motion preference. Geometry positions, the Full cypress apex, collision and grass density follow the accepted data. Sound is silent until explicitly enabled. Settings exposes motion, environmental ambience and a master volume slider. **V** or **Show controls** restores the controls after Clean View. [Wind implementation](phase-5.6-environment-animation.md) · [Audio, generation and lifecycle](phase-5.6-audio.md)
 
 ## Reproducible visual evidence
 
@@ -26,7 +57,7 @@ The paired set uses 21 actual Chrome renders per build, with Hybrid C fixed at 8
 | Rear sky and zenith | [Matched final and Phase 5.4](evidence/phase-5-final/sky-before-after.webp) · [Accepted and proposed sky study](evidence/phase-5-final/sky-variant-comparison.webp) |
 | Quality and different environment times | [Review and Low](evidence/phase-5-final/review-low.webp) · [Motion times](evidence/phase-5-final/animation-times.webp) · [Three-second wind clip](evidence/phase-5-final/wildflower-motion.webm) · [Pixel comparisons](evidence/phase-5-final/art-detail-comparison.json) |
 
-## Regression and preservation
+## Historical Gate 5 regression and preservation
 
 The Phase 5.4 reference passed 48 unit checks, four geography checks and the world, architecture, environment and surface/cypress browser suites on Chrome and Edge. The final unit run passed **60/60**, including the original 48, plus audio, canopy/plant motion, lighting, clearance and hash checks. The final geography run passed **4/4**. The original IGN DEM remains 11,200,000 bytes with SHA-256 `f328dd5657cd20fb4041887fcfc08c0bcc0e0afb35a547813a7c441077395be6`. The derived IGN ridge module, terrain/road/ridge definitions, sky directions, landscape layout, camera and player code are byte-identical to the accepted revision. The 12 assayed editable and runtime building/tree files, four ground PNGs and original panorama are byte-identical. [Phase 4 fingerprints](evidence/phase-4-final/model-metrics.json) · [Phase 5.4 cypress hashes](evidence/phase-5.4/cypress-source-audit.json) · [Geometry, clearance and hash tests](../tests/night-lighting.test.mjs)
 
@@ -34,7 +65,7 @@ Chrome 158.0.8127.108 and Edge 158.0.4370.61 passed the four existing browser su
 
 The relocated build from a space and Unicode folder was invoked from a different working directory. All **76** files and SHA-256 values matched the main build. The relocated Chrome run passed the full Phase 5 browser suite, including real sound interaction and both TSL routes. The static files contain the local Three.js r187 vendor modules and the required runtime resources. Raw IGN, Blender sources, generators, tests and evidence remain outside the runtime. Physical cross-drive relocation remains untested. [Relocated Chrome results](evidence/phase-5-final/relocated-functional-chrome.json)
 
-## Rendering resources
+## Historical Gate 5 rendering resources
 
 | View and setting | Draws · triangles, Phase 5.4 → Phase 5 final |
 | --- | ---: |
@@ -54,7 +85,7 @@ L2 has three global lights and six local sources in both quality settings, with 
 
 The runtime changes from 71 files / 10,686,382 bytes to **76 files / 10,726,500 bytes** (10.23 MiB). The asset requests remain 27 local `/assets/` responses totalling 5,741,829 body bytes. GLSL wind uses 220,584 bytes of additional attributes in the observed world and TSL uses 227,032 bytes. Audio generates 1,754,880 bytes of reusable PCM after opt-in, and has zero separately shipped audio asset bytes, downloads or requests. [Resource layout](phase-5.5-lighting-atmosphere.md#wall-lantern-design-placement-and-light) · [Memory and sound generation](phase-5.6-audio.md#original-synthesis)
 
-## Matched timing
+## Historical matched timing
 
 Runs used hardware-accelerated headless Chrome 158.0.8127.108 and Edge 158.0.4370.61, Windows 11 Education and Intel UHD 770 with ANGLE Direct3D 11 driver `30.0.101.1002`. Each case starts in a fresh HTTP context with Playwright cache disabled on nested loopback. WebGL 2 uses frozen Hybrid C at 8 seconds, a 1920 × 1080 viewport, DPR 1 and the existing Review or 30 Hz capped Low preset. Each case warms for one second after the assets settle, then captures two 2.5-second trials. Moving trials use real keyboard input on the downhill and first transverse roads. The final build adds isolated lighting, motion and audio trials. GPU figures use WebGL asynchronous timer queries. CPU submit figures are the render-call submission medians.
 
@@ -105,4 +136,4 @@ npm.cmd run dev
 
 Use `node tests/phase-5-final-review.mjs --clip --output .review-output/phase-5-final` with FFmpeg on PATH to encode the optional 38,146-byte clip from 45 actual frames. The camera and sky stay fixed while the renderer advances the environment clock at 15 fps. [Clip timing and view](evidence/phase-5-final/wildflower-motion.json)
 
-Gate 5 remains pending a personal review of desktop play, lighting balance and audible comfort. The confirmed Phase 5 world and stable clear areas carry forward to Phase 6 once the instructor authorizes the separate education integration. [Instructor review](phase-5-instructor-review.md)
+The original measurement set is reproduced with the reviewed `f14cfcab8d9293f48274f28ccaadf28280b5cb07` checkout and its matching test harness. Phase 6 remains outside the current authorization. [Final listening retest](phase-5-instructor-review.md)
