@@ -340,7 +340,7 @@ async function buildSize(path) {
 }
 
 const cypressAsset = '/assets/vegetation/foreground-cypress.glb';
-const materialPng = (path) => /\/assets\/materials\/.*\.png$/.test(path);
+const materialPng = (path) => /\/assets\/materials\/buildings\/[^/]+\.png$/.test(path);
 
 async function checkNavigation(page) {
   const moved = await page.evaluate(() => {

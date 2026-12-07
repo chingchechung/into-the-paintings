@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 5.1–5.3 ENVIRONMENT.** The instructor passed all eleven final Phase 4 checks and merged PR #5. Apply shared architecture materials to the 26 simplified houses, refine the foreground cypress and reusable vegetation, and arrange flowers, grass, shrubs and trees along roads and in surrounding zones. Preserve the five detailed models, the accepted world and camera, road graph, existing sky and IGN data. Use `feature/phase-5-environment` and stop at the Phase 5.3 review checkpoint. Road and mountain surface work, lighting redesign, environmental animation and later phases require separate authorization.
+**CURRENT SCOPE — PHASE 5.3 CORRECTIONS AND PHASE 5.4 SURFACES.** The instructor passed eleven of twelve Phase 5.3 checks, with the foreground cypress still pending. Shorten its exposed trunk with reviewed lower-crown geometry, increase grass and flower coverage with ground materials and selective instancing, and refine ground, road, farmland and mountain surfaces. Preserve the five detailed buildings, accepted general vegetation, camera, road graph, terrain heights, sky, lighting and IGN data. Continue `feature/phase-5-environment` and draft PR #6. Stop at Phase 5.4. Phase 5.5 lighting, Phase 5.6 animation and sound, and Phase 6 require separate authorization.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -114,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 5.1–5.3 checklist
+## 10. Phase 5.3 correction and Phase 5.4 checklist
 
-- Verify merged PR #5 and freeze its Phase 4 baseline `6148c128a5a958ba78b14d851c4dbb3f7ee7c66c`. Record the five accepted source and GLB hashes, run regression and capture matched world and performance values.
-- Reuse the Phase 4 authoring palette, verified Blender 4.5.17 LTS and pinned r187 loader. Keep shared runtime dependencies local and exclude authoring sources and raw geography from the build.
-- Use the current world for house anchors, vegetation grounding, road and doorway clearance, navigation and composition. Keep the foreground cypress at its accepted anchor with asset fallback and retain collision across quality settings.
-- Record editable sources, regeneration commands, vegetation provenance, zone statistics, actual visual and performance evidence, browser and geography results. Publish a draft PR and stop at Phase 5.3 with the Traditional Chinese checklist.
+- Verify draft PR #6 and archive the reviewed baseline `e2cb9ce2956a01103fcd7ead8fb5b72b04874004`. Record the eleven passed checks and the unresolved cypress correction.
+- Keep the cypress anchor, upper crown and apex. Compare two or three original lower crowns, audit low-height geometry and protect movement outside the dense foliage.
+- Apply original, local, shared ground materials with a usable fallback and retained coverage in Low. Verify road alignment and heights, doorway and paving clearance, both experimental backends, and unmodified accepted model and DEM hashes.
+- Record regeneration, composition and material comparisons, counts and performance for both quality settings. Update existing draft PR #6 and stop at Phase 5.4 with the Traditional Chinese checklist.
 

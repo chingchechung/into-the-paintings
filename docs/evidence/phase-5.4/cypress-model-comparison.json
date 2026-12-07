@@ -1,0 +1,607 @@
+{
+  "baselineRevision": "e2cb9ce2956a01103fcd7ead8fb5b72b04874004",
+  "proxyRevision": "6148c128a5a958ba78b14d851c4dbb3f7ee7c66c",
+  "method": "Depth-rasterized isolated tree triangles at pixel centres using the fixed camera. Both triangle sides included. The output measures geometric projected silhouette and visible bark before terrain occlusion. Lower foliage is sampled in the bottom fifth of each frame. Village and church overlap use the actual architectural GLBs at their anchors and the simplified house instance meshes, without terrain occlusion. Celestial probes refer to the existing artist-authored centre directions. The upper signature covers sorted triangles with every vertex above local Y 3.35 m, rounded to five decimal places. Walk-height samples use barycentric subdivision at intervals no greater than 0.075 m and the actual ground beneath each sample.",
+  "worldPivot": [
+    -4.95,
+    10.730768966674805,
+    68
+  ],
+  "lowBandAboveGround": [
+    0.22,
+    1.96
+  ],
+  "models": {
+    "proxy": {
+      "triangles": 1436,
+      "localBounds": {
+        "minimum": [
+          -2.0772985380172733,
+          -0.18375001907348576,
+          -0.8828880786895752
+        ],
+        "maximum": [
+          1.9965114927291872,
+          12.250000068664551,
+          1.548348614120485
+        ]
+      },
+      "upperGeometry": {
+        "triangles": 939,
+        "sha256": "93765419c007997b9d908e954d8efb75ef30224efb2fb6a2319cf03bb9628f39"
+      },
+      "lowBand": {
+        "samples": 38600,
+        "x": [
+          -1.7287149217009548,
+          1.77317389351981
+        ],
+        "z": [
+          -0.8129111318027356,
+          1.4762103344440476
+        ],
+        "maxCentredRadius": 1.9285817301843076,
+        "collisionEstimate": {
+          "roughSuggestion": [
+            {
+              "x": -1.11,
+              "z": 0.31,
+              "radius": 1.12
+            },
+            {
+              "x": -0.01,
+              "z": 0.33,
+              "radius": 1.14
+            },
+            {
+              "x": 1.13,
+              "z": 0.49,
+              "radius": 1.07
+            }
+          ],
+          "maxSampleOutsideCircle": 0.09867141420105985,
+          "minimumPlayerCentreDistanceToSamples": 0.22132858579894016,
+          "minimumDistanceFromRoadEdge": 4.908374125788869
+        }
+      },
+      "views": {
+        "painting1250": {
+          "extent": [
+            63,
+            74,
+            366,
+            999
+          ],
+          "normalizedApex": [
+            0.19994678886936756,
+            0.07242348070436055
+          ],
+          "treePixels": 175948,
+          "lowerFoliagePixels": 42244,
+          "visibleBarkPixels": 439,
+          "visibleBarkVerticalPixels": 35,
+          "proxyIntersectionOverUnion": 1,
+          "villagePixelsCovered": 13186,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        },
+        "painting1920": {
+          "extent": [
+            353,
+            79,
+            681,
+            1079
+          ],
+          "normalizedApex": [
+            0.289025085923774,
+            0.07242348070436055
+          ],
+          "treePixels": 205228,
+          "lowerFoliagePixels": 49273,
+          "visibleBarkPixels": 514,
+          "visibleBarkVerticalPixels": 38,
+          "proxyIntersectionOverUnion": 1,
+          "villagePixelsCovered": 15382,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        }
+      }
+    },
+    "submitted": {
+      "sha256": "54bd57e919f17e8a85c0ed8b84948570ef9e52b5805a5d2d5a1a73103d3ad95e",
+      "bytes": 301800,
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatorIssues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "materials": [
+        "Cypress bark and branchwood",
+        "Cypress scale foliage"
+      ],
+      "primitives": 2,
+      "images": [
+        {
+          "name": "cypress-bark",
+          "sha256": "69c9fde63646c1b3f9c6f31427408c1244a691f94691e9664a60d4aecafabdb8",
+          "bytes": 20052,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "name": "cypress-foliage",
+          "sha256": "a7ccf973f9f102e12188d094f202f27d8d66754cbb2b988e3250f95ec74637c2",
+          "bytes": 20738,
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "triangles": 7802,
+      "localBounds": {
+        "minimum": [
+          -2.0974907875061035,
+          -0.18000000715255737,
+          -0.9494569301605225
+        ],
+        "maximum": [
+          2.023117780685425,
+          12.25,
+          1.5471131801605225
+        ]
+      },
+      "upperGeometry": {
+        "triangles": 5875,
+        "sha256": "d9391d773d468da465a3ac9cf4b71d9def66c6d180cc88038d0d78664897f0ef"
+      },
+      "lowBand": {
+        "samples": 13213,
+        "x": [
+          -0.41662719032981155,
+          0.4919941147168485
+        ],
+        "z": [
+          -0.36445632576942444,
+          0.833446130156517
+        ],
+        "maxCentredRadius": 0.8606476253492811,
+        "collisionEstimate": {
+          "roughSuggestion": [
+            {
+              "x": 0.03,
+              "z": 0.23,
+              "radius": 0.56
+            },
+            {
+              "x": 0.49,
+              "z": 0.12,
+              "radius": 0.2
+            }
+          ],
+          "maxSampleOutsideCircle": 0.09508493739362966,
+          "minimumPlayerCentreDistanceToSamples": 0.22491506260637034,
+          "minimumDistanceFromRoadEdge": 6.416491442434085
+        }
+      },
+      "views": {
+        "painting1250": {
+          "extent": [
+            60,
+            74,
+            370,
+            999
+          ],
+          "normalizedApex": [
+            0.19994678862767562,
+            0.0724234851609108
+          ],
+          "treePixels": 148254,
+          "lowerFoliagePixels": 9419,
+          "visibleBarkPixels": 5172,
+          "visibleBarkVerticalPixels": 113,
+          "proxyIntersectionOverUnion": 0.8284473520952005,
+          "villagePixelsCovered": 10930,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        },
+        "painting1920": {
+          "extent": [
+            349,
+            79,
+            684,
+            1079
+          ],
+          "normalizedApex": [
+            0.2890250857538344,
+            0.0724234851609108
+          ],
+          "treePixels": 172931,
+          "lowerFoliagePixels": 10980,
+          "visibleBarkPixels": 6022,
+          "visibleBarkVerticalPixels": 123,
+          "proxyIntersectionOverUnion": 0.8281533262751809,
+          "villagePixelsCovered": 12749,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        }
+      }
+    },
+    "tapered": {
+      "sha256": "eea92e341cccc87899bd81c555257709cd3eee81aa614b4833d2c5df70abc9ef",
+      "bytes": 335528,
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatorIssues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "materials": [
+        "Cypress bark and branchwood",
+        "Cypress scale foliage"
+      ],
+      "primitives": 2,
+      "images": [
+        {
+          "name": "cypress-bark",
+          "sha256": "69c9fde63646c1b3f9c6f31427408c1244a691f94691e9664a60d4aecafabdb8",
+          "bytes": 20052,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "name": "cypress-foliage",
+          "sha256": "a7ccf973f9f102e12188d094f202f27d8d66754cbb2b988e3250f95ec74637c2",
+          "bytes": 20738,
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "triangles": 8918,
+      "localBounds": {
+        "minimum": [
+          -2.0974907875061035,
+          -0.18000000715255737,
+          -1.0024126768112183
+        ],
+        "maximum": [
+          2.023117780685425,
+          12.25,
+          1.5471131801605225
+        ]
+      },
+      "upperGeometry": {
+        "triangles": 5875,
+        "sha256": "d9391d773d468da465a3ac9cf4b71d9def66c6d180cc88038d0d78664897f0ef"
+      },
+      "lowBand": {
+        "samples": 41534,
+        "x": [
+          -1.6431600196020941,
+          1.7446904182434082
+        ],
+        "z": [
+          -0.8785156309604645,
+          1.537672996520996
+        ],
+        "maxCentredRadius": 1.8871793892453035,
+        "collisionEstimate": {
+          "roughSuggestion": [
+            {
+              "x": -1.07,
+              "z": 0.37,
+              "radius": 1.09
+            },
+            {
+              "x": -0.01,
+              "z": 0.31,
+              "radius": 1.15
+            },
+            {
+              "x": 1.11,
+              "z": 0.52,
+              "radius": 1.08
+            }
+          ],
+          "maxSampleOutsideCircle": 0.10486414329797844,
+          "minimumPlayerCentreDistanceToSamples": 0.21513585670202157,
+          "minimumDistanceFromRoadEdge": 4.9181097677021075
+        }
+      },
+      "views": {
+        "painting1250": {
+          "extent": [
+            60,
+            74,
+            370,
+            999
+          ],
+          "normalizedApex": [
+            0.19994678862767562,
+            0.0724234851609108
+          ],
+          "treePixels": 171032,
+          "lowerFoliagePixels": 35974,
+          "visibleBarkPixels": 1332,
+          "visibleBarkVerticalPixels": 34,
+          "proxyIntersectionOverUnion": 0.9532213121675251,
+          "villagePixelsCovered": 12836,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        },
+        "painting1920": {
+          "extent": [
+            349,
+            79,
+            684,
+            1079
+          ],
+          "normalizedApex": [
+            0.2890250857538344,
+            0.0724234851609108
+          ],
+          "treePixels": 199508,
+          "lowerFoliagePixels": 41980,
+          "visibleBarkPixels": 1525,
+          "visibleBarkVerticalPixels": 37,
+          "proxyIntersectionOverUnion": 0.9529255088156104,
+          "villagePixelsCovered": 14968,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        }
+      }
+    },
+    "full": {
+      "sha256": "6d587f0a7c4e893f906bf31f4bef94c7203ab2a52803aa2846a5ffffcded87c5",
+      "bytes": 347980,
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatorIssues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "materials": [
+        "Cypress bark and branchwood",
+        "Cypress scale foliage"
+      ],
+      "primitives": 2,
+      "images": [
+        {
+          "name": "cypress-bark",
+          "sha256": "69c9fde63646c1b3f9c6f31427408c1244a691f94691e9664a60d4aecafabdb8",
+          "bytes": 20052,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "name": "cypress-foliage",
+          "sha256": "a7ccf973f9f102e12188d094f202f27d8d66754cbb2b988e3250f95ec74637c2",
+          "bytes": 20738,
+          "width": 128,
+          "height": 128
+        }
+      ],
+      "triangles": 9314,
+      "localBounds": {
+        "minimum": [
+          -2.0974907875061035,
+          -0.18000000715255737,
+          -1.0024126768112183
+        ],
+        "maximum": [
+          2.023117780685425,
+          12.25,
+          1.5471131801605225
+        ]
+      },
+      "upperGeometry": {
+        "triangles": 5875,
+        "sha256": "d9391d773d468da465a3ac9cf4b71d9def66c6d180cc88038d0d78664897f0ef"
+      },
+      "lowBand": {
+        "samples": 50989,
+        "x": [
+          -1.6431600196020941,
+          1.7446904182434082
+        ],
+        "z": [
+          -0.9361291698047154,
+          1.537672996520996
+        ],
+        "maxCentredRadius": 1.8871793892453035,
+        "collisionEstimate": {
+          "roughSuggestion": [
+            {
+              "x": -1.07,
+              "z": 0.28,
+              "radius": 1.19
+            },
+            {
+              "x": -0.01,
+              "z": 0.3,
+              "radius": 1.23
+            },
+            {
+              "x": 1.11,
+              "z": 0.3,
+              "radius": 1.28
+            }
+          ],
+          "maxSampleOutsideCircle": 0.09924798722115091,
+          "minimumPlayerCentreDistanceToSamples": 0.2207520127788491,
+          "minimumDistanceFromRoadEdge": 4.717411303316766
+        }
+      },
+      "views": {
+        "painting1250": {
+          "extent": [
+            60,
+            74,
+            370,
+            999
+          ],
+          "normalizedApex": [
+            0.19994678862767562,
+            0.0724234851609108
+          ],
+          "treePixels": 176505,
+          "lowerFoliagePixels": 42554,
+          "visibleBarkPixels": 225,
+          "visibleBarkVerticalPixels": 16,
+          "proxyIntersectionOverUnion": 0.9754562371087795,
+          "villagePixelsCovered": 12839,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        },
+        "painting1920": {
+          "extent": [
+            349,
+            79,
+            684,
+            1079
+          ],
+          "normalizedApex": [
+            0.2890250857538344,
+            0.0724234851609108
+          ],
+          "treePixels": 205888,
+          "lowerFoliagePixels": 49628,
+          "visibleBarkPixels": 257,
+          "visibleBarkVerticalPixels": 17,
+          "proxyIntersectionOverUnion": 0.9751992658752084,
+          "villagePixelsCovered": 14971,
+          "churchPixelsCovered": 0,
+          "skyProbes": {
+            "moon": false,
+            "venus": false,
+            "swirl": false,
+            "eddy": false,
+            "star-1": false,
+            "star-2": false,
+            "star-3": false,
+            "star-4": false,
+            "star-5": false,
+            "star-6": false,
+            "star-7": false,
+            "star-8": false,
+            "star-9": true,
+            "star-10": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -33,7 +33,7 @@ export function addRidges(group) {
   const fraction = [0, 0.33, 0.68, 1, 0.45];
   const material = new MeshBasicMaterial({ vertexColors: true, fog: false, side: DoubleSide });
 
-  RIDGE_RADII.forEach((radius, layer) => {
+  return RIDGE_RADII.map((radius, layer) => {
     const positions = [], colors = [], indices = [];
     const dark = new Color(palettes[layer][0]), light = new Color(palettes[layer][1]), color = new Color();
     for (let row = 0; row < offsets.length; row += 1) {
@@ -57,5 +57,6 @@ export function addRidges(group) {
     const mesh = new Mesh(geometry, material);
     mesh.name = `Distance ridge ${layer + 1}`;
     group.add(mesh);
+    return mesh;
   });
 }

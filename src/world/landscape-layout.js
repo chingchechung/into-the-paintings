@@ -5,6 +5,12 @@ import { buildingAnchors } from './village.js';
 
 export const landscapeSeed = 188906;
 export const foregroundCypress = Object.freeze({ id: 'Foreground cypress', x: -4.95, z: 68, height: 12.25, breadth: 1.57, radius: .3925 });
+// Three adjoining circles follow the measured dense lower crown. The original trunk remains a separate obstacle.
+export const foregroundCrownColliders = Object.freeze([
+  [-1.07, .28, 1.19], [-.01, .30, 1.23], [1.11, .30, 1.28],
+].map(([x, z, radius], i) => Object.freeze({
+  id: `Foreground cypress lower crown ${i + 1}`, x: foregroundCypress.x + x, z: foregroundCypress.z + z, radius,
+})));
 export const landscapeZones = Object.freeze({
   A: 'Painting hillside', B: 'Downhill margins', C: 'Village entrance', D: 'Main branches',
   E: 'Transverse streets', F: 'Church clearing', G: 'Outskirts and orchards',
@@ -89,6 +95,21 @@ const pots = [
   ['E', -9.98, -53.1, .97], ['E', -14.5, -85.94, .93], ['F', 16.3, -56.10, .92],
 ];
 
+// Phase 5.4 fills selected gaps while keeping the original seeded placements intact.
+const coveragePatches = [
+  ['A', 3.4, 78.1, 2.2, 13, 'poppy'], ['A', -4.7, 75.5, 1.8, 9, 'flowers'],
+  ['B', -.5, 72.8, 2.0, 12, 'flowers'], ['B', 7.3, 67.4, 2.6, 15, 'poppy'],
+  ['B', .7, 44.1, 2.4, 13, 'flowers'], ['B', 8.0, 29.5, 2.3, 12, 'rosemary'],
+  ['B', -3.0, 19.7, 2.8, 14, 'poppy'], ['B', 5.3, 6.0, 2.3, 13, 'flowers'],
+  ['C', -5.5, -12.2, 2.2, 13, 'rosemary'], ['C', 7.1, -20.1, 2.2, 12, 'flowers'],
+  ['D', -24.9, -56.4, 1.5, 13, 'flowers'], ['D', 25.5, -62.9, 1.7, 11, 'poppy'],
+  ['D', -24.8, -78.1, 1.5, 10, 'rosemary'], ['D', 25.7, -94.3, 1.9, 11, 'flowers'],
+  ['E', -6.2, -51.9, 1.6, 10, 'flowers'], ['E', 7.8, -79.4, 1.8, 11, 'poppy'],
+  ['F', 17.8, -54.3, 1.4, 10, 'flowers'], ['F', 6.1, -66.6, 1.9, 10, 'rosemary'],
+  ['G', 56.1, -29.0, 3.2, 14, 'wheat'], ['G', -25.6, 67.6, 3.8, 17, 'poppy'],
+  ['G', 49.4, -43.8, 3.7, 15, 'wheat'], ['G', -56.0, -37.4, 4.2, 16, 'flowers'],
+];
+
 export function placementRandom(seed) {
   return () => {
     seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
@@ -132,11 +153,12 @@ export function landscapeLayout(seed = landscapeSeed) {
   const random = placementRandom(seed);
   const plants = [];
   const colliders = [{ id: foregroundCypress.id, x: foregroundCypress.x, z: foregroundCypress.z, radius: foregroundCypress.radius }, ...fieldWalls];
-  function place(kind, zone, x, z, yaw, scale, flags = {}) {
+  function place(kind, zone, x, z, yaw, scale, flags = {}, rng = random) {
     const footprint = speciesRadius[kind] * Math.max(scale[0], scale[2]);
     if (!flags.legacy && !canDress(x, z, footprint)) return false;
     const y = groundY(x, z);
-    plants.push({ kind, zone, x, y, z, yaw, scale, footprint, tone: random(), low: flags.permanent || random() < .48,
+    plants.push({ kind, zone, x, y, z, yaw, scale, footprint, tone: rng(), low: flags.permanent || rng() < (flags.coverage ? .36 : .48),
+      ...(flags.coverage ? { coverage: true } : {}),
       legacy: Boolean(flags.legacy), id: flags.id ?? `${zone}-${kind}-${plants.length + 1}` });
     return true;
   }
@@ -170,6 +192,27 @@ export function landscapeLayout(seed = landscapeSeed) {
   for (const [zone, x, z, size] of pots) place('flowerpot', zone, x, z, random() * Math.PI, [size, size, size], { permanent: true });
   const bench = { id: 'clearing-stone-bench', x: 17.7, z: -56.2, yaw: -.18, halfWidth: .81, halfDepth: .26 };
   if (place('bench', 'F', bench.x, bench.z, bench.yaw, [1, 1, 1], { id: bench.id, permanent: true })) colliders.push(bench);
+
+  const patchRandom = placementRandom(seed ^ 0x504);
+  for (const [zone, cx, cz, radius, count, accent] of coveragePatches) {
+    const turn = patchRandom() * Math.PI;
+    const sine = Math.sin(turn), cosine = Math.cos(turn);
+    for (let i = 0; i < count; i += 1) {
+      const angle = patchRandom() * 2 * Math.PI;
+      const r = radius * Math.sqrt(patchRandom());
+      const offsetX = r * Math.cos(angle), offsetZ = .61 * r * Math.sin(angle);
+      const x = cx + cosine * offsetX - sine * offsetZ;
+      const z = cz + sine * offsetX + cosine * offsetZ;
+      const size = .66 + .40 * patchRandom();
+      const kind = i % 4 === 1 ? accent : 'grass';
+      const footprint = speciesRadius[kind] * size;
+      if (plants.some((plant) => Math.hypot(plant.x - x, plant.z - z) < .58 * (footprint + plant.footprint))) continue;
+      if (colliders.some((obstacle) => Math.hypot(obstacle.x - x, obstacle.z - z)
+        < footprint + (obstacle.radius ?? Math.hypot(obstacle.halfWidth, obstacle.halfDepth)))) continue;
+      place(kind, zone, x, z, patchRandom() * 2 * Math.PI, [size, size, size], { coverage: true }, patchRandom);
+    }
+  }
+  colliders.push(...foregroundCrownColliders);
   return { plants, colliders };
 }
 

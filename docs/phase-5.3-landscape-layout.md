@@ -18,4 +18,4 @@ Candidate placements stay outside the existing pavement geometry, rotated buildi
 
 Walking speeds remain 3.8 m/s and 5.7 m/s, with a maximum 0.10 m collision substep. Reused plant geometry uses 56 m spatial groups. The lower preset selects a deterministic subset of small plantings and retains all large trees, potted and solid ornaments. Collision is independent of the quality preset. [Landscape rendering](../src/world/landscape.js) · [Verification and render evidence](phase-5.3-results.md)
 
-Recreate the top-down map and inventory from the repository root using `node scripts/environment-layout.mjs docs/evidence/phase-5`.
+Reproduce this archived Phase 5.3 output from revision `e2cb9ce2956a01103fcd7ead8fb5b72b04874004` using `node scripts/environment-layout.mjs docs/evidence/phase-5`. For the current layout and terrain material diagram, use the [Phase 5.4 result](phase-5.4-results.md).

@@ -6,6 +6,7 @@ import { addRoads } from './world/roads.js';
 import { addTerrain, bounds, groundY } from './world/terrain.js';
 import { addVillage, buildingColliders } from './world/village.js';
 import { createWalkingSurface } from './world/walking.js';
+import { createGroundMaterials } from './world/ground-materials.js';
 
 export const walkingSurface = createWalkingSurface(groundY, bounds, [...buildingColliders, ...landscapeColliders]);
 
@@ -20,12 +21,13 @@ export function createWorld(group) {
   valley.position.y = -12;
   group.add(valley);
 
-  addTerrain(group);
-  addRoads(group, groundY);
+  const terrain = addTerrain(group);
+  const roads = addRoads(group, groundY);
   const { hideProxy, materials } = addVillage(group, groundY);
   group.hideBuildingProxy = hideProxy;
   group.buildingMaterials = materials;
   group.landscape = addLandscape(group);
-  addRidges(group);
+  const ridges = addRidges(group);
+  group.groundMaterials = createGroundMaterials({ terrain, roads, ridges });
   return group;
 }

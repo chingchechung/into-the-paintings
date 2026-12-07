@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from math import atan2, cos, hypot, pi, sin, tau
+import argparse
 from pathlib import Path
 from random import Random
 import sys
@@ -11,7 +12,7 @@ import bpy
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import asset_collection, batch_materials, begin_asset, output_directory
+from common import ROOT, asset_collection, batch_materials, begin_asset
 from materials import SIZE, linear, png_rgb, tile_noise
 
 
@@ -58,6 +59,23 @@ CROWNS = (
 )
 
 
+@dataclass(frozen=True)
+class LowerCrown:
+    root_height: float
+    base_radius: float
+    flare_start: float
+    flare_span: float
+    fans: int
+
+
+# Keep all changes below the established upper crown. The wide variant adds two
+# more lower fans in the fore and rear quarters, where the old sleeve read most clearly.
+LOWER_CROWNS = {
+    "tapered": LowerCrown(.65, .48, .48, 1.77, 4),
+    "full": LowerCrown(.37, .65, .29, 1.41, 6),
+}
+
+
 def profile_radius(t):
     for (lower, small), (upper, large) in zip(PROFILE, PROFILE[1:]):
         if t <= upper:
@@ -70,12 +88,13 @@ def smoothstep(t):
     return t * t * (3 - 2 * t)
 
 
-def trim_lower_canopy(point, phase):
+def shape_lower_canopy(point, phase, lower):
     x, y, z = point
-    # Keep foliage inside the old trunk obstacle at head height, then flare above it.
     azimuth = atan2(z, x)
-    shoulder = .72 + .21 * sin(3 * azimuth + phase) + .08 * cos(5 * azimuth - phase)
-    maximum = TRUNK_RADIUS - .028 + 2.10 * smoothstep((y - 1.94) / shoulder)
+    flare_start = lower.flare_start + .16 * sin(2 * azimuth - phase)
+    shoulder = lower.flare_span + .22 * sin(3 * azimuth + phase) + .08 * cos(5 * azimuth - phase)
+    basal_spread = lower.base_radius * (1 + .11 * sin(4 * azimuth + phase))
+    maximum = basal_spread + 2.08 * smoothstep((y - flare_start) / shoulder)
     radius = hypot(x, z)
     factor = min(1, maximum / radius) if radius else 1
     return x * factor, y, z * factor
@@ -144,7 +163,7 @@ def tones(low, high, mix):
     return (*(a + (b - a) * mix for a, b in zip(low, high)), 1)
 
 
-def ring_surface(name, rings, start, tip, color, material, uv_scale):
+def ring_surface(name, rings, start, tip, color, material, uv_scale, color_levels=None):
     """Join closed rings in glTF coordinates, converting to Blender's Z-up axes."""
     sides = len(rings[0])
     positions = [point for ring in rings for point in ring] + [start, tip]
@@ -170,7 +189,8 @@ def ring_surface(name, rings, start, tip, color, material, uv_scale):
     color_attribute = mesh.color_attributes.new(name=COLOR_LAYER, type="FLOAT_COLOR", domain="POINT")
     for index, item in enumerate(color_attribute.data):
         ring, side = divmod(index, sides)
-        item.color = color(ring / len(rings), tau * side / sides)
+        fraction = ring / len(rings) if color_levels is None or index >= cap_start else color_levels[ring]
+        item.color = color(fraction, tau * side / sides)
 
     uv = mesh.uv_layers.new(name="Cylindrical UV")
     for face in mesh.polygons:
@@ -188,19 +208,25 @@ def ring_surface(name, rings, start, tip, color, material, uv_scale):
     return obj
 
 
-def crown_core(crown, material):
+def crown_core(crown, material, lower):
     # The prescribed knot heights preserve the changes in curvature at the shoulder and tip.
-    root_height = 1.54 + .20 * sin(crown.seed)
+    former_root_height = 1.54 + .20 * sin(crown.seed)
+    former_base = (former_root_height / HEIGHT - crown.offset) / crown.rise
+    root_height = max(.065, lower.root_height + .29 * sin(crown.seed))
     basal_rise = (root_height / HEIGHT - crown.offset) / crown.rise
     stump_shoulder = {(height / HEIGHT - crown.offset) / crown.rise for height in (1.94, 2.20, 2.44)}
     knots = {t for t, _ in PROFILE[:-1]} | stump_shoulder
     intermediate = {i / 23 for i in range(23) if all(abs(i / 23 - knot) > .014 for knot in knots)}
-    levels = [basal_rise] + sorted(t for t in knots | intermediate if t > basal_rise)
+    previous_levels = [former_base] + sorted(t for t in knots | intermediate if t > former_base)
+    lower_heights = (.38, .66, .94, 1.24, 1.57, 1.82, 2.08, 2.35)
+    lower_levels = {(height / HEIGHT - crown.offset) / crown.rise for height in lower_heights}
+    lower_levels = {t for t in lower_levels if all(abs(t - other) > .014 for other in knots | intermediate)}
+    levels = [basal_rise] + sorted(t for t in knots | intermediate | lower_levels if t > basal_rise)
     sides = 18
 
     def shell(t, angle):
         crest = .994 + .057 * sin(5 * angle + 24 * t + crown.seed) + .043 * cos(7 * angle - 49 * t)
-        return trim_lower_canopy(crown.point(t, angle, crest), crown.seed)
+        return shape_lower_canopy(crown.point(t, angle, crest), crown.seed, lower)
 
     rings = [tuple(shell(t, tau * side / sides) for side in range(sides)) for t in levels]
 
@@ -208,12 +234,18 @@ def crown_core(crown, material):
         layers = .43 + .21 * sin(5 * angle + 14 * t + crown.seed) + .20 * cos(2 * angle - 4 * t)
         return tones(SHADOW, GREEN, layers)
 
-    base = (.08 * sin(crown.seed), root_height - .09, .09 * cos(crown.seed))
-    ring_surface(crown.name, rings, base, crown.point(1, 0),
-                 shade, material, 5)
+    def established_tone(t):
+        for index, (a, b) in enumerate(zip(previous_levels, previous_levels[1:])):
+            if t <= b:
+                return (index + max(0, (t - a) / (b - a))) / len(previous_levels)
+        return (len(previous_levels) - 1) / len(previous_levels)
+
+    base = (.13 * sin(crown.seed), root_height - .055, .12 * cos(crown.seed))
+    ring_surface(crown.name, rings, base, crown.point(1, 0), shade, material, 5,
+                 [established_tone(t) for t in levels])
 
 
-def leaf_sprays(crown, material, rng):
+def leaf_sprays(crown, material, rng, lower):
     for index in range(crown.sprays):
         t = .25 + .59 * (index + rng.uniform(.2, .8)) / crown.sprays
         angle = index * 2.399963 + crown.seed + rng.uniform(-.29, .29)
@@ -231,16 +263,57 @@ def leaf_sprays(crown, material, rng):
                 spin = tau * part / 6
                 lobe = swell * spread * (1 + .19 * cos(3 * spin + phase))
                 point = (x + cos(spin) * lobe, y + .048 * sin(spin + phase), z + sin(spin) * lobe)
-                cluster.append(trim_lower_canopy(point, crown.seed))
+                cluster.append(shape_lower_canopy(point, crown.seed, lower))
             rings.append(tuple(cluster))
-        base = trim_lower_canopy(crown.point(t - .32 * length, angle, .80), crown.seed)
-        tip = trim_lower_canopy(crown.point(t + .71 * length, angle + .12, .98), crown.seed)
+        base = shape_lower_canopy(crown.point(t - .32 * length, angle, .80), crown.seed, lower)
+        tip = shape_lower_canopy(crown.point(t + .71 * length, angle + .12, .98), crown.seed, lower)
 
         def shade(fraction, spin):
             tint = .48 + palette_shift + .20 * sin(3 * spin + phase) + .15 * fraction
             return tones(SHADOW, GREEN, tint)
 
         ring_surface(f"{crown.name} spray {index + 1:02}", rings, base, tip, shade, material, 1)
+
+
+# Azimuth, reach, base and tip height, breadth. The varying branch trajectories
+# make the near silhouette scalloped rather than parting the crown along one height.
+BASAL_FANS = (
+    (2.70, 1.14, .22, 2.47, .28),
+    (.46, 1.09, .10, 2.66, .31),
+    (1.81, 1.07, .21, 2.76, .33),
+    (3.94, .81, .35, 2.53, .24),
+    (1.16, 1.32, .185, 2.60, .31),
+    (5.45, .84, .22, 2.76, .265),
+)
+
+
+def basal_fans(lower, material):
+    for index, (angle, reach, bottom, top, width) in enumerate(BASAL_FANS[:lower.fans]):
+        if lower.fans == 4:
+            reach *= .83
+            bottom += .20
+        phase = index * 2.399963
+
+        def centre(t):
+            azimuth = angle + .30 * sin(pi * t + phase * .17)
+            spread = reach * (.16 + .84 * sin(pi * t) ** .77)
+            return cos(azimuth) * spread, bottom + (top - bottom) * t, sin(azimuth) * spread
+
+        rings = []
+        for t in (.07, .19, .34, .51, .69, .83, .94):
+            x, y, z = centre(t)
+            radius = width * sin(pi * t) ** .79
+            points = []
+            for side in range(9):
+                spin = side * tau / 9
+                fold = radius * (1 + .25 * sin(3 * spin + phase + 8.6 * t))
+                points.append((x + cos(spin) * fold, y + .055 * sin(2 * spin + phase), z + sin(spin) * fold))
+            rings.append(tuple(points))
+
+        def shade(t, spin):
+            return tones(SHADOW, GREEN, .29 + .22 * sin(3 * spin + 5.2 * t + phase) + .14 * t)
+
+        ring_surface(f"Groundward branch fan {index + 1}", rings, centre(0), centre(1), shade, material, 2)
 
 
 def bark_tube(name, centres, radii, material, sides=8, bias=0):
@@ -284,16 +357,18 @@ def woody_structure(material):
                   (.112, .087, .072, .058, .014), material, 8)
 
 
-def export_tree(root):
+def export_tree(root, variant):
     scene = begin_asset(ANCHOR)
     with TemporaryDirectory(prefix="paintings-cypress-") as folder:
         bark = tree_material("Cypress bark and branchwood", "bark", Path(folder), (73, 57, 49))
         foliage = tree_material("Cypress scale foliage", "foliage", Path(folder), (36, 59, 54))
     woody_structure(bark)
     rng = Random(SEED)
+    lower = LOWER_CROWNS[variant]
     for crown in CROWNS:
-        crown_core(crown, foliage)
-        leaf_sprays(crown, foliage, rng)
+        crown_core(crown, foliage, lower)
+        leaf_sprays(crown, foliage, rng, lower)
+    basal_fans(lower, foliage)
 
     meshes = [obj for obj in scene.objects if obj.type == "MESH"]
     pivot = bpy.data.objects.new(ANCHOR, None)
@@ -303,6 +378,7 @@ def export_tree(root):
     pivot["frontAxis"] = "+Z"
     pivot["heightMetres"] = HEIGHT
     pivot["trunkRadiusMetres"] = TRUNK_RADIUS
+    pivot["lowerCrownVariant"] = variant
     for obj in meshes:
         obj.parent = pivot
     asset_collection("Foreground cypress · editable shoots and wood", meshes)
@@ -327,4 +403,8 @@ def export_tree(root):
 
 
 if __name__ == "__main__":
-    export_tree(output_directory())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--variant", choices=LOWER_CROWNS, default="full")
+    parser.add_argument("--output-root", type=Path, default=ROOT)
+    args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else [])
+    export_tree(args.output_root.resolve(), args.variant)

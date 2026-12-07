@@ -3,14 +3,15 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { HILLSIDE_START, PLAYER } from '../src/world/config.js';
+import { cultivatedAreas, groundCoverSeed, orchardAreas, sampleGroundCover } from '../src/world/ground-cover.js';
 import { environmentLayout, foregroundCypress, landscapeSeed, landscapeZones, openAreas, roadGap } from '../src/world/landscape-layout.js';
 import { routes } from '../src/world/roads.js';
-import { bounds, groundY } from '../src/world/terrain.js';
+import { bounds } from '../src/world/terrain.js';
 import { buildingAnchors } from '../src/world/village.js';
 
 const output = process.argv[2]
   ? resolve(process.argv[2])
-  : fileURLToPath(new URL('../docs/evidence/phase-5/', import.meta.url));
+  : fileURLToPath(new URL('../docs/evidence/phase-5.4/', import.meta.url));
 const hero = { ...foregroundCypress, kind: 'foreground-cypress', zone: 'A', footprint: foregroundCypress.breadth, low: true };
 const plants = [hero, ...environmentLayout.plants];
 const colliders = environmentLayout.colliders;
@@ -50,19 +51,21 @@ const closestPlant = environmentLayout.plants.filter(({ legacy }) => !legacy)
   .map((plant) => ({ id: plant.id, category: plant.kind, zone: plant.zone, gap: roadGap(plant.x, plant.z) - plant.footprint }))
   .reduce((closest, candidate) => candidate.gap < closest.gap ? candidate : closest);
 const inventory = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   units: 'metres',
   seed: landscapeSeed,
   layoutSha256: createHash('sha256').update(JSON.stringify(environmentLayout)).digest('hex'),
   summary: { ...tally(plants), largeCollidables: colliders.length },
   categories: breakdown(plants),
   regions,
+  supplemental: { ...tally(plants.filter(({ coverage }) => coverage)), categories: breakdown(plants.filter(({ coverage }) => coverage)) },
+  groundCover: { seed: groundCoverSeed, fields: cultivatedAreas, orchards: orchardAreas },
   roads: {
     requiredMargin: PLAYER.radius + .08,
     closestNewAsset: closestPlant,
   },
   openAreas,
-  largeCollidables: colliders.map((item) => ({ ...item, kind: plantById.get(item.id)?.kind ?? 'field-wall' })),
+  largeCollidables: colliders.map((item) => ({ ...item, kind: plantById.get(item.id)?.kind ?? (item.radius ? 'foreground-crown' : 'field-wall') })),
 };
 
 const roadColor = { descent: '#eac68c', left: '#a7c8ce', right: '#a7c8ce', cross1: '#d4a997', cross2: '#d4a997' };
@@ -82,12 +85,18 @@ function planLayer({ id, area, left, top, scale, step, focus }) {
   const grid = new Map();
   for (let z = area.minZ; z < area.maxZ; z += step) {
     for (let x = area.minX; x < area.maxX; x += step) {
-      const shade = 2 * Math.round(Math.max(0, Math.min(22, groundY(x + step / 2, z + step / 2))) * .55);
+      const { rgb } = sampleGroundCover(x + step / 2, z + step / 2);
+      const fill = rgb.map((channel) => 4 * Math.round(channel / 4)).join(',');
       const cell = number(step * scale + .08);
-      grid.set(shade, `${grid.get(shade) ?? ''}M${point(x, z)}h${cell}v${cell}h-${cell}z`);
+      grid.set(fill, `${grid.get(fill) ?? ''}M${point(x, z)}h${cell}v${cell}h-${cell}z`);
     }
   }
-  const rows = [...grid].map(([shade, path]) => `<path fill="rgb(${26 + shade},${47 + shade},${53 + shade})" d="${path}"/>`);
+  const rows = [...grid].map(([fill, path]) => `<path fill="rgb(${fill})" d="${path}"/>`);
+  for (const [areas, style] of [[orchardAreas, 'orchard'], [cultivatedAreas, 'field']]) {
+    for (const { x, z, radiusX, radiusZ, yaw } of areas) {
+      rows.push(`<ellipse cx="0" cy="0" rx="${number(radiusX * scale)}" ry="${number(radiusZ * scale)}" transform="translate(${point(x, z)}) rotate(${number(-yaw * 180 / Math.PI)})" class="${style}"/>`);
+    }
+  }
   for (const [route, { width: paving, points }] of Object.entries(routes)) {
     rows.push(`<polyline points="${points.map(([x, z]) => point(x, z)).join(' ')}" fill="none" stroke="${roadColor[route]}" stroke-width="${number(paving * scale)}" stroke-linecap="round" stroke-linejoin="round"/>`);
   }
@@ -99,11 +108,11 @@ function planLayer({ id, area, left, top, scale, step, focus }) {
   for (const { x, z, radius } of openAreas) {
     rows.push(`<circle cx="${number(xAt(x))}" cy="${number(zAt(z))}" r="${number(radius * scale)}" class="open"/>`);
   }
-  for (const { x, z, kind, footprint } of plants) {
+  for (const { x, z, kind, footprint, coverage } of plants) {
     if (!visible(x, z)) continue;
     const scaleByType = kind === hero.kind ? 1 : .64;
     const mark = Math.max(focus ? 1 : .9, footprint * scale * scaleByType);
-    rows.push(`<circle cx="${number(xAt(x))}" cy="${number(zAt(z))}" r="${number(mark)}" fill="${plantStyles[kind].fill}"/>`);
+    rows.push(`<circle cx="${number(xAt(x))}" cy="${number(zAt(z))}" r="${number(mark)}" fill="${plantStyles[kind].fill}"${coverage ? ' class="supplemental"' : ''}/>`);
   }
   for (const { x, z, id, radius, yaw, halfWidth, halfDepth } of colliders) {
     if (!visible(x, z)) continue;
@@ -147,15 +156,16 @@ const regionLegend = Object.entries(regions).map(([id, { label, review, low }], 
 }).join('\n');
 
 const diagram = `<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" role="img" aria-labelledby="title desc">
-  <title id="title">Phase 5.3 landscape placement and collisions</title>
-  <desc id="desc">A plan of the walking area and enlarged village with seven landscape zones, the seeded vegetation, and the footprints of solid trunks, the bench and the field walls. The legend gives the instance counts at both quality settings.</desc>
+  <title id="title">Phase 5.4 material coverage and landscape placement</title>
+  <desc id="desc">A map of ground atlas colours, agricultural areas and olive groves, placed vegetation and solid obstacles. Counts show each quality setting.</desc>
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#fff2ba"/></marker></defs>
   <style>
     text{font:15px system-ui,sans-serif;fill:#f2eadb}.heading{font-size:29px;font-weight:700}.small,.number{font-size:12px;fill:#d0dad2}.section{font-weight:650;letter-spacing:.2px}.number{font-family:ui-monospace,monospace}.map-label{font-size:11px;paint-order:stroke;stroke:#1d3337;stroke-width:3px;stroke-linejoin:round}.badge{fill:#f5e7bd;stroke:#253a3d;stroke-width:1.2}.badge-label{fill:#213338;font-size:10px;font-weight:750;text-anchor:middle}.leader{fill:none;stroke:#efe2af;stroke-width:1px}.open{fill:none;stroke:#ccf1e4;stroke-dasharray:2 2;stroke-width:.9px}.obstacle{fill:none;stroke:#ffba83;stroke-width:1px}.inset{fill:none;stroke:#eee8d5;stroke-dasharray:5 3;stroke-width:1.1px}
+    .orchard,.field{fill:none;stroke-width:1px;stroke-dasharray:3 2}.orchard{stroke:#b5d595}.field{stroke:#f2bc73}.supplemental{stroke:#f5e8ba;stroke-width:.5px}
   </style>
   <rect width="1240" height="760" fill="#182b30"/>
-  <text class="heading" x="37" y="49">Landscape placement and pedestrian clearance</text>
-  <text class="small" x="38" y="74">Phase 5.3 • Local metres • Screen up is −Z • Source seed ${landscapeSeed}</text>
+  <text class="heading" x="37" y="49">Ground cover and landscape placement</text>
+  <text class="small" x="38" y="74">Phase 5.4 · Local metres · Screen up is −Z · Seed ${landscapeSeed}</text>
   <text class="section" x="37" y="105">Walkable area · 300 × 345 m</text>
   <text class="section" x="511" y="105">Village and crossing streets</text>
   ${planLayer({ id: 'world', area: bounds, left: 36, top: 117, scale: 1.46, step: 10, focus: false })}
@@ -175,17 +185,19 @@ const diagram = `<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="76
   <text class="small" x="118" y="654">50 m</text><text class="small" x="562" y="654">10 m</text>
   <circle cx="42" cy="684" r="5" class="obstacle"/><text x="56" y="688" class="small">Collidable trunk / bench / wall outline</text>
   <circle cx="42" cy="709" r="5" class="open"/><text x="56" y="713" class="small">Clear outdoor approach</text>
+  <ellipse cx="280" cy="684" rx="9" ry="4" class="orchard"/><text x="294" y="688" class="small">Orchard</text>
+  <ellipse cx="280" cy="709" rx="9" ry="4" class="field"/><text x="294" y="713" class="small">Cultivated field</text>
   <path d="M515 683h18" stroke="${roadColor.descent}" stroke-width="4"/><text x="541" y="688" class="small">Downhill</text>
   <path d="M620 683h18" stroke="${roadColor.left}" stroke-width="4"/><text x="646" y="688" class="small">Branches</text>
   <path d="M734 683h18" stroke="${roadColor.cross1}" stroke-width="4"/><text x="760" y="688" class="small">Transverse streets</text>
   <rect x="515" y="704" width="13" height="8" fill="#eee4ca"/><text x="541" y="713" class="small">Detailed landmark</text>
   <rect x="681" y="704" width="13" height="8" fill="#8997a4"/><text x="708" y="713" class="small">Simplified house</text>
-  <text class="small" x="38" y="743">Plant markers are enlarged for legibility. The dashed rectangle on the overview shows the village detail extent.</text>
+  <text class="small" x="38" y="743">Colours are sampled from the ground atlas generator. New plant placements have pale outlines. Plant markers are enlarged.</text>
 </svg>`;
 
 await mkdir(output, { recursive: true });
 await Promise.all([
-  writeFile(resolve(output, 'landscape-placement.svg'), `${diagram}\n`),
+  writeFile(resolve(output, 'surface-coverage.svg'), `${diagram}\n`),
   writeFile(resolve(output, 'placement-inventory.json'), `${JSON.stringify(inventory, null, 2)}\n`),
 ]);
 console.log(`Mapped ${inventory.summary.review} placements, ${inventory.summary.low} in Low, and ${inventory.summary.largeCollidables} landscape colliders.`);

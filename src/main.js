@@ -161,7 +161,8 @@ async function runStudy() {
       backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
       ...cameraView.state(),
       ...architecture.state(),
-      environment: { readyMs: environmentReadyMs, materials: ground.buildingMaterials.state(), ...ground.landscape.state() },
+      environment: { readyMs: environmentReadyMs, materials: ground.buildingMaterials.state(),
+        ground: ground.groundMaterials.state(), ...ground.landscape.state() },
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, aspect: camera.aspect,
       res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
@@ -223,7 +224,7 @@ async function runStudy() {
       firstRender = { at: after, submit: after - before };
       stage.dataset.ready = 'true';
       void architecture.load();
-      void Promise.allSettled([ground.buildingMaterials.load({ useTSL }), ground.landscape.load()]).then(() => {
+      void Promise.allSettled([ground.buildingMaterials.load({ useTSL }), ground.groundMaterials.load({ useTSL }), ground.landscape.load()]).then(() => {
         environmentReadyMs = performance.now() - started;
       });
       setStatus(useTSL && requestedBackend === 'webgpu' && backend !== 'Native WebGPU'
@@ -244,7 +245,7 @@ async function runStudy() {
       const { drawCalls, triangles, res, textureMiB, pose, walkSpeed, architecture: buildings, environment } = readState();
       const [x, y, z] = pose.position;
       const modelStatus = buildings.map(({ id, status, reason }) => `${id}: ${status}${reason ? ` (${reason})` : ''}`).join('\n');
-      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\nHouse materials · ${environment.materials.status}\nForeground cypress · ${environment.cypress.status}\n${modelStatus}`;
+      $('diagnostics').textContent = `${backend} · ${res.join(' × ')}\n${drawCalls} draws · ${triangles.toLocaleString()} tris\nSky textures · ${textureMiB.toFixed(1)} MiB est.\nGround · ${(y - PLAYER.eyeHeight).toFixed(1)} m\nX ${x.toFixed(1)} · Z ${z.toFixed(1)} m\nWalk · ${walkSpeed.toFixed(1)} m/s\nHouse materials · ${environment.materials.status}\nGround materials · ${environment.ground.status}\nForeground cypress · ${environment.cypress.status}\n${modelStatus}`;
       lastDiagnostics = now;
     }
   }

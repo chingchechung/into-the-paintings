@@ -1,5 +1,7 @@
 # Phase 5.2 vegetation assets
 
+This document records the submitted Phase 5.3 cypress revision `e2cb9ce2956a01103fcd7ead8fb5b72b04874004`. Teacher review accepted the general vegetation and requested a shorter exposed foreground trunk. [Phase 5.4 cypress refinement](phase-5.3-refinement.md)
+
 The scene draws on late-June Saint-Rémy studies of cypresses, wheat, poppies and olives. The regional park describes dry grassland, rosemary scrub and olive cultivation around the Alpilles. The hillside and village use original geometry, a restrained June palette and the existing cool night lighting. The plant groups and positions are authored for this scene. [Source and reuse register](phase-5-provenance.md)
 
 ## Foreground cypress

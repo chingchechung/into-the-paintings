@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Phase 4 accepted at Gate 4. Phase 5.1–5.3 authorized on 2026-12-07 (Asia/Taipei).
+**Status:** Phase 4 accepted. The instructor passed eleven of twelve Phase 5.3 checks on 2026-12-07 (Asia/Taipei), and authorized cypress and vegetation corrections and Phase 5.4 surface materials.
 
-**Current review checkpoint:** Phase 5.3 environmental review. See `AGENTS.md` for the active scope.
+**Current review checkpoint:** Phase 5.4 environmental surface review, including the revised foreground cypress. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 5.1–5.3 after final Phase 4 acceptance and the merge of PR #5.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes Phase 5.3 cypress and vegetation refinements and Phase 5.4, continuing draft PR #6.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -316,9 +316,9 @@ Phase 4.2 authors `east-branch-house`, `first-cross-house` and `second-cross-hou
 
 **Gate 4:** the instructor passed all eleven final checks on the five buildings and merged PR #5. [Acceptance record](docs/decision-log.md)
 
-### Phase 5 — Complete village atmosphere and landscape (5.1–5.3 authorized)
+### Phase 5 — Complete village atmosphere and landscape (5.3 corrections and 5.4 authorized)
 
-Phase 5.1 applies shared architectural materials to the 26 existing simplified houses. Phase 5.2 refines the principal cypress and creates reusable regional vegetation. Phase 5.3 arranges flowers, grass, shrubs and trees along roads and in landscape zones, verifies the accepted composition and preserves road, entrance and outdoor approach clearance. Stop at the Phase 5.3 review checkpoint. Phase 5.4 road and mountain surfaces, Phase 5.5 lighting and atmospheric finishing, and Phase 5.6 wind, audio and animation require separate authorization.
+Phase 5.1 applies shared architectural materials to the 26 existing simplified houses. Phase 5.2 introduces the principal cypress and reusable regional vegetation. Phase 5.3 arranges vegetation and ornaments along roads and in landscape zones. The instructor accepted eleven checks and asked for a shorter visible trunk and greater vegetation coverage. Phase 5.4 authorizes the corrective lower crown and more ground coverage through shared ground, road, agricultural and mountain surfaces and selective planting. Retain the approved composition, roads and elevations. Stop for Phase 5.4 review. Phase 5.5 lighting and atmospheric finishing and Phase 5.6 wind, audio and animation require separate authorization. [Teacher review and scope decisions](docs/decision-log.md)
 
 **Gate 5:** approve complete non-educational world and real-browser visual/performance checks before adding learning UI.
 
@@ -362,9 +362,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 5.1–5.3 task
+## 11. Immediate Phase 5.3 correction and Phase 5.4 task
 
-1. Verify merged PR #5, preserve its five accepted assets and evidence, and start `feature/phase-5-environment` from the verified merge.
-2. Measure the Phase 4 world first. Integrate shared house materials and the refined cypress with independent fallbacks, then verify deterministic vegetation zones, composition and walking clearance.
-3. Compare matched before and after views and speed, verify local portability, open a draft PR and stop at the Phase 5.3 checkpoint with Traditional Chinese results and review instructions.
+1. Verify draft PR #6 at the reviewed Phase 5.3 revision and preserve its evidence and accepted assets.
+2. Compare lower-crown candidates, increase mixed vegetation coverage and refine all authorized surfaces. Verify real composition, collision, fallback and quality behavior against the frozen baseline.
+3. Update the existing draft PR with the before-and-after evidence and Traditional Chinese checklist. Stop at the Phase 5.4 checkpoint.
 

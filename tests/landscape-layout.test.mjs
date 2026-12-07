@@ -3,13 +3,15 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { Group } from 'three';
+import { splitGlb } from '../scripts/architecture/inspect-glb.mjs';
 import { walkingSurface } from '../src/scene.js';
 import { PLAYER } from '../src/world/config.js';
 import { addLandscape, landscapeColliders } from '../src/world/landscape.js';
 import {
-  canDress, environmentLayout, fieldWalls, foregroundCypress, landscapeLayout, landscapeSeed, landscapeZones, openAreas, roadGap,
+  canDress, environmentLayout, fieldWalls, foregroundCrownColliders, foregroundCypress, landscapeLayout, landscapeSeed, landscapeZones, openAreas, roadGap,
 } from '../src/world/landscape-layout.js';
 import { roadNodes, routes } from '../src/world/roads.js';
+import { createPlantLibrary } from '../src/world/plant-geometry.js';
 import { bounds, groundY } from '../src/world/terrain.js';
 import { buildingAnchors, buildingColliders } from '../src/world/village.js';
 import { createWalkingSurface, walkingDelta } from '../src/world/walking.js';
@@ -65,6 +67,31 @@ test('plants sit on the sampled terrain and leave access to the pavement, buildi
   assert(Number.isFinite(groundY(x, z)) && roadGap(x, z) > breadth + PLAYER.radius);
 });
 
+test('supplemental cover keeps the reviewed placements and adds only grounded decorative instances', async () => {
+  const archived = JSON.parse(await readFile(new URL('../docs/evidence/phase-5/placement-inventory.json', import.meta.url), 'utf8'));
+  const original = environmentLayout.plants.filter(({ coverage }) => !coverage);
+  const supplemental = environmentLayout.plants.filter(({ coverage }) => coverage);
+  const addedColliders = new Set(foregroundCrownColliders.map(({ id }) => id));
+  const reviewedLayout = { plants: original, colliders: environmentLayout.colliders.filter(({ id }) => !addedColliders.has(id)) };
+  const hash = createHash('sha256').update(JSON.stringify(reviewedLayout)).digest('hex');
+  assert.equal(hash, archived.layoutSha256, 'The existing Phase 5.3 planting layout replays exactly');
+  assert(supplemental.length > 100 && supplemental.length < 260);
+  assert.deepEqual(new Set(supplemental.map(({ zone }) => zone)), new Set(Object.keys(landscapeZones)));
+  assert(supplemental.every(({ kind }) => ['grass', 'poppy', 'flowers', 'rosemary', 'wheat'].includes(kind)));
+  assert(supplemental.some(({ low }) => low) && supplemental.some(({ low }) => !low));
+  const sizes = Object.fromEntries(Object.entries(createPlantLibrary()).map(([kind, { geometry }]) => {
+    const positions = geometry.getAttribute('position');
+    let radius = 0;
+    for (let i = 0; i < positions.count; i += 1) radius = Math.max(radius, Math.hypot(positions.getX(i), positions.getZ(i)));
+    return [kind, radius];
+  }));
+  for (const plant of supplemental) {
+    assert(!environmentLayout.colliders.some(({ id }) => id === plant.id));
+    assert(sizes[plant.kind] * plant.scale[0] <= plant.footprint, `${plant.id}: render geometry fits the clearance envelope`);
+    assert(roadGap(plant.x, plant.z) - plant.footprint >= PLAYER.radius + .08);
+  }
+});
+
 test('both halves of each paving route and the four crossing junctions stay accessible', () => {
   for (const [name, { points, width }] of Object.entries(routes)) {
     for (let index = 1; index < points.length; index += 1) {
@@ -88,11 +115,12 @@ test('both halves of each paving route and the four crossing junctions stay acce
   }
 });
 
-test('only authored trunks, field walls and the bench have landscape collisions at either quality', () => {
+test('only tree trunks, the large foreground crown, the field walls and the bench have landscape collisions', () => {
   const obstacles = new Map(landscapeColliders.map((item) => [item.id, item]));
   const treesAndBench = environmentLayout.plants.filter(({ kind }) => ['cypress', 'olive', 'bench'].includes(kind));
-  assert.equal(obstacles.size, treesAndBench.length + fieldWalls.length + 1);
+  assert.equal(obstacles.size, treesAndBench.length + fieldWalls.length + foregroundCrownColliders.length + 1);
   assert.deepEqual(obstacles.get(foregroundCypress.id), { id: foregroundCypress.id, x: foregroundCypress.x, z: foregroundCypress.z, radius: foregroundCypress.radius });
+  for (const collider of foregroundCrownColliders) assert.deepEqual(obstacles.get(collider.id), collider);
   for (const plant of environmentLayout.plants) {
     const { id, kind, scale } = plant;
     const collider = obstacles.get(id);
@@ -112,6 +140,52 @@ test('only authored trunks, field walls and the bench have landscape collisions 
   assert.equal(low.colliders, original.colliders);
   landscape.setQuality('review');
   assert.deepEqual(landscape.state().vegetation, original);
+});
+
+test('the lower crown stops eye-level approaches while preserving the start and downhill clearance', () => {
+  const circles = [...foregroundCrownColliders, foregroundCypress];
+  const gap = (x, z) => Math.min(...circles.map((circle) => Math.hypot(x - circle.x, z - circle.z) - circle.radius));
+  assert(foregroundCrownColliders.every(({ x, z, radius }) => roadGap(x, z) - radius - PLAYER.radius > 4));
+  for (const yaw of [0, Math.PI / 2, Math.PI, -Math.PI / 2, .68, -2.25]) {
+    const x = foregroundCypress.x + Math.sin(yaw) * 3.2;
+    const z = foregroundCypress.z + Math.cos(yaw) * 3.2;
+    assert(walkingSurface.canStand(x, z));
+    for (const accelerated of [false, true]) {
+      const [endX, endY, endZ] = follow(walkingSurface, x, z, walkingDelta(yaw, 1, 0, .1, accelerated), 14);
+      assert(Math.abs(endY - groundY(endX, endZ) - PLAYER.eyeHeight) < 1e-9);
+      assert(gap(endX, endZ) >= PLAYER.radius - 1e-9 && gap(endX, endZ) <= PLAYER.radius + .13);
+    }
+  }
+  assert(walkingSurface.canStand(...roadNodes.start));
+});
+
+test('the selected GLB retains the tree datum, apex and audited walk-height coverage', async () => {
+  const bytes = await readFile(new URL('../assets/vegetation/foreground-cypress.glb', import.meta.url));
+  const report = JSON.parse(await readFile(new URL('../docs/evidence/phase-5.4/cypress-model-comparison.json', import.meta.url), 'utf8'));
+  const audited = report.models.full;
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), audited.sha256);
+  const { json } = splitGlb(bytes);
+  const pivot = json.nodes[json.scenes[json.scene ?? 0].nodes[0]];
+  assert.equal(pivot.extras.anchorId, 'foreground-cypress');
+  assert.equal(pivot.extras.frontAxis, '+Z');
+  assert.equal(pivot.extras.lowerCrownVariant, 'full');
+  assert.deepEqual(pivot.translation ?? [0, 0, 0], [0, 0, 0]);
+  assert.deepEqual(pivot.rotation ?? [0, 0, 0, 1], [0, 0, 0, 1]);
+  // This batched static export stores the final metre coordinates in its mesh accessors.
+  const accessors = json.meshes.flatMap(({ primitives }) => primitives.map(({ attributes }) => json.accessors[attributes.POSITION]));
+  assert.equal(Math.max(...accessors.map(({ max }) => max[1])), foregroundCypress.height);
+  assert(Math.min(...accessors.map(({ min }) => min[1])) >= -.22);
+  assert(accessors.every(({ min, max }) => Math.max(-min[0], max[0], -min[2], max[2]) < 2.15));
+  assert.equal(json.images.length, 2);
+  assert(json.images.every(({ uri, bufferView }) => uri === undefined && Number.isInteger(bufferView)));
+  const fitted = audited.lowBand.collisionEstimate;
+  for (const [i, { x, z, radius }] of fitted.roughSuggestion.entries()) {
+    assert.equal(foregroundCrownColliders[i].x, foregroundCypress.x + x);
+    assert.equal(foregroundCrownColliders[i].z, foregroundCypress.z + z);
+    assert.equal(foregroundCrownColliders[i].radius, radius);
+  }
+  assert(fitted.maxSampleOutsideCircle < .10);
+  assert(fitted.minimumPlayerCentreDistanceToSamples > .22);
 });
 
 test('new tree and bench stop a diagonal approach at walking and Shift pace', () => {
