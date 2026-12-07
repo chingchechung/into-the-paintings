@@ -20,7 +20,10 @@ function descentPoints() {
   return [roadNodes.start, ...Array.from({ length: intervals - 1 }, (_, index) => {
     const t = (index + 1) / intervals;
     const drift = Math.sin(Math.PI * t) ** 2 * (4.4 * Math.sin(2.45 * Math.PI * t - 0.67) + 1.25);
-    const x = THREE.MathUtils.lerp(roadNodes.start[0], roadNodes.entry[0], t) + drift;
+    // A smooth shoulder-side arc moves the nearest pavement toward the right of the opening frame.
+    const vergeProgress = Math.min(1, t / 0.32);
+    const vergeCurve = 3.55 * 6.75 * vergeProgress * (1 - vergeProgress) ** 2;
+    const x = THREE.MathUtils.lerp(roadNodes.start[0], roadNodes.entry[0], t) + drift + vergeCurve;
     return point(x, roadNodes.start[1] + t * (roadNodes.entry[1] - roadNodes.start[1]));
   }), roadNodes.entry];
 }

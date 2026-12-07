@@ -1,0 +1,154 @@
+{
+  "baselineRevision": "8837b8c74a46511ca316a332877567641bc99697",
+  "frame": {
+    "width": 1250,
+    "height": 1000
+  },
+  "skyTime": 8,
+  "mode": "C",
+  "backend": "WebGL 2",
+  "quality": "review",
+  "browser": "158.0.8127.108",
+  "candidates": [
+    {
+      "id": "p1",
+      "label": "Camera framing",
+      "start": {
+        "x": 0,
+        "z": 116,
+        "yaw": 0
+      },
+      "lens": {
+        "fov": 46.5,
+        "pitch": 0.205
+      },
+      "image": "candidate-p1.jpg",
+      "camera": {
+        "position": [
+          0,
+          17.85755630493164,
+          116
+        ],
+        "yaw": 0,
+        "pitch": 0.205
+      },
+      "drawCalls": 37,
+      "triangles": 86275
+    },
+    {
+      "id": "p2",
+      "label": "Nearer village and pointed tower",
+      "start": {
+        "x": 0,
+        "z": 93,
+        "yaw": -0.012
+      },
+      "lens": {
+        "fov": 49.5,
+        "pitch": 0.18
+      },
+      "village": {
+        "church": {
+          "towerHeight": 13.3,
+          "spireHeight": 7
+        },
+        "entries": [
+          {
+            "id": "approach-west-house",
+            "z": -16.5,
+            "roofRise": 2.5
+          },
+          {
+            "id": "approach-east-house",
+            "z": -18.5,
+            "roofRise": 2.3
+          }
+        ]
+      },
+      "image": "candidate-p2.jpg",
+      "camera": {
+        "position": [
+          0,
+          15.852308044433595,
+          93
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "drawCalls": 32,
+      "triangles": 84295
+    },
+    {
+      "id": "p3",
+      "label": "Coordinated hillside and village",
+      "start": {
+        "x": 0,
+        "z": 82,
+        "yaw": -0.012
+      },
+      "lens": {
+        "fov": 49.5,
+        "pitch": 0.18
+      },
+      "village": {
+        "church": {
+          "towerHeight": 13.3,
+          "spireHeight": 7
+        },
+        "entries": [
+          {
+            "id": "approach-west-house",
+            "z": -16.5,
+            "roofRise": 2.5
+          },
+          {
+            "id": "approach-east-house",
+            "z": -18.5,
+            "roofRise": 2.3
+          }
+        ]
+      },
+      "cypress": {
+        "x": -4.95,
+        "z": 68,
+        "height": 12.25,
+        "breadth": 1.57
+      },
+      "eastRoofline": [
+        {
+          "id": "east-back-1",
+          "x": 50,
+          "z": -40,
+          "roofRise": 2.4
+        },
+        {
+          "id": "east-back-2",
+          "x": 49.5,
+          "z": -56,
+          "roofRise": 2.3
+        }
+      ],
+      "nearRidge": {
+        "rightRise": 17,
+        "rightPeak": 0.55,
+        "centerLowering": 9
+      },
+      "roadBend": {
+        "extent": 0.32,
+        "offset": 3.55
+      },
+      "image": "candidate-p3.jpg",
+      "camera": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "drawCalls": 32,
+      "triangles": 84034
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Phase 2 world layout
 
+This report records the accepted Phase 2.1 layout and measurements before the composition changes. [Phase 3 layout and replacement anchors](phase-3-world-layout.md)
+
 The world shares a single metre-scale scene. +Y is up, +X is right when looking toward the village, and the provisional painting view faces −Z. Player bounds are **300 × 345 m**, from X −150 to +150 and Z −175 to +170. The 340 × 385 m visible ground grid extends beyond that boundary. Its 2.5 m spacing produces a local ground range of **−1.49 to 22.04 m** on the grid, with low village terrain and higher hillsides around the route. The prototype elevation datum is local. [World configuration](../src/world/config.js) · [Terrain source](../src/world/terrain.js)
 
 ![Top-down world overview showing the hillside descent, four village streets, building footprints, bounds and a village detail](evidence/phase-2/world-layout.svg)

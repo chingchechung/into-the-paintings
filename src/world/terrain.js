@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { HILLSIDE_START, VILLAGE_ENTRY } from './config.js';
+import { VILLAGE_ENTRY } from './config.js';
 
 export const bounds = Object.freeze({ minX: -150, maxX: 150, minZ: -175, maxZ: 170 });
 
@@ -25,9 +25,12 @@ function mound(x, z, centerX, centerZ, radiusX, radiusZ) {
   return Math.exp(-(dx * dx + dz * dz));
 }
 
+// Keep the authored crest fixed as viewpoints move along the hill.
+const crestZ = 116;
+
 // Integrate a slope with easy transitions and a steady grade through the middle.
 function hillsideRise(z) {
-  const length = HILLSIDE_START.z - VILLAGE_ENTRY.z;
+  const length = crestZ - VILLAGE_ENTRY.z;
   const transition = 17;
   const distance = clamp(z - VILLAGE_ENTRY.z, 0, length);
   const remaining = length - distance;

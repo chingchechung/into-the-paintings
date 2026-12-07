@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE: PHASE 2.1 NAVIGATION, DATA PRESERVATION AND PORTABILITY.** The instructor authorized the refinements on 2026-12-07 (Asia/Taipei) on `feature/phase-2-terrain` and draft PR #3. Keep the Phase 2 world and accepted Hybrid sky. Add the approved walking paces, preserve the verified IGN snapshot locally, validate relative paths and record the future camera and architecture decisions. Gate 2 remains the review boundary.
+**CURRENT SCOPE — PHASE 3 COMPOSITION AND CAMERA TRANSITION.** The instructor merged PR #3, reported all nine Gate 2 checks passed and authorized Phase 3 on 2026-12-07 (Asia/Taipei). Keep one walkable world, the accepted navigation and Hybrid sky. Compare three bounded composition studies and implement strategy C. The proposed composition and camera stop for review at Gate 3.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -75,7 +75,7 @@ Use metric world scale (proposed Three.js convention Y-up), document axis/coordi
 
 Use the Gate 1 decision of C Hybrid on WebGL 2/GLSL with local Three.js r187. Preserve A as the static fallback, B in the comparison, and the WebGPU/TSL experiment with the actual backend shown. Keep directional, distant sky coordinates, natural occlusion, 360-degree coverage, stable directions and controlled motion. Preserve the provisional 1250 × 1000 frame and responsive desktop view. Phase 1 manual acceptance covers actual interaction smoothness. A quantitative FPS target is still provisional.
 
-After Phase 3 approval, store deterministic original view location/orientation/FOV, player anchor and aspect handling in a central config. Test actual start and return behavior. Do not alter accepted composition or major landmark arrangement casually during later work. Keep the user able to look up at the sky while walking around the village.
+During Phase 3, centralize canonical location, orientation, FOV, player anchor and aspect handling. Keep the camera grounded, animate the transition on first deliberate movement, and test start and return from both camera modes. Proposed values remain subject to Gate 3. Keep the user able to look up at the sky throughout the village.
 
 ### 6.3 Blender and assets
 
@@ -114,10 +114,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 2.1 checklist
+## 10. Phase 3 checklist
 
-- Read the plans, decision log, Phase 2 reports, runtime and regressions. Verify the existing `feature/phase-2-terrain` branch and draft PR #3.
-- Verify ordinary pace 3.8 m/s, either Shift key at 5.7 m/s, focus and return resets, and the 0.10 m collision substep limit. Keep A/B/C controls, views, fullscreen, Clean View and the experimental TSL backend.
-- Preserve and verify the exact original IGN data locally. Run relative-path derivation, Git and static build exclusions, and a relocated-copy smoke check where practical.
-- Commit and push to the same branch, update PR #3 and stop at Gate 2 with a Traditional Chinese retest checklist. Implement the selected camera strategy and detailed buildings only in their separately authorized phases.
+- Read the Phase 3 scope, referenced reports, runtime and regressions. Verify merged PR #3 and use `feature/phase-3-composition` from verified `main`.
+- Freeze the Phase 2.1 baseline before changing the composition. Compare three actual 3D studies, retain one world configuration and record the screen-space evidence and transforms.
+- Implement strategy C. Run existing and new Chrome and Edge, geographic, portability and unit checks. Preserve the accepted roads, 3.8/5.7 m/s speeds, 0.10 m collision substeps, renderer, sky and local raw-data exclusion.
+- Commit and push, open a draft PR and stop at Gate 3 with the Traditional Chinese instructor review. Detailed Blender models, materials, landscape completion, education and release require their own phases.
 

@@ -4,10 +4,12 @@ import { release, version as osVersion } from 'node:os';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
+import { PerspectiveCamera, Vector3 } from 'three';
 import { serveSite } from '../scripts/serve.mjs';
-import { FRAME, features } from '../src/sky/directions.js';
+import { CAMERA_MODE } from '../src/camera-view.js';
+import { FRAME, features, frameRay } from '../src/sky/directions.js';
 import { viewpoints } from '../src/viewpoints.js';
-import { PLAYER } from '../src/world/config.js';
+import { PAINTING_CAMERA, PLAYER, WALKING_CAMERA } from '../src/world/config.js';
 import { roadNodes, routes } from '../src/world/roads.js';
 import { bounds, groundY } from '../src/world/terrain.js';
 import { buildingColliders } from '../src/world/village.js';
@@ -33,6 +35,8 @@ const desktopViewport = { width: 1920, height: 1080 };
 const modes = ['A', 'B', 'C'];
 const state = (page) => page.evaluate(() => window.__skyReview.state());
 const poseOnly = ({ position, yaw, pitch }) => ({ position, yaw, pitch });
+const { PAINTING_VIEW, TRANSITIONING, WALKING_VIEW } = CAMERA_MODE;
+const travel = (from, to) => Math.hypot(from.position[0] - to.position[0], from.position[2] - to.position[2]);
 
 function checkViewPose(actual, expected, view) {
   assert.equal(actual.yaw, expected.yaw, `${view}: yaw`);
@@ -42,8 +46,20 @@ function checkViewPose(actual, expected, view) {
   assert(actual.position.every((value, axis) => Math.abs(value - expected.position[axis]) < 1e-8), `${view}: position`);
 }
 
+function projectedSkyPoints({ pose, fov, aspect }) {
+  const camera = new PerspectiveCamera(fov, aspect, 0.08, 3600);
+  camera.rotation.set(pose.pitch, pose.yaw, 0, 'YXZ');
+  camera.updateMatrixWorld();
+  return [features.moon, features.venus].map((feature) => {
+    const ray = new Vector3(...frameRay(...feature)).project(camera);
+    const uv = [(ray.x + 1) / 2, (1 - ray.y) / 2];
+    assert(uv.every((value) => value > 0.008 && value < 0.992), 'Moon and Venus stay within the comparison frame');
+    return uv;
+  });
+}
+
 async function openPage(browser, url, parameters = {}, viewport = frameViewport) {
-  const context = await browser.newContext({ viewport, deviceScaleFactor: 1 });
+  const context = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'no-preference' });
   const page = await context.newPage();
   const issues = [];
   const requests = [];
@@ -84,18 +100,21 @@ async function frame(page, options = {}) {
   return page.locator('#world').screenshot({ animations: 'disabled', ...options });
 }
 
-async function measurePixels(page, first, second = first, points = []) {
-  return page.evaluate(async ({ images, points }) => {
+async function measurePixels(page, first, second = first, points = [], secondCrop = 1) {
+  return page.evaluate(async ({ images, points, secondCrop }) => {
     const canvas = document.createElement('canvas');
     canvas.width = 500;
     canvas.height = 400;
     const context = canvas.getContext('2d', { willReadFrequently: true });
     const arrays = [];
-    for (const imageData of images) {
+    for (const [index, imageData] of images.entries()) {
       const image = new Image();
       image.src = `data:image/png;base64,${imageData}`;
       await image.decode();
-      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      const factor = index === 0 ? 1 : secondCrop;
+      const width = image.width * factor;
+      const height = image.height * factor;
+      context.drawImage(image, (image.width - width) / 2, (image.height - height) / 2, width, height, 0, 0, canvas.width, canvas.height);
       arrays.push(context.getImageData(0, 0, canvas.width, canvas.height).data);
     }
     let total = 0;
@@ -124,7 +143,7 @@ async function measurePixels(page, first, second = first, points = []) {
     });
     const pixels = canvas.width * canvas.height;
     return { mean: total / pixels, changed: changed / pixels, dark: black / pixels, anchors };
-  }, { images: [first, second].map((buffer) => buffer.toString('base64')), points });
+  }, { images: [first, second].map((buffer) => buffer.toString('base64')), points, secondCrop });
 }
 
 function checkSession({ issues, requests, base }, snapshot) {
@@ -141,12 +160,15 @@ async function checkControls(page) {
   const initial = await state(page);
   const original = initial.pose;
   assert.equal(initial.mode, 'C', 'The accepted Hybrid Sky is the default');
-  assert.equal(initial.fov, FRAME.fov, 'The provisional field of view is preserved');
+  assert.equal(initial.fov, PAINTING_CAMERA.fov, 'The provisional painting field of view is restored');
   checkViewPose(original, viewpoints.canonical, 'Initial pose');
   assert.deepEqual((await state(page)).res, [1250, 1000]);
   for (const [view, setup] of Object.entries(viewpoints)) {
     await page.locator('#viewpoint').selectOption(view);
-    checkViewPose((await state(page)).pose, setup, view);
+    const current = await state(page);
+    checkViewPose(current.pose, setup, view);
+    assert.equal(current.cameraMode, view === 'canonical' ? PAINTING_VIEW : WALKING_VIEW, view);
+    assert.equal(current.fov, view === 'canonical' ? PAINTING_CAMERA.fov : WALKING_CAMERA.fov, view);
   }
   await page.locator('#restore').click();
   assert.deepEqual((await state(page)).pose, original);
@@ -169,8 +191,16 @@ async function checkControls(page) {
     assert.equal(selected.mode, next);
     assert.equal(selected.time, 2.5, 'Mode change preserves a nonzero frozen time');
   }
+  await page.locator('#settings summary').click();
+  await page.locator('#quality').selectOption('low');
+  await page.locator('#settings summary').click();
   await page.locator('#restore').click();
-  assert.deepEqual((await state(page)).pose, original);
+  const restored = await state(page);
+  checkPaintingView(restored, 'Return restores the painting pose and lens');
+  assert.deepEqual(restored.pose, original);
+  assert.equal(restored.mode, 'A', 'Return retains the selected sky');
+  assert.equal(restored.quality, 'low', 'Return retains the selected render quality');
+  assert.equal(restored.time, 2.5, 'Return retains a nonzero frozen sky time');
   await page.locator('#settings summary').click();
   await page.locator('#freeze').click();
   await page.locator('#animate').check();
@@ -186,6 +216,7 @@ async function checkControls(page) {
   await page.locator('#diagnostics-toggle').check();
   await page.waitForFunction(() => document.querySelector('#diagnostics').textContent.startsWith('WebGL 2'));
   await page.locator('#diagnostics-toggle').uncheck();
+  await page.locator('#quality').selectOption('review');
   await page.locator('#composition').uncheck();
   await page.setViewportSize({ width: 960, height: 540 });
   await page.waitForFunction(() => window.__skyReview.state().res.join() === '960,540');
@@ -216,6 +247,8 @@ async function checkRenderedModes(page) {
   const translated = { ...original, position: viewpoints.street.position };
   const seam = { ...original, pitch: 0.49 };
   const frames = {};
+  await page.evaluate(() => window.__skyReview.setView('canonical'));
+  const anchorPoints = projectedSkyPoints(await state(page));
   for (const mode of modes) {
     await page.evaluate(async ({ mode, original }) => {
       const review = window.__skyReview;
@@ -232,7 +265,7 @@ async function checkRenderedModes(page) {
 
     await page.evaluate((target) => window.__skyReview.setPose(target), original);
     await page.evaluate(() => window.__skyReview.setTime(20));
-    const motion = await measurePixels(page, frames[mode], await frame(page), [features.moon, features.venus]);
+    const motion = await measurePixels(page, frames[mode], await frame(page), anchorPoints);
     if (mode === 'A') assert(motion.mean < 0.1, 'A remains static');
     else assert(motion.mean > 0.10, `${mode} visibly animates: ${motion.mean}`);
     assert(motion.anchors.every((amount) => amount < 8), `${mode} fixed moon and Venus core patches`);
@@ -339,9 +372,17 @@ async function checkContinuousRoute(page, accelerated) {
     assertGrounded(end, label);
     if (index > 0) assert.deepEqual(start, summary[index - 1].end, `${label}: continuous itinerary`);
   }
-  assert(summary[0].end[1] < summary[0].start[1] - 10, 'Clear descent into the village');
-  assert(summary.at(-1).end[1] > summary.at(-1).start[1] + 10, 'Continuous uphill return');
-  assert.equal(Number(summary[0].seconds.toFixed(1)), accelerated ? 23.7 : 35.5, 'Downhill traversal duration');
+  const [downhill, uphill] = [summary[0], summary.at(-1)];
+  const heightDrop = groundY(...roadNodes.start) - groundY(...roadNodes.entry);
+  assert(heightDrop > 10, 'The composition start retains a clear hillside descent');
+  assert(Math.abs(downhill.start[1] - downhill.end[1] - heightDrop) < 1e-6, 'Clear descent into the village');
+  assert(Math.abs(uphill.end[1] - uphill.start[1] - heightDrop) < 1e-6, 'Continuous uphill return');
+  const descentMetres = routes.descent.points.slice(1).reduce((total, [x, z], i) => {
+    const [fromX, fromZ] = routes.descent.points[i];
+    return total + Math.hypot(x - fromX, z - fromZ);
+  }, 0);
+  assert(Math.abs(downhill.seconds - descentMetres / pace) < 0.01, 'Downhill duration follows the signed-off walking pace and current route length');
+  assert.equal(downhill.seconds.toFixed(1), accelerated ? '17.9' : '26.8', 'Selected composition route duration');
   return summary;
 }
 
@@ -404,12 +445,21 @@ async function checkRestores(page) {
       await page.locator('#restore').click();
       await page.locator('#world').focus();
       await settle(page);
-      checkViewPose((await state(page)).pose, viewpoints.canonical, `${spot}: safe reset clears held movement`);
-      assert.equal((await state(page)).walkSpeed, walkingSpeed(), `${spot}: return clears Shift`);
+      const returned = await state(page);
+      checkPaintingView(returned, `${spot}: safe reset clears held movement`);
+      assert.equal(returned.walkSpeed, walkingSpeed(), `${spot}: return clears Shift`);
     } finally {
       await page.keyboard.up('ArrowUp');
       await page.keyboard.up(spot === 'left' ? 'ShiftLeft' : 'ShiftRight');
     }
+  }
+  for (const spot of ['uphill', 'path', 'right', 'cross1', 'cross2']) {
+    await page.locator('#viewpoint').selectOption(spot);
+    const walking = await state(page);
+    checkViewPose(walking.pose, viewpoints[spot], spot);
+    assert.equal(walking.cameraMode, WALKING_VIEW, spot);
+    await page.locator('#restore').click();
+    checkPaintingView(await state(page), `${spot}: returns to the same camera`);
   }
 }
 
@@ -456,10 +506,203 @@ async function checkShiftControls(page) {
   await page.locator('#restore').click();
 }
 
+function checkPaintingView(current, context) {
+  checkViewPose(current.pose, viewpoints.canonical, context);
+  assert.equal(current.cameraMode, PAINTING_VIEW, context);
+  assert.equal(current.cameraProgress, 0, context);
+  assert.equal(current.fov, PAINTING_CAMERA.fov, context);
+}
+
+async function checkLiveCamera(page) {
+  const original = await state(page);
+  checkPaintingView(original, 'Launch uses the grounded painting view');
+  assertGrounded(original.pose.position, 'Painting launch');
+  await page.locator('#world').focus();
+  await page.keyboard.down('ShiftLeft');
+  await settle(page);
+  checkPaintingView(await state(page), 'Shift alone leaves the painting view unchanged');
+  await page.keyboard.up('ShiftLeft');
+  await page.evaluate(() => {
+    // One event-loop turn guarantees both opposing commands are held before the next frame.
+    for (const code of ['KeyW', 'KeyS']) window.dispatchEvent(new KeyboardEvent('keydown', { code }));
+  });
+  await settle(page);
+  checkPaintingView(await state(page), 'Opposing keys cancel before a movement frame');
+  await page.evaluate(() => {
+    for (const code of ['KeyW', 'KeyS']) window.dispatchEvent(new KeyboardEvent('keyup', { code }));
+    window.__skyReview.setTime(8);
+  });
+  await page.locator('#settings summary').click();
+  await page.locator('#animate').check();
+  await page.locator('#settings summary').click();
+  await page.locator('#world').focus();
+  const before = await state(page);
+  const world = await page.evaluate(() => window.__skyReview.worldTransforms());
+  await page.keyboard.down('w');
+  await page.waitForFunction(() => window.__skyReview.state().cameraMode === 'TRANSITIONING');
+  await page.keyboard.up('w');
+  const started = await state(page);
+  assert(travel(before.pose, started.pose) > 0, 'First deliberate movement changes position during the transition');
+  assert(travel(before.pose, started.pose) < 1.6, 'Transition begins without a teleport');
+  assert(started.time >= before.time && started.playing, 'Sky clock continues from its current time');
+  assertGrounded(started.pose.position, 'First transition step');
+
+  const box = await page.locator('#world').boundingBox();
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(box.x + box.width / 2 + 65, box.y + box.height / 2 - 30, { steps: 3 });
+  await page.mouse.up();
+  const looked = await state(page);
+  assert.equal(looked.cameraMode, TRANSITIONING, 'Mouse-look was exercised during the transition');
+  assert.notEqual(looked.pose.yaw, started.pose.yaw);
+  assert.notEqual(looked.pose.pitch, started.pose.pitch);
+  await page.waitForFunction(() => window.__skyReview.state().cameraMode === 'WALKING_VIEW');
+  const completed = await state(page);
+  assert.equal(completed.fov, WALKING_CAMERA.fov);
+  assert.equal(completed.cameraProgress, 1);
+  assert.deepEqual(completed.pose, looked.pose, 'Release stops movement while the lens finishes and keeps the mouse-look pose');
+  assert(completed.playing && completed.time > started.time, 'The sky remains animated through the lens change');
+  assert.deepEqual(await page.evaluate(() => window.__skyReview.worldTransforms()), world, 'Scene world matrices and instance buffers remain unchanged');
+  await page.locator('#restore').click();
+  const returned = await state(page);
+  checkPaintingView(returned, 'Live return after completion');
+  assert(returned.time >= completed.time && returned.playing && returned.mode === before.mode && returned.quality === before.quality,
+    'Returning preserves the current rendering and sky animation clock');
+  await page.evaluate(() => window.__skyReview.setTime(8));
+  return { firstMoveMetres: travel(before.pose, started.pose), firstFov: started.fov, finalFov: completed.fov };
+}
+
+async function checkDeterministicCamera(page) {
+  const schedules = await page.evaluate(({ seconds }) => {
+    const review = window.__skyReview;
+    return [[0.025], [0.07, 0.04, 0.09, 0.08]].map((cadence) => {
+      review.setView('canonical');
+      const initial = review.state();
+      review.stepCamera(0.025, 1, 0);
+      const first = review.state();
+      let elapsed = 0;
+      let index = 0;
+      const samples = [first];
+      for (const target of [0.25, 0.5, 0.75, 1]) {
+        while (elapsed < seconds * target - 1e-8) {
+          const advance = Math.min(cadence[index % cadence.length], seconds * target - elapsed);
+          review.stepCamera(advance, 1, 0);
+          elapsed += advance;
+          index += 1;
+        }
+        if (target === 1) review.stepCamera(1e-8);
+        samples.push(review.state());
+      }
+      return { cadence, initial, samples };
+    });
+  }, { seconds: WALKING_CAMERA.transitionSeconds });
+  for (const { cadence, initial, samples } of schedules) {
+    checkPaintingView(initial, 'Repeat start at painting view');
+    assert.equal(samples[0].cameraMode, TRANSITIONING);
+    assert.equal(samples[0].fov, PAINTING_CAMERA.fov, 'The first motion frame starts from the painting lens');
+    const checkpoints = [0, 0.25, 0.5, 0.75, 1];
+    for (const [index, sample] of samples.entries()) {
+      const t = checkpoints[index];
+      assert(Math.abs(sample.cameraProgress - t) < 1e-6, `${cadence}: time-based progress`);
+      const eased = t * t * (3 - 2 * t);
+      const fov = PAINTING_CAMERA.fov + (WALKING_CAMERA.fov - PAINTING_CAMERA.fov) * eased;
+      assert(Math.abs(sample.fov - fov) < 1e-6, `${cadence}: continuous lens ease`);
+      const expectedDistance = PLAYER.walkSpeed * (0.025 + t * WALKING_CAMERA.transitionSeconds);
+      assert(Math.abs(travel(initial.pose, sample.pose) - expectedDistance) < 1e-6, `${cadence}: uninterrupted movement at the normal pace`);
+      assertGrounded(sample.pose.position, 'Interpolated view');
+    }
+    assert.equal(samples.at(-1).cameraMode, WALKING_VIEW);
+  }
+
+  await page.evaluate(() => {
+    const review = window.__skyReview;
+    review.setView('canonical');
+    review.showGround(false);
+    review.setTime(8);
+    review.setCapture(true);
+  });
+  const painting = await state(page);
+  const paintingImage = await frame(page);
+  await page.evaluate(() => {
+    const review = window.__skyReview;
+    review.stepCamera(0.025, 1);
+    for (let index = 0; index < 16; index += 1) review.stepCamera(0.1, 1);
+  });
+  const walking = await state(page);
+  // The centered crop projects the same world directions when yaw, pitch, and aspect are held fixed.
+  const cropRatio = Math.tan(painting.fov * Math.PI / 360) / Math.tan(walking.fov * Math.PI / 360);
+  assert(cropRatio < 1, 'Walking view widens the vertical field of view');
+  const sky = await measurePixels(page, paintingImage, await frame(page), projectedSkyPoints(painting), cropRatio);
+  assert(sky.mean < 4 && sky.anchors.every((difference) => difference < 12), `World-direction sky stays fixed across projection change: ${JSON.stringify(sky)}`);
+  await page.evaluate(() => {
+    window.__skyReview.showGround(true);
+    window.__skyReview.setCapture(false);
+  });
+  return { progress: schedules[0].samples.map((sample) => sample.cameraProgress), sky };
+}
+
+async function checkTransitionResizeAndReduction(page) {
+  await page.evaluate(() => {
+    const review = window.__skyReview;
+    review.setView('canonical');
+    review.stepCamera(0.025, 1);
+    review.stepCamera(0.1, 1);
+  });
+  const active = await state(page);
+  assert.equal(active.cameraMode, TRANSITIONING);
+  await page.setViewportSize({ width: 1280, height: 720 });
+  assert.deepEqual((await state(page)).res, [1250, 1000], 'Explicit composition frame survives resize during movement');
+  await page.locator('#settings summary').click();
+  await page.locator('#composition').uncheck();
+  await page.locator('#settings summary').click();
+  await page.waitForFunction(() => window.__skyReview.state().res.join() === '1280,720');
+  assert.equal((await state(page)).aspect, 1280 / 720, 'Responsive resize updates the active projection aspect');
+  for (const toggle of [true, false]) {
+    await page.locator('#fullscreen').click();
+    await page.waitForFunction((expected) => Boolean(document.fullscreenElement) === expected, toggle);
+    const current = await state(page);
+    assert.deepEqual(current.pose, active.pose);
+    assert.equal(current.fov, active.fov);
+    assert.equal(current.cameraMode, TRANSITIONING);
+    assert.equal(current.cameraProgress, active.cameraProgress);
+    assert(current.res.every((side) => side > 0));
+  }
+  await page.locator('#restore').click();
+  checkPaintingView(await state(page), 'Return cancels an active transition');
+  await settle(page);
+  checkPaintingView(await state(page), 'No stale interpolation after return');
+
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.locator('#world').focus();
+  await page.keyboard.down('w');
+  await page.waitForFunction(([x, , z]) => {
+    const [currentX, , currentZ] = window.__skyReview.state().pose.position;
+    return Math.hypot(currentX - x, currentZ - z) > 0.01;
+  }, viewpoints.canonical.position);
+  await page.keyboard.up('w');
+  const reduced = await state(page);
+  assert.equal(reduced.cameraMode, WALKING_VIEW, 'Reduced motion reaches walking mode on the first movement frame');
+  assert.equal(reduced.fov, WALKING_CAMERA.fov, 'Reduced motion uses the walking lens immediately');
+  assert(travel(viewpoints.canonical, reduced.pose) > 0, 'Reduced motion still starts walking');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.locator('#restore').click();
+  await page.locator('#settings summary').click();
+  await page.locator('#composition').check();
+  await page.locator('#settings summary').click();
+  await page.setViewportSize(frameViewport);
+  const returned = await state(page);
+  checkPaintingView(returned, 'Final cycle restores the painting view');
+  assert.deepEqual(returned.res, [1250, 1000]);
+  assert.equal(returned.aspect, 1.25);
+}
+
 async function verify(browser, url) {
   const session = await openPage(browser, url);
   try {
     const { page } = session;
+    const liveCamera = await checkLiveCamera(page);
+    const sampledCamera = await checkDeterministicCamera(page);
+    await checkTransitionResizeAndReduction(page);
     // Return buttons must remain interactive while holding a movement key during reset.
     const route = await checkContinuousRoute(page, false);
     const acceleratedRoute = await checkContinuousRoute(page, true);
@@ -478,7 +721,7 @@ async function verify(browser, url) {
     });
     pixels.tsl = await checkTslPreviews(browser, url, page, await frame(page));
     checkSession(session, await state(page));
-    return { route, acceleratedRoute, walking, acceleratedWalking, pixels };
+    return { liveCamera, sampledCamera, route, acceleratedRoute, walking, acceleratedWalking, pixels };
   } finally {
     await session.context.close();
   }
@@ -501,7 +744,7 @@ async function checkTslPreviews(browser, url, baselinePage, baseline) {
       assert(backend === 'webgpu' || actual.backend === 'WebGL 2 (TSL)');
       assert(actual.drawCalls > 1 && actual.triangles > 2592, `${actual.backend} draws the sky and proxy geometry`);
       await page.evaluate(() => window.__skyReview.showGround(false));
-      const parity = await measurePixels(baselinePage, baseline, await frame(page), [features.moon, features.venus]);
+      const parity = await measurePixels(baselinePage, baseline, await frame(page), projectedSkyPoints(actual));
       assert(parity.mean < 12 && parity.anchors.every((difference) => difference < 15), `${actual.backend} TSL sky parity ${JSON.stringify(parity)}`);
       result[backend] = { backend: actual.backend, drawCalls: actual.drawCalls, triangles: actual.triangles, ...parity };
       checkSession(session, await state(page));

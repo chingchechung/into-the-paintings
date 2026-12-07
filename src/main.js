@@ -1,4 +1,5 @@
 import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
+import { createCameraView } from './camera-view.js';
 import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
 import { createNavigation } from './navigation.js';
 import { createWorld, walkingSurface } from './scene.js';
@@ -6,7 +7,7 @@ import { createSky } from './sky/index.js';
 import { FRAME } from './sky/directions.js';
 import { panoramaUrl } from './sky/panorama.js';
 import { viewpoints } from './viewpoints.js';
-import { PLAYER } from './world/config.js';
+import { PAINTING_CAMERA, PLAYER, WALKING_CAMERA } from './world/config.js';
 import { groundY } from './world/terrain.js';
 
 const $ = (id) => document.getElementById(id);
@@ -61,15 +62,17 @@ async function runStudy() {
   const ground = createWorld(new Group());
   scene.fog = ground.fog;
   scene.add(ground);
-  const camera = new PerspectiveCamera(FRAME.fov, 1, 0.08, 3600);
+  const camera = new PerspectiveCamera(PAINTING_CAMERA.fov, 1, 0.08, 3600);
   const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
+  const cameraView = createCameraView(camera, PAINTING_CAMERA, WALKING_CAMERA);
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const sky = await createSky(scene, { useTSL, initialMode });
   const assetReady = performance.now();
   const gpu = adapterLabel(context, renderer);
   const bufferSize = new Vector2();
   let composition = params.get('frame') === 'painting';
   let quality = Object.hasOwn(qualityOptions, params.get('quality')) ? params.get('quality') : 'review';
-  let playing = params.get('motion') !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let playing = params.get('motion') !== 'off' && !reducedMotion.matches;
   let speed = 1;
   let seconds = 0;
   let clean = false;
@@ -80,6 +83,7 @@ async function runStudy() {
   let lastDiagnostics = 0;
   let firstRender;
   let contextLost = false;
+  let manualCamera = false;
   let measurement;
   let sizing;
 
@@ -100,9 +104,9 @@ async function runStudy() {
 
   function setView(id) {
     if (!Object.hasOwn(viewpoints, id)) return;
-    camera.fov = FRAME.fov;
-    camera.updateProjectionMatrix();
     navigation.setPose(viewpoints[id]);
+    cameraView.reset(id === 'canonical');
+    manualCamera = false;
     $('viewpoint').value = id;
   }
 
@@ -152,7 +156,8 @@ async function runStudy() {
     renderer.getDrawingBufferSize(bufferSize);
     return {
       backend, gpu, mode: sky.mode, playing, speed, time: seconds, quality, composition,
-      pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov,
+      ...cameraView.state(),
+      pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, aspect: camera.aspect,
       res: bufferSize.toArray(), pixelRatio: renderer.getPixelRatio(),
       drawCalls: stats.drawCalls ?? stats.calls, triangles: stats.triangles,
       textureSize: usesTexture ? [textureWidth, textureHeight] : [0, 0],
@@ -187,10 +192,12 @@ async function runStudy() {
     } else {
       nextLowFrame = null;
     }
-    const delta = Math.min(0.1, (now - (lastFrame ?? now)) / 1000);
+    const elapsed = (now - (lastFrame ?? now)) / 1000;
+    const delta = Math.min(PLAYER.maxDelta, elapsed);
     lastFrame = now;
     if (playing) seconds += delta * speed;
-    navigation.update(delta);
+    const moving = navigation.update(delta);
+    if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
     const probe = measurement;
     if (probe) {
       probe.start ??= now;
@@ -283,7 +290,8 @@ async function runStudy() {
     $('backend-link').href = '?';
   }
 
-  setView(params.get('view') ?? 'canonical');
+  const requestedView = params.get('view');
+  setView(Object.hasOwn(viewpoints, requestedView) ? requestedView : 'canonical');
   setPlaying(playing);
   showMode();
   sizeFrame();
@@ -292,6 +300,20 @@ async function runStudy() {
       state: readState, setMode: (mode) => selectMode(mode, true), setView,
       setPose: (pose) => navigation.setPose(pose, { grounded: false }),
       orient: navigation.orient, walk: navigation.walk,
+      stepCamera: (seconds, forward = 0, right = 0, accelerated = false) => {
+        manualCamera = true;
+        const moving = navigation.walk(seconds, forward, right, accelerated);
+        cameraView.update(seconds, moving, reducedMotion.matches);
+      },
+      resumeCamera: () => { manualCamera = false; },
+      worldTransforms: () => {
+        ground.updateWorldMatrix(true, true);
+        const transforms = [];
+        ground.traverse((object) => {
+          transforms.push([object.name, object.matrixWorld.toArray(), object.instanceMatrix?.version ?? null]);
+        });
+        return transforms;
+      },
       setTime: setFrozen, measure, showGround: (visible) => { ground.visible = visible; },
       showSky: (visible) => sky.setVisible(visible), setCapture: (value) => { capture = value; showInterface(); },
     };
