@@ -96,3 +96,31 @@ node scripts/marker-layout.mjs
 ```
 
 For manual retesting, run `npm.cmd ci` and `npm.cmd run dev`, then use the four- and five-question demos under **Digital Electronics**. [Local world](http://localhost:8080/) · [Instructor checklist](phase-6-instructor-review.md)
+
+## Form access from every question
+
+The instructor requested this follow-up on `1d5d39ebbd2644aba7ba745882a0b67c0c75b002`. The question dialog shows a compact completion row beneath the explanation at 4/4 or 5/5. The current dialog updates on the final correct answer, even when a lower-numbered question is finished last. Every active question shows the same link on review, and the assignment menu also keeps its link. Both use the validated assignment URL and the existing `session.snapshot().formEligible`. The dialog uses the displayed assignment and question identity to bind that snapshot, and clearing the dialog removes its URL and count. Both demos retain their local completion message in the menu. [Decision D38](decision-log.md) · [Learning workflow](phase-6-learning-workflow.md)
+
+| Synthetic attempt | Before completion | Immediately after the last answer | Earlier question reviewed |
+| --- | --- | --- | --- |
+| Four questions, Q04 → Q03 → Q01 → Q02 | [3/4 at Q04](evidence/phase-6-dialog-form/incomplete-4-questions.jpg) | [4/4 at Q02](evidence/phase-6-dialog-form/complete-4-final-q02.jpg) | [4/4 at Q04](evidence/phase-6-dialog-form/complete-4-review-q04.jpg) |
+| Five questions, Q05 → Q04 → Q03 → Q02 → Q01 | [4/5 at Q05](evidence/phase-6-dialog-form/incomplete-5-questions.jpg) | [5/5 at Q01](evidence/phase-6-dialog-form/complete-5-final-q01.jpg) | [5/5 at Q05](evidence/phase-6-dialog-form/complete-5-review-q05.jpg) |
+
+Chrome and Edge checked every dialog at 3/4 and 4/5, immediate unlock, each dialog after completion, repeated correct answers, and both demos. The focused runs also checked completed-attempt cancellation, new-attempt link clearing and persistence across art mode, Painting View and quality changes. Unit tests exercised Q01, Q02 and Q03 as the final correct answer for both unit sizes. [Chrome dialog evidence](evidence/phase-6-dialog-form/dialog-forms-chrome.json) · [Edge dialog evidence](evidence/phase-6-dialog-form/dialog-forms-msedge.json)
+
+The main Phase 6 browser workflow used Enter on the Form link to open a controlled loopback page in a new tab. Both browsers verified the link attributes, empty referrer, absent opener, unchanged dialog and pose, and restored movement on close. The headless run supplied the document-visibility change to exercise the existing ambience pause and resume. The matched Original Painting View checks compared the clean build of `1d5d39e`. Chrome matched both canvases exactly. Edge differed at four pixels in the 1250 × 1000 canvas and two pixels in the 1920 × 1080 canvas. The camera parameters matched in both browsers.
+
+On 2026-12-08 (Asia/Taipei), the isolated build, all 83 unit tests, all four geography tests and all 92 pinned assignment contract cases passed. The CLI validated the empty public manifest.
+
+```powershell
+npm.cmd test
+npm.cmd run test:geography
+python -B -X utf8 tools/validate_assignments.py assignments/manifest.json
+node tests/phase-6-refinement.mjs --root PATH_TO_CLEAN_DIST --forms-only --capture --output docs/evidence/phase-6-dialog-form
+node tests/phase-6-refinement.mjs --root PATH_TO_CLEAN_DIST
+node tests/phase-6-review.mjs --root PATH_TO_CLEAN_DIST --painting-baseline PATH_TO_REVIEWED_DIST
+```
+
+All seven browser suites exited successfully in both Chrome 158.0.8127.108 and Edge 158.0.4370.61. In addition to the two Phase 6 runners above, the five world runs used `tests/browser-review.mjs`, `tests/architecture-review.mjs`, `tests/environment-review.mjs`, `tests/phase-5.4-review.mjs` and `tests/phase-5-final-review.mjs`. The basic browser runner ran from the isolated copy. The other world runners used the isolated build through `--root`.
+
+The work ran against an isolated static build because the workspace's existing `dist/assignments` contains additional files. The standard build guard detected them before writing, and the existing directory was left in place. SHA-256 comparison against a clean build of the reviewed commit found 82 of 85 runtime files identical. The three changes are the question markup, learning CSS and learning UI module. The new build includes only the empty manifest in its assignments directory. Actual teacher exports and provider submission remain for private instructor testing. [Instructor retest](phase-6-instructor-review.md#題目對話框表單)

@@ -45,27 +45,59 @@ test('v2 accepts either allowed label individually using the actual option count
 });
 
 for (const key of ['four', 'five']) {
-  test(`every active ${key}-question practice answer is required for Form eligibility`, () => {
+  test(`Form eligibility for a ${key}-question unit follows all active answers in any order`, () => {
     const assignment = { ...demoAssignments[key], unitId: 'S01', googleFormUrl: 'https://forms.gle/7zQKj6mW8x' };
     const session = createLearningSession();
-    session.activate(assignment);
-    const questions = [...assignment.questions].reverse();
-    for (const [index, question] of questions.entries()) {
-      assert.equal(session.snapshot().formEligible, false);
-      assert.equal(session.open(question.id), true);
-      assert.equal(session.snapshot().passedCount, index, 'Opening a question earns no credit');
-      pass(session, question);
+    for (const last of assignment.questions.slice(0, 3)) {
+      session.activate(assignment);
+      if (key === 'four') assert.equal(session.open('Q05'), false);
+      const earlier = assignment.questions.filter((question) => question !== last).reverse();
+      for (const [index, question] of earlier.entries()) {
+        assert.equal(session.snapshot().formEligible, false);
+        assert.equal(session.open(question.id), true);
+        assert.equal(session.snapshot().passedCount, index, 'Opening a question earns no credit');
+        pass(session, question);
+      }
+      for (const { id } of assignment.questions) {
+        assert.equal(session.open(id), true);
+        const partial = session.snapshot();
+        assert.equal(partial.passedCount, partial.total - 1);
+        assert.equal(partial.formEligible, false);
+      }
+      pass(session, last);
+      const full = session.snapshot();
+      assert.equal(full.questionId, last.id);
+      assert.equal(full.passedCount, full.total);
+      assert.equal(full.formEligible, true);
+      assert.deepEqual(full.activeIds, full.passedIds);
+      pass(session, last);
+      assert.deepEqual(session.snapshot(), full);
+      for (const { id } of assignment.questions) {
+        session.close();
+        assert.equal(session.open(id), true);
+        assert.equal(session.snapshot().formEligible, true);
+      }
     }
-    const full = session.snapshot();
-    assert.equal(full.total, questions.length);
-    assert.equal(full.passedCount, full.total);
-    assert.equal(full.formEligible, true);
-    assert.deepEqual(full.activeIds, full.passedIds);
-    session.close();
-    assert.equal(session.open('Q01'), true);
-    assert.equal(session.snapshot().formEligible, true);
   });
 }
+
+test('a different published assignment clears the completed attempt and open question', () => {
+  const first = { ...demoAssignments.four, unitId: 'S01', googleFormUrl: 'https://forms.gle/7zQKj6mW8x' };
+  const replacement = { ...demoAssignments.five, unitId: 'S02', googleFormUrl: 'https://forms.gle/8cVy3jDw4m' };
+  const session = createLearningSession();
+  session.activate(first);
+  first.questions.forEach((question) => pass(session, question));
+  assert.equal(session.snapshot().formEligible, true);
+  session.activate(replacement);
+  const fresh = session.snapshot();
+  assert.equal(fresh.assignment, replacement);
+  assert.equal(fresh.questionId, null);
+  assert.equal(fresh.passedCount, 0);
+  assert.equal(fresh.formEligible, false);
+  replacement.questions.forEach((question) => pass(session, question));
+  assert.equal(session.snapshot().formEligible, true);
+  assert.equal(session.snapshot().assignment.googleFormUrl, replacement.googleFormUrl);
+});
 
 test('new assignment activation clears the attempt, while demo links stay unavailable at completion', () => {
   const session = createLearningSession();

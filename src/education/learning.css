@@ -42,6 +42,9 @@
 #question-options label:has(:checked) { border-color: #aa9159; background: #2a2b43; }
 #question-options label input { margin: 0 .2rem 0 0; }
 #question-feedback, #question-explanation { margin-top: .65rem; }
+.question-completion { border-color: #548d69; color: #b1e3c2; }
+.question-completion h3 { margin: 0; }
+#question-completion-count { margin-inline-start: .3rem; font-size: .86rem; font-weight: normal; }
 @media (max-width: 600px) {
   .learning-panel { inset-inline-end: auto; inset-inline-start: -7rem; }
   .question-prompt { bottom: 8rem; }

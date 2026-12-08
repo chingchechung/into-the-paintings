@@ -29,6 +29,15 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     else link.removeAttribute('href');
   }
 
+  function renderQuestionCompletion(snapshot) {
+    const eligible = snapshot?.formEligible && mode === 'practice' && questionDialog.open && displayedQuestion
+      && displayedQuestion.assignment === snapshot.assignment && displayedQuestion.question.id === snapshot.questionId;
+    const url = eligible ? snapshot.assignment.googleFormUrl : null;
+    $('question-completion').hidden = !url;
+    $('question-completion-count').textContent = url ? `${snapshot.passedCount}/${snapshot.total}` : '';
+    setLink($('question-form'), url);
+  }
+
   function message(text, error = false) {
     $('assignment-status').textContent = text;
     $('assignment-status').toggleAttribute('data-error', error);
@@ -48,7 +57,8 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   function renderProgress() {
-    const { assignment, demo, activeIds, passedIds, passedCount, total, formEligible } = session.snapshot();
+    const snapshot = session.snapshot();
+    const { assignment, demo, activeIds, passedIds, passedCount, total, formEligible } = snapshot;
     const practicing = mode === 'practice' && Boolean(assignment);
     const count = `${passedCount}/${total}`;
     $('learning-chip').hidden = !practicing;
@@ -68,6 +78,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     $('assignment-complete').hidden = !complete;
     $('assignment-complete').textContent = demo ? 'Demo complete.' : 'All questions passed.';
     setLink($('assignment-form'), practicing && formEligible ? assignment.googleFormUrl : null);
+    renderQuestionCompletion(snapshot);
     onMarkers(practicing ? activeIds : [], practicing ? passedIds : []);
     updatePrompt();
   }
@@ -171,6 +182,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     displayedQuestion = undefined;
     setLink($('question-video'), null);
     explain({}, false);
+    renderQuestionCompletion();
     $('question-options').replaceChildren();
     $('question-feedback').hidden = true;
     $('question-submit').disabled = true;
@@ -186,7 +198,8 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
 
   function openQuestion() {
     if (mode !== 'practice' || requestKind === 'practice' || !nearest || modalOpen() || !session.open(nearest)) return false;
-    const { assignment, demo, questionId, passedIds } = session.snapshot();
+    const snapshot = session.snapshot();
+    const { assignment, demo, questionId, passedIds } = snapshot;
     const question = assignment.questions.find(({ id }) => questionId === id);
     displayedQuestion = { assignment, question };
     returnFocus = document.activeElement === prompt ? prompt : canvas;
@@ -215,6 +228,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     explain(question, passedIds.includes(questionId));
     setInputEnabled(false);
     questionDialog.showModal();
+    renderQuestionCompletion(snapshot);
     $('question-close').focus({ preventScroll: true });
     updatePrompt();
     return true;

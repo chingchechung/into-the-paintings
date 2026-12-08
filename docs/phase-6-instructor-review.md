@@ -1,6 +1,6 @@
 # Gate 6 修整複驗
 
-教師已在 `4297c5a` 通過十五項合成示範檢查中的十三項。本次請複驗移除獨立影片模式、題標下方的魔法圓陣、Q01 新位置與延遲替換。 [已通過項目與修整證據](phase-6-refinement.md) · [PR #7](https://github.com/chingchechung/into-the-paintings/pull/7)
+教師已在 `4297c5a` 通過十五項合成示範檢查中的十三項。本輪從 `1d5d39e` 延續，請優先複驗全數通過後的題目內表單入口。 [已通過項目與修整證據](phase-6-refinement.md) · [PR #7](https://github.com/chingchechung/into-the-paintings/pull/7)
 
 ## 本機啟動
 
@@ -12,6 +12,15 @@ npm.cmd run dev
 ```
 
 使用桌面 Chrome 或 Edge 開啟世界，在 **Digital Electronics** 展開 **Synthetic practice demo**，選擇 **4 questions · v1** 或 **5 questions · v2**。 [本機世界](http://localhost:8080/)
+
+如果本機已在 `dist/assignments` 放入測試教材，請在獨立的乾淨副本建置。建置程式會保護原目錄的作業檔。
+
+## 題目對話框表單
+
+- [ ] 使用私下準備的四題測試單元，把 Q02 留到最後。3/4 時，任一題都沒有表單入口。答對 Q02 當下，原對話框的解析下方立即出現 **4/4** 和 **Open Google Form**。
+- [ ] 使用五題測試單元，把 Q01 留到最後。4/5 時沒有表單入口。全數通過後，逐題重開 Q01–Q05，確認每題及 **Digital Electronics** 選單都連到同一份表單。
+- [ ] 以鍵盤選取 **Open Google Form**，確認開啟新分頁。返回後題目、人物位置及進度保留。關閉對話框後恢復走動。取消或載入失敗保留原表單；成功更換後要重新全數通過。
+- [ ] 完成合成示範時只會在學習選單顯示本機完成訊息。 [各階段的瀏覽器實拍](phase-6-refinement.md#form-access-from-every-question)
 
 ## 複驗清單
 

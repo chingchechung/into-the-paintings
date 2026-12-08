@@ -145,18 +145,20 @@ async function dismissQuestion(page) {
   await page.waitForFunction(() => !window.__skyReview.state().learning.questionId);
 }
 
-async function clickProvider(page, session, link, expected, { sound = false } = {}) {
+async function clickProvider(page, session, link, expected, { sound = false, keyboard = false } = {}) {
   const before = page.url();
   const anchor = id(page, link);
   assert.equal(await anchor.getAttribute('href'), expected);
+  assert.equal(await anchor.getAttribute('target'), '_blank');
   assert.equal(await anchor.getAttribute('rel'), 'noopener noreferrer');
+  assert.equal(await anchor.getAttribute('referrerpolicy'), 'no-referrer');
   // Substitute a loopback destination only in the harness. This preserves the
   // native link's target, opener and referrer behavior without depending on a
   // popup's first external request being intercepted before DNS resolution.
   const local = new URL('assignments/manifest.json', before);
   local.searchParams.set('test-provider', expected);
   await anchor.evaluate((node, url) => node.addEventListener('click', () => { node.href = url; }, { once: true }), local.href);
-  const [popup] = await Promise.all([session.context.waitForEvent('page'), anchor.click()]);
+  const [popup] = await Promise.all([session.context.waitForEvent('page'), keyboard ? anchor.press('Enter') : anchor.click()]);
   try {
     await popup.waitForLoadState();
     assert.equal(popup.url(), local.href);
@@ -284,6 +286,21 @@ async function workflow(session, capture) {
   assert.equal((await state(page)).markers.visibleIds.includes('Q05'), false);
   await shot('completion-four');
   await clickProvider(page, session, 'assignment-form', formURL);
+  await near(page, 'Q01');
+  await page.keyboard.press('x');
+  const completedPose = (await state(page)).pose;
+  const formVisibility = await clickProvider(page, session, 'question-form', formURL, { sound: true, keyboard: true });
+  assert.equal((await state(page)).learning.questionId, 'Q01');
+  assert.equal((await state(page)).learning.passedCount, 4);
+  assert.equal((await state(page)).learning.formEligible, true);
+  assert(await id(page, 'question-dialog').isVisible());
+  await page.keyboard.down('w');
+  await page.waitForTimeout(150);
+  await page.keyboard.up('w');
+  assert.deepEqual((await state(page)).pose, completedPose);
+  await dismissQuestion(page);
+  await walk(page, 100);
+  assert.notDeepEqual((await state(page)).pose.position, completedPose.position);
   await id(page, 'restore').click();
   await frames(page);
   assert.deepEqual((await state(page)).markers.visibleIds, []);
@@ -390,11 +407,11 @@ async function workflow(session, capture) {
   assert.equal(await id(page, 'question-video').getAttribute('href'), null);
   await dismissQuestion(page);
   assert.equal((await state(page)).learning.formEligible, false);
-  assert.equal(providers.length, 4);
+  assert.equal(providers.length, 5);
   assert(!requests.some((request) => /S(?:0[4-9]|1\d)\.json$/.test(request)));
   assert(!session.fixtureRequests.some(({ headers }) => Object.hasOwn(headers, 'referer')));
   assert.deepEqual(session.errors, []);
-  return { visibility, travelled, providers, fixtureRequests: session.fixtureRequests.length, final: await state(page) };
+  return { visibility, formVisibility, travelled, providers, fixtureRequests: session.fixtureRequests.length, final: await state(page) };
 }
 
 async function save(name, data) {

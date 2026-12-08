@@ -13,7 +13,7 @@ import { groundY } from '../src/world/terrain.js';
 const { values: options } = parseArgs({ options: {
   root: { type: 'string', default: 'dist' }, output: { type: 'string', default: '.review-output/phase-6-refinement' },
   browser: { type: 'string' }, reproduce: { type: 'boolean' }, capture: { type: 'boolean' },
-  'baseline-root': { type: 'string' },
+  'baseline-root': { type: 'string' }, 'forms-only': { type: 'boolean' },
 } });
 const mount = '/course/digital-electronics/into-the-paintings/';
 const output = resolve(options.output);
@@ -88,6 +88,13 @@ async function openPanel(page) {
   if (!await id(page, 'learning').evaluate((node) => node.open)) await page.locator('#learning > summary').click();
 }
 
+async function setQuality(page, quality) {
+  const settings = id(page, 'settings');
+  if (!await settings.evaluate((node) => node.open)) await settings.locator('summary').click();
+  await id(page, 'quality').selectOption(quality);
+  await settings.locator('summary').click();
+}
+
 async function select(page, unitId, confirm = false) {
   await openPanel(page);
   await id(page, 'assignment-select').selectOption(unitId);
@@ -119,9 +126,18 @@ async function answer(page, letter) {
 }
 
 async function pass(page, marker, letter) {
+  await openQuestion(page, marker);
+  await answer(page, letter);
+  await closeQuestion(page);
+}
+
+async function openQuestion(page, marker) {
   await near(page, marker);
   await page.keyboard.press('x');
-  await answer(page, letter);
+  assert.equal((await state(page)).learning.questionId, marker);
+}
+
+async function closeQuestion(page) {
   await id(page, 'question-close').click();
   await page.waitForFunction(() => !window.__skyReview.state().learning.questionId);
 }
@@ -146,7 +162,122 @@ async function snapshot(page) {
     question: await id(page, 'question-video').getAttribute('href'),
     explanation: await id(page, 'question-explanation-video').getAttribute('href'),
     form: await id(page, 'assignment-form').getAttribute('href'),
+    dialogForm: await id(page, 'question-form').getAttribute('href'),
   }, promptVisible: await id(page, 'question-prompt').isVisible() };
+}
+
+async function verifyDialogForm(page, url = null, count = '') {
+  const section = id(page, 'question-completion');
+  const link = id(page, 'question-form');
+  assert.equal(await section.count(), 1);
+  assert.equal(await link.count(), 1);
+  assert.equal(await section.isVisible(), Boolean(url));
+  assert.equal(await link.isVisible(), Boolean(url));
+  assert.equal(await id(page, 'question-completion-count').textContent(), count);
+  assert.equal(await link.getAttribute('href'), url);
+  if (url) {
+    assert.equal(await section.getByRole('link', { name: 'Open Google Form', exact: true }).count(), 1);
+    assert.equal(await link.getAttribute('target'), '_blank');
+    assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+    assert.equal(await link.getAttribute('referrerpolicy'), 'no-referrer');
+  }
+}
+
+const correctAnswer = ({ correctOption, correctOptions }) => correctOption ?? correctOptions[0];
+
+async function completeOutOfOrder(page, unit, finalId, revisitId, screen) {
+  const assignment = units[unit];
+  const { questions, googleFormUrl } = assignment;
+  const total = questions.length;
+  const earlier = questions.filter(({ id }) => id !== finalId).reverse();
+  for (const question of earlier) await pass(page, question.id, correctAnswer(question));
+  for (const { id: questionId } of questions) {
+    await openQuestion(page, questionId);
+    assert.equal((await state(page)).learning.passedCount, total - 1);
+    await verifyDialogForm(page);
+    if (questionId === revisitId) await capture(page, `incomplete-${total}-questions`, screen);
+    await closeQuestion(page);
+  }
+
+  await openQuestion(page, finalId);
+  await verifyDialogForm(page);
+  const letter = correctAnswer(questions.find(({ id }) => id === finalId));
+  await answer(page, letter);
+  const count = `${total}/${total}`;
+  assert.equal((await state(page)).learning.questionId, finalId);
+  await verifyDialogForm(page, googleFormUrl, count);
+  await capture(page, `complete-${total}-final-${finalId.toLowerCase()}`, screen);
+  await answer(page, letter);
+  await verifyDialogForm(page, googleFormUrl, count);
+  assert.equal((await state(page)).learning.passedCount, total);
+  await closeQuestion(page);
+  await verifyDialogForm(page);
+  for (const { id: questionId } of questions) {
+    await openQuestion(page, questionId);
+    await verifyDialogForm(page, googleFormUrl, count);
+    if (questionId === revisitId) await capture(page, `complete-${total}-review-${revisitId.toLowerCase()}`, screen);
+    await closeQuestion(page);
+    await verifyDialogForm(page);
+  }
+  await openPanel(page);
+  assert(await id(page, 'assignment-form').isVisible());
+  assert.equal(await id(page, 'assignment-form').getAttribute('href'), googleFormUrl);
+  return { unit, order: [...earlier.map(({ id }) => id), finalId], lockedCount: total - 1,
+    unlockedIn: finalId, reviewed: questions.map(({ id }) => id), formUrl: googleFormUrl };
+}
+
+async function checkDialogForms(session, screen) {
+  const { page } = session;
+  await select(page, 'S01');
+  const four = await completeOutOfOrder(page, 'S01', 'Q02', 'Q04', screen);
+  assert(!(await state(page)).markers.visibleIds.includes('Q05'));
+  await id(page, 'restore').click();
+  assert.equal((await state(page)).cameraMode, 'PAINTING_VIEW');
+  assert.equal((await state(page)).learning.formEligible, true);
+  await openPanel(page);
+  await id(page, 'learning-mode').selectOption('art');
+  assert.equal((await state(page)).learning.formEligible, true);
+  assert.equal(await id(page, 'assignment-form').getAttribute('href'), null);
+  await id(page, 'learning-mode').selectOption('practice');
+  await setQuality(page, 'low');
+  await openQuestion(page, 'Q03');
+  await verifyDialogForm(page, units.S01.googleFormUrl, '4/4');
+  await closeQuestion(page);
+
+  const cancelled = await checkPending(session, 4);
+  await id(page, 'assignment-cancel').click();
+  cancelled.delayed.release();
+  await verifyQuestion(page, 'S01', true);
+  await select(page, 'S02', true);
+  await page.waitForFunction(() => window.__skyReview.state().learning.unitId === 'S02');
+  assert.equal(await id(page, 'assignment-form').getAttribute('href'), null);
+  await openQuestion(page, 'Q02');
+  await verifyDialogForm(page);
+  await closeQuestion(page);
+  await setQuality(page, 'review');
+  const five = await completeOutOfOrder(page, 'S02', 'Q01', 'Q05', screen);
+
+  const demos = [];
+  for (const [key, demo] of Object.entries(demoAssignments)) {
+    await openPanel(page);
+    const section = id(page, 'learning-demo');
+    if (!await section.evaluate((node) => node.open)) await section.locator('summary').click();
+    await page.locator(`[data-demo="${key}"]`).click();
+    await page.getByRole('button', { name: 'Replace attempt', exact: true }).click();
+    await page.waitForFunction((unit) => window.__skyReview.state().learning.unitId === unit, demo.unitId);
+    for (const [index, question] of demo.questions.entries()) {
+      await openQuestion(page, question.id);
+      await answer(page, correctAnswer(question));
+      await verifyDialogForm(page);
+      assert.equal((await state(page)).learning.passedCount, index + 1);
+      await closeQuestion(page);
+    }
+    await openPanel(page);
+    assert(await id(page, 'assignment-complete').isVisible());
+    assert.equal(await id(page, 'assignment-form').getAttribute('href'), null);
+    demos.push(demo.unitId);
+  }
+  return { published: [four, five], demos, cancelledCompletedAttempt: true, preservedAfterArtPaintingAndQuality: true };
 }
 
 async function verifyQuestion(page, unit, passed) {
@@ -157,8 +288,10 @@ async function verifyQuestion(page, unit, passed) {
   assert.equal(current.links.question, playback[unit][0]);
   assert.equal(current.links.explanation, passed ? playback[unit][1] : null);
   assert.equal(current.learning.questionId, 'Q01');
-  await id(page, 'question-close').click();
-  await page.waitForFunction(() => !window.__skyReview.state().learning.questionId);
+  const { formEligible, passedCount, total } = current.learning;
+  await verifyDialogForm(page, formEligible ? playback[unit][2] : null, formEligible ? `${passedCount}/${total}` : '');
+  await closeQuestion(page);
+  await verifyDialogForm(page);
   return current;
 }
 
@@ -186,6 +319,7 @@ async function checkPending(session, passedCount, { invalid, screen = false } = 
   assert.equal(moved.learning.questionId, null);
   assert.equal(moved.links.question, null);
   assert.equal(moved.links.explanation, null);
+  assert.equal(moved.links.dialogForm, null);
   await capture(page, 'pending-replacement', screen);
   return { delayed, pending, moved };
 }
@@ -237,7 +371,7 @@ async function refinementRace(session, screen) {
   assert.deepEqual(afterActivation.circles.visibleIds, ['Q01', 'Q02', 'Q03', 'Q04', 'Q05']);
   assert.equal(afterActivation.learning.modalOpen, false);
   assert.equal(afterActivation.learning.formEligible, false);
-  assert.deepEqual(afterActivation.links, { question: null, explanation: null, form: null });
+  assert.deepEqual(afterActivation.links, { question: null, explanation: null, form: null, dialogForm: null });
   const newQuestion = await verifyQuestion(page, 'S02', false);
   const beforeWalk = (await state(page)).pose.position;
   await walk(page);
@@ -510,6 +644,10 @@ try {
         continue;
       }
       const screen = options.capture && channel === channels[0];
+      const forms = await run((session) => checkDialogForms(session, screen));
+      await save(`dialog-forms-${channel}`, { channel, browser: browser.version(), ...forms });
+      console.log(`${channel} ${browser.version()} passed the four- and five-question dialog Form workflows`);
+      if (options['forms-only']) continue;
       const visual = await run((session) => visuals(session, screen));
       const race = await run((session) => refinementRace(session, screen));
       const reducedMotion = await run(checkReducedMotion, { reducedMotion: 'reduce' });
