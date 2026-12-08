@@ -7,6 +7,7 @@
   <title>Starry Night · Hillside and Village</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./src/style.css">
+  <link rel="stylesheet" href="./src/education/learning.css">
   <script type="importmap">
     { "imports": {
       "three": "./vendor/three/three.module.js",
@@ -46,7 +47,39 @@
           <button type="button" id="restore">Original Painting View</button>
           <label class="sr-only" for="viewpoint">Viewpoint</label>
           <select id="viewpoint" aria-label="Viewpoint"></select>
-          <details id="settings">
+          <details id="learning" class="learning" name="world-controls">
+            <summary>Digital Electronics <span id="learning-chip" hidden></span></summary>
+            <section class="learning-panel" aria-label="Digital Electronics">
+              <label for="learning-mode">Learning mode</label>
+              <select id="learning-mode">
+                <option value="practice">World practice</option>
+                <option value="art">Pure art exploration</option>
+              </select>
+              <div id="learning-published" class="learning-section">
+                <div class="learning-row"><label for="assignment-select">Published assignment</label>
+                  <button type="button" id="assignment-refresh">Refresh list</button></div>
+                <select id="assignment-select" disabled></select>
+                <button type="button" id="assignment-start" disabled>Start assignment</button>
+                <button type="button" id="assignment-cancel" hidden>Cancel request</button>
+                <p id="assignment-status" role="status" aria-live="polite"></p>
+              </div>
+              <section id="learning-attempt" class="learning-section" hidden aria-label="Active practice attempt">
+                <strong id="assignment-title"></strong>
+                <p id="assignment-progress" aria-live="polite"></p>
+                <ul id="assignment-questions" class="learning-questions"></ul>
+                <p id="assignment-complete" hidden></p>
+                <a id="assignment-form" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Open Google Form <span aria-hidden="true">↗</span></a>
+              </section>
+              <details id="learning-demo" class="learning-section learning-demo">
+                <summary>Synthetic practice demo</summary>
+                <div class="learning-row">
+                  <button type="button" data-demo="four">4 questions · v1</button>
+                  <button type="button" data-demo="five">5 questions · v2</button>
+                </div>
+              </details>
+            </section>
+          </details>
+          <details id="settings" name="world-controls">
             <summary>Settings</summary>
             <div class="settings-panel">
               <label><input id="animate" type="checkbox"> Sky animation</label>
@@ -87,6 +120,39 @@
         </div>
       </div>
     </div>
+
+    <div class="question-prompt" data-interface>
+      <button type="button" id="question-prompt" hidden></button>
+    </div>
+    <dialog id="question-dialog" class="learning-dialog" aria-labelledby="question-heading">
+      <div class="learning-row question-top"><p id="question-course"></p>
+        <button type="button" id="question-close" aria-label="Return to world">Close</button></div>
+      <h2 id="question-heading"></h2>
+      <p id="question-prompt-text" class="teacher-text" hidden></p>
+      <a id="question-video" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Watch Question Video <span aria-hidden="true">↗</span></a>
+      <p id="question-demo-note" class="demo-note" hidden>Synthetic demo. External videos are unavailable.</p>
+      <form id="question-answer">
+        <fieldset><legend>Choose one answer</legend><div id="question-options"></div></fieldset>
+        <button type="submit" id="question-submit" disabled>Submit Answer</button>
+      </form>
+      <p id="question-feedback" role="status" aria-live="polite" hidden></p>
+      <section id="question-explanation" hidden>
+        <h3>Explanation</h3><p id="question-explanation-text" class="teacher-text" hidden></p>
+        <a id="question-explanation-video" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Watch Explanation Video <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="question-completion" class="learning-section learning-row question-completion" aria-labelledby="question-completion-heading" hidden>
+        <h3 id="question-completion-heading">All questions passed! <span id="question-completion-count"></span></h3>
+        <a id="question-form" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Open Google Form <span aria-hidden="true">↗</span></a>
+      </section>
+    </dialog>
+    <dialog id="assignment-confirm" class="learning-dialog small-dialog" aria-labelledby="assignment-confirm-title">
+      <h2 id="assignment-confirm-title">Replace the practice attempt?</h2>
+      <p id="assignment-confirm-text"></p>
+      <form method="dialog" class="learning-row">
+        <button type="submit" value="cancel" autofocus>Keep current attempt</button>
+        <button type="submit" value="replace">Replace attempt</button>
+      </form>
+    </dialog>
 
     <button type="button" id="show-controls" class="utility" hidden title="Restore controls (V)">Show controls</button>
     <a class="geo-credit" data-interface href="https://www.data.gouv.fr/datasets/rge-alti-r" target="_blank" rel="noopener noreferrer" title="IGN RGE ALTI® v2.0 · catalogue revision 2026-10-01 · extracted 2026-12-06 · transformed by Into the Paintings">Ridge reference · IGN RGE ALTI® v2.0 · Licence Ouverte 2.0</a>

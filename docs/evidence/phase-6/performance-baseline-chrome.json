@@ -1,0 +1,144 @@
+{
+  "stage": "baseline",
+  "channel": "chrome",
+  "browser": "158.0.8127.108",
+  "os": "Windows 11 Education",
+  "osRelease": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "devices": [
+    {
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.9818"
+    }
+  ],
+  "gpuCompositing": "enabled",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+  "build": {
+    "files": 76,
+    "bytes": 10723164
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "skyTime": 8,
+  "settleMs": 450,
+  "durationMs": 2000,
+  "repeats": 1,
+  "cases": [
+    {
+      "case": "none",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "cameraMode": "WALKING_VIEW",
+      "fov": 62,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "drawCalls": 146,
+      "triangles": 224809,
+      "firstRenderMs": 727.3000000715256,
+      "initMs": 77,
+      "assetsReadyMs": 140.90000009536743,
+      "architectureReadyMs": 1007.2000000476837,
+      "environmentReadyMs": 1008.2000000476837,
+      "audio": {
+        "playing": false,
+        "startupMs": null,
+        "generatedPCMBytes": 0
+      },
+      "environmentMotion": false,
+      "contextLost": false,
+      "gpuTimerAvailable": true,
+      "samples": 106,
+      "observedMs": 2017.8000000000002,
+      "medianMs": 19,
+      "p95Ms": 20.5,
+      "p99Ms": 20.699999999999818,
+      "cpuSubmitMedianMs": 1.7000000476837158,
+      "gpuMedianMs": 9.024791,
+      "gpuSamples": 106,
+      "gpuDisjoint": false,
+      "resources": {
+        "count": 63,
+        "bodyBytes": 8225371,
+        "transferBytes": 8244271
+      }
+    },
+    {
+      "case": "none",
+      "quality": "low",
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "mode": "C",
+      "skyArt": "original",
+      "cameraMode": "WALKING_VIEW",
+      "fov": 62,
+      "pose": {
+        "position": [
+          0,
+          14.329230651855468,
+          82
+        ],
+        "yaw": -0.012,
+        "pitch": 0.18
+      },
+      "res": [
+        1382,
+        777
+      ],
+      "pixelRatio": 0.72,
+      "drawCalls": 144,
+      "triangles": 188758,
+      "firstRenderMs": 289.2999999523163,
+      "initMs": 8.599999904632568,
+      "assetsReadyMs": 75.5,
+      "architectureReadyMs": 389.7999999523163,
+      "environmentReadyMs": 390.6999999284744,
+      "audio": {
+        "playing": false,
+        "startupMs": null,
+        "generatedPCMBytes": 0
+      },
+      "environmentMotion": false,
+      "contextLost": false,
+      "gpuTimerAvailable": true,
+      "samples": 61,
+      "observedMs": 2034.5,
+      "medianMs": 37.69999999999982,
+      "p95Ms": 41.5,
+      "p99Ms": 41.80000000000018,
+      "cpuSubmitMedianMs": 2.399999976158142,
+      "gpuMedianMs": 10.521406,
+      "gpuSamples": 61,
+      "gpuDisjoint": false,
+      "resources": {
+        "count": 63,
+        "bodyBytes": 8225371,
+        "transferBytes": 8244271
+      }
+    }
+  ],
+  "setup": "Headless WebGL 2 C, fresh context per case, uncached nested loopback HTTP. Stationary Walking View at the grounded opening pose; ordinary HUD concealed. Local demos are solved through the real UI at their reserved anchors, then sampled from the same opening pose. Only marked cases enable wind or optional ambience."
+}

@@ -1,6 +1,8 @@
 import { Group, PerspectiveCamera, Scene, Vector2, WebGLRenderer } from 'three';
 import { createArchitecture } from './architecture.js';
-import { createCameraView } from './camera-view.js';
+import { CAMERA_MODE, createCameraView } from './camera-view.js';
+import { createLearning } from './education/learning.js';
+import { createQuestionMarkers } from './education/markers.js';
 import { createEnvironmentAudio } from './environment-audio.js';
 import { createGpuTimer, percentile, summarizeIntervals } from './measure.js';
 import { createNavigation } from './navigation.js';
@@ -76,6 +78,8 @@ async function runStudy() {
   const camera = new PerspectiveCamera(PAINTING_CAMERA.fov, 1, 0.08, 3600);
   const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
   const cameraView = createCameraView(camera, PAINTING_CAMERA, WALKING_CAMERA);
+  const markers = createQuestionMarkers(scene, walkingSurface);
+  const learning = createLearning({ canvas, setInputEnabled: navigation.setEnabled, onMarkers: markers.setAttempt });
   const sky = await createSky(scene, { useTSL, initialMode });
   if (review && params.get('sky-art') === 'study') sky.setArt('study');
   const assetReady = performance.now();
@@ -146,7 +150,10 @@ async function runStudy() {
 
   function setClean(value) {
     clean = value;
-    if (clean) $('settings').open = false;
+    if (clean) {
+      $('settings').open = false;
+      $('learning').open = false;
+    }
     showInterface();
     (clean ? $('show-controls') : $('clean')).focus({ preventScroll: true });
   }
@@ -196,6 +203,7 @@ async function runStudy() {
     const resource = performance.getEntriesByName(panoramaUrl.href).at(-1);
     renderer.getDrawingBufferSize(bufferSize);
     return {
+      learning: learning.state(), markers: markers.state(),
       backend, gpu, mode: sky.mode, skyArt: sky.art, playing, speed, time: seconds, quality, composition,
       ...cameraView.state(),
       ...architecture.state(),
@@ -256,6 +264,11 @@ async function runStudy() {
       }
       probe.timer?.begin();
     }
+    const cameraMode = cameraView.state().cameraMode;
+    const walkingMarkers = !clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
+    const nearest = markers.update({ camera, walking: walkingMarkers, reducedMotion: reducedMotion.matches, delta,
+      environmentTime: motion.time, quality });
+    learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     sky.update(camera, seconds, preset.detail);
     renderer.info.reset();
     const before = performance.now();
@@ -264,6 +277,7 @@ async function runStudy() {
     if (!firstRender) {
       firstRender = { at: after, submit: after - before };
       stage.dataset.ready = 'true';
+      void learning.start();
       void architecture.load();
       void Promise.allSettled([ground.buildingMaterials.load({ useTSL }), ground.groundMaterials.load({ useTSL }), ground.landscape.load()]).then(() => {
         environmentReadyMs = performance.now() - started;
@@ -350,7 +364,8 @@ async function runStudy() {
     sizeFrame();
   });
   document.addEventListener('keydown', (event) => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.repeat || learning.modalOpen) return;
+    if (!clean && !capture) learning.shortcut(event);
     if (event.code === 'KeyV' && (event.target === canvas || event.target === document.body || clean)) setClean(!clean);
   });
   function graphicsStopped() {
@@ -380,6 +395,7 @@ async function runStudy() {
       state: readState, setMode: (mode) => selectMode(mode, true), setView,
       setPose: (pose) => navigation.setPose(pose, { grounded: false }),
       setLighting, setSkyArt, setEnvironmentMotion, setEnvironmentTime,
+      setCircleStyle: markers.setCircleStyle,
       orient: navigation.orient, walk: navigation.walk,
       stepCamera: (seconds, forward = 0, right = 0, accelerated = false) => {
         manualCamera = true;

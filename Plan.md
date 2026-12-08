@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** The instructor passed all thirteen Phase 5 final checks at `f14cfcab8d9293f48274f28ccaadf28280b5cb07` on 2026-12-07 (Asia/Taipei). The final requested refinement removes footsteps and retains the accepted environmental ambience.
+**Status:** Gate 5 accepted and PR #6 merged at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor passed thirteen of fifteen Phase 6 synthetic-demo checks at `4297c5a` and authorized the Phase 6 refinement in draft PR #7 on 2026-12-08 (Asia/Taipei). [Decision log](docs/decision-log.md)
 
-**Current review checkpoint:** Phase 5 ambience-only audio retest. See `AGENTS.md` for the active scope.
+**Current review checkpoint:** Gate 6 Digital Electronics and compatible teacher workflow. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -254,7 +254,7 @@ Session state is independent of 3D location and render loop. Modal focus must pr
 
 ## 8. Development phases and review gates
 
-Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current 2026-12-07 instruction authorizes only the final removal of footsteps on draft PR #6.
+Each phase is a separate reviewable unit of work on a branch based on verified `main`, after explicit authorization. A phase gate means the instructor reviews evidence and decides whether to approve or request revisions. A PR merge alone does not authorize the next phase. The current instruction authorizes only the Phase 6 refinement on the existing branch and PR.
 
 ### Phase 0 — Research and design options (completed)
 
@@ -320,13 +320,15 @@ Phase 4.2 authors `east-branch-house`, `first-cross-house` and `second-cross-hou
 
 Phase 5.1 applies shared architectural materials to the 26 existing simplified houses. Phase 5.2 introduces the principal cypress and reusable regional vegetation. Phase 5.3 arranges vegetation and ornaments along roads and in landscape zones. Phase 5.4's accepted lower crown and increased surface and plant coverage resolved the previous feedback. Phase 5.5 compares lighting, historically inspired lanterns and limited sky refinements. Phase 5.6 introduces subtle ambient motion and opt-in sound. The accepted composition, architecture, ground and walking layout remain the reference. [Teacher review and scope decisions](docs/decision-log.md)
 
-**Gate 5:** the instructor passed all thirteen final checks. Keep the approved L2 night lighting, original Hybrid C, environmental wind and optional wind, insect and foliage ambience. The instructor requested removal of all footstep sounds before merge. Phase 6 requires separate authorization. [Gate 5 decision](docs/decision-log.md) · [Ambience retest](docs/phase-5-instructor-review.md)
+**Gate 5:** the instructor passed all thirteen final checks and all three ambience-only follow-up checks. The accepted world uses L2, original Hybrid C, environmental wind and optional ambience. The instructor merged PR #6. [Gate 5 decision](docs/decision-log.md)
 
-### Phase 6 — Digital Electronics integration (not authorized)
+### Phase 6 — Digital Electronics integration (authorized)
 
 After rights/source checks, implement or adapt the verified assignment contract, session, loader, question UI and floating markers. Test using synthetic fixture units v1/v2, four and five questions, correct/incorrect answers, stale/failed replacement, marker visibility, interaction and link gating. Validate actual compatibility with GUI exports privately when instructor supplies them; never commit true data. Decide pure art mode and marker behavior only as authorized.
 
 **Gate 6:** instructor accepts learning flow and compatibility; verify all markers can be reached and returning to original view does not reset progress.
+
+**Refinement review:** World practice and Pure art exploration are the two learning modes. Question and explanation video links remain in World practice. Add matching ground circles, move Q01 to a clear location on the existing downhill route and keep the active attempt intact during delayed replacement. Retest the new visual and transactional behavior in the existing draft PR. [Refinement](docs/phase-6-refinement.md)
 
 ### Phase 7 — Optimization, regression and release candidate (not authorized)
 
@@ -362,9 +364,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Final Phase 5 audio refinement
+## 11. Immediate Phase 6 refinement
 
-1. Record the thirteen passed checks at the reviewed revision and preserve its evidence.
-2. Remove footsteps and movement-linked audio. Verify the accepted ambience, controls and single-loop allocation in both browsers with the existing world.
-3. Update the existing draft PR with results and the Traditional Chinese retest. Stop after the audio refinement and verification.
+1. Continue on `feature/phase-6-education` from the teacher-reviewed Phase 6 revision. Preserve the approved scene, contract compatibility and historical evidence.
+2. Compare original circle designs at all five sites and retest the relocated approach, practice modes and delayed assignment replacement.
+3. Record the separate refinement evidence and update draft PR #7. Stop for instructor review.
 
