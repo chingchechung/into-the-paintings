@@ -177,7 +177,7 @@ async function checkControls(page) {
   checkViewPose(original, viewpoints.canonical, 'Initial pose');
   assert.deepEqual((await state(page)).res, [1250, 1000]);
   for (const [view, setup] of Object.entries(viewpoints)) {
-    await page.locator('#viewpoint').selectOption(view);
+    await page.evaluate((id) => window.__skyReview.setView(id), view);
     const current = await state(page);
     checkViewPose(current.pose, setup, view);
     assert.equal(current.cameraMode, view === 'canonical' ? PAINTING_VIEW : WALKING_VIEW, view);
@@ -197,8 +197,8 @@ async function checkControls(page) {
   const moved = (await state(page)).pose;
   await page.evaluate(() => window.__skyReview.setTime(2.5));
   for (const next of ['B', 'C', 'A', 'C', 'B', 'A']) {
-    await page.locator(`[data-sky="${next}"]`).click();
-    await page.waitForSelector(`[data-sky="${next}"][aria-pressed="true"]`);
+    assert(await page.evaluate((mode) => window.__skyReview.setMode(mode), next));
+    await page.waitForSelector(`#stage[data-sky="${next}"]`);
     const selected = await state(page);
     assert.deepEqual(selected.pose, moved, 'Mode change preserves a user-adjusted pose');
     assert.equal(selected.mode, next);
@@ -444,7 +444,7 @@ async function checkWalkingSafety(page, accelerated) {
 
 async function checkRestores(page) {
   for (const spot of ['left', 'church']) {
-    await page.locator('#viewpoint').selectOption(spot);
+    await page.evaluate((id) => window.__skyReview.setView(id), spot);
     const position = (await state(page)).pose.position;
     await page.locator('#world').focus();
     await page.keyboard.down(spot === 'left' ? 'ShiftLeft' : 'ShiftRight');
@@ -467,7 +467,7 @@ async function checkRestores(page) {
     }
   }
   for (const spot of ['uphill', 'path', 'right', 'cross1', 'cross2']) {
-    await page.locator('#viewpoint').selectOption(spot);
+    await page.evaluate((id) => window.__skyReview.setView(id), spot);
     const walking = await state(page);
     checkViewPose(walking.pose, viewpoints[spot], spot);
     assert.equal(walking.cameraMode, WALKING_VIEW, spot);
@@ -501,7 +501,7 @@ async function checkShiftControls(page) {
   }
 
   const clearsShift = [
-    ['canvas blur', () => page.locator('#viewpoint').focus()],
+    ['canvas blur', () => page.locator('#restore').focus()],
     ['window blur', () => page.evaluate(() => window.dispatchEvent(new Event('blur')))],
     ['visibility change', () => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))],
     ['viewpoint reset', () => page.evaluate(() => window.__skyReview.setView('left'))],

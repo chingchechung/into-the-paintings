@@ -10,9 +10,9 @@ npm.cmd ci
 npm.cmd run dev
 ```
 
-At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the painting lens, starting pose and orientation and clears held input. Open the prototype at [localhost:8080](http://localhost:8080/).
+The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8080](http://localhost:8080/).
 
-The **A Authored texture** and **B Procedural shader** controls remain available. **Settings** offers the fixed 1250 × 1000 frame, independent sky and environment motion, quality and optional diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them.
+The bottom toolbar contains **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode.
 
 The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8080/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8080/?frame=painting&motion=off) for direct visual comparison.
 
@@ -25,13 +25,13 @@ npm.cmd run serve -- 8080 /review/sky/
 
 Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and their license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The **Original at MoMA** link opens the museum in a separate tab.
 
-## Prepare the v1.0.0 Release Candidate
+## Prepare v1.0.0 RC2
 
 ```powershell
 npm.cmd run package
 ```
 
-With Python 3.10 or later, this command writes the checked static ZIP, checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. [Candidate results](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
+With Python 3.10 or later, this command writes `into-the-paintings-v1.0.0-rc2-web.zip`, its checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. The instructor reported successful display from RC1 on their own hosting. RC2 is ready for separate instructor review. [Candidate results](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
 ## Local geographic research data
 

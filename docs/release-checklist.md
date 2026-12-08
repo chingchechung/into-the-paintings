@@ -2,11 +2,11 @@
 
 ## 候選版
 
-- [ ] 核對草稿 PR 的分支、提交和 Gate 6 基準，確認變更範圍。
-- [ ] 依打包稽核核對 ZIP 大小、SHA-256、檔案清單與告示。解壓到新目錄確認根目錄直接包含 `index.html` 和空白 `assignments/manifest.json`。
-- [ ] 用桌面 Chrome 和 Edge 完成教師複驗。核對本機與巢狀路徑、兩個檢視器、Review/Low、原畫、移動及音效。
+- [ ] 核對既有草稿 PR #8、RC1 基準 `7817038` 與 RC2 變更。教師已確認 RC1 在自己的網站空間顯示正常。
+- [ ] 依打包稽核核對 RC2 ZIP 的 4,867,108 bytes、SHA-256、檔案清單與告示。解壓到新目錄確認根目錄直接包含 `index.html` 和空白 `assignments/manifest.json`。
+- [ ] 用桌面 Chrome 和 Edge 完成教師複驗。核對本機與巢狀路徑、三項底欄控制、固定 Hybrid C、原畫返回、Review/Low、移動及音效。
 - [ ] 使用私下選定的測試匯出確認題目、影片、4/4 或 5/5 表單門檻及刷新清單。先放單元，再放清單。
-- [ ] 核對候選版尚待確認的 Apache、提交行為、額外硬體及效能限制。 [候選版紀錄](phase-7-release-candidate.md) · [教師複驗清單](phase-7-instructor-review.md)
+- [ ] 複驗正式 Apache HTTPS、完整課程流程與真正的 Google Form 提交。額外硬體的支援情況在教師複驗時確認。 [候選版紀錄](phase-7-release-candidate.md) · [教師複驗清單](phase-7-instructor-review.md)
 
 ## 教師另外授權後的正式發布
 

@@ -1,0 +1,151 @@
+{
+  "baseline": "RC1 ZIP at reviewed commit 7817038110538ed73bda9c838b340d571a1b0e81",
+  "candidateSha256": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+  "setup": "UI hidden, canonical camera, WebGL 2, sky frozen at 8 s, environment motion off",
+  "browsers": {
+    "chrome": [
+      {
+        "viewport": {
+          "width": 1250,
+          "height": 1000
+        },
+        "renderSettings": {
+          "pose": {
+            "position": [
+              0,
+              14.329230651855468,
+              82
+            ],
+            "yaw": -0.012,
+            "pitch": 0.18
+          },
+          "fov": 49.5,
+          "aspect": 1.25,
+          "res": [
+            1250,
+            1000
+          ],
+          "skyArt": "original",
+          "time": 8,
+          "cameraMode": "PAINTING_VIEW"
+        },
+        "rc1CanvasSha256": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+        "rc2CanvasSha256": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+        "pixels": {
+          "width": 1250,
+          "height": 1000,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "renderSettings": {
+          "pose": {
+            "position": [
+              0,
+              14.329230651855468,
+              82
+            ],
+            "yaw": -0.012,
+            "pitch": 0.18
+          },
+          "fov": 49.5,
+          "aspect": 1.7777777777777777,
+          "res": [
+            1920,
+            1080
+          ],
+          "skyArt": "original",
+          "time": 8,
+          "cameraMode": "PAINTING_VIEW"
+        },
+        "rc1CanvasSha256": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+        "rc2CanvasSha256": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+        "pixels": {
+          "width": 1920,
+          "height": 1080,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        }
+      }
+    ],
+    "msedge": [
+      {
+        "viewport": {
+          "width": 1250,
+          "height": 1000
+        },
+        "renderSettings": {
+          "pose": {
+            "position": [
+              0,
+              14.329230651855468,
+              82
+            ],
+            "yaw": -0.012,
+            "pitch": 0.18
+          },
+          "fov": 49.5,
+          "aspect": 1.25,
+          "res": [
+            1250,
+            1000
+          ],
+          "skyArt": "original",
+          "time": 8,
+          "cameraMode": "PAINTING_VIEW"
+        },
+        "rc1CanvasSha256": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+        "rc2CanvasSha256": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+        "pixels": {
+          "width": 1250,
+          "height": 1000,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "renderSettings": {
+          "pose": {
+            "position": [
+              0,
+              14.329230651855468,
+              82
+            ],
+            "yaw": -0.012,
+            "pitch": 0.18
+          },
+          "fov": 49.5,
+          "aspect": 1.7777777777777777,
+          "res": [
+            1920,
+            1080
+          ],
+          "skyArt": "original",
+          "time": 8,
+          "cameraMode": "PAINTING_VIEW"
+        },
+        "rc1CanvasSha256": "a1647a27f40835e9d1b052d6f89de919b104e16e1de5eb4780e9dbbb27a4abf9",
+        "rc2CanvasSha256": "3d08751a27881cd59a0b2bdf26fc81f8da4a78c6cd9fa51e87793bcf392e7c88",
+        "pixels": {
+          "width": 1920,
+          "height": 1080,
+          "any": 5,
+          "aboveTwo": 3,
+          "maximum": 7
+        }
+      }
+    ]
+  }
+}

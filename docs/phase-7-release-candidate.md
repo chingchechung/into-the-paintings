@@ -1,4 +1,41 @@
-# Into the Paintings v1.0.0 RC1
+# Into the Paintings v1.0.0 release candidates
+
+## RC2 production interface
+
+The instructor reported that RC1 `7817038110538ed73bda9c838b340d571a1b0e81` displayed correctly on their own hosting. RC2 continues the same branch and draft PR. Gate 7 acceptance, production TLS, the complete hosted course workflow and actual Google Form submission remain pending. [Decisions D43–D44](decision-log.md) · [Draft PR #8](https://github.com/chingchechung/into-the-paintings/pull/8)
+
+The bottom toolbar contains Original Painting View, Digital Electronics with its practice counter, and Settings. Ordinary visits use the original Hybrid C sky and canonical opening. The production A/B/C buttons and preset viewpoint dropdown were removed. Their historical assets and controls for automated review remain available via `review=1`. The return button restores the 49.5° painting view, orientation and input state. Both browsers verified that it preserves a completed assignment, the Form gate, quality, sky speed and freeze, environment motion, and sound and volume. The MoMA link, fullscreen and Clean View stay at the top. With a desktop menu expanded, the nearby-question prompt shifts clear of it so the menu and prompt are both clickable. [Production UI smoke](evidence/phase-7-refinement/production-ui.json)
+
+## RC2 archive
+
+`npm.cmd run package` produced `.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip` at **4,867,108 bytes**, SHA-256 `151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499`. Both clean runs matched the actual ZIP bytes and every inventory entry. The archive includes only the empty bootstrap manifest under `assignments/`. RC1 remains available alongside RC2. [Packaging audit](phase-7-packaging-audit.md) · [RC2 86-file inventory](evidence/phase-7-refinement/packaging-inventory.json) · [本機與靜態站複驗](deployment.md)
+
+## RC2 screenshots
+
+These headless Chrome captures come from the extracted archive. The opening, toolbar, Settings, Clean View and fullscreen use the ordinary page. Walking starts with a real movement key. Review-mode positioning frames the pending and completed markers. The assignment and Form screenshots show synthetic course data.
+
+| View | RC2 evidence |
+| --- | --- |
+| Opening and toolbar | [Original Painting View](evidence/phase-7-refinement/01-initial-painting.jpg) · [Three controls](evidence/phase-7-refinement/02-toolbar.jpg) |
+| Walking and menus | [Walking View](evidence/phase-7-refinement/03-walking-view.jpg) · [Assignment selection](evidence/phase-7-refinement/04-assignment-selection.jpg) · [Settings](evidence/phase-7-refinement/05-settings.jpg) |
+| Practice | [Pending gold marker](evidence/phase-7-refinement/06-pending-marker.jpg) · [Completed green marker](evidence/phase-7-refinement/07-completed-marker.jpg) · [Completed dialog and Form](evidence/phase-7-refinement/08-completed-question-form.jpg) |
+| Display | [Clean View](evidence/phase-7-refinement/09-clean-view.jpg) · [Fullscreen](evidence/phase-7-refinement/10-fullscreen.jpg) |
+
+## RC2 regression and stability
+
+On 2026-12-08 (Asia/Taipei), `npm.cmd test` passed 83 cases and `npm.cmd run test:geography` passed four. The pinned original Maze Lab JavaScript and Python validators agreed with this project's JavaScript on 92 synthetic compatibility cases, including 22 normalized accepts. The Python CLI also accepted the empty bootstrap manifest.
+
+All seven existing Playwright suites exited 0 on the extracted RC2 in Chrome 158.0.8127.108 and Edge 158.0.4370.61. The suites exercise the 1.5 s first-movement transition, village routes and both speeds, building and terrain assets, both quality levels, animation and ambience, and both assignment schemas and replacement guards. The WebGL 2, native WebGPU and forced WebGL 2 TSL paths passed. The separate RC2 production smoke used `node tests/phase-7-refinement.mjs` and verified the remaining controls, fullscreen, and restoring the painting after course completion. [Seven-suite matrix](evidence/phase-7-refinement/regression.json) · [Production smoke results](evidence/phase-7-refinement/production-ui.json)
+
+The Phase 6 browser runner compared the actual RC1 and RC2 painting canvases with the UI hidden, identical canonical camera settings, sky frozen at 8 s, and environment motion paused. Both 1250 × 1000 frames matched pixel for pixel. The 1920 × 1080 frames matched exactly in Chrome. Edge differed at five pixels, with a maximum delta of seven per 8-bit channel. All four comparisons passed the existing acceptance threshold. [Canvas comparison and hashes](evidence/phase-7-refinement/painting-comparison.json)
+
+The static workflow ran via `node tests/phase-7-static.mjs` in Chrome and Edge on Windows 11. It checked MIME, expected 404s and the absence of external rendering requests at the root and two nested mounts. The clean extraction exercised both built-in practice variants. A separate extraction exercised physical synthetic v1 and v2 file placement, refresh, completion and Form eligibility. Synthetic provider links were inspected without completing an external form. [Static test results](evidence/phase-7-refinement/static.json)
+
+The Chrome layout spot check kept the toolbar and both menus within the viewport at widths of 600, 640, 800 and 1440 px. The learning panel can still reach beyond the viewport at phone-width settings of 360 and 375 px, where RC1 also clipped. The tested matrix remains desktop Chrome and Edge.
+
+The representative `node tests/phase-7-stability.mjs --seconds 90 --headless` run finished a full held-key walking and practice cycle in each browser on Intel UHD 770, 800 × 850 at DPR 1. Chrome ran 126.453 s and Edge ran 127.404 s. Each covered 433.9 m, reached 4/4, retained Form eligibility and logged zero errors, warnings, external requests or context loss. The headless run used controlled visibility events. RC1 retains the extended benchmark and sustained desktop evidence. [Chrome stability](evidence/phase-7-refinement/stability-chrome.json) · [Edge stability](evidence/phase-7-refinement/stability-msedge.json)
+
+## RC1 historical evidence
 
 The local candidate was prepared from the accepted Gate 6 merge `64eaf585e0d5ad5baf97590a851a8cb657c799af` on `feature/phase-7-release-candidate`. The instructor passed all ten final Phase 6 checks at `8f71846be0d9e36f6c5963b19b4e6a2ab7ea421e`. The acceptance includes the relocated Q01 and circle effects, actual educator-supplied JSON and video/Form links, Form gating and immediate unlock in every question, and preserved progress, art and navigation. Actual Form submission and production Apache operation remain separate checks. [Decisions D39–D41](decision-log.md) · [Merged Phase 6](https://github.com/chingchechung/into-the-paintings/pull/7)
 
@@ -8,7 +45,7 @@ The local candidate was prepared from the accepted Gate 6 merge `64eaf585e0d5ad5
 | --- | --- |
 | `.release-artifacts/into-the-paintings-v1.0.0-rc1-web.zip` | **4,867,592 bytes** |
 | SHA-256 | `0ac4fc6463086f84d6e67e0cb275c15da7d0ba3d31058002503c301dcfba2318` |
-| `.release-artifacts/SHA256SUMS.txt` | Checksum of the written ZIP |
+| RC1 checksum record | [RC1 archive inventory](evidence/phase-7/packaging-inventory.json) |
 | Uncompressed payload | **86 files, 10,780,421 bytes** with `index.html` at archive root |
 
 Two independent clean stages produced identical inventories, SHA-256 values and ZIP bytes. The actual ZIP was extracted and its 86 entries verified. The sole coursework entry is the empty v1 manifest. The cleanup resolved the exact workspace `dist/` path and checked for reparse points before removing the authorized temporary build. The rebuilt development output contains the empty manifest, and the separate instructor backup directory remains outside this cleanup. [Packaging audit](phase-7-packaging-audit.md) · [Per-file inventory](evidence/phase-7/packaging-inventory.json)

@@ -1,5 +1,21 @@
 # Phase 7 packaging audit
 
+## RC2 package
+
+| Artifact | Verified value |
+| --- | --- |
+| Local ZIP | `.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip` |
+| ZIP size | 4,867,108 bytes |
+| ZIP SHA-256 | `151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499` |
+| Uncompressed runtime | 86 files, 10,778,458 bytes |
+| Toolchain | Windows 11 x64 build 26300, Node.js 24.14.0, npm 11.21.1, Python 3.14.3, zlib-ng runtime 1.3.1 |
+
+Two `npm.cmd run package` runs each used a fresh staging tree and exited 0. The two written ZIPs, `SHA256SUMS.txt` sidecars and `runtime-inventory.json` sidecars matched byte for byte. An independent Python ZIP read verified the exact inventory, safe relative paths, unique case-insensitive names, CRCs, lengths and SHA-256 for all entries. The only `assignments/` entry is `manifest.json` with `schemaVersion: 1` and `units: []`. The archive keeps the notices and Three.js license. [RC2 per-file hashes](evidence/phase-7-refinement/packaging-inventory.json)
+
+The RC1 ZIP remains in `.release-artifacts/` with its original size and SHA-256. RC1 and RC2 have the same 86 paths. Comparing their bytes identified exactly three changed entries (`index.html`, `src/main.js`, and `src/style.css`). Chrome and Edge served the actual RC2 extraction at three mount points over HTTP. A second extraction hosted disposable synthetic v1 and v2 files, with units placed before their manifest. [Static retest](evidence/phase-7-refinement/static.json) · [部署步驟](deployment.md)
+
+## RC1 historical evidence
+
 The v1.0.0-rc1 website is an ordinary static ZIP. Its root contains `index.html`, both inspectors, `assets/`, `src/`, `vendor/`, `assignments/manifest.json`, and `THIRD_PARTY_NOTICES.txt`. The assignments directory contains only the public bootstrap manifest with `schemaVersion: 1` and `units: []`. The archive uses an explicit runtime list and a fresh build, so the development `dist/` and private coursework directories stay outside the packaging input. [Runtime inventory and per-file SHA-256](evidence/phase-7/packaging-inventory.json)
 
 | Artifact and inventory | Verified value |
@@ -11,12 +27,12 @@ The v1.0.0-rc1 website is an ordinary static ZIP. Its root contains `index.html`
 | Uncompressed static files | 86 files, 10,780,421 bytes |
 | Packaging environment | Windows 11 x64, build 26300, Node.js 24.14.0, npm 11.21.1, Python 3.14.3 with zlib-ng runtime 1.3.1 |
 
-## Reproduce and verify
+## Reproduce and verify the current candidate
 
 ```powershell
 npm.cmd ci
 npm.cmd run package
-Get-FileHash -Algorithm SHA256 -LiteralPath '.release-artifacts/into-the-paintings-v1.0.0-rc1-web.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip'
 Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt'
 ```
 

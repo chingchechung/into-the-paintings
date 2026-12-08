@@ -25,10 +25,10 @@ const requestedBackend = params.get('backend');
 const useTSL = requestedBackend === 'webgpu' || requestedBackend === 'tsl-webgl';
 const review = params.get('review') === '1';
 const started = performance.now();
-const skyButtons = [...document.querySelectorAll('[data-sky]')];
 const interfaceElements = [...document.querySelectorAll('[data-interface]')];
 const modes = useTSL ? ['C'] : ['A', 'B', 'C'];
-const initialMode = modes.includes(params.get('sky')) ? params.get('sky') : 'C';
+const requestedMode = review ? params.get('sky') : null;
+const initialMode = modes.includes(requestedMode) ? requestedMode : 'C';
 const qualityOptions = {
   review: { detail: 1, scale: 1, interval: 0 },
   low: { detail: 0.55, scale: 0.72, interval: 1000 / 30 },
@@ -124,18 +124,12 @@ async function runStudy() {
     navigation.setPose(viewpoints[id]);
     cameraView.reset(id === 'canonical');
     manualCamera = false;
-    $('viewpoint').value = id;
   }
 
-  function showMode() {
-    for (const button of skyButtons) button.setAttribute('aria-pressed', String(button.dataset.sky === sky.mode));
-    stage.dataset.sky = sky.mode;
-  }
-
-  async function selectMode(mode, allowControl = false) {
-    if (!modes.includes(mode) && !(allowControl && mode === 'solid')) return false;
+  async function selectReviewMode(mode) {
+    if (!modes.includes(mode) && mode !== 'solid') return false;
     const selected = await sky.setMode(mode);
-    if (selected) showMode();
+    if (selected) stage.dataset.sky = sky.mode;
     return selected;
   }
 
@@ -305,14 +299,7 @@ async function runStudy() {
     }
   }
 
-  for (const [id, view] of Object.entries(viewpoints)) $('viewpoint').add(new Option(view.label, id));
-  $('viewpoint').addEventListener('change', (event) => setView(event.target.value));
   $('restore').addEventListener('click', () => { setView('canonical'); canvas.focus({ preventScroll: true }); });
-  for (const button of skyButtons) {
-    button.disabled = !modes.includes(button.dataset.sky);
-    button.addEventListener('click', () => selectMode(button.dataset.sky)
-      .catch(() => setStatus('The panorama could not be loaded. Sky B can still be used.', true)));
-  }
   $('animate').addEventListener('change', (event) => setPlaying(event.target.checked));
   $('speed').addEventListener('input', (event) => {
     speed = Number(event.target.value);
@@ -381,18 +368,18 @@ async function runStudy() {
   renderer.backend?.device?.lost.then(graphicsStopped);
   window.addEventListener('resize', sizeFrame);
   if (useTSL) {
-    $('backend-link').textContent = 'Back to A/B/C · WebGL 2';
+    $('backend-link').textContent = 'Back to WebGL 2';
     $('backend-link').href = '?';
   }
 
-  const requestedView = params.get('view');
+  const requestedView = review ? params.get('view') : null;
   setView(Object.hasOwn(viewpoints, requestedView) ? requestedView : 'canonical');
   setPlaying(playing);
-  showMode();
+  stage.dataset.sky = sky.mode;
   sizeFrame();
   if (review) {
     window.__skyReview = {
-      state: readState, setMode: (mode) => selectMode(mode, true), setView,
+      state: readState, setMode: selectReviewMode, setView,
       setPose: (pose) => navigation.setPose(pose, { grounded: false }),
       setLighting, setSkyArt, setEnvironmentMotion, setEnvironmentTime,
       setCircleStyle: markers.setCircleStyle,

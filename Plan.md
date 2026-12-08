@@ -336,6 +336,8 @@ Profile and optimize within agreed budgets, verify dependencies are pinned/local
 
 The instructor authorized removal of temporary test coursework from the verified generated development `dist/`. Independent backups remain outside that scope. Use a clean extraction of the candidate in a separate website directory and copy approved units and their manifest manually.
 
+The instructor reported that RC1 at `7817038` displayed correctly after hosting it themselves. RC2 removes the three production sky choices and preset viewpoint dropdown. The toolbar keeps Original Painting View, Digital Electronics with progress, and Settings. Original Hybrid C is the fixed production sky. Historical skies and preset viewpoints remain available in internal review mode. Verify the RC2 archive, matched painting canvas, and complete synthetic practice workflow before instructor acceptance. Production TLS, the full hosted workflow and actual Form submission remain separate checks. [RC2 evidence](docs/phase-7-release-candidate.md) · [Decisions D43–D44](docs/decision-log.md)
+
 **Gate 7:** instructor verifies local and school deployment candidate. Release/tag/visibility changes and real deployment require separate explicit approval. Do not automatically publish.
 
 ## 9. Acceptance, tests and performance evidence
@@ -370,5 +372,5 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 
 1. Freeze the verified Gate 6 merge on `feature/phase-7-release-candidate`. Run the matched benchmark and preserve the approved art, navigation, learning flow and historical evidence.
 2. Verify the clean development distribution, isolated archival stage, extracted website, asset rights and portability. Record runtime and stability evidence.
-3. Prepare the local candidate artifacts and a draft PR. Stop for the instructor's Gate 7 review.
+3. Preserve RC1 and prepare the verified RC2 artifacts on the same branch and [draft PR #8](https://github.com/chingchechung/into-the-paintings/pull/8). Stop for the instructor's RC2 acceptance at Gate 7.
 

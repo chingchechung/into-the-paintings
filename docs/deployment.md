@@ -1,6 +1,6 @@
 # 靜態網站部署
 
-Phase 7 提供在本機驗證的 v1.0.0 候選版。先用桌面 Chrome 與 Edge 複驗，再由教師決定正式部署。候選 ZIP 解壓後可由靜態 HTTP 或 HTTPS 伺服器直接提供。HTML、JavaScript、CSS、模型、貼圖與 Three.js 都由同一個站點供應。
+教師已將 RC1 部署到自己的網站空間，並確認網頁顯示正常。RC2 可用桌面 Chrome 與 Edge 複驗。正式站 HTTPS、完整課程流程與實際 Google Form 提交另待驗收。候選 ZIP 解壓後可由靜態 HTTP 或 HTTPS 伺服器直接提供。HTML、JavaScript、CSS、模型、貼圖與 Three.js 都由同一個站點供應。
 
 ## Windows 本機開發
 
@@ -22,12 +22,13 @@ npm.cmd run serve -- 8080 /course/digital-electronics/into-the-paintings/
 
 ## 打包、校驗與解壓
 
-打包需要 Python 3.10 以上。Node.js 和 Python 都是開發工具，Apache 提供解壓後的檔案即可。
+已取得 RC2 ZIP 和 `SHA256SUMS.txt` 時，直接校驗並解壓。若要從原始碼重建，可在已安裝依賴的專案執行 `npm.cmd run package`，打包需要 Python 3.10 以上。Apache 直接提供解壓後的檔案。
 
 ```powershell
-npm.cmd run package
-$zip = '.release-artifacts/into-the-paintings-v1.0.0-rc1-web.zip'
+$zip = '.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip'
 $expected = (Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt' -TotalCount 1).Split(' ')[0]
+if ($expected -ne '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499') { throw 'Unexpected RC2 checksum' }
+if ((Get-Item -LiteralPath $zip).Length -ne 4867108) { throw 'ZIP size mismatch' }
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash -ne $expected) { throw 'ZIP SHA-256 mismatch' }
 $site = Join-Path (Get-Location) 'Into the Paintings RC'
 if (Test-Path -LiteralPath $site) { throw 'Choose a new extraction directory' }
@@ -39,6 +40,8 @@ Expand-Archive -LiteralPath $zip -DestinationPath $site
 ```powershell
 node --input-type=module -e "import { serveSite } from './scripts/serve.mjs'; const { url } = await serveSite({ root: process.argv[1] }); console.log(url)" -- $site
 ```
+
+若要複驗巢狀路徑，在上述 `serveSite` 選項中加入 `mount: '/course/digital-electronics/into-the-paintings/'`，再開啟指令印出的網址。底欄應只有 **Original Painting View**、**Digital Electronics** 和 **Settings**。 [教師複驗清單](phase-7-instructor-review.md)
 
 確認網站根目錄可直接看到 `index.html`、兩個檢視器、`vendor/`、`src/`、`assets/`、`THIRD_PARTY_NOTICES.txt` 和含空清單的 `assignments/`。新版本應解壓到獨立目錄。直接覆蓋舊站可能以空白清單取代現有課程清單。 [教師放置與更新步驟](phase-6-teacher-publishing.md)
 

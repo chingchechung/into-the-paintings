@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 7 RELEASE CANDIDATE.** The instructor passed all ten final Gate 6 checks at `8f71846`. PR #7 merged at `64eaf585e0d5ad5baf97590a851a8cb657c799af`. Work on `feature/phase-7-release-candidate` from that merge. Establish a matched performance baseline, keep only evidence-backed runtime changes, verify the accepted world and learning workflows, and prepare a reproducible local v1.0.0 candidate and draft PR. Stop at Gate 7. Release, tag, visibility, license, deployment and real course publication require separate instructor authorization. [Decisions D39–D41](docs/decision-log.md)
+**CURRENT SCOPE — PHASE 7 FINAL UI REFINEMENT AND RC2.** Continue `feature/phase-7-release-candidate` and draft PR #8 from reviewed RC1 `7817038`. The instructor reported that RC1 displayed correctly on their hosting. Remove the production A/B/C and preset viewpoint controls. Keep the original Hybrid C sky, Original Painting View, Digital Electronics with progress and Settings. Keep historical sky modes and viewpoints in internal review mode. Verify the accepted world and education flow and prepare a reproducible local RC2 for the instructor's Gate 7 acceptance. Release, tag, visibility, license, deployment and real course publication require separate instructor authorization. [Decisions D43–D44](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -119,6 +119,6 @@ At the end of each authorized work package, report:
 ## 10. Phase 7 checklist
 
 - Freeze the merged Gate 6 baseline and use matched browser and hardware settings. Keep accepted camera, artwork, quality, audio, navigation and educational behavior, including Form access in each completed question dialog.
-- Verify assets, raw geographic data, attribution, unit/contract/browser regressions, extended stability, matched images and extracted static serving. Use synthetic fixtures in automation and record prior instructor checks separately.
-- Build the candidate ZIP twice from clean stages, inspect entries and verify SHA-256 of the actual bytes. Keep artifacts ignored, update the Traditional Chinese handoff and open a draft PR for Gate 7.
+- Verify assets, raw geographic data, attribution, unit, contract and browser regressions, matched canvas images, and extracted static serving. Run a representative smoke and stability check for the limited RC2 change. Use synthetic fixtures in automation and record prior instructor checks separately.
+- Build RC2 twice from clean stages, inspect entries and verify SHA-256 of the actual bytes. Keep artifacts ignored, retain the RC1 archive and evidence, update the Traditional Chinese handoff and existing draft PR #8 for Gate 7.
 
