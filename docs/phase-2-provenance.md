@@ -10,3 +10,5 @@
 | Phase 2 screenshots, map and navigation measurements | Produced from this prototype and its original geometry. The skyline visible in screenshots includes the transformed IGN profile. Geographic SVGs carry IGN credit. [Reproduction and evidence](phase-2-results.md) |
 
 Repository licensing remains with the instructor. The exact raw IGN raster and its provenance sidecars are preserved locally under `research-data/IGN/RGE_ALTI/`, outside Git and the static build. The site uses local files for rendering and links to MoMA and the official IGN dataset record. [Local preservation and hash](phase-2.1-results.md)
+
+The Phase 7 candidate rechecked the provider and catalogue revision and added the package notice for the transformed profile. The official text allows redistribution of derivatives with the producer and update date identified. [Data.gouv catalogue](https://www.data.gouv.fr/datasets/rge-alti-r) · [Official license text](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0) · [Candidate notice](../THIRD_PARTY_NOTICES.txt)

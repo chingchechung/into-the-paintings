@@ -23,7 +23,15 @@ npm.cmd run build
 npm.cmd run serve -- 8080 /review/sky/
 ```
 
-Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and the license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Builds overwrite the current files and leave unrelated files under `dist/` alone. Run the build again after source changes. No CDN is needed by the study. The **Original at MoMA** link opens the museum in a separate tab.
+Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and their license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The **Original at MoMA** link opens the museum in a separate tab.
+
+## Prepare the v1.0.0 Release Candidate
+
+```powershell
+npm.cmd run package
+```
+
+With Python 3.10 or later, this command writes the checked static ZIP, checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. [Candidate results](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
 ## Local geographic research data
 
@@ -41,7 +49,7 @@ Run `npm.cmd test`, `npm.cmd run test:geography` and `npm.cmd run test:browser` 
 
 ## Digital Electronics practice
 
-Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows and glowing ground circles. Q01 is 10 m down the starting road. Approach a circle and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing every active question unlocks the Form for a published unit. Demo completion stays within the world.
+Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows and glowing ground circles. Q01 is 10 m down the starting road. Approach a circle and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing all active questions in any order immediately unlocks the published unit's Form in the current dialog. It is also available when reviewing any question and in the assignment menu. Demo completion stays within the world.
 
 **Pure art exploration** hides the learning markers and retains the practice attempt. Question and explanation videos are available from their World practice dialogs. The published JSON contains answers and is suited to practice. The existing Maze Lab Python editor exports the same unit files and manifest. Stage and validate exports separately from the development build. [Student workflow](docs/phase-6-learning-workflow.md) · [Teacher publishing](docs/phase-6-teacher-publishing.md) · [Gate 6 retest](docs/phase-6-instructor-review.md)
 

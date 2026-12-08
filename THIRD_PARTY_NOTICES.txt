@@ -1,0 +1,26 @@
+Into the Paintings — third-party notices
+
+Three.js r187 (npm three@0.187.0)
+Copyright © 2010–2026 three.js authors. MIT license.
+The upstream license is included at vendor/three/LICENSE and covers the local
+core, WebGL, WebGPU and TSL modules and the bundled GLTFLoader, OrbitControls,
+BufferGeometryUtils and SkeletonUtils addons.
+https://github.com/mrdoob/three.js/blob/r187/LICENSE
+
+Geographic attribution
+IGN (Institut national de l’information géographique et forestière), RGE ALTI®
+v2.0, catalogue revision 2026-10-01. Extracted 2026-12-06 and transformed by
+Into the Paintings. Licence Ouverte / Open Licence 2.0.
+The runtime profile in src/world/alpilles-profile.js reduces the source DEM
+to sampled, smoothed and normalized ridge values. The application uses them
+in a stylized far ridge.
+https://www.data.gouv.fr/datasets/rge-alti-r
+https://www.data.gouv.fr/pages/legal/licences/etalab-2-0
+
+Artwork reference
+Vincent van Gogh, The Starry Night, June 1889. The site links to the Museum of
+Modern Art's collection record (object 472.1941). The sky panorama is artwork
+created for this project. Museum image rights are separate from the source
+painting. This website contains the original project rendering and a link
+to the museum record.
+https://www.moma.org/collection/works/79802

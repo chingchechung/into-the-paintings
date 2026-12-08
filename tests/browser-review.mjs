@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { release, version as osVersion } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
 import { PerspectiveCamera, Vector3 } from 'three';
@@ -21,6 +21,7 @@ const { values: options } = parseArgs({ options: {
   browser: { type: 'string' }, duration: { type: 'string', default: '30000' },
   runs: { type: 'string', default: '3' }, headed: { type: 'boolean' },
   profile: { type: 'string', default: 'terrain' },
+  root: { type: 'string' },
   output: { type: 'string', default: 'docs/evidence/phase-2' },
 } });
 const channels = options.browser ? [options.browser] : ['chrome', 'msedge'];
@@ -894,7 +895,7 @@ async function benchmark(browser, url, channel) {
 }
 
 if (options.capture || options.measure) await mkdir(options.output, { recursive: true });
-const { url, server } = await serveSite({ port: 0, mount: '/review/sky/' });
+const { url, server } = await serveSite({ port: 0, mount: '/review/sky/', root: options.root && resolve(options.root) });
 try {
   for (const channel of options.capture && !options.browser ? ['chrome'] : channels) {
     const browser = await chromium.launch({ channel, headless: !options.headed });

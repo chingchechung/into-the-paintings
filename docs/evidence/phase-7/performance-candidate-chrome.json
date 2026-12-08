@@ -1,0 +1,2145 @@
+{
+  "stage": "candidate",
+  "revision": "64eaf585e0d5ad5baf97590a851a8cb657c799af",
+  "capturedAt": "2026-12-08T01:49:34.670Z",
+  "channel": "chrome",
+  "browser": "158.0.8127.108",
+  "headed": false,
+  "runtime": {
+    "node": "v24.14.0",
+    "npm": "11.21.1",
+    "three": "0.187.0",
+    "playwrightCore": "1.65.2"
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "hardware": {
+    "os": "Windows 11 Education",
+    "release": "10.0.26300",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+    "chromeRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+    "gpuCompositing": "enabled",
+    "devices": [
+      {
+        "deviceString": "Intel(R) UHD Graphics 770",
+        "driverVendor": "Intel",
+        "driverVersion": "30.0.101.1002"
+      },
+      {
+        "deviceString": "Microsoft Basic Render Driver",
+        "driverVendor": "",
+        "driverVersion": "10.0.26100.9818"
+      }
+    ]
+  },
+  "build": {
+    "files": 86,
+    "bytes": 10780421
+  },
+  "movingMs": 30000,
+  "movingRepeats": 3,
+  "diagnosticMs": 2300,
+  "diagnosticRepeats": 2,
+  "startupRepeats": 3,
+  "warmupMs": 450,
+  "startup": [
+    {
+      "repeat": 1,
+      "visit": "cold",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 734.6999999284744,
+        "firstSubmitMs": 535.2999999523163,
+        "initMs": 72.39999997615814,
+        "assetsReadyMs": 137.5,
+        "architectureReadyMs": null,
+        "environmentReadyMs": null,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 69,
+          "animatedMaterials": 3,
+          "attributeBytes": 153000
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 734.6999999284744,
+        "firstSubmitMs": 535.2999999523163,
+        "initMs": 72.39999997615814,
+        "assetsReadyMs": 137.5,
+        "architectureReadyMs": 1044.1999999284744,
+        "environmentReadyMs": 1040.2999999523163,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.000761501723651582,
+            14.320444505954368,
+            81.93654456906518
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 51.0772153738,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 1095.6999999284744,
+      "firstMovementAtMs": 1108.6999999284744,
+      "inputToObservedMovementMs": 13,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 156
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 156
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=cold",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 285.59999990463257,
+          "navigationId": 1902,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.5,
+          "domainLookupStart": 0.5,
+          "domainLookupEnd": 0.5,
+          "connectStart": 0.5,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.5,
+          "requestStart": 1.2999999523162842,
+          "responseStart": 4.5,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 4.5,
+          "responseEnd": 5,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 11.299999952316284,
+          "domContentLoadedEventStart": 216.19999992847443,
+          "domContentLoadedEventEnd": 216.29999995231628,
+          "domComplete": 285.59999990463257,
+          "loadEventStart": 285.59999990463257,
+          "loadEventEnd": 285.59999990463257,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 8308821,
+        "encodedBytes": 8286921,
+        "cacheHits": 0,
+        "firstWorldFrame": {
+          "readyMarkMs": 824.3999999761581,
+          "nextRafMs": 829.5
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/church.glb",
+            "responseEnd": 1026.1999999284744,
+            "duration": 9.100000023841858,
+            "transferSize": 1131012
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 1025.3999999761581,
+            "duration": 8.100000023841858,
+            "transferSize": 573908
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 1025.1999999284744,
+            "duration": 7.899999976158142,
+            "transferSize": 503084
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 1024.2999999523163,
+            "duration": 6.899999976158142,
+            "transferSize": 479104
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 1024.1999999284744,
+            "duration": 6.699999928474426,
+            "transferSize": 443480
+          }
+        ]
+      }
+    },
+    {
+      "repeat": 1,
+      "visit": "warm",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 289.60000002384186,
+        "firstSubmitMs": 202.89999997615814,
+        "initMs": 5.5,
+        "assetsReadyMs": 80.89999997615814,
+        "architectureReadyMs": 392.89999997615814,
+        "environmentReadyMs": 392.39999997615814,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 289.60000002384186,
+        "firstSubmitMs": 202.89999997615814,
+        "initMs": 5.5,
+        "assetsReadyMs": 80.89999997615814,
+        "architectureReadyMs": 392.89999997615814,
+        "environmentReadyMs": 392.39999997615814,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.0007615017236515922,
+            14.320444505954368,
+            81.93654456906518
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.50461366694074,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 576.8000000715256,
+      "firstMovementAtMs": 586.3000000715256,
+      "inputToObservedMovementMs": 9.5,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 200
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 200
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=warm",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 205.89999997615814,
+          "navigationId": 277,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.3999999761581421,
+          "domainLookupStart": 0.3999999761581421,
+          "domainLookupEnd": 0.3999999761581421,
+          "connectStart": 0.3999999761581421,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.3999999761581421,
+          "requestStart": 0.8999999761581421,
+          "responseStart": 1.600000023841858,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 1.600000023841858,
+          "responseEnd": 1.8000000715255737,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 3.399999976158142,
+          "unloadEventEnd": 3.399999976158142,
+          "domInteractive": 95.70000004768372,
+          "domContentLoadedEventStart": 170.39999997615814,
+          "domContentLoadedEventEnd": 170.5,
+          "domComplete": 205.89999997615814,
+          "loadEventStart": 205.89999997615814,
+          "loadEventEnd": 205.89999997615814,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "high"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 10959,
+        "encodedBytes": 8286921,
+        "cacheHits": 71,
+        "firstWorldFrame": {
+          "readyMarkMs": 412.5,
+          "nextRafMs": 434.8000000715256
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/vegetation/foreground-cypress.glb",
+            "responseEnd": 442.5,
+            "duration": 1.5,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 442,
+            "duration": 3.100000023841858,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 442,
+            "duration": 3,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 441.89999997615814,
+            "duration": 2.899999976158142,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 440.60000002384186,
+            "duration": 1.7999999523162842,
+            "transferSize": 0
+          }
+        ]
+      }
+    },
+    {
+      "repeat": 2,
+      "visit": "cold",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 375.8000000715256,
+        "firstSubmitMs": 278.40000009536743,
+        "initMs": 8.399999976158142,
+        "assetsReadyMs": 88.80000007152557,
+        "architectureReadyMs": null,
+        "environmentReadyMs": null,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 69,
+          "animatedMaterials": 3,
+          "attributeBytes": 153000
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 375.8000000715256,
+        "firstSubmitMs": 278.40000009536743,
+        "initMs": 8.399999976158142,
+        "assetsReadyMs": 88.80000007152557,
+        "architectureReadyMs": 765.3999999761581,
+        "environmentReadyMs": 504.2000000476837,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.007592217783711962,
+            14.241632251104964,
+            81.36734555385334
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 50.3137438096,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 656,
+      "firstMovementAtMs": 868.5,
+      "inputToObservedMovementMs": 212.5,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 68
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 68
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=cold",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 225.60000002384186,
+          "navigationId": 4431,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.5,
+          "domainLookupStart": 0.5,
+          "domainLookupEnd": 0.5,
+          "connectStart": 0.5,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.5,
+          "requestStart": 1.100000023841858,
+          "responseStart": 2.100000023841858,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 2.100000023841858,
+          "responseEnd": 2.3000000715255737,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 10.700000047683716,
+          "domContentLoadedEventStart": 192.5,
+          "domContentLoadedEventEnd": 192.5,
+          "domComplete": 225.60000002384186,
+          "loadEventStart": 225.60000002384186,
+          "loadEventEnd": 225.60000002384186,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 8308821,
+        "encodedBytes": 8286921,
+        "cacheHits": 0,
+        "firstWorldFrame": {
+          "readyMarkMs": 508.40000009536743,
+          "nextRafMs": 512.2000000476837
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/church.glb",
+            "responseEnd": 639.3000000715256,
+            "duration": 48.800000071525574,
+            "transferSize": 1131012
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 634.7000000476837,
+            "duration": 43.799999952316284,
+            "transferSize": 573908
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 631,
+            "duration": 40,
+            "transferSize": 479104
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 630.8000000715256,
+            "duration": 40,
+            "transferSize": 503084
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 621.2000000476837,
+            "duration": 30.200000047683716,
+            "transferSize": 443480
+          }
+        ]
+      }
+    },
+    {
+      "repeat": 2,
+      "visit": "warm",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 381.89999997615814,
+        "firstSubmitMs": 286,
+        "initMs": 7,
+        "assetsReadyMs": 81.60000002384186,
+        "architectureReadyMs": null,
+        "environmentReadyMs": null,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 69,
+          "animatedMaterials": 3,
+          "attributeBytes": 153000
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 381.89999997615814,
+        "firstSubmitMs": 286,
+        "initMs": 7,
+        "assetsReadyMs": 81.60000002384186,
+        "architectureReadyMs": 540.8999999761581,
+        "environmentReadyMs": 541.7999999523163,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.0007615017236515922,
+            14.320444505954368,
+            81.93654456906518
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 726.7000000476837,
+      "firstMovementAtMs": 737.8000000715256,
+      "inputToObservedMovementMs": 11.100000023841858,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 180
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 180
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=warm",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 196.5,
+          "navigationId": 1556,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.8000000715255737,
+          "domainLookupStart": 0.8000000715255737,
+          "domainLookupEnd": 0.8000000715255737,
+          "connectStart": 0.8000000715255737,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.8000000715255737,
+          "requestStart": 2.100000023841858,
+          "responseStart": 3.5,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 3.5,
+          "responseEnd": 4,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 6.800000071525574,
+          "unloadEventEnd": 6.800000071525574,
+          "domInteractive": 81.20000004768372,
+          "domContentLoadedEventStart": 155.70000004768372,
+          "domContentLoadedEventEnd": 155.80000007152557,
+          "domComplete": 196.5,
+          "loadEventStart": 196.5,
+          "loadEventEnd": 196.5,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 10959,
+        "encodedBytes": 8286921,
+        "cacheHits": 71,
+        "firstWorldFrame": {
+          "readyMarkMs": 488.5,
+          "nextRafMs": 526.2000000476837
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/vegetation/foreground-cypress.glb",
+            "responseEnd": 550.3999999761581,
+            "duration": 19,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 549.7000000476837,
+            "duration": 19.899999976158142,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 547.8999999761581,
+            "duration": 18.199999928474426,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 547.7000000476837,
+            "duration": 18,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 547.5,
+            "duration": 17.799999952316284,
+            "transferSize": 0
+          }
+        ]
+      }
+    },
+    {
+      "repeat": 3,
+      "visit": "cold",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 398.60000002384186,
+        "firstSubmitMs": 296.7999999523163,
+        "initMs": 9.200000047683716,
+        "assetsReadyMs": 71.30000007152557,
+        "architectureReadyMs": null,
+        "environmentReadyMs": null,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 69,
+          "animatedMaterials": 3,
+          "attributeBytes": 153000
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 398.60000002384186,
+        "firstSubmitMs": 296.7999999523163,
+        "initMs": 9.200000047683716,
+        "assetsReadyMs": 71.30000007152557,
+        "architectureReadyMs": 572.3999999761581,
+        "environmentReadyMs": 533,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.0022799452803939826,
+            14.302924825804265,
+            81.81001367983585
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.61136661454074,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 737.6999999284744,
+      "firstMovementAtMs": 775.0999999046326,
+      "inputToObservedMovementMs": 37.39999997615814,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 136
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 136
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=cold",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 317.39999997615814,
+          "navigationId": 2541,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.3999999761581421,
+          "domainLookupStart": 0.3999999761581421,
+          "domainLookupEnd": 0.3999999761581421,
+          "connectStart": 0.3999999761581421,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.3999999761581421,
+          "requestStart": 1.2999999523162842,
+          "responseStart": 2.1999999284744263,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 2.1999999284744263,
+          "responseEnd": 2.5999999046325684,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 83.19999992847443,
+          "domContentLoadedEventStart": 280.09999990463257,
+          "domContentLoadedEventEnd": 280.09999990463257,
+          "domComplete": 317.39999997615814,
+          "loadEventStart": 317.39999997615814,
+          "loadEventEnd": 317.39999997615814,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 8308821,
+        "encodedBytes": 8286921,
+        "cacheHits": 0,
+        "firstWorldFrame": {
+          "readyMarkMs": 617.6999999284744,
+          "nextRafMs": 621.8999999761581
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/church.glb",
+            "responseEnd": 678.0999999046326,
+            "duration": 34.59999990463257,
+            "transferSize": 1131012
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 667.3999999761581,
+            "duration": 23.700000047683716,
+            "transferSize": 443480
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 666.3999999761581,
+            "duration": 22.800000071525574,
+            "transferSize": 573908
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 665.2999999523163,
+            "duration": 21.600000023841858,
+            "transferSize": 479104
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 663.5999999046326,
+            "duration": 20,
+            "transferSize": 503084
+          }
+        ]
+      }
+    },
+    {
+      "repeat": 3,
+      "visit": "warm",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "opening": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 406.7000000476837,
+        "firstSubmitMs": 261.5,
+        "initMs": 64.60000002384186,
+        "assetsReadyMs": 137.80000007152557,
+        "architectureReadyMs": null,
+        "environmentReadyMs": null,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 112,
+        "triangles": 181468,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 69,
+          "animatedMaterials": 3,
+          "attributeBytes": 153000
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "ending": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 406.7000000476837,
+        "firstSubmitMs": 261.5,
+        "initMs": 64.60000002384186,
+        "assetsReadyMs": 137.80000007152557,
+        "architectureReadyMs": 564.7000000476837,
+        "environmentReadyMs": 565.8000000715256,
+        "cameraMode": "TRANSITIONING",
+        "pose": {
+          "position": [
+            0.0007569418330907981,
+            14.320497117606468,
+            81.9369245417055
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "inputSentAtMs": 702,
+      "firstMovementAtMs": 718.5,
+      "inputToObservedMovementMs": 16.5,
+      "resources": {
+        "browserPaint": [
+          {
+            "name": "first-paint",
+            "startTime": 216
+          },
+          {
+            "name": "first-contentful-paint",
+            "startTime": 216
+          }
+        ],
+        "navigation": {
+          "name": "http://localhost:13148/course/digital-electronics/into-the-paintings/?review=1&sky=C&motion=off&environment-motion=off&visit=warm",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 208.20000004768372,
+          "navigationId": 4792,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.6000000238418579,
+          "domainLookupStart": 0.6000000238418579,
+          "domainLookupEnd": 0.6000000238418579,
+          "connectStart": 0.6000000238418579,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.6000000238418579,
+          "requestStart": 1.399999976158142,
+          "responseStart": 4.100000023841858,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 4.100000023841858,
+          "responseEnd": 4.5,
+          "transferSize": 10619,
+          "encodedBodySize": 10319,
+          "decodedBodySize": 10319,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 9,
+          "unloadEventEnd": 9,
+          "domInteractive": 41.89999997615814,
+          "domContentLoadedEventStart": 173.5,
+          "domContentLoadedEventEnd": 173.5,
+          "domComplete": 208.20000004768372,
+          "loadEventStart": 208.20000004768372,
+          "loadEventEnd": 208.20000004768372,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        "requests": 73,
+        "transferredBytes": 10959,
+        "encodedBytes": 8286921,
+        "cacheHits": 71,
+        "firstWorldFrame": {
+          "readyMarkMs": 473.2999999523163,
+          "nextRafMs": 510.2000000476837
+        },
+        "lastResources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/vegetation/foreground-cypress.glb",
+            "responseEnd": 519.5,
+            "duration": 3.899999976158142,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+            "responseEnd": 518.7999999523163,
+            "duration": 4.799999952316284,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+            "responseEnd": 517.8999999761581,
+            "duration": 4,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+            "responseEnd": 517.7000000476837,
+            "duration": 3.700000047683716,
+            "transferSize": 0
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+            "responseEnd": 517.2999999523163,
+            "duration": 3.5,
+            "transferSize": 0
+          }
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "painting-desktop",
+      "view": "canonical",
+      "intendedSweepDegrees": 0,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "begin": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 397.60000002384186,
+        "firstSubmitMs": 298.10000002384186,
+        "initMs": 11.5,
+        "assetsReadyMs": 75.89999997615814,
+        "architectureReadyMs": 793.5,
+        "environmentReadyMs": 576.8999999761581,
+        "cameraMode": "PAINTING_VIEW",
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 146,
+        "triangles": 224809,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "samples": 138,
+          "durationMs": 2300.1000000000004,
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "fpsFromMedian": 59.88023952095874,
+          "lowOnePercentFps": 51.41388174807186,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 1.2000000476837158,
+          "gpuMedianMs": 9.880625,
+          "gpuSamples": 138,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1920,
+              1080
+            ],
+            "pixelRatio": 1,
+            "firstRenderMs": 397.60000002384186,
+            "firstSubmitMs": 298.10000002384186,
+            "initMs": 11.5,
+            "assetsReadyMs": 75.89999997615814,
+            "architectureReadyMs": 793.5,
+            "environmentReadyMs": 576.8999999761581,
+            "cameraMode": "PAINTING_VIEW",
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 146,
+            "triangles": 224809,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "review",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        },
+        {
+          "samples": 138,
+          "durationMs": 2300.1,
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.900000000000546,
+          "p99Ms": 17.799999999999272,
+          "fpsFromMedian": 59.88023952095874,
+          "lowOnePercentFps": 55.71030640668721,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 3.899999976158142,
+          "gpuMedianMs": 9.961093,
+          "gpuSamples": 137,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1920,
+              1080
+            ],
+            "pixelRatio": 1,
+            "firstRenderMs": 397.60000002384186,
+            "firstSubmitMs": 298.10000002384186,
+            "initMs": 11.5,
+            "assetsReadyMs": 75.89999997615814,
+            "architectureReadyMs": 793.5,
+            "environmentReadyMs": 576.8999999761581,
+            "cameraMode": "PAINTING_VIEW",
+            "pose": {
+              "position": [
+                0,
+                14.329230651855468,
+                82
+              ],
+              "yaw": -0.012,
+              "pitch": 0.18
+            },
+            "fov": 49.5,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 146,
+            "triangles": 224809,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "review",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        }
+      ],
+      "issues": []
+    },
+    {
+      "name": "church-warm",
+      "pose": {
+        "position": [
+          12.6,
+          1.3786490273475644,
+          -50.7
+        ],
+        "yaw": 0.0949517063427563,
+        "pitch": 0.11314059443029267
+      },
+      "intendedSweepDegrees": 0,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "begin": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "firstRenderMs": 372.3000000715256,
+        "firstSubmitMs": 264,
+        "initMs": 10.100000023841858,
+        "assetsReadyMs": 89.90000009536743,
+        "architectureReadyMs": 526.6000000238419,
+        "environmentReadyMs": 526.2000000476837,
+        "cameraMode": "WALKING_VIEW",
+        "pose": {
+          "position": [
+            12.6,
+            1.3786490273475644,
+            -50.7
+          ],
+          "yaw": 0.0949517063427563,
+          "pitch": 0.11314059443029267
+        },
+        "fov": 62,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 64,
+        "triangles": 121790,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "review",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "samples": 138,
+          "durationMs": 2300,
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.799999999999955,
+          "p99Ms": 16.800000000000182,
+          "fpsFromMedian": 59.88023952095874,
+          "lowOnePercentFps": 58.82352941176431,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 0.9000000953674316,
+          "gpuMedianMs": 13.929582,
+          "gpuSamples": 137,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1920,
+              1080
+            ],
+            "pixelRatio": 1,
+            "firstRenderMs": 372.3000000715256,
+            "firstSubmitMs": 264,
+            "initMs": 10.100000023841858,
+            "assetsReadyMs": 89.90000009536743,
+            "architectureReadyMs": 526.6000000238419,
+            "environmentReadyMs": 526.2000000476837,
+            "cameraMode": "WALKING_VIEW",
+            "pose": {
+              "position": [
+                12.6,
+                1.3786490273475644,
+                -50.7
+              ],
+              "yaw": 0.0949517063427563,
+              "pitch": 0.11314059443029267
+            },
+            "fov": 62,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 64,
+            "triangles": 121790,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "review",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        },
+        {
+          "samples": 138,
+          "durationMs": 2300.1000000000004,
+          "medianMs": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.900000000000546,
+          "fpsFromMedian": 59.88023952095874,
+          "lowOnePercentFps": 58.8235294117647,
+          "over33msPercent": 0,
+          "cpuSubmitMedianMs": 2.100000023841858,
+          "gpuMedianMs": 13.926718,
+          "gpuSamples": 136,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1920,
+              1080
+            ],
+            "pixelRatio": 1,
+            "firstRenderMs": 372.3000000715256,
+            "firstSubmitMs": 264,
+            "initMs": 10.100000023841858,
+            "assetsReadyMs": 89.90000009536743,
+            "architectureReadyMs": 526.6000000238419,
+            "environmentReadyMs": 526.2000000476837,
+            "cameraMode": "WALKING_VIEW",
+            "pose": {
+              "position": [
+                12.6,
+                1.3786490273475644,
+                -50.7
+              ],
+              "yaw": 0.0949517063427563,
+              "pitch": 0.11314059443029267
+            },
+            "fov": 62,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 64,
+            "triangles": 121790,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "review",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        }
+      ],
+      "issues": []
+    },
+    {
+      "name": "church-warm-low",
+      "pose": {
+        "position": [
+          12.6,
+          1.3786490273475644,
+          -50.7
+        ],
+        "yaw": 0.0949517063427563,
+        "pitch": 0.11314059443029267
+      },
+      "quality": "low",
+      "intendedSweepDegrees": 0,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "begin": {
+        "backend": "WebGL 2",
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "res": [
+          1382,
+          777
+        ],
+        "pixelRatio": 0.72,
+        "firstRenderMs": 324.39999997615814,
+        "firstSubmitMs": 218.5,
+        "initMs": 9.799999952316284,
+        "assetsReadyMs": 87.79999995231628,
+        "architectureReadyMs": 482.89999997615814,
+        "environmentReadyMs": 484,
+        "cameraMode": "WALKING_VIEW",
+        "pose": {
+          "position": [
+            12.6,
+            1.3786490273475644,
+            -50.7
+          ],
+          "yaw": 0.0949517063427563,
+          "pitch": 0.11314059443029267
+        },
+        "fov": 62,
+        "mode": "C",
+        "skyArt": "original",
+        "lighting": "l2",
+        "localLights": 6,
+        "audio": {
+          "playing": false,
+          "startupMs": null,
+          "pcmBytes": 0
+        },
+        "marks": 0,
+        "passed": 0,
+        "dialog": false,
+        "circles": {
+          "visibleIds": [],
+          "completedIds": [],
+          "style": "rosette",
+          "triangles": 0,
+          "accents": 0,
+          "textureBytes": 0
+        },
+        "drawCalls": 64,
+        "triangles": 108305,
+        "panoramaMiB": 42.666666666666664,
+        "motion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "quality": "low",
+        "contextLost": false,
+        "gpuTimerAvailable": true
+      },
+      "trials": [
+        {
+          "samples": 70,
+          "durationMs": 2333.2999999999997,
+          "medianMs": 33.30000000000018,
+          "p95Ms": 33.5,
+          "p99Ms": 34.09999999999991,
+          "fpsFromMedian": 30.030030030029867,
+          "lowOnePercentFps": 29.325513196481015,
+          "over33msPercent": 58.57142857142857,
+          "cpuSubmitMedianMs": 2,
+          "gpuMedianMs": 13.037447,
+          "gpuSamples": 70,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1382,
+              777
+            ],
+            "pixelRatio": 0.72,
+            "firstRenderMs": 324.39999997615814,
+            "firstSubmitMs": 218.5,
+            "initMs": 9.799999952316284,
+            "assetsReadyMs": 87.79999995231628,
+            "architectureReadyMs": 482.89999997615814,
+            "environmentReadyMs": 484,
+            "cameraMode": "WALKING_VIEW",
+            "pose": {
+              "position": [
+                12.6,
+                1.3786490273475644,
+                -50.7
+              ],
+              "yaw": 0.0949517063427563,
+              "pitch": 0.11314059443029267
+            },
+            "fov": 62,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 64,
+            "triangles": 108305,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "low",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        },
+        {
+          "samples": 69,
+          "durationMs": 2300.0000000000005,
+          "medianMs": 33.30000000000018,
+          "p95Ms": 33.600000000000364,
+          "p99Ms": 33.69999999999982,
+          "fpsFromMedian": 30.030030030029867,
+          "lowOnePercentFps": 29.673590504451198,
+          "over33msPercent": 72.46376811594203,
+          "cpuSubmitMedianMs": 2.0999999046325684,
+          "gpuMedianMs": 15.664895,
+          "gpuSamples": 69,
+          "gpuDisjoint": false,
+          "end": {
+            "backend": "WebGL 2",
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "res": [
+              1382,
+              777
+            ],
+            "pixelRatio": 0.72,
+            "firstRenderMs": 324.39999997615814,
+            "firstSubmitMs": 218.5,
+            "initMs": 9.799999952316284,
+            "assetsReadyMs": 87.79999995231628,
+            "architectureReadyMs": 482.89999997615814,
+            "environmentReadyMs": 484,
+            "cameraMode": "WALKING_VIEW",
+            "pose": {
+              "position": [
+                12.6,
+                1.3786490273475644,
+                -50.7
+              ],
+              "yaw": 0.0949517063427563,
+              "pitch": 0.11314059443029267
+            },
+            "fov": 62,
+            "mode": "C",
+            "skyArt": "original",
+            "lighting": "l2",
+            "localLights": 6,
+            "audio": {
+              "playing": false,
+              "startupMs": null,
+              "pcmBytes": 0
+            },
+            "marks": 0,
+            "passed": 0,
+            "dialog": false,
+            "circles": {
+              "visibleIds": [],
+              "completedIds": [],
+              "style": "rosette",
+              "triangles": 0,
+              "accents": 0,
+              "textureBytes": 0
+            },
+            "drawCalls": 64,
+            "triangles": 108305,
+            "panoramaMiB": 42.666666666666664,
+            "motion": {
+              "time": 0,
+              "playing": false,
+              "animatedBatches": 70,
+              "animatedMaterials": 4,
+              "attributeBytes": 220584
+            },
+            "quality": "low",
+            "contextLost": false,
+            "gpuTimerAvailable": true
+          }
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

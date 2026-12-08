@@ -9,7 +9,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 6 REFINEMENT.** Gate 5 passed the final three audio checks, and the instructor merged PR #6 at `ef5c6ec04bd1e936fdc341ae192ac7e1438ebf63`. The instructor passed thirteen of fifteen synthetic-demo checks at `4297c5a` and approved the Phase 6 refinements on 2026-12-08 (Asia/Taipei). Remove the provisional video mode, add terrain-conforming circles, relocate Q01 on the existing descent and fix the delayed replacement race. Preserve the accepted Phase 5 world and Phase 6 learning behavior. Use `feature/phase-6-education` and update the existing draft PR #7. Stop for the refinement review. Production release, deployment, actual assignments and Phase 7 require separate authorization.
+**CURRENT SCOPE — PHASE 7 RELEASE CANDIDATE.** The instructor passed all ten final Gate 6 checks at `8f71846`. PR #7 merged at `64eaf585e0d5ad5baf97590a851a8cb657c799af`. Work on `feature/phase-7-release-candidate` from that merge. Establish a matched performance baseline, keep only evidence-backed runtime changes, verify the accepted world and learning workflows, and prepare a reproducible local v1.0.0 candidate and draft PR. Stop at Gate 7. Release, tag, visibility, license, deployment and real course publication require separate instructor authorization. [Decisions D39–D41](docs/decision-log.md)
+
+The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
 The instructor's explicit current-turn scope and approvals determine what may be done. Later phase authorization must be specific; do not treat merge, a successful test, or an earlier proposal as permission to advance. Record confirmed decisions and phase changes in `docs/decision-log.md` (and propose any necessary Plan/AGENTS gate updates for review). If instructions conflict, prioritize explicit instructor-approved scope, safety, licensing and preservation of existing work. Pause only the blocked portion and continue safe independent tasks where useful.
 
@@ -97,7 +99,7 @@ Measure performance before/after changes using an agreed repeatable scenario: ha
 
 For every phase report, record commands actually executed, exit status/results, files changed, artifacts and paths, exact commit(s), and limitations. Use UTC or explicit timezone for timestamps. Mark manual/instructor tests as pending until actual feedback. Record review decisions faithfully; never assert human approval without evidence.
 
-## 8. Future packaging/release guardrails
+## 8. Packaging and release guardrails
 
 Only when Phase 7 is authorized, create a clean static runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Document Apache HTTPS deployment, teacher unit-first/manifest-last update, rollback and supported browsers.
 
@@ -114,9 +116,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 6 checklist
+## 10. Phase 7 checklist
 
-- Verify reference revisions and component rights. Use only synthetic data in tests, preserve the Maze editor operational workflow and ship only the empty public manifest.
-- Verify the validator, CLI, loader, session, input locking, Form gate and pure art. Verify five reachable markers, circle visibility and state, the unchanged painting composition and delayed replacement in Chrome and Edge. Confirm assets and geography against the merged Gate 5 build.
-- Keep the first Phase 6 evidence and record refinement screenshots, timings, actual limitations and the Traditional Chinese instructor retest separately. Update the existing draft PR #7 and stop at the refinement review.
+- Freeze the merged Gate 6 baseline and use matched browser and hardware settings. Keep accepted camera, artwork, quality, audio, navigation and educational behavior, including Form access in each completed question dialog.
+- Verify assets, raw geographic data, attribution, unit/contract/browser regressions, extended stability, matched images and extracted static serving. Use synthetic fixtures in automation and record prior instructor checks separately.
+- Build the candidate ZIP twice from clean stages, inspect entries and verify SHA-256 of the actual bytes. Keep artifacts ignored, update the Traditional Chinese handoff and open a draft PR for Gate 7.
 

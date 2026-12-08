@@ -1,0 +1,70 @@
+{
+  "frozenRevision": "64eaf585e0d5ad5baf97590a851a8cb657c799af",
+  "baseline": {
+    "browser-review": [
+      "chrome 158.0.8127.108 passed browser regression",
+      "msedge 158.0.4370.61 passed browser regression"
+    ],
+    "architecture-review": [
+      "chrome 158.0.8127.108 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))",
+      "msedge 158.0.4370.61 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))"
+    ],
+    "environment-review": [
+      "chrome 158.0.8127.108 passed environment regression",
+      "msedge 158.0.4370.61 passed environment regression"
+    ],
+    "phase-5.4-review": [
+      "chrome 158.0.8127.108 passed terrain loading, material fallback, cypress collision and TSL rendering",
+      "msedge 158.0.4370.61 passed terrain loading, material fallback, cypress collision and TSL rendering"
+    ],
+    "phase-5-final-review": [
+      "chrome 158.0.8127.108 passed lighting, motion, sound, controls, direction and TSL checks",
+      "msedge 158.0.4370.61 passed lighting, motion, sound, controls, direction and TSL checks"
+    ],
+    "phase-6-review": [
+      "chrome 158.0.8127.108 passed the Phase 6 student workflows and experimental rendering paths",
+      "msedge 158.0.4370.61 passed the Phase 6 student workflows and experimental rendering paths"
+    ],
+    "phase-6-refinement": [
+      "chrome 158.0.8127.108 passed the four- and five-question dialog Form workflows",
+      "chrome 158.0.8127.108 passed magic circles, replacement races, reduced motion and TSL paths",
+      "msedge 158.0.4370.61 passed the four- and five-question dialog Form workflows",
+      "msedge 158.0.4370.61 passed magic circles, replacement races, reduced motion and TSL paths"
+    ]
+  },
+  "extractedCandidate": {
+    "browser-review": [
+      "chrome 158.0.8127.108 passed browser regression",
+      "msedge 158.0.4370.61 passed browser regression"
+    ],
+    "architecture-review": [
+      "chrome 158.0.8127.108 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))",
+      "msedge 158.0.4370.61 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))"
+    ],
+    "environment-review": [
+      "chrome 158.0.8127.108 passed environment regression",
+      "msedge 158.0.4370.61 passed environment regression"
+    ],
+    "phase-5.4-review": [
+      "chrome 158.0.8127.108 passed terrain loading, material fallback, cypress collision and TSL rendering",
+      "msedge 158.0.4370.61 passed terrain loading, material fallback, cypress collision and TSL rendering"
+    ],
+    "phase-5-final-review": [
+      "chrome 158.0.8127.108 passed lighting, motion, sound, controls, direction and TSL checks",
+      "msedge 158.0.4370.61 passed lighting, motion, sound, controls, direction and TSL checks"
+    ],
+    "phase-6-review": [
+      "chrome 158.0.8127.108 passed the Phase 6 student workflows and experimental rendering paths",
+      "msedge 158.0.4370.61 passed the Phase 6 student workflows and experimental rendering paths"
+    ],
+    "phase-6-refinement": [
+      "chrome 158.0.8127.108 passed the four- and five-question dialog Form workflows",
+      "chrome 158.0.8127.108 passed magic circles, replacement races, reduced motion and TSL paths",
+      "msedge 158.0.4370.61 passed the four- and five-question dialog Form workflows",
+      "msedge 158.0.4370.61 passed magic circles, replacement races, reduced motion and TSL paths"
+    ]
+  },
+  "unitChecks": 83,
+  "geographicChecks": 4,
+  "assignmentParityCases": 92
+}

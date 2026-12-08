@@ -1,0 +1,940 @@
+{
+  "channel": "msedge",
+  "browserVersion": "158.0.4370.61",
+  "platform": "win32",
+  "platformRelease": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "gpuDevices": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.9818"
+    }
+  ],
+  "graphicsFeatures": {
+    "2d_canvas": "enabled",
+    "direct_rendering_display_compositor": "disabled_off_ok",
+    "gpu_compositing": "enabled",
+    "multiple_raster_threads": "enabled_on",
+    "opengl": "enabled_on",
+    "rasterization": "enabled",
+    "skia_graphite": "disabled_off",
+    "trees_in_viz": "disabled_off",
+    "video_decode": "enabled",
+    "video_encode": "enabled",
+    "webgl": "enabled",
+    "webgpu": "enabled",
+    "webnn": "disabled_off"
+  },
+  "headed": true,
+  "viewport": {
+    "width": 800,
+    "height": 850
+  },
+  "dpr": 1,
+  "elapsedMs": 643578,
+  "startedAt": "2026-12-08T01:50:53.701Z",
+  "input": "held W and optional Shift with waypoint steering",
+  "audit": {
+    "units": {
+      "S01": 3,
+      "S02": 3
+    },
+    "ordinaryMetres": 1302.293440000003,
+    "acceleratedMetres": 1306.40979,
+    "pathMetres": 2608.703230000003,
+    "recoveredKeys": 4,
+    "dialogs": 33,
+    "retries": 6,
+    "restores": 12,
+    "rotations": 6,
+    "failedRequests": 6,
+    "cancelledRequests": 6,
+    "artCycles": 6,
+    "soundCycles": 6,
+    "fullscreen": 6,
+    "cleanViews": 6,
+    "nativeVisibility": 0,
+    "simulatedVisibility": 6
+  },
+  "measurements": [
+    {
+      "elapsedMs": 124648,
+      "operation": "cycle-complete",
+      "cycle": 0,
+      "audit": {
+        "units": {
+          "S01": 1,
+          "S02": 0
+        },
+        "ordinaryMetres": 434.14164000000153,
+        "acceleratedMetres": 0,
+        "pathMetres": 434.14164000000153,
+        "recoveredKeys": 1,
+        "dialogs": 5,
+        "retries": 1,
+        "restores": 2,
+        "rotations": 1,
+        "failedRequests": 1,
+        "cancelledRequests": 1,
+        "artCycles": 1,
+        "soundCycles": 1,
+        "fullscreen": 1,
+        "cleanViews": 1,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 1
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.63,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S01",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "questionId": null,
+        "passedCount": 4,
+        "total": 4,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "review",
+      "contextLost": false,
+      "res": [
+        799,
+        849
+      ],
+      "drawCalls": 130,
+      "triangles": 205046,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 165,
+      "visible": true,
+      "heap": {
+        "usedSize": 15649704,
+        "totalSize": 30007296,
+        "embedderHeapUsedSize": 5854704,
+        "backingStorageSize": 10084326
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 691,
+        "jsEventListeners": 77
+      }
+    },
+    {
+      "elapsedMs": 211398,
+      "operation": "cycle-complete",
+      "cycle": 1,
+      "audit": {
+        "units": {
+          "S01": 1,
+          "S02": 1
+        },
+        "ordinaryMetres": 434.14164000000153,
+        "acceleratedMetres": 435.7536000000004,
+        "pathMetres": 869.8952400000019,
+        "recoveredKeys": 3,
+        "dialogs": 11,
+        "retries": 2,
+        "restores": 4,
+        "rotations": 2,
+        "failedRequests": 2,
+        "cancelledRequests": 2,
+        "artCycles": 2,
+        "soundCycles": 2,
+        "fullscreen": 2,
+        "cleanViews": 2,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 2
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.29,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S02",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "questionId": null,
+        "passedCount": 5,
+        "total": 5,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "low",
+      "contextLost": false,
+      "res": [
+        575,
+        611
+      ],
+      "drawCalls": 130,
+      "triangles": 171799,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 166,
+      "visible": true,
+      "heap": {
+        "usedSize": 10760824,
+        "totalSize": 14802944,
+        "embedderHeapUsedSize": 4407328,
+        "backingStorageSize": 10084288
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 693,
+        "jsEventListeners": 77
+      }
+    },
+    {
+      "elapsedMs": 333626,
+      "operation": "cycle-complete",
+      "cycle": 2,
+      "audit": {
+        "units": {
+          "S01": 2,
+          "S02": 1
+        },
+        "ordinaryMetres": 867.9633200000019,
+        "acceleratedMetres": 435.7536000000004,
+        "pathMetres": 1303.7169200000021,
+        "recoveredKeys": 3,
+        "dialogs": 16,
+        "retries": 3,
+        "restores": 6,
+        "rotations": 3,
+        "failedRequests": 3,
+        "cancelledRequests": 3,
+        "artCycles": 3,
+        "soundCycles": 3,
+        "fullscreen": 3,
+        "cleanViews": 3,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 3
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.63,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S01",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "questionId": null,
+        "passedCount": 4,
+        "total": 4,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "review",
+      "contextLost": false,
+      "res": [
+        799,
+        849
+      ],
+      "drawCalls": 130,
+      "triangles": 205046,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 165,
+      "visible": true,
+      "heap": {
+        "usedSize": 10872968,
+        "totalSize": 16637952,
+        "embedderHeapUsedSize": 3549624,
+        "backingStorageSize": 10083983
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 691,
+        "jsEventListeners": 77
+      }
+    },
+    {
+      "elapsedMs": 418630,
+      "operation": "cycle-complete",
+      "cycle": 3,
+      "audit": {
+        "units": {
+          "S01": 2,
+          "S02": 2
+        },
+        "ordinaryMetres": 867.9633200000019,
+        "acceleratedMetres": 871.9803000000006,
+        "pathMetres": 1739.943620000002,
+        "recoveredKeys": 3,
+        "dialogs": 22,
+        "retries": 4,
+        "restores": 8,
+        "rotations": 4,
+        "failedRequests": 4,
+        "cancelledRequests": 4,
+        "artCycles": 4,
+        "soundCycles": 4,
+        "fullscreen": 4,
+        "cleanViews": 4,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 4
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.29,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S02",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "questionId": null,
+        "passedCount": 5,
+        "total": 5,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "low",
+      "contextLost": false,
+      "res": [
+        575,
+        611
+      ],
+      "drawCalls": 130,
+      "triangles": 171799,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 166,
+      "visible": true,
+      "heap": {
+        "usedSize": 11182636,
+        "totalSize": 14278656,
+        "embedderHeapUsedSize": 4195320,
+        "backingStorageSize": 10084161
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 693,
+        "jsEventListeners": 77
+      }
+    },
+    {
+      "elapsedMs": 542178,
+      "operation": "cycle-complete",
+      "cycle": 4,
+      "audit": {
+        "units": {
+          "S01": 3,
+          "S02": 2
+        },
+        "ordinaryMetres": 1302.293440000003,
+        "acceleratedMetres": 871.9803000000006,
+        "pathMetres": 2174.2737400000033,
+        "recoveredKeys": 3,
+        "dialogs": 27,
+        "retries": 5,
+        "restores": 10,
+        "rotations": 5,
+        "failedRequests": 5,
+        "cancelledRequests": 5,
+        "artCycles": 5,
+        "soundCycles": 5,
+        "fullscreen": 5,
+        "cleanViews": 5,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 5
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.63,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S01",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "questionId": null,
+        "passedCount": 4,
+        "total": 4,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "review",
+      "contextLost": false,
+      "res": [
+        799,
+        849
+      ],
+      "drawCalls": 130,
+      "triangles": 205046,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 165,
+      "visible": true,
+      "heap": {
+        "usedSize": 11698736,
+        "totalSize": 17424384,
+        "embedderHeapUsedSize": 3186272,
+        "backingStorageSize": 10083983
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 691,
+        "jsEventListeners": 77
+      }
+    },
+    {
+      "elapsedMs": 628157,
+      "operation": "cycle-complete",
+      "cycle": 5,
+      "audit": {
+        "units": {
+          "S01": 3,
+          "S02": 3
+        },
+        "ordinaryMetres": 1302.293440000003,
+        "acceleratedMetres": 1306.40979,
+        "pathMetres": 2608.703230000003,
+        "recoveredKeys": 4,
+        "dialogs": 33,
+        "retries": 6,
+        "restores": 12,
+        "rotations": 6,
+        "failedRequests": 6,
+        "cancelledRequests": 6,
+        "artCycles": 6,
+        "soundCycles": 6,
+        "fullscreen": 6,
+        "cleanViews": 6,
+        "nativeVisibility": 0,
+        "simulatedVisibility": 6
+      },
+      "audio": {
+        "enabled": true,
+        "volume": 0.29,
+        "visible": true,
+        "suspended": false,
+        "playing": true,
+        "status": "playing",
+        "ambienceSources": 1,
+        "audioAssetBytes": 0,
+        "generatedPCMBytes": 1536000,
+        "startupMs": 66.89999997615814
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "learning": {
+        "mode": "practice",
+        "listStatus": "ready",
+        "availableUnits": 2,
+        "loadedAt": 1316.1999999284744,
+        "busy": false,
+        "pendingPractice": false,
+        "unitId": "S02",
+        "demo": false,
+        "activeIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05"
+        ],
+        "questionId": null,
+        "passedCount": 5,
+        "total": 5,
+        "formEligible": true,
+        "modalOpen": false
+      },
+      "quality": "low",
+      "contextLost": false,
+      "res": [
+        575,
+        611
+      ],
+      "drawCalls": 130,
+      "triangles": 171799,
+      "webGL": {
+        "Texture": {
+          "created": 86,
+          "deleted": 1,
+          "live": 85,
+          "peak": 85
+        },
+        "Buffer": {
+          "created": 545,
+          "deleted": 0,
+          "live": 545,
+          "peak": 545
+        },
+        "Program": {
+          "created": 25,
+          "deleted": 3,
+          "live": 22,
+          "peak": 22
+        },
+        "VertexArray": {
+          "created": 180,
+          "deleted": 5,
+          "live": 175,
+          "peak": 175
+        },
+        "Framebuffer": {
+          "created": 3,
+          "deleted": 0,
+          "live": 3,
+          "peak": 3
+        },
+        "Renderbuffer": {
+          "created": 0,
+          "deleted": 0,
+          "live": 0,
+          "peak": 0
+        }
+      },
+      "audioAllocations": {
+        "buffers": 1,
+        "sources": 1
+      },
+      "liveNodes": 166,
+      "visible": true,
+      "heap": {
+        "usedSize": 11277376,
+        "totalSize": 14278656,
+        "embedderHeapUsedSize": 4293512,
+        "backingStorageSize": 10084161
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 693,
+        "jsEventListeners": 77
+      }
+    }
+  ],
+  "observations": [
+    {
+      "t": 18.899999976158142,
+      "hidden": false,
+      "cause": "initial"
+    },
+    {
+      "t": 4393.5,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 4431.399999976158,
+      "hidden": false,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 127921.5,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 127944.79999995232,
+      "hidden": false,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 214812.29999995232,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 214847.5,
+      "hidden": false,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 336907,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 336942,
+      "hidden": false,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 422462.89999997616,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 422499.59999990463,
+      "hidden": false,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 545971,
+      "hidden": true,
+      "cause": "visibilitychange"
+    },
+    {
+      "t": 545999.8999999762,
+      "hidden": false,
+      "cause": "visibilitychange"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "external": [],
+  "failure": "page.waitForFunction: Timeout 15000ms exceeded."
+}

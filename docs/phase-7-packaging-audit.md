@@ -1,0 +1,43 @@
+# Phase 7 packaging audit
+
+The v1.0.0-rc1 website is an ordinary static ZIP. Its root contains `index.html`, both inspectors, `assets/`, `src/`, `vendor/`, `assignments/manifest.json`, and `THIRD_PARTY_NOTICES.txt`. The assignments directory contains only the public bootstrap manifest with `schemaVersion: 1` and `units: []`. The archive uses an explicit runtime list and a fresh build, so the development `dist/` and private coursework directories stay outside the packaging input. [Runtime inventory and per-file SHA-256](evidence/phase-7/packaging-inventory.json)
+
+| Artifact and inventory | Verified value |
+| --- | --- |
+| Local archive | `.release-artifacts/into-the-paintings-v1.0.0-rc1-web.zip` |
+| Exact ZIP size | 4,867,592 bytes |
+| ZIP SHA-256 | `0ac4fc6463086f84d6e67e0cb275c15da7d0ba3d31058002503c301dcfba2318` |
+| Checksum and inventory | `.release-artifacts/SHA256SUMS.txt` and `.release-artifacts/runtime-inventory.json` |
+| Uncompressed static files | 86 files, 10,780,421 bytes |
+| Packaging environment | Windows 11 x64, build 26300, Node.js 24.14.0, npm 11.21.1, Python 3.14.3 with zlib-ng runtime 1.3.1 |
+
+## Reproduce and verify
+
+```powershell
+npm.cmd ci
+npm.cmd run package
+Get-FileHash -Algorithm SHA256 -LiteralPath '.release-artifacts/into-the-paintings-v1.0.0-rc1-web.zip'
+Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt'
+```
+
+Packaging uses Node.js 22 or newer and Python 3.10 or newer. The packager uses `python` on Windows and `python3` elsewhere. Set `PAINTINGS_PYTHON` to select a different interpreter. Python's standard-library ZIP support is used at build time. [Node entry point](../scripts/package.mjs) · [ZIP writer and read-back checks](../scripts/package_zip.py)
+
+Each command builds a new staged tree and checks the exact installed Three.js version, the empty manifest, and the source hashes of all material maps it copies. ZIP entries are sorted by path, use forward slashes, and carry a fixed 1980-01-01 00:00:00 timestamp and a regular-file mode of 0644. The writer uses DEFLATE level 9 and then reopens the archive to check paths, lengths, modes, CRCs and each SHA-256 against staging. The Node entry point checks the resulting ZIP and checksum file again at the final local paths.
+
+Two independent packaging runs matched every staged path, size and SHA-256, the archive size and all ZIP bytes. A separate Unicode/space source copy also produced the exact same archive. These results apply to identical input bytes with the tested compression toolchain. Line endings in an independently checked out source tree and changes in the compression library can affect the ZIP bytes.
+
+Negative checks rejected six path sets covering a leading slash, `..`, a drive-qualified path, backslashes, duplicates and case collisions. Separate checks rejected an extra file in staging and a populated staging manifest before a ZIP was written. A normal build pointed at a disposable populated assignments directory rejected the extra file and preserved the fixture. That guard remains in the normal development build.
+
+An independent extraction of the actual ZIP into `.review-output/phase-7/archive-clean/` verified all 86 extracted file sizes and SHA-256 hashes and confirmed the empty assignments directory contents. The source runtime list excludes authoring files, raw geographic records, caches, packages, tests, regression images and coursework. [Release-candidate execution results](phase-7-release-candidate.md)
+
+## Baseline and runtime content
+
+The merged Gate 6 reference `64eaf585e0d5ad5baf97590a851a8cb657c799af` staged 85 files and 10,780,304 bytes. The RC adds the 1,301-byte notice. One manifest and eight education source/style files differ in raw hashes solely because the baseline copy uses CRLF where the candidate inputs use LF, accounting for 1,184 fewer bytes. These nine files match after newline normalization and all other shared files match byte-for-byte. The far ridge profile, accepted visual assets, and vendored Three.js are among the byte-identical files. [Baseline performance and build](phase-7-performance-baseline.md)
+
+Three.js remains `0.187.0`. All nine vendored entries matched the installed locked package byte-for-byte, including the four runtime modules, four addon files and the upstream MIT license. Playwright Core `1.65.2` is a development-only dependency and contributes zero archive entries. The archive notice retains the IGN product, producer, revision date, extraction date, transformation and Open Licence 2.0 reference. The runtime references MoMA by link to its collection record. [Dependency locks](../package-lock.json) · [Third-party notices](../THIRD_PARTY_NOTICES.txt) · [Geographic provenance](phase-2-geographic-data.md)
+
+## Portability checks
+
+In an isolated C: path containing `外部 工作目錄/作品 中文副本`, the sibling working directory `執行 命令` ran `npm.cmd --prefix <copy> ci --offline --cache <cache>`, `npm.cmd --prefix <copy> run build`, `npm.cmd --prefix <copy> run package`, and the copied offline assignment validator. Direct `node` invocations of the copied build and package scripts from that sibling directory reproduced the same ZIP hash. The validator passed for both the empty generated manifest and a separate UTF-8 synthetic export with v1 four-question and v2 five-question units. The loopback static server passed eight MIME checks at HTTP root and at the three-level course mount. Both mounts returned the empty manifest on GET and 404 for a missing assignment. [Deployment and physical-drive results](deployment.md)
+
+An isolated path with Unicode and spaces on D: repeated offline npm installation, build, validation and package from a sibling working directory and matched the C: ZIP checksum. Windows reported drive D: on disk 0 and C: on disk 1. A separate serving check passed the nested mount, the empty manifest, six MIME types and a missing-unit response. The disposable D: copy was then removed. [Cross-drive results](evidence/phase-7/cross-drive.json)
