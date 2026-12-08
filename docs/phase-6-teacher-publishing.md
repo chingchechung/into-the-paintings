@@ -1,38 +1,34 @@
-# Teacher assignment publishing
+# 教師課程發布
 
-Keep using the existing offline Engineering Maze Lab editor. From the Maze Lab checkout, run the command below. Phase 6 reads the editor's normal UTF-8 public exports. The editor and private draft formats stay in that project. [Maze Lab editor guide at the verified revision](https://github.com/chingchechung/ece_hw_webproject/blob/70cc35d9ce828bcd5357f16fe85f303aa2d30cd9/docs/assignment-editor-guide.md) · [Contract compatibility](phase-6-assignment-compatibility.md)
+沿用 Engineering Maze Lab 的 Python Assignment Editor。請在 Maze Lab 自己的專案根目錄啟動，並把編輯草稿和備份保存在私下目錄。 [既有編輯器指南](https://github.com/chingchechung/ece_hw_webproject/blob/70cc35d9ce828bcd5357f16fe85f303aa2d30cd9/docs/assignment-editor-guide.md) · [作業格式相容性](phase-6-assignment-compatibility.md)
 
 ```powershell
 py -3.12 tools\assignment_editor.py
 ```
 
-## Prepare public exports
+## 私下準備與驗證
 
-1. Open or create your draft in the editor. Keep drafts, notes and backups in a private local folder outside all served directories.
-2. Select a unit from S01–S12 and choose four or five questions. Enter the question video, explanation video, Form URL, options and accepted answer labels. Check the question and option counts and allowed URL formats for its assignment version.
-3. Choose **Validate Unit**. Correct any problems, then choose **Export Selected Unit JSON** to write the corresponding `Sxx.json` to a separate local export folder.
-4. Select **Allow Play** for each intended unit and choose **Export Public Manifest JSON**. Export the manifest to the same folder as the approved unit files. Ensure a choice or question disabled in the draft is absent from the exported unit. Review only the files intended for publication.
-5. From the Into the Paintings repository, run the read-only validator against the exported manifest. It checks each listed companion file, its exact filename and ID, and the agreement between the two normalized titles. An individual `Sxx.json` can also be supplied. The validator checks format and syntax without contacting video or Form providers.
+1. 準備 S01–S12 中要發布的單元，每個單元有四題或五題。確定題文、問題影片、解析影片、Google Form、選項與接受的答案都正確。
+2. 用 **Validate Unit** 檢查，再用 **Export Selected Unit JSON** 匯出獲准的 `Sxx.json`，保存在獨立的匯出資料夾。
+3. 在編輯器為要公開的單元選取 **Allow Play**，執行 **Export Public Manifest JSON**。把 `manifest.json` 匯出到同一資料夾。
+4. 在 Into the Paintings 原始碼專案根目錄執行離線 CLI。它會檢查清單、列出的檔名與單元 ID，以及正規化後的標題。可以另指定一個 `Sxx.json` 單獨驗證。
 
 ```powershell
-$assignmentExport = Read-Host 'Path to the local export directory'
-py -3 tools\validate_assignments.py (Join-Path $assignmentExport 'manifest.json')
+$assignmentExport = Read-Host '請輸入本機匯出資料夾'
+py -3 -X utf8 tools\validate_assignments.py (Join-Path $assignmentExport 'manifest.json')
 ```
 
-The application uses the public exports directly. Compatibility is examined with synthetic exports. Verification with actual course files remains pending private testing authorized by the instructor. [Compatibility results](phase-6-assignment-compatibility.md)
+教師已在 Gate 6 實際開啟自備的教材、影片和表單。離線驗證只檢查檔案及網址格式，實際 Google Forms 提交仍由教師私下驗收。 [Gate 6 決策](decision-log.md)
 
-## Publish manually when separately authorized
+## 放置至獨立網站目錄
 
-The site loads `assignments/manifest.json` relative to its own directory. Serve it and each listed unit as static UTF-8 JSON. An installation under a path such as `/course/digital-electronics/into-the-paintings/` uses the same relative structure. Make a private backup of the previous matching unit files and manifest before an authorized update.
+1. 使用經驗證的候選 ZIP，解壓到新的網站目錄。從網站根目錄可直接看到 `index.html` 與 `assignments/`。 [Windows 本機與 Apache 操作](deployment.md)
+2. 先把獲准的 `Sxx.json` 檔複製或上傳到網站的 `assignments/`。檢查 UTF-8、大小寫與 HTTP 回應。
+3. 最後才複製或上傳配對的 `manifest.json`。開啟網站，在 **Digital Electronics** 按 **Refresh list**，確認預期單元可開始。現有的記憶體作答進度可繼續，新的嘗試會重新核對清單與單元。
+4. 手動更新時維持同一順序。若現有單元改名，縮短單元檔與清單發布的間隔。若需要復原，可切回上一個已驗證的網站目錄，或用獨立備份先恢復舊單元檔，再恢復相配的清單。
 
-1. Upload the approved unit files first under `assignments/`. Use their exact `Sxx.json` filenames. Verify the uploaded paths, responses and content against the validated export.
-2. Replace `assignments/manifest.json` last. In the world, open **Digital Electronics**, use **Refresh list** and verify the expected assignment titles. Existing in-memory attempts can continue. A new attempt requires the list entry and fetched unit to match.
-3. If a newly listed unit cannot be opened, inspect the HTTP status, the pair's filename and normalized title, and the server path. For rollback, restore the previously verified unit files first and their matching manifest last. When replacing an already listed unit and changing its title, minimize the time between unit and manifest updates because interim mismatches reject new loads.
+開發用 `dist/` 與乾淨候選 ZIP 都以空白清單開始。解壓新版本覆蓋舊站可能寫掉原清單，請先解壓到不同目錄，再手動放置此次要公開的資料。開發專案、ZIP 與 Git 中只放空白清單。
 
-The tracked manifest and the default build manifest are intentionally empty. Keep real exports and drafts outside Git and outside the default build directory. When upgrading a school installation, preserve the live `assignments/` directory and exclude it from the application copy. Otherwise the empty bootstrap manifest would hide the live course list. Phase 6 supplies the manual workflow and makes no school deployment or course publication. [Build behavior](../scripts/build.mjs)
+## 公開範圍與表單
 
-## Public files and course submissions
-
-Published assignment JSON and its accepted answer labels are publicly readable to anyone who can fetch them. The manifest is a discovery list. Removing an entry hides it from the selector while the uploaded file can still be requested directly. Remove the retired JSON from the public directory when appropriate. Previously downloaded copies cannot be recalled. Keep real unpublished coursework, retained disabled questions or choices, notes, credentials, backups, raw geography and fixtures out of public files.
-
-This world supports practice. Google Forms handles submissions externally. The world has no student database, grade record or verification of attendance, submitted Forms or watched videos. [Student workflow](phase-6-learning-workflow.md)
+`manifest.json` 決定網站選單能找到哪些作業。伺服器上仍存在的 JSON 可以被直接讀取，從清單刪除項目後也一樣。停用的單元請一併從公開目錄撤下；下載過的複本無法收回。公開 JSON 包含可被檢視的答案，這個世界用於練習。Google Forms 自行接收提交；世界只依作答進度提供入口，並不收集成績或檢查表單是否已經提交。 [學生流程](phase-6-learning-workflow.md)

@@ -1,0 +1,136 @@
+{
+  "archiveSha256": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+  "mount": "/course/digital-electronics/into-the-paintings/",
+  "archiveRoot": ".review-output/phase-7-refinement/verified/rc2-extracted",
+  "suites": [
+    {
+      "script": "tests/browser-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "browser regression"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "browser regression"
+          ]
+        }
+      }
+    },
+    {
+      "script": "tests/architecture-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "architecture browser regression (Native WebGPU, WebGL 2 (TSL))"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "architecture browser regression (Native WebGPU, WebGL 2 (TSL))"
+          ]
+        }
+      }
+    },
+    {
+      "script": "tests/environment-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "environment regression"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "environment regression"
+          ]
+        }
+      }
+    },
+    {
+      "script": "tests/phase-5.4-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "terrain loading, material fallback, cypress collision and TSL rendering"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "terrain loading, material fallback, cypress collision and TSL rendering"
+          ]
+        }
+      }
+    },
+    {
+      "script": "tests/phase-5-final-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "lighting, motion, sound, controls, direction and TSL checks"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "lighting, motion, sound, controls, direction and TSL checks"
+          ]
+        }
+      }
+    },
+    {
+      "script": "tests/phase-6-review.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "the Phase 6 student workflows and experimental rendering paths"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "the Phase 6 student workflows and experimental rendering paths"
+          ]
+        }
+      },
+      "paintingBaseline": ".review-output/phase-7-refinement/rc1-extracted"
+    },
+    {
+      "script": "tests/phase-6-refinement.mjs",
+      "exitCode": 0,
+      "browsers": {
+        "chrome": {
+          "version": "158.0.8127.108",
+          "passed": [
+            "the four- and five-question dialog Form workflows",
+            "magic circles, replacement races, reduced motion and TSL paths"
+          ]
+        },
+        "msedge": {
+          "version": "158.0.4370.61",
+          "passed": [
+            "the four- and five-question dialog Form workflows",
+            "magic circles, replacement races, reduced motion and TSL paths"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -10,9 +10,9 @@ npm.cmd ci
 npm.cmd run dev
 ```
 
-At startup, **C Hybrid** is selected and the player stands at **Original Painting View**. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the painting lens, starting pose and orientation and clears held input. Open the prototype at [localhost:8080](http://localhost:8080/).
+The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8080](http://localhost:8080/).
 
-The **A Authored texture** and **B Procedural shader** controls remain available. **Settings** offers the fixed 1250 × 1000 frame, independent sky and environment motion, quality and optional diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them.
+The bottom toolbar contains **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode.
 
 The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8080/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8080/?frame=painting&motion=off) for direct visual comparison.
 
@@ -23,7 +23,15 @@ npm.cmd run build
 npm.cmd run serve -- 8080 /review/sky/
 ```
 
-Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and the license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Builds overwrite the current files and leave unrelated files under `dist/` alone. Run the build again after source changes. No CDN is needed by the study. The **Original at MoMA** link opens the museum in a separate tab.
+Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and their license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The **Original at MoMA** link opens the museum in a separate tab.
+
+## Build the v1.0.0 website archive
+
+```powershell
+npm.cmd run package
+```
+
+With Python 3.10 or later, this command writes `into-the-paintings-v1.0.0-web.zip`, its checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. The instructor accepted RC2 after deploying and testing it on the university website. The v1.0.0 ZIP is byte-identical to that candidate. GitHub publication follows the instructor's confirmation that PR #8 has been merged. [Release verification](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
 ## Local geographic research data
 
@@ -41,7 +49,7 @@ Run `npm.cmd test`, `npm.cmd run test:geography` and `npm.cmd run test:browser` 
 
 ## Digital Electronics practice
 
-Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows and glowing ground circles. Q01 is 10 m down the starting road. Approach a circle and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing every active question unlocks the Form for a published unit. Demo completion stays within the world.
+Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows and glowing ground circles. Q01 is 10 m down the starting road. Approach a circle and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing all active questions in any order immediately unlocks the published unit's Form in the current dialog. It is also available when reviewing any question and in the assignment menu. Demo completion stays within the world.
 
 **Pure art exploration** hides the learning markers and retains the practice attempt. Question and explanation videos are available from their World practice dialogs. The published JSON contains answers and is suited to practice. The existing Maze Lab Python editor exports the same unit files and manifest. Stage and validate exports separately from the development build. [Student workflow](docs/phase-6-learning-workflow.md) · [Teacher publishing](docs/phase-6-teacher-publishing.md) · [Gate 6 retest](docs/phase-6-instructor-review.md)
 

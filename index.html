@@ -38,86 +38,77 @@
     <div class="control-area" data-interface>
       <p class="movement-hint">Drag to look <span aria-hidden="true">·</span> WASD / Arrows to walk <span aria-hidden="true">·</span> Hold Shift to speed up</p>
       <div class="dock">
-        <div class="sky-modes" role="group" aria-label="Sky approach">
-          <button type="button" data-sky="A" aria-pressed="false"><span class="letter">A</span> Authored texture</button>
-          <button type="button" data-sky="B" aria-pressed="false"><span class="letter">B</span> Procedural shader</button>
-          <button type="button" data-sky="C" aria-pressed="true"><span class="letter">C</span> Hybrid</button>
-        </div>
-        <div class="view-tools">
-          <button type="button" id="restore">Original Painting View</button>
-          <label class="sr-only" for="viewpoint">Viewpoint</label>
-          <select id="viewpoint" aria-label="Viewpoint"></select>
-          <details id="learning" class="learning" name="world-controls">
-            <summary>Digital Electronics <span id="learning-chip" hidden></span></summary>
-            <section class="learning-panel" aria-label="Digital Electronics">
-              <label for="learning-mode">Learning mode</label>
-              <select id="learning-mode">
-                <option value="practice">World practice</option>
-                <option value="art">Pure art exploration</option>
-              </select>
-              <div id="learning-published" class="learning-section">
-                <div class="learning-row"><label for="assignment-select">Published assignment</label>
-                  <button type="button" id="assignment-refresh">Refresh list</button></div>
-                <select id="assignment-select" disabled></select>
-                <button type="button" id="assignment-start" disabled>Start assignment</button>
-                <button type="button" id="assignment-cancel" hidden>Cancel request</button>
-                <p id="assignment-status" role="status" aria-live="polite"></p>
-              </div>
-              <section id="learning-attempt" class="learning-section" hidden aria-label="Active practice attempt">
-                <strong id="assignment-title"></strong>
-                <p id="assignment-progress" aria-live="polite"></p>
-                <ul id="assignment-questions" class="learning-questions"></ul>
-                <p id="assignment-complete" hidden></p>
-                <a id="assignment-form" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Open Google Form <span aria-hidden="true">↗</span></a>
-              </section>
-              <details id="learning-demo" class="learning-section learning-demo">
-                <summary>Synthetic practice demo</summary>
-                <div class="learning-row">
-                  <button type="button" data-demo="four">4 questions · v1</button>
-                  <button type="button" data-demo="five">5 questions · v2</button>
-                </div>
-              </details>
-            </section>
-          </details>
-          <details id="settings" name="world-controls">
-            <summary>Settings</summary>
-            <div class="settings-panel">
-              <label><input id="animate" type="checkbox"> Sky animation</label>
-              <label class="stack" for="speed"><span>Sky animation speed <output id="speed-value" for="speed">1×</output></span>
-                <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
-              </label>
-              <button type="button" id="freeze">Freeze at first frame</button>
-              <label for="quality">Quality</label>
-              <select id="quality">
-                <option value="review">Review</option>
-                <option value="low">Light · 30 FPS cap</option>
-              </select>
-              <label><input id="composition" type="checkbox"> 1250 × 1000 frame</label>
-              <label><input id="diagnostics-toggle" type="checkbox"> Show diagnostics</label>
-              <label><input id="environment-motion" type="checkbox"> Environment motion</label>
-              <label><input id="sound" type="checkbox"> Environment sound</label>
-              <label class="stack" for="volume"><span>Volume <output id="volume-value" for="volume">55%</output></span>
-                <input id="volume" type="range" min="0" max="100" step="1" value="55">
-              </label>
-              <p id="sound-status" role="status" hidden></p>
-              <div id="art-review-controls" hidden>
-                <label for="lighting">Lighting comparison</label>
-                <select id="lighting">
-                  <option value="baseline">Phase 5.4</option>
-                  <option value="l1">L1 · Subtle Night</option>
-                  <option value="l2">L2 · Warm Village</option>
-                  <option value="l3">L3 · Artistic Night</option>
-                </select>
-                <label for="sky-art">Hybrid C sky comparison</label>
-                <select id="sky-art">
-                  <option value="original">Accepted panorama</option>
-                  <option value="study">Crescent and upper sky study</option>
-                </select>
-              </div>
-              <a id="backend-link" href="?backend=webgpu">Try C / WebGPU</a>
+        <button type="button" id="restore">Original Painting View</button>
+        <details id="learning" class="learning" name="world-controls">
+          <summary>Digital Electronics <span id="learning-chip" hidden></span></summary>
+          <section class="learning-panel" aria-label="Digital Electronics">
+            <label for="learning-mode">Learning mode</label>
+            <select id="learning-mode">
+              <option value="practice">World practice</option>
+              <option value="art">Pure art exploration</option>
+            </select>
+            <div id="learning-published" class="learning-section">
+              <div class="learning-row"><label for="assignment-select">Published assignment</label>
+                <button type="button" id="assignment-refresh">Refresh list</button></div>
+              <select id="assignment-select" disabled></select>
+              <button type="button" id="assignment-start" disabled>Start assignment</button>
+              <button type="button" id="assignment-cancel" hidden>Cancel request</button>
+              <p id="assignment-status" role="status" aria-live="polite"></p>
             </div>
-          </details>
-        </div>
+            <section id="learning-attempt" class="learning-section" hidden aria-label="Active practice attempt">
+              <strong id="assignment-title"></strong>
+              <p id="assignment-progress" aria-live="polite"></p>
+              <ul id="assignment-questions" class="learning-questions"></ul>
+              <p id="assignment-complete" hidden></p>
+              <a id="assignment-form" class="learning-link" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Open Google Form <span aria-hidden="true">↗</span></a>
+            </section>
+            <details id="learning-demo" class="learning-section learning-demo">
+              <summary>Synthetic practice demo</summary>
+              <div class="learning-row">
+                <button type="button" data-demo="four">4 questions · v1</button>
+                <button type="button" data-demo="five">5 questions · v2</button>
+              </div>
+            </details>
+          </section>
+        </details>
+        <details id="settings" name="world-controls">
+          <summary>Settings</summary>
+          <div class="settings-panel">
+            <label><input id="animate" type="checkbox"> Sky animation</label>
+            <label class="stack" for="speed"><span>Sky animation speed <output id="speed-value" for="speed">1×</output></span>
+              <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
+            </label>
+            <button type="button" id="freeze">Freeze at first frame</button>
+            <label for="quality">Quality</label>
+            <select id="quality">
+              <option value="review">Review</option>
+              <option value="low">Light · 30 FPS cap</option>
+            </select>
+            <label><input id="composition" type="checkbox"> 1250 × 1000 frame</label>
+            <label><input id="diagnostics-toggle" type="checkbox"> Show diagnostics</label>
+            <label><input id="environment-motion" type="checkbox"> Environment motion</label>
+            <label><input id="sound" type="checkbox"> Environment sound</label>
+            <label class="stack" for="volume"><span>Volume <output id="volume-value" for="volume">55%</output></span>
+              <input id="volume" type="range" min="0" max="100" step="1" value="55">
+            </label>
+            <p id="sound-status" role="status" hidden></p>
+            <div id="art-review-controls" hidden>
+              <label for="lighting">Lighting comparison</label>
+              <select id="lighting">
+                <option value="baseline">Phase 5.4</option>
+                <option value="l1">L1 · Subtle Night</option>
+                <option value="l2">L2 · Warm Village</option>
+                <option value="l3">L3 · Artistic Night</option>
+              </select>
+              <label for="sky-art">Hybrid C sky comparison</label>
+              <select id="sky-art">
+                <option value="original">Accepted panorama</option>
+                <option value="study">Crescent and upper sky study</option>
+              </select>
+            </div>
+            <a id="backend-link" href="?backend=webgpu">Try C / WebGPU</a>
+          </div>
+        </details>
       </div>
     </div>
 
