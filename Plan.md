@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Gate 6 accepted at `8f71846be0d9e36f6c5963b19b4e6a2ab7ea421e` after ten final instructor checks. PR #7 merged at `64eaf585e0d5ad5baf97590a851a8cb657c799af`. The instructor authorized the local v1.0.0 Release Candidate on 2026-12-08 (Asia/Taipei). [Decision log](docs/decision-log.md)
+**Status:** Gate 7 accepted after the instructor deployed and tested RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` on the university website. The instructor requested the official v1.0.0 GitHub Release after confirming the merge of PR #8. [Decision log](docs/decision-log.md)
 
-**Current review checkpoint:** Gate 7 local performance, stability, deployment evidence and release candidate. See `AGENTS.md` for the active scope.
+**Current review checkpoint:** Verify the v1.0.0 archive against accepted RC2 and prepare PR #8 for manual instructor merge. See `AGENTS.md` for the active scope.
 
 ---
 
@@ -330,15 +330,15 @@ After rights/source checks, implement or adapt the verified assignment contract,
 
 **Refinement review:** World practice and Pure art exploration are the two learning modes. Question and explanation video links remain in World practice. Add matching ground circles, move Q01 to a clear location on the existing downhill route and keep the active attempt intact during delayed replacement. Retest the new visual and transactional behavior in the existing draft PR. [Refinement](docs/phase-6-refinement.md)
 
-### Phase 7 — Optimization, regression and release candidate (authorized)
+### Phase 7 — Optimization, regression and release preparation (Gate 7 accepted)
 
 Profile and optimize within agreed budgets, verify dependencies are pinned/local where feasible, test target browsers/real hardware and nested HTTP paths. Produce a clean reproducible static website ZIP and SHA-256 checksum file, preserve an empty manifest and no true course assets. Validate archive contents, licensing and download integrity. Document deployment, teacher content update, rollback and known limitations.
 
 The instructor authorized removal of temporary test coursework from the verified generated development `dist/`. Independent backups remain outside that scope. Use a clean extraction of the candidate in a separate website directory and copy approved units and their manifest manually.
 
-The instructor reported that RC1 at `7817038` displayed correctly after hosting it themselves. RC2 removes the three production sky choices and preset viewpoint dropdown. The toolbar keeps Original Painting View, Digital Electronics with progress, and Settings. Original Hybrid C is the fixed production sky. Historical skies and preset viewpoints remain available in internal review mode. Verify the RC2 archive, matched painting canvas, and complete synthetic practice workflow before instructor acceptance. Production TLS, the full hosted workflow and actual Form submission remain separate checks. [RC2 evidence](docs/phase-7-release-candidate.md) · [Decisions D43–D44](docs/decision-log.md)
+The instructor reported that RC1 at `7817038` displayed correctly after hosting it themselves. RC2 removes the three production sky choices and preset viewpoint dropdown. The toolbar keeps Original Painting View, Digital Electronics with progress, and Settings. Original Hybrid C is the fixed production sky. Historical skies and preset viewpoints remain available in internal review mode. The RC2 archive, matched painting canvas and synthetic practice workflows were verified before instructor acceptance. [RC2 evidence](docs/phase-7-release-candidate.md)
 
-**Gate 7:** instructor verifies local and school deployment candidate. Release/tag/visibility changes and real deployment require separate explicit approval. Do not automatically publish.
+**Gate 7:** the instructor reported that accepted RC2 `ac5ae84` works correctly on the university website and authorized stable release preparation. The stable archive must match RC2 byte for byte. Actual Google Form submission and comprehensive production TLS coverage remain independently unverified. GitHub tagging and publication follow the instructor's merge confirmation. [Decisions D45–D46](docs/decision-log.md)
 
 ## 9. Acceptance, tests and performance evidence
 
@@ -368,9 +368,9 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. Immediate Phase 7 work
+## 11. v1.0.0 release preparation
 
-1. Freeze the verified Gate 6 merge on `feature/phase-7-release-candidate`. Run the matched benchmark and preserve the approved art, navigation, learning flow and historical evidence.
-2. Verify the clean development distribution, isolated archival stage, extracted website, asset rights and portability. Record runtime and stability evidence.
-3. Preserve RC1 and prepare the verified RC2 artifacts on the same branch and [draft PR #8](https://github.com/chingchechung/into-the-paintings/pull/8). Stop for the instructor's RC2 acceptance at Gate 7.
+1. Retain RC1 and accepted RC2. Set the project version to `1.0.0` on `feature/phase-7-release-candidate` and preserve the pinned dependencies and accepted runtime files.
+2. Compare the stable ZIP and per-file inventory with accepted RC2. Verify the clean build, unit, geography and compatibility suites, and Chrome and Edge smoke tests on the extracted stable package.
+3. Update [PR #8](https://github.com/chingchechung/into-the-paintings/pull/8) for manual instructor merge. Wait for the instructor to confirm the merge before tagging and publishing the official GitHub Release.
 

@@ -1,8 +1,25 @@
-# Into the Paintings v1.0.0 release candidates
+# Into the Paintings v1.0.0 release preparation and candidate history
+
+## Stable release preparation
+
+The instructor deployed and tested RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` on the university website, reported that it works correctly and accepted Gate 7. The instructor requested the official v1.0.0 GitHub Release after confirming the manual merge of PR #8. Actual Google Form submission and comprehensive production TLS coverage remain independently unverified. [Decisions D45–D46](decision-log.md) · [Publication checklist](release-checklist.md)
+
+The local archive `.release-artifacts/into-the-paintings-v1.0.0-web.zip` is **4,867,108 bytes**, SHA-256 `151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499`. The archive bytes and all 86 runtime entries (10,778,458 bytes uncompressed) match the accepted RC2 ZIP. The sole assignment file is the empty bootstrap manifest. Both RC ZIPs remain available for rollback. The project and lockfile root now specify `1.0.0`. Three.js `0.187.0` and Playwright Core `1.65.2` remain pinned. [Packaging audit](phase-7-packaging-audit.md)
+
+| Final check on 2026-12-08 (Asia/Taipei) | Result |
+| --- | --- |
+| `npm.cmd ci --no-audit` and `npm.cmd run build` | Clean install and 86-file static build passed |
+| `npm.cmd run package` | Two clean staging runs produced identical ZIP and sidecars. The ZIP matched accepted RC2 byte for byte |
+| `npm.cmd test` and `npm.cmd run test:geography` | 83/83 unit tests and 4/4 geographic tests passed |
+| Pinned Maze JS/Python parity and `python -B -X utf8 tools/validate_assignments.py assignments/manifest.json` | 92/92 synthetic cases agreed, including 22 normalized accepts. The bootstrap manifest passed |
+| `node tests/phase-7-refinement.mjs` on the official ZIP extraction | Chrome 158.0.8127.108 and Edge 158.0.4370.61 passed the three-control toolbar, fixed original Hybrid C, Original Painting View return with progress and Form eligibility, Clean View and fullscreen |
+| `node tests/phase-7-static.mjs` on the official ZIP extraction and a disposable publication copy | Both browsers passed root and nested HTTP mounts, both built-in demos, file-backed synthetic v1 and v2 units, and all-pass Form gating |
+
+All listed commands exited 0. The browser runs served `.review-output/v1.0.0/official-extracted/`; the file-backed fixtures were placed only in the separate `synthetic-publication/` extraction. Their provider links were checked with synthetic data. The accepted RC2 performance and stability evidence remains applicable to the identical payload. [Deployment guide](deployment.md)
 
 ## RC2 production interface
 
-The instructor reported that RC1 `7817038110538ed73bda9c838b340d571a1b0e81` displayed correctly on their own hosting. RC2 continues the same branch and draft PR. Gate 7 acceptance, production TLS, the complete hosted course workflow and actual Google Form submission remain pending. [Decisions D43–D44](decision-log.md) · [Draft PR #8](https://github.com/chingchechung/into-the-paintings/pull/8)
+The instructor reported that RC1 `7817038110538ed73bda9c838b340d571a1b0e81` displayed correctly on their own hosting. RC2 continued the same branch and PR and became the accepted Gate 7 baseline. [Decisions D43–D45](decision-log.md) · [PR #8](https://github.com/chingchechung/into-the-paintings/pull/8)
 
 The bottom toolbar contains Original Painting View, Digital Electronics with its practice counter, and Settings. Ordinary visits use the original Hybrid C sky and canonical opening. The production A/B/C buttons and preset viewpoint dropdown were removed. Their historical assets and controls for automated review remain available via `review=1`. The return button restores the 49.5° painting view, orientation and input state. Both browsers verified that it preserves a completed assignment, the Form gate, quality, sky speed and freeze, environment motion, and sound and volume. The MoMA link, fullscreen and Clean View stay at the top. With a desktop menu expanded, the nearby-question prompt shifts clear of it so the menu and prompt are both clickable. [Production UI smoke](evidence/phase-7-refinement/production-ui.json)
 
@@ -109,11 +126,11 @@ Chrome rendered 28 pairs with the same camera, viewport, backend, fixed sky time
 
 Van Gogh's 1889 public-domain painting is the composition reference. Permissions for a specific museum digitization, installation photograph or recording are a separate matter. The candidate carries the authored scene and links to the collection record. The instructor retains the overall license decision. [MoMA artwork and image licensing](https://www.moma.org/collection/works/79802)
 
-## Proposed v1.0.0 release notes
+## v1.0.0 release notes
 
 - Explore the continuous hillside and Provençal village inspired by Vincent van Gogh's *The Starry Night*. The opening composition transitions to walking, with local Hybrid C artwork and warm village lighting.
 - Practice Digital Electronics through four- and five-question assignments, with paths marked by floating arrows and glowing circles. Passing every active question unlocks the teacher's Form from any question dialog or the assignment menu.
 - Use desktop Chrome or Edge with WebGL 2. Review and Low are available, and wind and optional ambience have separate controls. Native WebGPU and forced WebGL 2 TSL remain experimental.
 - Extract the static website to a clean directory. Curriculum authors may manually add validated units from the existing assignment editor, followed by the matching manifest.
 
-Release notes and package remain candidates at Gate 7. [Approval checklist](release-checklist.md)
+The verified website download is `into-the-paintings-v1.0.0-web.zip`. Publication awaits the instructor's confirmation of the PR #8 merge. [Publication checklist](release-checklist.md)

@@ -7,7 +7,7 @@ import { buildSite } from './build.mjs';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const output = resolve(root, '.release-artifacts');
-const zipName = 'into-the-paintings-v1.0.0-rc2-web.zip';
+const zipName = 'into-the-paintings-v1.0.0-web.zip';
 
 await mkdir(output).catch((error) => {
   if (error.code !== 'EEXIST') throw error;

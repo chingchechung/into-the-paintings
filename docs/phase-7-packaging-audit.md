@@ -1,5 +1,17 @@
 # Phase 7 packaging audit
 
+## Official v1.0.0 package
+
+| Artifact | Verified value |
+| --- | --- |
+| Local website ZIP | `.release-artifacts/into-the-paintings-v1.0.0-web.zip` |
+| Exact ZIP size | 4,867,108 bytes |
+| ZIP SHA-256 | `151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499` |
+| Runtime inventory | 86 files and 10,778,458 bytes uncompressed |
+| Local sidecars | `.release-artifacts/SHA256SUMS.txt` and `.release-artifacts/runtime-inventory.json`, both naming the stable ZIP |
+
+After `npm.cmd ci --no-audit` and `npm.cmd run build`, two `npm.cmd run package` runs used fresh staging directories. An independent comparison verified the two output ZIPs and both sidecars byte for byte, then compared the official ZIP directly with accepted RC2 `ac5ae84`. The ZIPs matched. The runtime inventories differ only by the external archive name. All 86 paths, lengths and SHA-256 values matched the accepted inventory and the files in both clean extractions. The sole `assignments/` entry is the empty v1 bootstrap manifest. The RC1 and RC2 ZIPs retain their original bytes. [RC2 reference inventory](evidence/phase-7-refinement/packaging-inventory.json) · [Final verification](phase-7-release-candidate.md#stable-release-preparation)
+
 ## RC2 package
 
 | Artifact | Verified value |
@@ -27,12 +39,12 @@ The v1.0.0-rc1 website is an ordinary static ZIP. Its root contains `index.html`
 | Uncompressed static files | 86 files, 10,780,421 bytes |
 | Packaging environment | Windows 11 x64, build 26300, Node.js 24.14.0, npm 11.21.1, Python 3.14.3 with zlib-ng runtime 1.3.1 |
 
-## Reproduce and verify the current candidate
+## Reproduce and verify v1.0.0
 
 ```powershell
 npm.cmd ci
 npm.cmd run package
-Get-FileHash -Algorithm SHA256 -LiteralPath '.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.release-artifacts/into-the-paintings-v1.0.0-web.zip'
 Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt'
 ```
 
@@ -40,11 +52,11 @@ Packaging uses Node.js 22 or newer and Python 3.10 or newer. The packager uses `
 
 Each command builds a new staged tree and checks the exact installed Three.js version, the empty manifest, and the source hashes of all material maps it copies. ZIP entries are sorted by path, use forward slashes, and carry a fixed 1980-01-01 00:00:00 timestamp and a regular-file mode of 0644. The writer uses DEFLATE level 9 and then reopens the archive to check paths, lengths, modes, CRCs and each SHA-256 against staging. The Node entry point checks the resulting ZIP and checksum file again at the final local paths.
 
-Two independent packaging runs matched every staged path, size and SHA-256, the archive size and all ZIP bytes. A separate Unicode/space source copy also produced the exact same archive. These results apply to identical input bytes with the tested compression toolchain. Line endings in an independently checked out source tree and changes in the compression library can affect the ZIP bytes.
+Two independent packaging runs matched every staged path, size and SHA-256, the archive size and all ZIP bytes. The RC1 portability check also reproduced RC1 from a separate Unicode/space source copy. These results apply to identical input bytes with the tested compression toolchain. Line endings in an independently checked out source tree and changes in the compression library can affect the ZIP bytes.
 
 Negative checks rejected six path sets covering a leading slash, `..`, a drive-qualified path, backslashes, duplicates and case collisions. Separate checks rejected an extra file in staging and a populated staging manifest before a ZIP was written. A normal build pointed at a disposable populated assignments directory rejected the extra file and preserved the fixture. That guard remains in the normal development build.
 
-An independent extraction of the actual ZIP into `.review-output/phase-7/archive-clean/` verified all 86 extracted file sizes and SHA-256 hashes and confirmed the empty assignments directory contents. The source runtime list excludes authoring files, raw geographic records, caches, packages, tests, regression images and coursework. [Release-candidate execution results](phase-7-release-candidate.md)
+An independent extraction of RC1 into `.review-output/phase-7/archive-clean/` verified all 86 extracted file sizes and SHA-256 hashes and confirmed the empty assignments directory contents. The source runtime list excludes authoring files, raw geographic records, caches, packages, tests, regression images and coursework. [Release-candidate execution results](phase-7-release-candidate.md)
 
 ## Baseline and runtime content
 

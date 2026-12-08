@@ -25,13 +25,13 @@ npm.cmd run serve -- 8080 /review/sky/
 
 Open [localhost:8080/review/sky/](http://localhost:8080/review/sky/). The static root is `dist/`, with exact Three.js modules and their license under `vendor/three/`. Omit `/review/sky/` to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The **Original at MoMA** link opens the museum in a separate tab.
 
-## Prepare v1.0.0 RC2
+## Build the v1.0.0 website archive
 
 ```powershell
 npm.cmd run package
 ```
 
-With Python 3.10 or later, this command writes `into-the-paintings-v1.0.0-rc2-web.zip`, its checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. The instructor reported successful display from RC1 on their own hosting. RC2 is ready for separate instructor review. [Candidate results](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
+With Python 3.10 or later, this command writes `into-the-paintings-v1.0.0-web.zip`, its checksum and runtime inventory to the ignored `.release-artifacts/` directory. It uses a new staging build with an empty assignment manifest. Extract the ZIP into a separate website directory before adding approved units manually. The instructor accepted RC2 after deploying and testing it on the university website. The v1.0.0 ZIP is byte-identical to that candidate. GitHub publication follows the instructor's confirmation that PR #8 has been merged. [Release verification](docs/phase-7-release-candidate.md) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
 ## Local geographic research data
 

@@ -9,7 +9,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 7 FINAL UI REFINEMENT AND RC2.** Continue `feature/phase-7-release-candidate` and draft PR #8 from reviewed RC1 `7817038`. The instructor reported that RC1 displayed correctly on their hosting. Remove the production A/B/C and preset viewpoint controls. Keep the original Hybrid C sky, Original Painting View, Digital Electronics with progress and Settings. Keep historical sky modes and viewpoints in internal review mode. Verify the accepted world and education flow and prepare a reproducible local RC2 for the instructor's Gate 7 acceptance. Release, tag, visibility, license, deployment and real course publication require separate instructor authorization. [Decisions D43–D44](docs/decision-log.md)
+**CURRENT SCOPE — v1.0.0 RELEASE PREPARATION.** The instructor accepted Gate 7 after deploying and testing RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` on the university website. Continue `feature/phase-7-release-candidate` and PR #8 with final version metadata, packaging and documentation. Verify the official ZIP is byte-identical to RC2 and run the final checks. The instructor merges PR #8 manually. Tagging and GitHub Release publication require the instructor's confirmation that the PR has been merged. Visibility, license and real course publication remain separate decisions. [Decisions D45–D46](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -103,7 +103,7 @@ For every phase report, record commands actually executed, exit status/results, 
 
 Only when Phase 7 is authorized, create a clean static runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Document Apache HTTPS deployment, teacher unit-first/manifest-last update, rollback and supported browsers.
 
-Compute SHA-256 on actual final ZIP bytes and verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree; Git SHA-1 object IDs are unrelated. Do not publish, upload assets, create tags or mutate a release until owner separately authorizes it. Keep reproducible rollback points. The instructor controls actual school server deployment and real course publication.
+Compute SHA-256 on actual final ZIP bytes and verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree; Git SHA-1 object IDs are unrelated. For v1.0.0, wait for the instructor to confirm the merge of PR #8 before creating the tag, uploading assets or publishing the release. Keep reproducible rollback points. The instructor controls actual school server deployment and real course publication.
 
 ## 9. Documentation and communication
 
@@ -116,9 +116,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 7 checklist
+## 10. v1.0.0 release preparation checklist
 
-- Freeze the merged Gate 6 baseline and use matched browser and hardware settings. Keep accepted camera, artwork, quality, audio, navigation and educational behavior, including Form access in each completed question dialog.
-- Verify assets, raw geographic data, attribution, unit, contract and browser regressions, matched canvas images, and extracted static serving. Run a representative smoke and stability check for the limited RC2 change. Use synthetic fixtures in automation and record prior instructor checks separately.
-- Build RC2 twice from clean stages, inspect entries and verify SHA-256 of the actual bytes. Keep artifacts ignored, retain the RC1 archive and evidence, update the Traditional Chinese handoff and existing draft PR #8 for Gate 7.
+- Freeze the accepted RC2 runtime, assets and dependency versions. Change only release metadata, archive filename and documentation.
+- Build `into-the-paintings-v1.0.0-web.zip` from clean staging. Compare all entries and complete ZIP bytes with accepted RC2, verify the empty manifest and preserve both RC ZIPs.
+- Run a clean dependency install, static build, unit and geography tests, assignment parity checks, and Chrome and Edge smoke tests from the extracted stable ZIP. Use synthetic assignments in automation.
+- Push the version metadata and evidence through PR #8 for manual instructor merge. Record the instructor's Gate 7 acceptance separately from local verification and wait for merge confirmation before publication.
 

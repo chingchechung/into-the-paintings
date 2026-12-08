@@ -1,6 +1,6 @@
 # 靜態網站部署
 
-教師已將 RC1 部署到自己的網站空間，並確認網頁顯示正常。RC2 可用桌面 Chrome 與 Edge 複驗。正式站 HTTPS、完整課程流程與實際 Google Form 提交另待驗收。候選 ZIP 解壓後可由靜態 HTTP 或 HTTPS 伺服器直接提供。HTML、JavaScript、CSS、模型、貼圖與 Three.js 都由同一個站點供應。
+教師已在大學網站部署並測試 RC2，回報網站運作正常，並核准 Gate 7。v1.0.0 網站 ZIP 與該 RC2 逐位元相同。ZIP 解壓後可由靜態 HTTP 或 HTTPS 伺服器直接提供，HTML、JavaScript、CSS、模型、貼圖與 Three.js 都由同一站點供應。正式站各項 TLS 設定與實際 Google Form 提交仍無獨立驗證紀錄。 [驗收紀錄](decision-log.md) · [發布核對](release-checklist.md)
 
 ## Windows 本機開發
 
@@ -22,15 +22,17 @@ npm.cmd run serve -- 8080 /course/digital-electronics/into-the-paintings/
 
 ## 打包、校驗與解壓
 
-已取得 RC2 ZIP 和 `SHA256SUMS.txt` 時，直接校驗並解壓。若要從原始碼重建，可在已安裝依賴的專案執行 `npm.cmd run package`，打包需要 Python 3.10 以上。Apache 直接提供解壓後的檔案。
+已取得 v1.0.0 網站 ZIP 和 `SHA256SUMS.txt` 時，直接校驗並解壓。若要從原始碼重建，可在已安裝依賴的專案執行 `npm.cmd run package`，打包需要 Python 3.10 以上。Apache 直接提供解壓後的檔案。
 
 ```powershell
-$zip = '.release-artifacts/into-the-paintings-v1.0.0-rc2-web.zip'
-$expected = (Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt' -TotalCount 1).Split(' ')[0]
-if ($expected -ne '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499') { throw 'Unexpected RC2 checksum' }
+$name = 'into-the-paintings-v1.0.0-web.zip'
+$zip = Join-Path '.release-artifacts' $name
+$expected = '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499'
+$checksumLine = (Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt' -TotalCount 1)
+if ($checksumLine -ne "$expected  $name") { throw 'Unexpected v1.0.0 checksum or filename' }
 if ((Get-Item -LiteralPath $zip).Length -ne 4867108) { throw 'ZIP size mismatch' }
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash -ne $expected) { throw 'ZIP SHA-256 mismatch' }
-$site = Join-Path (Get-Location) 'Into the Paintings RC'
+$site = Join-Path (Get-Location) 'Into the Paintings v1.0.0'
 if (Test-Path -LiteralPath $site) { throw 'Choose a new extraction directory' }
 Expand-Archive -LiteralPath $zip -DestinationPath $site
 ```
@@ -71,9 +73,9 @@ node --input-type=module -e "import { serveSite } from './scripts/serve.mjs'; co
 | 現象 | 檢查方式 |
 | --- | --- |
 | 頁面無法啟動 | 確認由 HTTP(S) 開啟，網址根目錄正確，且 HTML 中指向本地的 JS、CSS、GLB 和 PNG/WebP 都回傳正確內容與類型。 |
-| 清單是空白 | 候選版的空白清單是預期結果。若已放置課程，檢查實際站點的 `assignments/manifest.json`，再按 **Refresh list**。 |
+| 清單是空白 | v1.0.0 的空白清單是預期結果。若已放置課程，檢查實際站點的 `assignments/manifest.json`，再按 **Refresh list**。 |
 | 看得到單元，但無法開始 | 檢查 `Sxx.json` 大小寫、HTTP 狀態、schema、單元 ID 與正規化後的標題。用離線 CLI 檢查同批檔案。 |
 | WebGPU 預覽未使用原生後端 | 在 **Diagnostics** 檢查實際渲染後端。先複驗 HTTPS、安全來源及 GPU 支援；正式複驗以 WebGL 2 為主。 |
 | 需要暫時降低繪圖負擔 | 在 **Settings** 選 **Light · 30 FPS cap**。Low 保留主要場景、碰撞和題點，降低渲染解析度及部分植物、閃光負擔。 |
 
-主驗收環境為 Windows 11 桌面 Chrome 與 Edge，以及 Intel Core i7-12700、Intel UHD 770。本機未找到可用的 Apache，以隔離的靜態 HTTP 和本機 HTTPS 測試解壓網站。大學 Apache 的 HTTPS 實機驗收、真實表單提交、其他 GPU、行動裝置與後續正式發布仍由教師另行確認。 [候選版與測試證據](phase-7-release-candidate.md) · [教師複驗](phase-7-instructor-review.md)
+自動複驗環境為 Windows 11 桌面 Chrome 與 Edge，以及 Intel Core i7-12700、Intel UHD 770。v1.0.0 以本機靜態 HTTP 檢查根目錄與巢狀路徑。學校站的實地結果來自教師回報。其他 GPU、行動裝置、正式站 TLS 設定與真實表單提交仍需對應環境驗證。 [版本與測試證據](phase-7-release-candidate.md) · [教師複驗](phase-7-instructor-review.md)
