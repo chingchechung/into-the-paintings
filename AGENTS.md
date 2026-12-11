@@ -5,11 +5,13 @@
 Repository: `chingchechung/into-the-paintings`  
 Project: **Into the Paintings / 走進名畫**  
 First world: **The Starry Night — The World of Vincent van Gogh**  
+Second world under research: **Along the River During the Qingming Festival — Qing Court Version / 清明上河圖（清院本）**
+
 Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — v1.0.0 RELEASE PREPARATION.** The instructor accepted Gate 7 after deploying and testing RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` on the university website. Continue `feature/phase-7-release-candidate` and PR #8 with final version metadata, packaging and documentation. Verify the official ZIP is byte-identical to RC2 and run the final checks. The instructor merges PR #8 manually. Tagging and GitHub Release publication require the instructor's confirmation that the PR has been merged. Visibility, license and real course publication remain separate decisions. [Decisions D45–D46](docs/decision-log.md)
+**CURRENT SCOPE — PHASE 8 RESEARCH AND PLANNING ONLY.** Use `research/phase-8-qingming-riverside` from verified `main`. Gate 7 is complete, and the released [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a` is the accepted Starry Night baseline. Research the full Qing Court handscroll, architecture and reuse, prepare documentation and run baseline validation in a disposable checkout. Submit a draft PR and stop at Gate 8. Phase 9 requires express authorization. Protect production source, assets, tests, dependencies, data contracts, and release artifacts. [Decisions D47–D49](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -28,6 +30,8 @@ Preserve the confirmed requirements R01–R09 in `Plan.md`:
 - Incorporate authentic geographic/historical information, clearly distinguish artistic interpretations, and avoid unsupported claims of exact 1889 reconstruction.
 
 Do not assume fixed town dimensions, model counts, exact marker points, renderer, sky algorithm, interiors, mobile support, extra roads, flight mode or pure art mode. These are review items or proposed defaults. No multiplayer, AI NPC service, login system, tracking, real-time external geographic API, VR or other large scope additions without explicit approval.
+
+For the second world, use the National Palace Museum Qing Court version dated 1736. The approved direction is a continuous walkable interpretation of the full scroll with Rainbow Bridge as the canonical composition, and Auspicious Clouds and Ruyi motifs for Qingming ground markers. Future Painting Selection starts a fresh education session on switching or revisiting. Preserve in-world Original Painting View and the identical public assignment contract, plus the released Starry Night camera, routes, assets, controls and six-petal rosette. Exact world and asset dimensions, section limits, camera parameters and renderer details remain proposed. [Phase 8 research summary](docs/research/qingming-riverside/00-executive-summary.md)
 
 ## 3. Before work and repository discipline
 
@@ -116,10 +120,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. v1.0.0 release preparation checklist
+## 10. Phase 8 checklist
 
-- Freeze the accepted RC2 runtime, assets and dependency versions. Change only release metadata, archive filename and documentation.
-- Build `into-the-paintings-v1.0.0-web.zip` from clean staging. Compare all entries and complete ZIP bytes with accepted RC2, verify the empty manifest and preserve both RC ZIPs.
-- Run a clean dependency install, static build, unit and geography tests, assignment parity checks, and Chrome and Edge smoke tests from the extracted stable ZIP. Use synthetic assignments in automation.
-- Push the version metadata and evidence through PR #8 for manual instructor merge. Record the instructor's Gate 7 acceptance separately from local verification and wait for merge confirmation before publication.
+- Verify `main` and the released v1.0.0 tag before creating the Phase 8 branch. Preserve local instructor files and research data, release bytes, source, content, and all historical evidence.
+- Document official Qing Court evidence, provenance, rights, full-scroll sequence, Rainbow Bridge, spatial continuity, artistic/technical risks and proposed performance experiments. Keep sourced observations, interpretations and proposals distinct. Use diagrams and design notes only.
+- Audit the existing engine and learning system. Compare shared entry, distinct painting entry and same-page replacement, including browser history and overlapping supports. Propose a small future infrastructure gate and keep runtime and art unchanged here.
+- Run baseline checks using only an empty manifest and synthetic fixtures in a disposable checkout. Integrate the research, validate the documentation diff, push only the Phase 8 branch and open a draft PR. Gate 8 stays pending until instructor acceptance.
 
