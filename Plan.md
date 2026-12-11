@@ -4,9 +4,9 @@
 **Project:** Into the Paintings / 走進名畫  
 **First world:** The Starry Night — The World of Vincent van Gogh / 星夜 — 走進梵谷的世界  
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
-**Status:** Gate 7 accepted after the instructor deployed and tested RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` on the university website. The instructor requested the official v1.0.0 GitHub Release after confirming the merge of PR #8. [Decision log](docs/decision-log.md)
+**Status:** Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing. [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research is authorized and Gate 8 is pending. [Decision log](docs/decision-log.md)
 
-**Current review checkpoint:** Verify the v1.0.0 archive against accepted RC2 and prepare PR #8 for manual instructor merge. See `AGENTS.md` for the active scope.
+**Current review checkpoint:** Review Qing Court artwork evidence, full-scroll world proposal, and a minimal multi-world architecture. See `AGENTS.md` for active Phase 8 scope.
 
 ---
 
@@ -368,9 +368,26 @@ Tests should include pure logic unit tests, asset/layout consistency checks, bro
 - Data/asset pipeline must be reproducible and document generated vs. hand-authored sources. Keep raw data/download caches, credentials, actual assignment data, Blender backups and temporary large assets out of Git unless a specific authorized storage strategy is approved. The verified raw IGN snapshot and its local sidecars are excluded via `/research-data/`. Exclude that directory from static output and any future deployment package.
 - Release deliverables (future only): source with licenses, reproducible asset/build scripts, `docs/architecture.md`, controls/teacher publishing/deployment docs, validation evidence, clean `into-the-paintings-vX.Y.Z-web.zip`, `SHA256SUMS.txt`, release notes and rollback instructions. Version naming and actual release require instructor approval.
 
-## 11. v1.0.0 release preparation
+## 11. v1.0.0 release preparation (completed)
 
 1. Retain RC1 and accepted RC2. Set the project version to `1.0.0` on `feature/phase-7-release-candidate` and preserve the pinned dependencies and accepted runtime files.
 2. Compare the stable ZIP and per-file inventory with accepted RC2. Verify the clean build, unit, geography and compatibility suites, and Chrome and Edge smoke tests on the extracted stable package.
 3. Update [PR #8](https://github.com/chingchechung/into-the-paintings/pull/8) for manual instructor merge. Wait for the instructor to confirm the merge before tagging and publishing the official GitHub Release.
+
+## 12. Multi-world continuation (provisional after Phase 8)
+
+The completed Starry Night world is `starry-night`. The authorized second artwork reference is *Along the River During the Qingming Festival — Qing Court Version* / 清明上河圖（清院本）, `qingming-riverside`, dated 1736 in the National Palace Museum collection. The full handscroll becomes one elongated walkable interpretation. Rainbow Bridge and its riverside activity are the canonical local composition. Auspicious Clouds and Ruyi motifs define the Qingming learning marker direction. Share the public assignment directory and contract. A painting switch or revisit starts a new nonpersistent attempt. Returning to Original Painting View inside the current world preserves the attempt. [Phase 8 research](docs/research/qingming-riverside/00-executive-summary.md) · [Decisions D47–D49](docs/decision-log.md)
+
+| Phase | Scope and corresponding gate |
+| --- | --- |
+| **8 — Research and architecture (authorized)** | Artwork and rights, complete scroll, spatial/asset plans, architecture alternatives, education/marker design, rendering and performance risk, neutral Starry Night baseline. Gate 8 reviews the evidence and experiments. |
+| **9 — Minimal multi-world infrastructure** | Allowlisted registry and Painting Selection, lazy selected-world initialization, preserved legacy Starry Night URLs and behavior, fresh attempts across switching/history, synthetic tests and a Qingming placeholder only. Gate 9 verifies both cold navigation and actual back/forward restoration when eligible. |
+| **10 — Core visual prototypes** | Compare Rainbow Bridge framing, daylight palettes, water techniques and small decorative population sizes on fixed scenes. Gate 10 chooses prototypes on visual evidence and hardware measurements. |
+| **11 — Continuous spatial foundation** | Full regional proxy layout, terrain and paths, river and both bridge transitions, connected walking surfaces, collision/boundaries, traversal and canonical return. Gate 11 verifies the entire route and vertical separation at upper/lower crossings. |
+| **12 — Hero assets and architectural production** | Rainbow Bridge, representative timber buildings, city gate, docks, garden landmarks and representative boats. Gate 12 requires representative sample approval before batch production. |
+| **13 — Environment and dynamic objects** | Secondary buildings, vegetation, street props, shared painting-specific materials, decorative pedestrians/vendors/boatmen/boats/animals and carts, fabric/wind, daylight/atmosphere and optional ambience. Gate 13 checks density, route clearance and measured budgets. |
+| **14 — Education integration** | Q01–Q05, Qingming motif, daylight readability, bridge interaction, v1/v2 parity and Form gating, painting reset. Gate 14 reviews accessibility and both worlds' student flows. |
+| **15 — Regression, performance and release candidate** | Match accepted Starry Night and Qingming, switching and history stress, long-session stability, supported browsers, deterministic ZIP and nested static checks. Gate 15 reviews a local candidate for provisional `v1.1.0`. |
+
+The scope of every later phase requires specific instructor authorization. Use bounded sub-gates when evidence warrants a separate bridge, water, performance or asset sample. Phase 8 does not change the released experience or imply future release approval. [Gate 8 checklist](docs/phase-8-instructor-review.md) · [Regression plan](docs/phase-8-regression-strategy.md)
 

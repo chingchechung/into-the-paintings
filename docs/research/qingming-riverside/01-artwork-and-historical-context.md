@@ -1,0 +1,29 @@
+# Artwork and historical context
+
+## Selected object
+
+| Field | Verified identification |
+| --- | --- |
+| World ID and display titles | `qingming-riverside`, Along the River During the Qingming Festival — Qing Court Version, 清明上河圖（清院本） |
+| Museum title | 清院本清明上河圖　卷, *Along the River During the Ch’ing-ming Festival Season* |
+| Collection | National Palace Museum, Taipei. Catalog item 3782, object `故畫001110N000000000`, work `故畫00111000000` |
+| Artists | Chen Mei (陳枚), Sun Hu (孫祜), Jin Kun (金昆), Dai Hong (戴洪), Cheng Zhidao (程志道) |
+| Date and material | Qianlong year 1 (cataloged 1736), ink and colors on silk, one handscroll |
+| Painted field | 35.6 cm high × 1152.8 cm long (11.528 m), about 32.4:1. The catalog lists mounting sections separately |
+
+The inscription at the left names the five artists and dates the work to the fifteenth day of the twelfth lunar month of Qianlong year 1. Chen Yun-ru's archival study converts this to 15 January 1737 in the Gregorian calendar and traces the project to Yongzheng's sixth year (1728). Keep the museum's conventional **1736** date on the product label and distinguish it from the Gregorian conversion when discussing provenance. The separately dated 1742 imperial poem was transcribed by Liang Shizheng. [NPM catalog 3782](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=3782) · [Chen Yun-ru, *National Palace Museum Research Quarterly* 28(2), 2010](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=3784#page=40)
+
+## Comparison and evidence boundaries
+
+| Source | What it establishes | Use in Phase 8 |
+| --- | --- | --- |
+| Beijing Palace Museum's Northern Song Zhang Zeduan scroll, `新00087177` | The catalog describes a shorter painting, divided into countryside, river and market city. Its named Rainbow Bridge is a **timber** structure in the catalog. [Beijing object record](https://www.dpm.org.cn/collection/paint/228226.html) | Compare inherited motifs and contrast the arch. The Qing rendering's clothes, architecture and water traffic need their own evidence. |
+| NPM's attributed Ming Qiu Ying tradition | The NPM exhibition tracks more colorful later variants, narrative additions and Ming-era everyday details. Attribution should follow the individual record. [NPM versions exhibition](https://theme.npm.edu.tw/exh105/RiverQingming/ch/index.html) · [NPM object 5570](https://digitalarchive.npm.gov.tw/opendata/Pub/DetailEng/5570?dep=P&mode=full) | Use for comparison when a narrative or building typology recurs. Keep each reference attributed to its version. |
+| NPM's Shen Yuan version | The catalog relates its structure closely to the Qing Court scroll and notes differences in the rural opening, storefront names and garden or building details. [NPM Shen Yuan record](https://digitalarchive.npm.gov.tw/Collection/Detail/5701?dep=P) | Can support research into court methods. Confirm any proposed borrowed detail against item 3782 first. |
+| The Qing Court object and institutional interpretation | Precise ruled architecture, bright color and an extended series of social scenes portray material from different periods. The museum notes perspective and Western-style buildings within the composition. Chen's historical interpretation frames this as a Qing court pictorial and workshop project. [NPM object](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=3782) · [NPM exhibition account](https://theme.npm.edu.tw/exh111/npm_anime/AlongtheRiver/ch/index.html) · [Chen archival study](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=3784#page=40) | Treat the depicted city and river as a pictorial tradition and artistic referent. Historical names such as Bianjing (汴京) identify the narrative setting in museum interpretation. Terrain elevations, navigation connections and dimensions belong to the adaptation. |
+
+## Evidence for art direction
+
+- **Catalog subject and museum identification.** Visible activities worth developing include agricultural plots and herders, wedding processions, public performances, boatmen and trackers, people shopping and transporting goods, and secluded garden activities. The museum's interpretive walkthrough identifies cargo boats, a houseboat, a colorful official ship, inns and a restaurant called Jinlan House (金蘭居). Treat a detailed shop or boat attribution as a caption claim until its crop receives a second review. [Catalog subjects](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=3782) · [NPM annotated walkthrough](https://artsandculture.google.com/story/lwVROqTAmi5ZKg?hl=zh-TW)
+- **Published figure evidence and inference.** The published figures present dense clusters of small figures in profile and three-quarter views, with attire, headwear, poses and silhouettes varying by context. The catalog distinguishes commoners, traveling figures, servants, scholars, officials and court women as subjects. Plan modest variation by activity and setting. Exact garment construction, textiles, hairstyle attribution, rank, footwear, paint color specifications and season-specific fabrics require individual close-reference review before production. [NPM article and figures](https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=6063&eid=472#page=19) · [Catalog subjects](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=3782)
+- **Artistic reconstruction.** Preserve the alternating density of countryside, bridge market, city, working river and quiet palace gardens. Use independently authored hulls and merchant props. Treat exact vessel capacities, materials and working motions, shop lettering and named historical geography as research for later samples. Photograph-like model claims would exceed what the painting supports. [Handscroll analysis](02-complete-handscroll-analysis.md) · [Evidence and access register](SOURCE_REGISTER.md)
