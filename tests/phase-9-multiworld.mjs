@@ -117,12 +117,14 @@ async function openedWith(page, painting) {
     ? 'https://www.moma.org/collection/works/79802' : 'https://digitalarchive.npm.gov.tw/Collection/Detail/3782?dep=P');
   if (painting === day) {
     assert.match(await page.locator('body').innerText(), /Along the River During the Qingming Festival/);
-    assert.match(await page.locator('body').innerText(), /placeholder/i);
+    assert.match(await page.locator('body').innerText(), /Development visual prototype/);
     await page.locator('#settings > summary').click();
     for (const id of ['animate', 'speed', 'freeze', 'backend-link', 'sound']) {
-      assert.equal(await byId(page, id).isVisible(), false, 'Placeholder capability: ' + id);
+      assert.equal(await byId(page, id).isVisible(), false, 'Starry Night setting hidden in Qingming: ' + id);
     }
     assert.equal(await byId(page, 'quality').isVisible(), true);
+    assert.equal(await byId(page, 'environment-motion').isVisible(), true);
+    assert.equal(await byId(page, 'qingming-review').isVisible(), false);
     await page.locator('#settings > summary').click();
   }
 }
@@ -501,7 +503,7 @@ async function verify(channel, site) {
       await page.keyboard.press('Escape');
     }
     await selectWorld(page, day, { keyboard: true });
-    if (channel === 'chrome') await page.screenshot({ path: join(options.output, 'qingming-placeholder.jpg'), type: 'jpeg', quality: 86 });
+    if (channel === 'chrome') await page.screenshot({ path: join(options.output, 'qingming-prototype.jpg'), type: 'jpeg', quality: 86 });
 
     for (const painting of [night, day]) {
       await review(page, site.nestedURL, painting);

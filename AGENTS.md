@@ -5,13 +5,13 @@
 Repository: `chingchechung/into-the-paintings`  
 Project: **Into the Paintings / 走進名畫**  
 First world: **The Starry Night — The World of Vincent van Gogh**  
-Second world in Phase 9: **Along the River During the Qingming Festival — Qing Court Version / 清明上河圖（清院本）**, development placeholder
+Second world: **Along the River During the Qingming Festival — Qing Court Version / 清明上河圖（清院本）**
 
 Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 9 MINIMAL MULTI-WORLD INFRASTRUCTURE.** Use `feature/phase-9-multiworld-infrastructure` from PR #9 merge `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The released [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a` is the protected Starry Night baseline. Record Phase 8.1 text-only evidence, add a shared static entry and painting selector with lazy world mounting, implement history/session isolation and a small Qingming placeholder, and submit a draft PR for Gate 9. The instructor retains Gate 9 acceptance and Phase 10 authorization. [Decisions D47–D51](docs/decision-log.md)
+**CURRENT SCOPE — PHASE 10 QINGMING CORE VISUAL PROTOTYPES.** The instructor passed all 12 Gate 9 checks at `187ff440e285f53a9fad12c84023ac68bc8401bc`. Work on `prototype/phase-10-qingming-visual` from verified PR #10 merge `ee373b98c88232b1967aefdc3ee33ba984dcf7e7`. Compare the bounded walkable Rainbow Bridge composition, daylight, water and population in browsers. Protect the accepted Starry Night runtime, art and [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0). Preserve the shared static entry, assignment contract and painting/history isolation. Submit a draft PR and stop at Gate 10. The instructor selects the artistic direction and separately authorizes Phase 11. [Decisions D52–D54](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -105,7 +105,7 @@ For every phase report, record commands actually executed, exit status/results, 
 
 ## 8. Packaging and release guardrails
 
-For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 9 verification archives belong in the separate ignored review directory.
+For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 10 verification uses a separate ignored output from Phase 9 and v1.0.0.
 
 Compute SHA-256 on the actual ZIP bytes. For an authorized release, verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree. The v1.0.0 release and local RC archives are rollback references. The instructor controls merges, tags, release publication, actual school deployment and real course publication.
 
@@ -120,10 +120,10 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 9 checklist
+## 10. Phase 10 checklist
 
-- Verify the PR #9 merge on `main` and preserve instructor files, research data, backup directories, release artifacts and protected Starry Night assets.
-- Implement allowlisted URL selection, document navigation, independently loaded worlds, an isolated placeholder and a fresh learning session across document history. Use the shared public assignment contract.
-- Test both Chrome and Edge, ordinary history and actual BFCache where eligible, cold network isolation, matched Starry Night rendering, and deterministic nested static deployment. Use only the empty manifest and synthetic fixtures in isolated outputs.
-- Push only the Phase 9 branch and open a draft PR. Stop at Gate 9 for instructor acceptance. [Instructor checklist](docs/phase-9-instructor-review.md)
+- Verify PR #10 merge on `main` and record actual Gate 9 acceptance. Preserve research data, instructor files, previous artifacts and Starry Night.
+- Inspect the relevant local reference crops before building original bridge, bank, architecture, water and population samples. Limit walking to supported near-bank surfaces.
+- Compare camera, daylight, water, actor techniques and density in the review-only view. Record matched screenshots, rendering and resource measurements, browser results and limitations. Use only the empty manifest and synthetic fixtures in isolated outputs.
+- Push the Phase 10 branch and open a draft PR for Gate 10. [Instructor checklist](docs/phase-10-instructor-review.md)
 

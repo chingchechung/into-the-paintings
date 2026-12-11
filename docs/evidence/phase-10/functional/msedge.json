@@ -1,0 +1,172 @@
+{
+  "channel": "msedge",
+  "version": "158.0.4370.61",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "dpr": 1,
+  "backend": "WebGL 2",
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "normalControlsHidden": true,
+  "view": {
+    "candidates": [
+      {
+        "id": "c1",
+        "fov": 44,
+        "pose": {
+          "position": [
+            -19.2,
+            3.301309518916238,
+            16.2
+          ],
+          "yaw": -0.9423066007622575,
+          "pitch": 0.0145382247957148
+        }
+      },
+      {
+        "id": "c2",
+        "fov": 50,
+        "pose": {
+          "position": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "yaw": -0.8855188954238159,
+          "pitch": -0.03404070867319617
+        }
+      },
+      {
+        "id": "c3",
+        "fov": 56,
+        "pose": {
+          "position": [
+            22,
+            2.86,
+            22.6
+          ],
+          "yaw": 0.7831808721309163,
+          "pitch": 0.026333965787399632
+        }
+      }
+    ],
+    "fixedFrame": [
+      1250,
+      1000
+    ],
+    "renderedL1L2Different": true
+  },
+  "experiments": {
+    "target": [
+      640,
+      400
+    ],
+    "requestedPasses": 1,
+    "low": "low-quality",
+    "simulatedUnavailable": "target-unavailable",
+    "population": [
+      {
+        "density": "sparse",
+        "count": 20,
+        "visible": 12
+      },
+      {
+        "density": "medium",
+        "count": 40,
+        "visible": 25
+      },
+      {
+        "density": "dense",
+        "count": 80,
+        "visible": 54
+      }
+    ]
+  },
+  "motion": {
+    "rewoundSeconds": 15,
+    "cargoAtArch": {
+      "id": "cargo",
+      "x": -0.19999999999998863,
+      "y": -0.03501841173140373,
+      "z": 3.15,
+      "yaw": 0,
+      "roll": 0.005894539904478474,
+      "pitch": 0.006680759650800417,
+      "headingX": 1,
+      "headingZ": 0,
+      "speed": 0.96
+    },
+    "clearance": {
+      "arch": 0.6112279547961998,
+      "cargoBank": 1.534121287407265,
+      "skiffBank": 1.4762242313481355,
+      "vessels": 0.32262423134813556,
+      "endBank": 34.53412128740727,
+      "turnOuterX": 75.46587871259274,
+      "bridgeCrossingOuterZ": 6.1536,
+      "bridgeCrossingTopY": 3.4605999999999995,
+      "cargoEnvelope": {
+        "halfLength": 7.48,
+        "halfWidth": 2.61,
+        "top": 3.03,
+        "bottom": -0.53
+      },
+      "skiffEnvelope": {
+        "halfLength": 3.55,
+        "halfWidth": 1.58,
+        "top": 2.23,
+        "bottom": -0.42
+      }
+    }
+  },
+  "walking": {
+    "ordinary": 3.8,
+    "accelerated": 5.7,
+    "walkingFov": 62,
+    "boundaries": {
+      "river": {
+        "limit": 14.370000000000001,
+        "stoppedAt": 14.370000000000001
+      },
+      "ramp": {
+        "limit": 21.520000000000003,
+        "stoppedAt": 21.571059999999992
+      }
+    }
+  },
+  "reducedMotion": true,
+  "contextLost": false,
+  "errors": [],
+  "requests": [
+    "",
+    "assignments/manifest.json",
+    "src/camera-view.js",
+    "src/document-lifecycle.js",
+    "src/education/contract.js",
+    "src/education/demo.js",
+    "src/education/learning.css",
+    "src/education/learning.js",
+    "src/education/loader.js",
+    "src/education/marker-display.js",
+    "src/education/session.js",
+    "src/main.js",
+    "src/measure.js",
+    "src/navigation.js",
+    "src/painting-registry.js",
+    "src/player-config.js",
+    "src/render-viewport.js",
+    "src/style.css",
+    "src/world-controls.js",
+    "src/world/walking.js",
+    "src/worlds/qingming-riverside/architecture-prototype.js",
+    "src/worlds/qingming-riverside/bridge-prototype.js",
+    "src/worlds/qingming-riverside/landscape-prototype.js",
+    "src/worlds/qingming-riverside/population-prototype.js",
+    "src/worlds/qingming-riverside/river-prototype.js",
+    "src/worlds/qingming-riverside/visual-prototype.js",
+    "vendor/three/addons/utils/BufferGeometryUtils.js",
+    "vendor/three/three.core.js",
+    "vendor/three/three.module.js"
+  ]
+}

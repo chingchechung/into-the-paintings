@@ -13,4 +13,4 @@ The documentation integration, new functional tests, and matched visual checks w
 
 ## Gate 9
 
-Instructor acceptance is pending. Review the actual browser checklist and the existing Starry Night baseline alongside the clearly labeled placeholder. The next proposed work is a bounded Phase 10 comparison of Rainbow Bridge framing, daylight palettes, water techniques and decorative population budgets. The instructor authorizes that work separately. [Gate 9 instructions and checklist](phase-9-instructor-review.md)
+The instructor passed all 12 checks on the accepted Phase 9 head, and PR #10 was merged. The Phase 9 placeholder and evidence document this baseline. Phase 10 develops the bounded Rainbow Bridge prototype under separate authorization. [Acceptance record](decision-log.md) · [Gate 9 checklist](phase-9-instructor-review.md)

@@ -1,0 +1,274 @@
+{
+  "browser": "158.0.4370.61",
+  "channel": "msedge",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "node": "v24.14.0",
+  "headed": false,
+  "gpu": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.10248"
+    }
+  ],
+  "cold": {
+    "requests": [
+      "/course/digital-electronics/into-the-paintings/",
+      "/course/digital-electronics/into-the-paintings/src/style.css",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+      "/course/digital-electronics/into-the-paintings/src/main.js",
+      "/course/digital-electronics/into-the-paintings/src/document-lifecycle.js",
+      "/course/digital-electronics/into-the-paintings/src/painting-registry.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/visual-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js",
+      "/course/digital-electronics/into-the-paintings/src/measure.js",
+      "/course/digital-electronics/into-the-paintings/src/player-config.js",
+      "/course/digital-electronics/into-the-paintings/src/education/marker-display.js",
+      "/course/digital-electronics/into-the-paintings/src/navigation.js",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+      "/course/digital-electronics/into-the-paintings/src/render-viewport.js",
+      "/course/digital-electronics/into-the-paintings/src/world-controls.js",
+      "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/architecture-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/landscape-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/bridge-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/population-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/river-prototype.js",
+      "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+      "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+      "/course/digital-electronics/into-the-paintings/src/education/session.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+      "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+      "/course/digital-electronics/into-the-paintings/assignments/manifest.json"
+    ],
+    "encodedBytes": 2338737,
+    "transferBytes": 2347437
+  },
+  "initial": {
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 172282,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "batched",
+      "count": 40,
+      "visibleCount": 30,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814
+  }
+}

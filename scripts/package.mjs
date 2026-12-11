@@ -6,8 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { buildSite } from './build.mjs';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
-const output = resolve(root, '.review-output/phase-9-package');
-const zipName = 'into-the-paintings-phase-9-verification-web.zip';
+const output = resolve(root, '.review-output/phase-10-package');
+const zipName = 'into-the-paintings-phase-10-verification-web.zip';
 
 await mkdir(output, { recursive: true });
 if (!(await lstat(output)).isDirectory() || relative(output, await realpath(output))) {
@@ -34,7 +34,7 @@ try {
   if (checksum !== `${report.zipSha256}  ${zipName}\n`) {
     throw new Error('Final candidate checksum file does not match the ZIP.');
   }
-  console.log('.review-output/phase-9-package/' + zipName + ' · ' + report.zipBytes + ' bytes');
+  console.log('.review-output/phase-10-package/' + zipName + ' · ' + report.zipBytes + ' bytes');
   console.log(`SHA-256 ${report.zipSha256}`);
   console.log(`${report.files} runtime files · ${report.runtimeBytes} bytes uncompressed`);
 } finally {

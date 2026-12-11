@@ -1,0 +1,1726 @@
+{
+  "environment": {
+    "browser": "chrome",
+    "browserVersion": "158.0.8127.108",
+    "headed": false,
+    "reducedMotion": "reduce",
+    "devicePixelRatio": 1,
+    "osBuild": "10.0.26300",
+    "node": "v24.14.0",
+    "renderer": "WebGL 2",
+    "activeGpuLabel": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "listedIntelDriver": "30.0.101.1002"
+  },
+  "captures": {
+    "boatman-close.jpg": {
+      "sha256": "9d675efd98ba9690432597c18a39bd890f6cc4bb418c31868c5a4490ec3a51f9",
+      "bytes": 158591,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -8.5,
+          2.86,
+          14.55
+        ],
+        "yaw": -0.21316188819196974,
+        "pitch": -0.09365398771843156
+      },
+      "verticalFovDegrees": 44,
+      "preset": {
+        "camera": "c2",
+        "fov": 44,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 11,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 15,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -4.0400000000000205,
+        "y": -0.005030088126958171,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "bridge-approach.jpg": {
+      "sha256": "bf3d698de6c564cc907939d10f43b4290e84dbc70f7e988c4fdd8fa92f27fc93",
+      "bytes": 132477,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -7.4,
+          2.86,
+          24.3
+        ],
+        "yaw": -0.4862426330875049,
+        "pitch": 0.07814608785256759
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 23,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "canonical-desktop.jpg": {
+      "sha256": "925b79469a0f55d41eac01154ba7f2bddc9b511d34fd964243104ff54444a3a4",
+      "bytes": 165269,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 30,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "cargo-at-the-arch.jpg": {
+      "sha256": "891668cc884bb420b2a9b5a0eba39f672135f01420e9473190e2c0dbd524ade3",
+      "bytes": 151269,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 15.2,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 21,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -0.007999999999981355,
+        "y": -0.036804820456371644,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "character-pedestrian.jpg": {
+      "sha256": "19717b6796f914f206d55df179b0db9e1a21de46e772ae6fe03ddeac3991c9f4",
+      "bytes": 55839,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -13.548501628397759,
+          3.2745046103529427,
+          15.087287095777874
+        ],
+        "yaw": 2.170796326794896,
+        "pitch": -0.14888994760949725
+      },
+      "verticalFovDegrees": 44,
+      "preset": {
+        "camera": "c2",
+        "fov": 44,
+        "style": "l1",
+        "water": "a",
+        "population": "dense",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 80,
+      "visibleActorCount": 8,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "character-porter.jpg": {
+      "sha256": "68aca9a1615d8da95b0301fab8c9601b0700dc2335ed08e53f4a36f9d6288747",
+      "bytes": 90159,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          21.577772320748384,
+          2.79,
+          24.332446773945136
+        ],
+        "yaw": -0.0404750548326612,
+        "pitch": -0.1488899476094972
+      },
+      "verticalFovDegrees": 44,
+      "preset": {
+        "camera": "c2",
+        "fov": 44,
+        "style": "l1",
+        "water": "a",
+        "population": "dense",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 80,
+      "visibleActorCount": 20,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "character-vendor.jpg": {
+      "sha256": "3fde1f780668a27129e10764afc3ca15e21791ad15d9256e80f273ba40e6f711",
+      "bytes": 62297,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -14.032712904222127,
+          2.9370582723943652,
+          21.428791786325156
+        ],
+        "yaw": -2.5415926535897935,
+        "pitch": -0.14888994760949725
+      },
+      "verticalFovDegrees": 44,
+      "preset": {
+        "camera": "c2",
+        "fov": 44,
+        "style": "l1",
+        "water": "a",
+        "population": "dense",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 80,
+      "visibleActorCount": 2,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "clean-view.jpg": {
+      "sha256": "2c6701061bc8a6c64ed3b42c2922567b51deffb7ec8d25363e8feca641c913ed",
+      "bytes": 166711,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "sequence": "Restored integrated Review settings, then clicked Clean View. The Show controls button identifies the clean state.",
+      "stateSnapshot": "not emitted by the capture runner for this interactive step"
+    },
+    "composition-c1.jpg": {
+      "sha256": "43bd8b694fb0fdce06deeacbfda8fe0500a1931669bae66f067fdc3bf7f1223f",
+      "bytes": 110948,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 14,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "composition-c2-44-degrees.jpg": {
+      "sha256": "540d46a358c4fe0a7459f6b101678421e5cdb7e69d62c4267d058ac1e22eb44a",
+      "bytes": 118504,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 44,
+      "preset": {
+        "camera": "c2",
+        "fov": 44,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 18,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "composition-c2-56-degrees.jpg": {
+      "sha256": "a8c5712a45ffb5fa11aba42fadccbc10252b21850de31c8bbb3bd3e41b9c9cbc",
+      "bytes": 105024,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 25,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "composition-c2.jpg": {
+      "sha256": "5df95983c61cce63e4d20f56b849057f9d224ae2f01d41981eeaa1ecdc3dd0fa",
+      "bytes": 109233,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 20,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "composition-c3.jpg": {
+      "sha256": "4b907cdcf3d20a9db531bb56b33e1991e3d3aec3ff4fefed1e4c8aeb0e6aacae",
+      "bytes": 92545,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          22,
+          2.86,
+          22.6
+        ],
+        "yaw": 0.7831808721309163,
+        "pitch": 0.026333965787399632
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c3",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 21,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "daylight-canonical-l1.jpg": {
+      "sha256": "5df95983c61cce63e4d20f56b849057f9d224ae2f01d41981eeaa1ecdc3dd0fa",
+      "bytes": 109233,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 20,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "daylight-canonical-l2.jpg": {
+      "sha256": "d6c0543d0fbe20b15457ae1900f134fded67636bbb431627ce54c06f758f9dd5",
+      "bytes": 120966,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 20,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "daylight-walking-l1.jpg": {
+      "sha256": "6eae530fd4789ccaee39a055fd4b31f0f4902e8e69bc70febea7b94c3d05f529",
+      "bytes": 129256,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -30,
+          3.8111400516938874,
+          22.2
+        ],
+        "yaw": -0.933725997519213,
+        "pitch": -0.016373869206425966
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 35,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "daylight-walking-l2.jpg": {
+      "sha256": "bfb2e74fe720b8cbef893379acd5791dc9bb0b3b005d54f6f886eca1514a336c",
+      "bytes": 143640,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -30,
+          3.8111400516938874,
+          22.2
+        ],
+        "yaw": -0.933725997519213,
+        "pitch": -0.016373869206425966
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 35,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "integrated-low.jpg": {
+      "sha256": "dd39de6d3d5e8eb2044dbb627c2629a8260f5de9dcfb4337dfc1b080ad549adf",
+      "bytes": 195134,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1382,
+        777
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "low",
+      "controls": "shown",
+      "actorCount": 40,
+      "visibleActorCount": 24,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "integrated-review.jpg": {
+      "sha256": "592c47d7637906d283e37f76c181b1537544bd09a6330f929482436204fe452d",
+      "bytes": 217231,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "shown",
+      "actorCount": 40,
+      "visibleActorCount": 30,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "market-close.jpg": {
+      "sha256": "e6599c81bbad63f0a51539b712c54b2ab4db8d2899f54c6b1638b28b25c25bc3",
+      "bytes": 104370,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -15.4,
+          3.688276374758714,
+          22.1
+        ],
+        "yaw": -2.856263233407658,
+        "pitch": -0.10051419903106733
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 2,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "material-close-l1.jpg": {
+      "sha256": "e6599c81bbad63f0a51539b712c54b2ab4db8d2899f54c6b1638b28b25c25bc3",
+      "bytes": 104370,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -15.4,
+          3.688276374758714,
+          22.1
+        ],
+        "yaw": -2.856263233407658,
+        "pitch": -0.10051419903106733
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 2,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "material-close-l2.jpg": {
+      "sha256": "896091ffc01a894467555663b6b74d2569a62bea2b70392b6ff9570f1b7d031b",
+      "bytes": 111261,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -15.4,
+          3.688276374758714,
+          22.1
+        ],
+        "yaw": -2.856263233407658,
+        "pitch": -0.10051419903106733
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 2,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "near-bank-walking.jpg": {
+      "sha256": "90eb36a5c62b19d0e6d142ffba9e27deffd41876099ac33a21f828df2bbb7365",
+      "bytes": 122171,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -30,
+          3.8111400516938874,
+          22.2
+        ],
+        "yaw": -0.933725997519213,
+        "pitch": -0.016373869206425966
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 37,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "oblique-river.jpg": {
+      "sha256": "5efe27f9c14a13f7abb4dc523a24631167a92b164be355e693a70c8859b27a47",
+      "bytes": 116440,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -41,
+          2.86,
+          16
+        ],
+        "yaw": -1.2023763877026497,
+        "pitch": 0.005206823025171235
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 37,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "population-dense.jpg": {
+      "sha256": "82e6769f3492ba9e6a23e18d1e7a67821291d01baac0ae86727ea76244a9d803",
+      "bytes": 154773,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -8.6,
+          2.86,
+          22.7
+        ],
+        "yaw": -0.27566670037115876,
+        "pitch": 0.02069870599202687
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "dense",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 80,
+      "visibleActorCount": 50,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "population-medium.jpg": {
+      "sha256": "29b739780ee80f435449320f64e84118258abfff77dd6a65872a67e82aa72ff1",
+      "bytes": 144300,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -8.6,
+          2.86,
+          22.7
+        ],
+        "yaw": -0.27566670037115876,
+        "pitch": 0.02069870599202687
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 23,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "population-sparse.jpg": {
+      "sha256": "73367b75e6e2ecfc28bdd56a277b9a85cc3b817345e291f894f65543b5711896",
+      "bytes": 140469,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -8.6,
+          2.86,
+          22.7
+        ],
+        "yaw": -0.27566670037115876,
+        "pitch": 0.02069870599202687
+      },
+      "verticalFovDegrees": 56,
+      "preset": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l1",
+        "water": "a",
+        "population": "sparse",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 20,
+      "visibleActorCount": 10,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "temporary-question.jpg": {
+      "sha256": "103af64bad6a177ad29ebfd038d29434d3e1d8eec6a2757a259e5eca8396e070",
+      "bytes": 150862,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "sequence": "Loaded the five-question Synthetic Demo, moved from Q01 proximity into Walking View, and clicked the displayed prompt. The screenshot records the open Q01 dialog.",
+      "stateSnapshot": "not emitted by the capture runner for this interactive step"
+    },
+    "water-approach-a.jpg": {
+      "sha256": "09cec8015d69291bc8866ebf29ddc09546652aa8d48bc4ac7f7dadbba8e77b27",
+      "bytes": 140499,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -7.4,
+          2.86,
+          24.3
+        ],
+        "yaw": -0.4862426330875049,
+        "pitch": 0.07814608785256759
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 22,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "water-approach-b.jpg": {
+      "sha256": "59b320be8cdaefeb40fcedce500ca7c202bc6b223b5452b6b506859d5a2079ae",
+      "bytes": 140123,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -7.4,
+          2.86,
+          24.3
+        ],
+        "yaw": -0.4862426330875049,
+        "pitch": 0.07814608785256759
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 22,
+      "waterModeUsed": "b",
+      "reflectionPasses": 1,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      },
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytesEstimated": 1843200
+    },
+    "water-canonical-a.jpg": {
+      "sha256": "5df95983c61cce63e4d20f56b849057f9d224ae2f01d41981eeaa1ecdc3dd0fa",
+      "bytes": 109233,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 20,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "water-canonical-b.jpg": {
+      "sha256": "dc1e906a24a8ab9599cc4494152105ad1efe1793dc9257351074c9f48272cdfe",
+      "bytes": 111479,
+      "viewport": [
+        1250,
+        1000
+      ],
+      "renderBuffer": [
+        1250,
+        1000
+      ],
+      "fixedPaintingFrame": true,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 20,
+      "waterModeUsed": "b",
+      "reflectionPasses": 1,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      },
+      "reflectionTarget": [
+        640,
+        512
+      ],
+      "reflectionBytesEstimated": 2621440
+    },
+    "water-low-bank-a.jpg": {
+      "sha256": "bf1426b9de9d7e9ae4828b560afebef764daa1a1d565db084b7e1ff3a0fd2c14",
+      "bytes": 165476,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -18.5,
+          3.1218152067910667,
+          15.6
+        ],
+        "yaw": -0.8508781883209131,
+        "pitch": -0.050921049579749154
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 17,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "water-low-bank-b.jpg": {
+      "sha256": "15f964d738a2cdce0bee55717bb32a2dbc55ed2ba69d4e44efd4aa8a7a712a67",
+      "bytes": 173144,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -18.5,
+          3.1218152067910667,
+          15.6
+        ],
+        "yaw": -0.8508781883209131,
+        "pitch": -0.050921049579749154
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 17,
+      "waterModeUsed": "b",
+      "reflectionPasses": 1,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      },
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytesEstimated": 1843200
+    },
+    "water-oblique-a.jpg": {
+      "sha256": "84f681e75ef36dae202d23e7ddbf1a3f9f7ad7a146f425abaab7ea89da9119cc",
+      "bytes": 120173,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -41,
+          2.86,
+          16
+        ],
+        "yaw": -1.2023763877026497,
+        "pitch": 0.005206823025171235
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "a",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 37,
+      "waterModeUsed": "a",
+      "reflectionPasses": 0,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      }
+    },
+    "water-oblique-b.jpg": {
+      "sha256": "a2d4aef6c48407a4b423784b9576042f6e249a636a0214de84fb58bda1317147",
+      "bytes": 127117,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "renderBuffer": [
+        1920,
+        1080
+      ],
+      "fixedPaintingFrame": false,
+      "controllerCameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -41,
+          2.86,
+          16
+        ],
+        "yaw": -1.2023763877026497,
+        "pitch": 0.005206823025171235
+      },
+      "verticalFovDegrees": 50,
+      "preset": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l1",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "controls": "capture-hidden",
+      "actorCount": 40,
+      "visibleActorCount": 37,
+      "waterModeUsed": "b",
+      "reflectionPasses": 1,
+      "cargo": {
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0
+      },
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytesEstimated": 1843200
+    }
+  },
+  "comparisonBoards": {
+    "compare-composition.jpg": {
+      "sourcesLeftToRight": [
+        "composition-c1.jpg",
+        "composition-c2.jpg",
+        "composition-c3.jpg"
+      ],
+      "intentionalDifferences": [
+        "camera",
+        "pose"
+      ]
+    },
+    "compare-lenses.jpg": {
+      "sourcesLeftToRight": [
+        "composition-c2-44-degrees.jpg",
+        "composition-c2.jpg",
+        "composition-c2-56-degrees.jpg"
+      ],
+      "intentionalDifferences": [
+        "fov"
+      ]
+    },
+    "compare-daylight-canonical.jpg": {
+      "sourcesLeftToRight": [
+        "daylight-canonical-l1.jpg",
+        "daylight-canonical-l2.jpg"
+      ],
+      "intentionalDifferences": [
+        "style"
+      ]
+    },
+    "compare-daylight-walking.jpg": {
+      "sourcesLeftToRight": [
+        "daylight-walking-l1.jpg",
+        "daylight-walking-l2.jpg"
+      ],
+      "intentionalDifferences": [
+        "style"
+      ]
+    },
+    "compare-materials.jpg": {
+      "sourcesLeftToRight": [
+        "material-close-l1.jpg",
+        "material-close-l2.jpg"
+      ],
+      "intentionalDifferences": [
+        "style"
+      ]
+    },
+    "compare-water-canonical.jpg": {
+      "sourcesLeftToRight": [
+        "water-canonical-a.jpg",
+        "water-canonical-b.jpg"
+      ],
+      "intentionalDifferences": [
+        "water"
+      ]
+    },
+    "compare-water-low-bank.jpg": {
+      "sourcesLeftToRight": [
+        "water-low-bank-a.jpg",
+        "water-low-bank-b.jpg"
+      ],
+      "intentionalDifferences": [
+        "water"
+      ]
+    },
+    "compare-water-oblique.jpg": {
+      "sourcesLeftToRight": [
+        "water-oblique-a.jpg",
+        "water-oblique-b.jpg"
+      ],
+      "intentionalDifferences": [
+        "water"
+      ]
+    },
+    "compare-water-approach.jpg": {
+      "sourcesLeftToRight": [
+        "water-approach-a.jpg",
+        "water-approach-b.jpg"
+      ],
+      "intentionalDifferences": [
+        "water"
+      ]
+    },
+    "compare-populations.jpg": {
+      "sourcesLeftToRight": [
+        "population-sparse.jpg",
+        "population-medium.jpg",
+        "population-dense.jpg"
+      ],
+      "intentionalDifferences": [
+        "population"
+      ]
+    },
+    "compare-quality.jpg": {
+      "sourcesLeftToRight": [
+        "integrated-review.jpg",
+        "integrated-low.jpg"
+      ],
+      "intentionalDifferences": [
+        "quality",
+        "renderBuffer"
+      ]
+    }
+  }
+}
