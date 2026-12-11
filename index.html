@@ -26,10 +26,11 @@
     <header class="masthead" data-interface>
       <div class="title">
         <span class="title-kicker">Into the Paintings</span>
-        <h1>Starry Night <span>Hillside and Village</span></h1>
+        <h1><span id="world-title">Starry Night</span> <span id="world-subtitle">Hillside and Village</span></h1>
+        <p id="world-description" hidden></p>
       </div>
       <div class="upper-actions">
-        <a class="utility" href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener noreferrer">Original at MoMA <span aria-hidden="true">↗</span></a>
+        <a id="museum-link" class="utility" href="https://www.moma.org/collection/works/79802" target="_blank" rel="noopener noreferrer"><span id="museum-name">Original at MoMA</span> <span aria-hidden="true">↗</span></a>
         <button type="button" id="fullscreen" class="utility">Fullscreen</button>
         <button type="button" id="clean" class="utility" title="Hide controls (V)">Clean view</button>
       </div>
@@ -38,6 +39,7 @@
     <div class="control-area" data-interface>
       <p class="movement-hint">Drag to look <span aria-hidden="true">·</span> WASD / Arrows to walk <span aria-hidden="true">·</span> Hold Shift to speed up</p>
       <div class="dock">
+        <button type="button" id="painting-selection" aria-haspopup="dialog" aria-controls="painting-menu">Painting Selection</button>
         <button type="button" id="restore">Original Painting View</button>
         <details id="learning" class="learning" name="world-controls">
           <summary>Digital Electronics <span id="learning-chip" hidden></span></summary>
@@ -74,11 +76,11 @@
         <details id="settings" name="world-controls">
           <summary>Settings</summary>
           <div class="settings-panel">
-            <label><input id="animate" type="checkbox"> Sky animation</label>
-            <label class="stack" for="speed"><span>Sky animation speed <output id="speed-value" for="speed">1×</output></span>
+            <label data-starry-night><input id="animate" type="checkbox"> Sky animation</label>
+            <label data-starry-night class="stack" for="speed"><span>Sky animation speed <output id="speed-value" for="speed">1×</output></span>
               <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
             </label>
-            <button type="button" id="freeze">Freeze at first frame</button>
+            <button data-starry-night type="button" id="freeze">Freeze at first frame</button>
             <label for="quality">Quality</label>
             <select id="quality">
               <option value="review">Review</option>
@@ -86,9 +88,9 @@
             </select>
             <label><input id="composition" type="checkbox"> 1250 × 1000 frame</label>
             <label><input id="diagnostics-toggle" type="checkbox"> Show diagnostics</label>
-            <label><input id="environment-motion" type="checkbox"> Environment motion</label>
-            <label><input id="sound" type="checkbox"> Environment sound</label>
-            <label class="stack" for="volume"><span>Volume <output id="volume-value" for="volume">55%</output></span>
+            <label data-starry-night><input id="environment-motion" type="checkbox"> Environment motion</label>
+            <label data-starry-night><input id="sound" type="checkbox"> Environment sound</label>
+            <label data-starry-night class="stack" for="volume"><span>Volume <output id="volume-value" for="volume">55%</output></span>
               <input id="volume" type="range" min="0" max="100" step="1" value="55">
             </label>
             <p id="sound-status" role="status" hidden></p>
@@ -106,7 +108,7 @@
                 <option value="study">Crescent and upper sky study</option>
               </select>
             </div>
-            <a id="backend-link" href="?backend=webgpu">Try C / WebGPU</a>
+            <a id="backend-link" data-starry-night href="?painting=starry-night&amp;backend=webgpu">Try C / WebGPU</a>
           </div>
         </details>
       </div>
@@ -115,6 +117,13 @@
     <div class="question-prompt" data-interface>
       <button type="button" id="question-prompt" hidden></button>
     </div>
+    <dialog id="painting-menu" class="learning-dialog" aria-labelledby="painting-menu-title">
+      <div class="learning-row">
+        <h2 id="painting-menu-title">Painting Selection</h2>
+        <form method="dialog"><button type="submit">Close</button></form>
+      </div>
+      <div id="painting-options"></div>
+    </dialog>
     <dialog id="question-dialog" class="learning-dialog" aria-labelledby="question-heading">
       <div class="learning-row question-top"><p id="question-course"></p>
         <button type="button" id="question-close" aria-label="Return to world">Close</button></div>
@@ -146,7 +155,7 @@
     </dialog>
 
     <button type="button" id="show-controls" class="utility" hidden title="Restore controls (V)">Show controls</button>
-    <a class="geo-credit" data-interface href="https://www.data.gouv.fr/datasets/rge-alti-r" target="_blank" rel="noopener noreferrer" title="IGN RGE ALTI® v2.0 · catalogue revision 2026-10-01 · extracted 2026-12-06 · transformed by Into the Paintings">Ridge reference · IGN RGE ALTI® v2.0 · Licence Ouverte 2.0</a>
+    <a class="geo-credit" data-interface data-starry-night href="https://www.data.gouv.fr/datasets/rge-alti-r" target="_blank" rel="noopener noreferrer" title="IGN RGE ALTI® v2.0 · catalogue revision 2026-10-01 · extracted 2026-12-06 · transformed by Into the Paintings">Ridge reference · IGN RGE ALTI® v2.0 · Licence Ouverte 2.0</a>
     <p id="status" role="status">Loading hillside and village…</p>
     <aside id="diagnostics" aria-label="Rendering diagnostics" data-interface hidden></aside>
     <noscript><p class="no-script">Enable JavaScript to explore the world.</p></noscript>

@@ -1,0 +1,124 @@
+{
+  "archiveSha256": "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+  "suites": [
+    {
+      "suite": "phase-6-refinement",
+      "command": "node tests/phase-6-refinement.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/phase-6-refinement",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed the four- and five-question dialog Form workflows",
+        "chrome 158.0.8127.108 passed magic circles, replacement races, reduced motion and TSL paths",
+        "msedge 158.0.4370.61 passed the four- and five-question dialog Form workflows",
+        "msedge 158.0.4370.61 passed magic circles, replacement races, reduced motion and TSL paths"
+      ]
+    },
+    {
+      "suite": "phase-7-refinement",
+      "command": "node tests/phase-7-refinement.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/phase-7-refinement",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome: RC2 production controls, fullscreen, and return with completed assignment passed",
+        "msedge: RC2 production controls, fullscreen, and return with completed assignment passed"
+      ]
+    },
+    {
+      "suite": "browser-review",
+      "command": "node tests/browser-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/browser-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed browser regression",
+        "msedge 158.0.4370.61 passed browser regression"
+      ]
+    },
+    {
+      "suite": "architecture-review",
+      "command": "node tests/architecture-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/architecture-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))",
+        "msedge 158.0.4370.61 passed architecture browser regression (Native WebGPU, WebGL 2 (TSL))"
+      ]
+    },
+    {
+      "suite": "environment-review",
+      "command": "node tests/environment-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/environment-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed environment regression",
+        "msedge 158.0.4370.61 passed environment regression"
+      ]
+    },
+    {
+      "suite": "phase-5.4-review",
+      "command": "node tests/phase-5.4-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/phase-5.4-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed terrain loading, material fallback, cypress collision and TSL rendering",
+        "msedge 158.0.4370.61 passed terrain loading, material fallback, cypress collision and TSL rendering"
+      ]
+    },
+    {
+      "suite": "phase-5-final-review",
+      "command": "node tests/phase-5-final-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/phase-5-final-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed lighting, motion, sound, controls, direction and TSL checks",
+        "msedge 158.0.4370.61 passed lighting, motion, sound, controls, direction and TSL checks"
+      ]
+    },
+    {
+      "suite": "phase-6-review",
+      "command": "node tests/phase-6-review.mjs --root .review-output/phase-9/verified-web --output .review-output/phase-9/verified-legacy/phase-6-review",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome 158.0.8127.108 passed the Phase 6 student workflows and experimental rendering paths",
+        "msedge 158.0.4370.61 passed the Phase 6 student workflows and experimental rendering paths"
+      ]
+    },
+    {
+      "suite": "phase-7-static",
+      "command": "node tests/phase-7-static.mjs --root .review-output/phase-9/verified-web --publication .review-output/phase-9/verified-publication --output .review-output/phase-9/verified-legacy/static.json",
+      "exit": 0,
+      "browsers": [
+        "chrome",
+        "msedge"
+      ],
+      "summary": [
+        "chrome passed static mounts, archive demos and physically staged assignments",
+        "msedge passed static mounts, archive demos and physically staged assignments"
+      ]
+    }
+  ]
+}

@@ -19,6 +19,8 @@ All entries accessed 2026-12-11 (Asia/Taipei). The evidence date, attribution an
 | Q-A11 [Qing cloud-form ornament](https://digitalarchive.npm.gov.tw/Collection/Detail/66185?dep=U) · [Qing gilt cloud-form belt plaque](https://digitalarchive.npm.gov.tw/Collection/Detail/22018?dep=U) | NPM Qing decorative arts, 點翠如意雲紋飾件 and 粉彩描金如意雲紋帶板 | Separate Qing-period objects support curve, border and gilding references for a modern marker. They do not identify a ground symbol from the scroll. | Reference metadata and links only. Original marker geometry to be authored in a later phase. |
 | Q-A12 [Huang Chiung-yi, 舊傳統與新典範](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4190#page=1) · [Qing Court comparison](https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4190#page=13) | 黃瓊儀, *National Palace Museum Monthly of Chinese Art* 450, 2020 | Identifies passages retained or changed among later variants, including outdoor theater, the populated bridge with shore-based boat workers, storefronts and a quieter palace ending. Figs. 13–15 support comparison within the Qing Court section. | Read indexed text and cite. No reproduction or figure reuse. |
 
+Phase 8.1 extended the artwork register with the owner's local exhibition reference set. All 22 JPEGs decode and have distinct SHA-256 values, and visual inspection covers all six regions. The exact redistribution rights are unverified. The image files and their derivatives remain local research data. [Direct image analysis](12-direct-artwork-image-analysis.md) · [Exhibition source](https://theme.npm.edu.tw/exh105/RiverQingming/ch/selectionZoom/img3.html)
+
 ## Engineering references
 
 | ID and source | Authority and evidence date | Finding and intended use |

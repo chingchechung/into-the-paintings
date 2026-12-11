@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { lstat, mkdir, readFile, readdir, realpath, writeFile } from 'node:fs/promises';
 import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { parseArgs } from 'node:util';
 import { buildingMaterialIds } from '../src/world/building-materials.js';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -27,12 +28,14 @@ const authoredFiles = [
   'src/architecture.js',
   'src/audio-synthesis.js',
   'src/camera-view.js',
+  'src/document-lifecycle.js',
   'src/education/contract.js',
   'src/education/demo.js',
   'src/education/learning.css',
   'src/education/learning.js',
   'src/education/loader.js',
   'src/education/magic-circles.js',
+  'src/education/marker-display.js',
   'src/education/markers.js',
   'src/education/session.js',
   'src/environment-audio.js',
@@ -40,6 +43,9 @@ const authoredFiles = [
   'src/main.js',
   'src/measure.js',
   'src/navigation.js',
+  'src/painting-registry.js',
+  'src/player-config.js',
+  'src/render-viewport.js',
   'src/scene.js',
   'src/sky/directions.js',
   'src/sky/hybrid-tsl.js',
@@ -47,7 +53,9 @@ const authoredFiles = [
   'src/sky/panorama.js',
   'src/sky/procedural.js',
   'src/style.css',
+  'src/starry-night.js',
   'src/viewpoints.js',
+  'src/world-controls.js',
   'src/world/alpilles-profile.js',
   'src/world/building-materials.js',
   'src/world/config.js',
@@ -67,6 +75,7 @@ const authoredFiles = [
   'src/world/terrain.js',
   'src/world/village.js',
   'src/world/walking.js',
+  'src/worlds/qingming-riverside/placeholder-world.js',
 ];
 const threeModules = ['three.module.js', 'three.core.js', 'three.webgpu.js', 'three.tsl.js'];
 const threeAddons = [
@@ -175,6 +184,7 @@ export async function buildSite(output = resolve(root, 'dist')) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const files = await buildSite();
-  console.log(`Built dist/ with ${files.length} files, Three.js r187 and its MIT notice.`);
+  const { values } = parseArgs({ options: { output: { type: 'string' } } });
+  const files = await buildSite(values.output);
+  console.log('Built ' + (values.output ?? 'dist/') + ' with ' + files.length + ' files, Three.js r187 and its MIT notice.');
 }

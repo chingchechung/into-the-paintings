@@ -97,7 +97,7 @@ async function openWorld(browser, url, view, { quality = 'review', intercept, ba
       errors.push({ text: `Runtime request outside the nested static site: ${address.href}` });
       return route.abort();
     }
-    if (treeAudit && address.pathname.endsWith('/src/main.js')) {
+    if (treeAudit && address.pathname.endsWith('/src/starry-night.js')) {
       const response = await route.fetch();
       const source = await response.text();
       const marker = 'state: readState, setMode:';

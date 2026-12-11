@@ -4,6 +4,8 @@ Rainbow Bridge is the instructor-selected **Original Painting View** for `qingmi
 
 ## Composition and grounded start
 
+In the owner-supplied `img3_8.jpg` and `img3_9.jpg`, the stone arch, curved deck, stall rows and towline activity are all visible. Use the two connected shore crops to study an eye-level diagonal view with room for the ramp, arch and boat. `img3_15.jpg` shows the later wooden bridge with a relatively flat central deck, sloped approaches, multiple timber supports and diagonal bracing. `img3_11.jpg` shows the city gate and an arched portal with a studded leaf. Test the playable camera, lens and dimensions against these references at the appropriate prototype gates. [Direct image analysis](12-direct-artwork-image-analysis.md)
+
 **Conceptual composition.** The lines below describe a proposed view from one real position within the walkable bank.
 
 ```text

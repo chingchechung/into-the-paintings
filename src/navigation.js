@@ -1,4 +1,4 @@
-import { PLAYER } from './world/config.js';
+import { PLAYER } from './player-config.js';
 import { walkingDelta, walkingSpeed } from './world/walking.js';
 
 const walkingKeys = new Set(['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowLeft', 'ArrowDown', 'ArrowRight']);

@@ -20,6 +20,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   let returnFocus;
   let confirmationResult;
   let displayedQuestion;
+  let stopped = false;
 
   const modalOpen = () => questionDialog.open || confirmation.open;
 
@@ -92,6 +93,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   async function refresh() {
+    if (stopped) return;
     const token = ++generation;
     requestKind = 'manifest';
     listStatus = 'loading';
@@ -129,7 +131,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   function askReplacement(assignment) {
-    if (modalOpen()) return Promise.resolve(false);
+    if (stopped || modalOpen()) return Promise.resolve(false);
     if (!session.snapshot().assignment) return Promise.resolve(true);
     $('assignment-confirm-text').textContent = `Start ${assignment} and reset the current practice progress?`;
     confirmation.returnValue = 'cancel';
@@ -141,7 +143,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   async function loadSelected() {
     const unitId = selector.value;
     const entry = loader.manifest?.units.find((unit) => unit.unitId === unitId);
-    if (!entry || requestKind || mode !== 'practice' || !await askReplacement(entry.title)) return;
+    if (!entry || requestKind || mode !== 'practice' || !await askReplacement(entry.title) || stopped) return;
     const token = ++generation;
     requestKind = 'practice';
     message(`Loading ${unitId}…`);
@@ -197,7 +199,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   }
 
   function openQuestion() {
-    if (mode !== 'practice' || requestKind === 'practice' || !nearest || modalOpen() || !session.open(nearest)) return false;
+    if (stopped || mode !== 'practice' || requestKind === 'practice' || !nearest || modalOpen() || !session.open(nearest)) return false;
     const snapshot = session.snapshot();
     const { assignment, demo, questionId, passedIds } = snapshot;
     const question = assignment.questions.find(({ id }) => questionId === id);
@@ -253,7 +255,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
 
   $('question-close').addEventListener('click', () => questionDialog.close());
   questionDialog.addEventListener('close', () => {
-    if (questionDialog.open) return;
+    if (stopped || questionDialog.open) return;
     session.close();
     clearQuestion();
     setInputEnabled(!modalOpen());
@@ -261,6 +263,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
     (returnFocus?.hidden ? canvas : returnFocus)?.focus({ preventScroll: true });
   });
   confirmation.addEventListener('close', () => {
+    if (stopped) return;
     setInputEnabled(!modalOpen());
     confirmationResult?.(confirmation.returnValue === 'replace');
     confirmationResult = undefined;
@@ -278,7 +281,7 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
   for (const button of panel.querySelectorAll('[data-demo]')) {
     button.addEventListener('click', async () => {
       const assignment = demoAssignments[button.dataset.demo];
-      if (!await askReplacement(assignment.title)) return;
+      if (!await askReplacement(assignment.title) || stopped) return;
       cancelRequest();
       activate(assignment, true);
       canvas.focus({ preventScroll: true });
@@ -288,6 +291,25 @@ export function createLearning({ canvas, setInputEnabled, onMarkers }) {
 
   return {
     start: refresh,
+    stop() {
+      if (stopped) return;
+      stopped = true;
+      generation += 1;
+      loader.cancel();
+      requestKind = null;
+      confirmationResult?.(false);
+      confirmationResult = undefined;
+      if (confirmation.open) confirmation.close();
+      if (questionDialog.open) questionDialog.close();
+      panel.open = false;
+      nearest = null;
+      returnFocus = null;
+      session.activate(null);
+      selector.replaceChildren();
+      clearQuestion();
+      renderProgress();
+      setInputEnabled(false);
+    },
     get walkingMarkers() { return mode === 'practice'; },
     get modalOpen() { return modalOpen(); },
     setNearest(id) { if (id !== nearest) { nearest = id; updatePrompt(); } },
