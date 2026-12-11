@@ -6,14 +6,12 @@ import { fileURLToPath } from 'node:url';
 import { buildSite } from './build.mjs';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
-const output = resolve(root, '.release-artifacts');
-const zipName = 'into-the-paintings-v1.0.0-web.zip';
+const output = resolve(root, '.review-output/phase-9-package');
+const zipName = 'into-the-paintings-phase-9-verification-web.zip';
 
-await mkdir(output).catch((error) => {
-  if (error.code !== 'EEXIST') throw error;
-});
+await mkdir(output, { recursive: true });
 if (!(await lstat(output)).isDirectory() || relative(output, await realpath(output))) {
-  throw new Error('The release artifact directory must be a regular project directory.');
+  throw new Error('The verification artifact directory must be a regular project directory.');
 }
 
 const work = await mkdtemp(resolve(output, '.candidate-build-'));
@@ -36,7 +34,7 @@ try {
   if (checksum !== `${report.zipSha256}  ${zipName}\n`) {
     throw new Error('Final candidate checksum file does not match the ZIP.');
   }
-  console.log(`.release-artifacts/${zipName} · ${report.zipBytes} bytes`);
+  console.log('.review-output/phase-9-package/' + zipName + ' · ' + report.zipBytes + ' bytes');
   console.log(`SHA-256 ${report.zipSha256}`);
   console.log(`${report.files} runtime files · ${report.runtimeBytes} bytes uncompressed`);
 } finally {

@@ -24,10 +24,10 @@ const state = (page) => page.evaluate(() => window.__skyReview.state());
 
 async function checkToolbar(page) {
   assert.deepEqual(await page.locator('.dock > *').evaluateAll((children) => children.map(({ id }) => id)),
-    ['restore', 'learning', 'settings']);
+    ['painting-selection', 'restore', 'learning', 'settings']);
   assert.deepEqual(await page.locator('.dock > button, .dock > details > summary').allTextContents().then(
     (labels) => labels.map((label) => label.trim().replace(/ \d+\/\d+$/, ''))),
-  ['Original Painting View', 'Digital Electronics', 'Settings']);
+  ['Painting Selection', 'Original Painting View', 'Digital Electronics', 'Settings']);
   assert.equal(await page.locator('#viewpoint, label[for="viewpoint"], button[data-sky], .sky-modes, .view-tools').count(), 0);
   assert.deepEqual((await page.locator('.upper-actions > *').allTextContents()).map((label) => label.replace('↗', '').trim()),
     ['Original at MoMA', 'Fullscreen', 'Clean view']);

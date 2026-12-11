@@ -2,6 +2,8 @@
 
 Phase 8 authorizes research and planning. The released Starry Night world at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a` is the compatibility reference. The second world is `qingming-riverside`, with its own Qing Court handscroll interpretation and Rainbow Bridge opening. [Scope and decisions](decision-log.md) · [Component audit](phase-8-component-reuse-audit.md)
 
+This document preserves the Phase 8 design study. Phase 9 implements Architecture A with a walkable Qingming development placeholder. Use the implementation record for the actual module boundaries and the remaining design work. [Phase 9 implementation](phase-9-multiworld-implementation.md)
+
 ## Choose one static entry and fresh navigation
 
 | Criterion | A. Shared entry, selected world module, document navigation | B. Distinct painting entries, shared core | C. Same-page world replacement |

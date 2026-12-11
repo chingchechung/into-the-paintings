@@ -4,6 +4,8 @@ The route follows the right-to-left reading order of the 1736 Qing Court handscr
 
 ## Sequence and connected routes
 
+Direct inspection supports gradual transitions throughout the six-region sequence. Include the short crossing before the city gate and the smaller crossings near the later wooden bridge in spatial studies. At Jinming Pool, preserve the red-column ceremonial gateway, quay and long wall as cues for the transition. Include the visible domed and round-window variants in building studies. Model navigable water routes within each area until connectivity and levels can be chosen on prototype evidence. [Direct image analysis](12-direct-artwork-image-analysis.md)
+
 **Conceptual route diagram.** This is a topology sketch. The bends, bank sides, routes and basin connection are layout proposals.
 
 ```text

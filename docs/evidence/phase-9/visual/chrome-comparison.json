@@ -1,0 +1,953 @@
+{
+  "capturedAt": "2026-12-11T09:21:01.443Z",
+  "channel": "chrome",
+  "browser": "158.0.8127.108",
+  "node": "v24.14.0",
+  "headed": false,
+  "os": "Windows 11 Education",
+  "osRelease": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11-30.0.101.1002)",
+  "gpuDevices": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "",
+      "driverVersion": "10.0.26100.10248"
+    }
+  ],
+  "baseline": {
+    "release": "v1.0.0",
+    "archiveSHA256": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+    "firstPaintMs": 236,
+    "firstFrameReadyFromNavigationMs": 1106.699999988079,
+    "requestedPaths": [
+      "/course/digital-electronics/into-the-paintings/",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/catalog.json",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/limestone-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/limestone-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster_ochre-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster_weathered-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/roof_tile-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/roof_tile-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_blue-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_charcoal-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_oxblood-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/stone_trim-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/timber-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/timber-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/ground-cover.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/limestone-paving.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/packed-earth.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/surface-detail.png",
+      "/course/digital-electronics/into-the-paintings/assets/models/church.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/sky/night-panorama.webp",
+      "/course/digital-electronics/into-the-paintings/assets/vegetation/foreground-cypress.glb",
+      "/course/digital-electronics/into-the-paintings/assignments/manifest.json",
+      "/course/digital-electronics/into-the-paintings/src/architecture.js",
+      "/course/digital-electronics/into-the-paintings/src/audio-synthesis.js",
+      "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+      "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+      "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+      "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+      "/course/digital-electronics/into-the-paintings/src/education/magic-circles.js",
+      "/course/digital-electronics/into-the-paintings/src/education/markers.js",
+      "/course/digital-electronics/into-the-paintings/src/education/session.js",
+      "/course/digital-electronics/into-the-paintings/src/environment-audio.js",
+      "/course/digital-electronics/into-the-paintings/src/main.js",
+      "/course/digital-electronics/into-the-paintings/src/measure.js",
+      "/course/digital-electronics/into-the-paintings/src/navigation.js",
+      "/course/digital-electronics/into-the-paintings/src/scene.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/directions.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/index.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/panorama.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/procedural.js",
+      "/course/digital-electronics/into-the-paintings/src/style.css",
+      "/course/digital-electronics/into-the-paintings/src/viewpoints.js",
+      "/course/digital-electronics/into-the-paintings/src/world/alpilles-profile.js",
+      "/course/digital-electronics/into-the-paintings/src/world/building-materials.js",
+      "/course/digital-electronics/into-the-paintings/src/world/config.js",
+      "/course/digital-electronics/into-the-paintings/src/world/environment-motion.js",
+      "/course/digital-electronics/into-the-paintings/src/world/foreground-tree.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ground-cover.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ground-materials.js",
+      "/course/digital-electronics/into-the-paintings/src/world/landscape-layout.js",
+      "/course/digital-electronics/into-the-paintings/src/world/landscape.js",
+      "/course/digital-electronics/into-the-paintings/src/world/lanterns.js",
+      "/course/digital-electronics/into-the-paintings/src/world/lighting.js",
+      "/course/digital-electronics/into-the-paintings/src/world/plant-geometry.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ridges.js",
+      "/course/digital-electronics/into-the-paintings/src/world/roads.js",
+      "/course/digital-electronics/into-the-paintings/src/world/terrain.js",
+      "/course/digital-electronics/into-the-paintings/src/world/village.js",
+      "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/loaders/GLTFLoader.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/SkeletonUtils.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js"
+    ],
+    "transferredBytes": 8306858,
+    "encodedBodyBytes": 8284958,
+    "lastResourceEndMs": 1341.199999988079,
+    "stageClocks": {
+      "firstRenderMs": 879.5999999940395,
+      "firstSubmitMs": 690.4000000059605,
+      "assetsReadyMs": 102.89999997615814,
+      "architectureReadyMs": 1313.0999999940395,
+      "environmentReadyMs": 1314.3999999761581
+    },
+    "render": {
+      "samples": 62,
+      "measuredMs": 2362.8,
+      "medianMs": 32.80000000000018,
+      "p95Ms": 65.90000000000055,
+      "cpuSubmitMedianMs": 1.4000000059604645,
+      "gpuTimerAvailable": true,
+      "gpuSamples": 59,
+      "gpuMedianMs": 11.617239,
+      "gpuDisjoint": false,
+      "drawCalls": 146,
+      "triangles": 224809
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": []
+  },
+  "candidate": {
+    "inventoryFiles": 94,
+    "firstPaintMs": 120,
+    "firstFrameReadyFromNavigationMs": 562.3000000119209,
+    "requestedPaths": [
+      "/course/digital-electronics/into-the-paintings/",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/catalog.json",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/limestone-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/limestone-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster_ochre-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/plaster_weathered-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/roof_tile-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/roof_tile-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_blue-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_charcoal-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/shutter_oxblood-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/stone_trim-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/timber-albedo.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/buildings/timber-normal.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/ground-cover.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/limestone-paving.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/packed-earth.png",
+      "/course/digital-electronics/into-the-paintings/assets/materials/ground/surface-detail.png",
+      "/course/digital-electronics/into-the-paintings/assets/models/church.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/east-branch-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/first-cross-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/second-cross-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/models/west-branch-house.glb",
+      "/course/digital-electronics/into-the-paintings/assets/sky/night-panorama.webp",
+      "/course/digital-electronics/into-the-paintings/assets/vegetation/foreground-cypress.glb",
+      "/course/digital-electronics/into-the-paintings/assignments/manifest.json",
+      "/course/digital-electronics/into-the-paintings/src/architecture.js",
+      "/course/digital-electronics/into-the-paintings/src/audio-synthesis.js",
+      "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+      "/course/digital-electronics/into-the-paintings/src/document-lifecycle.js",
+      "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+      "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+      "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+      "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+      "/course/digital-electronics/into-the-paintings/src/education/magic-circles.js",
+      "/course/digital-electronics/into-the-paintings/src/education/marker-display.js",
+      "/course/digital-electronics/into-the-paintings/src/education/markers.js",
+      "/course/digital-electronics/into-the-paintings/src/education/session.js",
+      "/course/digital-electronics/into-the-paintings/src/environment-audio.js",
+      "/course/digital-electronics/into-the-paintings/src/main.js",
+      "/course/digital-electronics/into-the-paintings/src/measure.js",
+      "/course/digital-electronics/into-the-paintings/src/navigation.js",
+      "/course/digital-electronics/into-the-paintings/src/painting-registry.js",
+      "/course/digital-electronics/into-the-paintings/src/player-config.js",
+      "/course/digital-electronics/into-the-paintings/src/render-viewport.js",
+      "/course/digital-electronics/into-the-paintings/src/scene.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/directions.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/index.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/panorama.js",
+      "/course/digital-electronics/into-the-paintings/src/sky/procedural.js",
+      "/course/digital-electronics/into-the-paintings/src/starry-night.js",
+      "/course/digital-electronics/into-the-paintings/src/style.css",
+      "/course/digital-electronics/into-the-paintings/src/viewpoints.js",
+      "/course/digital-electronics/into-the-paintings/src/world-controls.js",
+      "/course/digital-electronics/into-the-paintings/src/world/alpilles-profile.js",
+      "/course/digital-electronics/into-the-paintings/src/world/building-materials.js",
+      "/course/digital-electronics/into-the-paintings/src/world/config.js",
+      "/course/digital-electronics/into-the-paintings/src/world/environment-motion.js",
+      "/course/digital-electronics/into-the-paintings/src/world/foreground-tree.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ground-cover.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ground-materials.js",
+      "/course/digital-electronics/into-the-paintings/src/world/landscape-layout.js",
+      "/course/digital-electronics/into-the-paintings/src/world/landscape.js",
+      "/course/digital-electronics/into-the-paintings/src/world/lanterns.js",
+      "/course/digital-electronics/into-the-paintings/src/world/lighting.js",
+      "/course/digital-electronics/into-the-paintings/src/world/plant-geometry.js",
+      "/course/digital-electronics/into-the-paintings/src/world/ridges.js",
+      "/course/digital-electronics/into-the-paintings/src/world/roads.js",
+      "/course/digital-electronics/into-the-paintings/src/world/terrain.js",
+      "/course/digital-electronics/into-the-paintings/src/world/village.js",
+      "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/loaders/GLTFLoader.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/SkeletonUtils.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+      "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js"
+    ],
+    "transferredBytes": 8319111,
+    "encodedBodyBytes": 8295111,
+    "lastResourceEndMs": 665.3000000119209,
+    "stageClocks": {
+      "firstRenderMs": 379.09999999403954,
+      "firstSubmitMs": 244.80000001192093,
+      "assetsReadyMs": 116.89999997615814,
+      "architectureReadyMs": 553,
+      "environmentReadyMs": 551.8999999761581
+    },
+    "render": {
+      "samples": 70,
+      "measuredMs": 2321,
+      "medianMs": 32.600000000000136,
+      "p95Ms": 33.100000000000364,
+      "cpuSubmitMedianMs": 1,
+      "gpuTimerAvailable": true,
+      "gpuSamples": 68,
+      "gpuMedianMs": 11.258281,
+      "gpuDisjoint": false,
+      "drawCalls": 146,
+      "triangles": 224809
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": []
+  },
+  "conditions": {
+    "dpr": 1,
+    "skySeconds": 8,
+    "environmentSeconds": 0,
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fixed": {
+      "width": 1250,
+      "height": 1000
+    },
+    "reducedMotion": "reduce",
+    "measurementMs": 2300,
+    "imagePairOrder": "v1.0.0 left, Phase 9 right"
+  },
+  "cases": {
+    "painting-1250": {
+      "width": 1250,
+      "height": 1000,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.25,
+        "res": [
+          1250,
+          1000
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "PAINTING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 144,
+        "triangles": 219125,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "painting-1920": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            0,
+            14.329230651855468,
+            82
+          ],
+          "yaw": -0.012,
+          "pitch": 0.18
+        },
+        "fov": 49.5,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "PAINTING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 146,
+        "triangles": 224809,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "downhill": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            3.700129458509706,
+            11.559999999999999,
+            62
+          ],
+          "yaw": 0.01,
+          "pitch": 0.09
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 138,
+        "triangles": 203893,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "village-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            0,
+            1.5939411333203313,
+            -18
+          ],
+          "yaw": 0,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 99,
+        "triangles": 156606,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "left-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            -22,
+            1.5961006692051884,
+            -60
+          ],
+          "yaw": -0.1,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 57,
+        "triangles": 109107,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "right-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            22,
+            1.4969535833597183,
+            -60
+          ],
+          "yaw": 0.2,
+          "pitch": 0.13
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 60,
+        "triangles": 117832,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "first-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            -12,
+            1.3047895169258117,
+            -49
+          ],
+          "yaw": -1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 72,
+        "triangles": 136842,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "second-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            12,
+            1.6231676785647868,
+            -82
+          ],
+          "yaw": 1.5707963267948966,
+          "pitch": 0.15
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 81,
+        "triangles": 126852,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "zenith": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            0,
+            1.2901234245300293,
+            -49
+          ],
+          "yaw": 0,
+          "pitch": 1.5702963267948966
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 41,
+        "triangles": 104112,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "church-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            12.6,
+            1.3786490273475644,
+            -50.7
+          ],
+          "yaw": 0.09495170634275632,
+          "pitch": 0.11314059443029263
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 64,
+        "triangles": 121790,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "church-entrance-low": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            12.6,
+            1.3786490273475644,
+            -50.7
+          ],
+          "yaw": 0.09495170634275632,
+          "pitch": 0.11314059443029263
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1382,
+          777
+        ],
+        "pixelRatio": 0.72,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "low",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 64,
+        "triangles": 108305,
+        "passedIds": [],
+        "markerIds": [],
+        "completedMarkers": []
+      }
+    },
+    "q01-pending": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.408342823825597,
+            75.34914362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.3781635718768277
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 148,
+        "triangles": 220039,
+        "passedIds": [],
+        "markerIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "completedMarkers": []
+      }
+    },
+    "q01-completed": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.408342823825597,
+            75.34914362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.3781635718768277
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 148,
+        "triangles": 220039,
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "markerIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "completedMarkers": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ]
+      }
+    },
+    "clean-view": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0,
+      "settings": {
+        "pose": {
+          "position": [
+            3.6068912637712547,
+            13.408342823825597,
+            75.34914362408186
+          ],
+          "yaw": 0,
+          "pitch": -0.3781635718768277
+        },
+        "fov": 62,
+        "aspect": 1.7777777777777777,
+        "res": [
+          1920,
+          1080
+        ],
+        "pixelRatio": 1,
+        "sky": "C",
+        "skyArt": "original",
+        "skySeconds": 8,
+        "environmentMotion": {
+          "time": 0,
+          "playing": false,
+          "animatedBatches": 70,
+          "animatedMaterials": 4,
+          "attributeBytes": 220584
+        },
+        "lighting": "l2",
+        "quality": "review",
+        "cameraMode": "WALKING_VIEW",
+        "backend": "WebGL 2",
+        "contextLost": false,
+        "drawCalls": 145,
+        "triangles": 219279,
+        "passedIds": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ],
+        "markerIds": [],
+        "completedMarkers": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04"
+        ]
+      }
+    }
+  }
+}

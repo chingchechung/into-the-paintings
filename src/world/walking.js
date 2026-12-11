@@ -1,4 +1,4 @@
-import { PLAYER } from './config.js';
+import { PLAYER } from '../player-config.js';
 
 export function walkingSpeed(accelerated = false) {
   return PLAYER.walkSpeed * (accelerated ? PLAYER.sprintMultiplier : 1);

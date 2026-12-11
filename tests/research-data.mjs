@@ -44,7 +44,9 @@ test('Git ignores the complete local research-data directory', () => {
 });
 
 test('the static build includes the derived profile and excludes raw research data', async () => {
-  const paths = (await readdir(new URL('dist/', root), { recursive: true })).map((path) => path.replaceAll('\\', '/'));
+  const output = process.env.PAINTINGS_BUILD_OUTPUT ?? 'dist';
+  const paths = (await readdir(new URL(output.replace(/\/?$/, '/'), root), { recursive: true }))
+    .map((path) => path.replaceAll('\\', '/'));
   assert(paths.includes('index.html'), 'Run npm run build before npm run test:geography');
   assert(paths.includes('src/world/alpilles-profile.js'));
   assert(!paths.some((path) => path.split('/').includes('research-data') || /\.bil$/i.test(path)));

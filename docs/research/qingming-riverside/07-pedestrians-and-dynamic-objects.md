@@ -18,6 +18,8 @@ The museum records people working, travelling and operating boats, horse, donkey
 
 These elements serve as environmental motion. Education continues through floating question arrows and ground markers. Player movement, questions and answers have no dependencies on decorative actors, and roads retain a continuous usable path. Player-controlled transport, dialogue, shopping, combat and quest progression are outside this design.
 
+Phase 8.1 identified a bovine draft team and ox-drawn cart, Bactrian camels, and garden deer-like groups. Carry these forward as candidates for later review, alongside the approved categories above. Use the bovine scene to study ox-drawn equipment and separately sourced references to study horse-drawn cart construction. [Direct image analysis](12-direct-artwork-image-analysis.md)
+
 ## Scalable rendering alternatives
 
 | Approach | Advantages | Constraints and decision |
