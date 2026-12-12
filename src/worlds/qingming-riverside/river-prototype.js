@@ -42,6 +42,10 @@ const fragmentShader = /* glsl */ `
   uniform float seconds;
   uniform float reflected;
   uniform float lowQuality;
+  uniform float expanded;
+  uniform float pool;
+  uniform vec4 basin;
+  uniform float reflectionFocus;
   uniform sampler2D reflectedScene;
   uniform vec4 cargo;
   uniform vec4 skiff;
@@ -59,8 +63,12 @@ const fragmentShader = /* glsl */ `
   }
 
   void main() {
-    vec2 p = riverPosition - vec2(seconds * 0.36, 0.0);
+    vec2 p = riverPosition - vec2(seconds * mix(0.36, 0.10, pool), 0.0);
     float bank = max(0.0, 13.0 - abs(riverPosition.y));
+    if (pool > 0.0) {
+      vec2 edge = min(riverPosition - basin.xz, basin.yw - riverPosition);
+      bank = max(0.0, min(edge.x, edge.y));
+    }
     float shoal = 1.0 - smoothstep(0.0, 3.6, bank);
     float contact = 1.0 - smoothstep(0.01, 0.32, bank);
     float bridgeContact = (1.0 - smoothstep(3.2, 7.0, abs(riverPosition.x)))
@@ -86,6 +94,10 @@ const fragmentShader = /* glsl */ `
       vec2 distanceToEdge = min(sampleUV, 1.0 - sampleUV);
       float border = smoothstep(0.006, 0.043, min(distanceToEdge.x, distanceToEdge.y));
       float reach = 1.0 - smoothstep(34.0, 67.0, abs(riverPosition.x));
+      if (expanded > 0.0) {
+        float localReach = 1.0 - smoothstep(42.0, 97.0, abs(riverPosition.x - cameraPosition.x));
+        reach = mix(localReach, reach, reflectionFocus);
+      }
       vec4 sampleColor = texture2D(reflectedScene, clamp(sampleUV, 0.0, 1.0));
       color = mix(color, sampleColor.rgb * vec3(0.91, 0.94, 0.88),
         sampleColor.a * border * reach * (0.15 + 0.30 * grazing * grazing) * (1.0 - 0.68 * contact));
@@ -96,7 +108,7 @@ const fragmentShader = /* glsl */ `
     vec2 skiffOffset = riverPosition - skiff.xy;
     float skiffWake = (1.0 - smoothstep(0.04, 0.23, abs(length(skiffOffset * vec2(0.57, 1.0)) - 1.58)))
       * 0.11 * (1.0 - lowQuality);
-    color = mix(color, highlightColor, clamp((cargoWake + skiffWake) * wakeEdge, 0.0, 0.48));
+    color = mix(color, highlightColor, (1.0 - pool) * clamp((cargoWake + skiffWake) * wakeEdge, 0.0, 0.48));
     gl_FragColor = vec4(color, 1.0);
     #include <tonemapping_fragment>
     #include <colorspace_fragment>
@@ -347,23 +359,37 @@ function createBoat(materials, large) {
   return { group, oars };
 }
 
-export function createRiverPrototype() {
+export function createRiverPrototype({ reach = null, pool = null } = {}) {
   const group = new Group();
   group.name = 'Rainbow Bridge river and boat experiments';
   const uniforms = UniformsUtils.merge([UniformsLib.fog, {
     seconds: { value: 0 }, lowQuality: { value: 0 }, reflected: { value: 0 },
+    expanded: { value: reach ? 1 : 0 }, pool: { value: 0 }, basin: { value: new Vector4() },
+    reflectionFocus: { value: 1 },
     reflectedViewProjection: { value: new Matrix4() }, reflectedScene: { value: null },
     waterColor: { value: new Color() }, shallowColor: { value: new Color() }, highlightColor: { value: new Color() },
     cargo: { value: new Vector4() }, skiff: { value: new Vector4() },
   }]);
-  const water = new Mesh(new PlaneGeometry(220, waterWidth).rotateX(-Math.PI / 2),
+  const water = new Mesh(new PlaneGeometry(reach ? reach.maxX - reach.minX : 220, waterWidth).rotateX(-Math.PI / 2),
     new ShaderMaterial({ uniforms, vertexShader, fragmentShader, fog: true }));
+  if (reach) water.position.x = (reach.minX + reach.maxX) / 2;
   water.name = 'Painted current, shallow edges and contact ripples';
   const materials = Object.fromEntries(Object.keys(boatAppearance.L1).map((slot) =>
     [slot, new MeshLambertMaterial({ name: 'Boat ' + slot, side: DoubleSide })]));
   const visuals = [createBoat(materials, true), createBoat(materials, false)];
   const boats = visuals.map(({ group: boat }) => boat);
   group.add(water, ...boats);
+  let poolWater;
+  if (pool) {
+    // Both bodies are at Y=0 and use the same reflected camera and render target.
+    const poolUniforms = { ...uniforms, pool: { value: 1 },
+      basin: { value: new Vector4(pool.minX, pool.maxX, pool.minZ, pool.maxZ) } };
+    poolWater = new Mesh(new PlaneGeometry(pool.maxX - pool.minX, pool.maxZ - pool.minZ).rotateX(-Math.PI / 2),
+      new ShaderMaterial({ uniforms: poolUniforms, vertexShader, fragmentShader, fog: true }));
+    poolWater.position.set((pool.minX + pool.maxX) / 2, 0, (pool.minZ + pool.maxZ) / 2);
+    poolWater.name = 'Jinming Pool separate surface';
+    group.add(poolWater);
+  }
   const reflectionCamera = new PerspectiveCamera();
   reflectionCamera.layers.set(reflectionLayer);
   const plane = new Plane();
@@ -452,6 +478,7 @@ export function createRiverPrototype() {
   }
 
   function renderReflection({ renderer, scene, camera, quality }) {
+    uniforms.reflectionFocus.value = Math.min(1, Math.max(0, (109 - Math.abs(camera.position.x)) / 35));
     reflectionPasses = 0;
     reflectionUpdated = false;
     uniforms.reflected.value = 0;
@@ -535,6 +562,7 @@ export function createRiverPrototype() {
       releaseReflection();
       group.traverse((object) => object.geometry?.dispose());
       water.material.dispose();
+      poolWater?.material.dispose();
       for (const material of Object.values(materials)) material.dispose();
     },
   };

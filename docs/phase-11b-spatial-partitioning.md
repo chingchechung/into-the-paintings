@@ -1,0 +1,11 @@
+# Phase 11B spatial partitioning and water
+
+The selected Qingming document creates one static scene. Visual additions are attached to range-culled groups, mostly covering approximately 64–96 m along X. Original Rainbow Bridge terrain, geometry and population keep their established placement. Within cells, shared procedural forms use instanced or merged geometry. Three.js frustum culls mesh bounds after the coarse range check. The explicit cell range is 154 m outside each X envelope, beyond the 143 m fog end for directly distant sights. The existing renderer remains WebGL 2 with locally pinned r187. [Spatial code](../src/worlds/qingming-riverside/handscroll-cells.js) · [Visible-cell receipts](phase-11b-performance-results.md)
+
+Walking supports and colliders are initialized once and remain available independently of visibility. The solver uses its existing 8 m collision bins and named seam connections, with no triangle scans at runtime. No regional requests or scene swaps occur during a walk.
+
+The original Rainbow Bridge batched Medium 40 slots are retained. The added regional tracks configure 77 extra actors in Medium. R1/R2a/R3/R4/R5 use 8/16/28/16/9. The existing animation, shared batched parts, visibility distances, delayed distant pose updates, reduced motion and frozen review clock carry over. Distant tracks are skipped before evaluating a route pose, then per-person frustum and distance tests limit visible actor work. The count is a configured population, with visibility changing as the camera moves.
+
+The two water meshes use the same Y = 0 plane, time, colors and single reflection camera/target. The separated pool has its own perimeter falloff and calmer ripple movement. The river retains world-coordinate downstream ripples and cargo wakes. Only nearby scene cells contribute to the reflection layer. Education indicators, water meshes and ordinary actors stay out of that pass. The core river retains the accepted reflection falloff near Rainbow Bridge. Low and unavailable targets still use Water A and release the target. The commercial boat route stays within the original bridge reach.
+
+This is CPU-side range activation for a static greybox. Full asset streaming, a longer stability study, and changes to reflection policy remain later decisions. [Measured workload](phase-11b-performance-results.md)

@@ -27,8 +27,8 @@ const trees = [
   [-56, -44, 7], [-22, -45, 6.4], [0, -47, 7.0], [16, -45, 6.6], [44, -46, 7.1], [73, -44, 7.4],
 ];
 
-function groundMesh(near, material) {
-  const geometry = new PlaneGeometry(220, 42, 146, 34);
+function groundMesh(near, material, width) {
+  const geometry = new PlaneGeometry(width, 42, Math.floor(width * 146 / 220), 34);
   geometry.rotateX(-Math.PI / 2);
   geometry.translate(0, 0, near ? 34 : -34);
   const vertices = geometry.attributes.position;
@@ -37,9 +37,9 @@ function groundMesh(near, material) {
   return new Mesh(geometry, material);
 }
 
-function bankPath(sign, material) {
+function bankPath(sign, material, reachWidth) {
   const { halfWidth, halfLength } = bridgeDimensions;
-  const width = 217;
+  const width = reachWidth - 3;
   const outer = (width / 2 - halfWidth) / 2;
   function patch(pathWidth, start, end, x, landing = false) {
     const path = new PlaneGeometry(pathWidth, end - start, Math.ceil(pathWidth / 1.5), Math.ceil((end - start) / .7));
@@ -63,7 +63,7 @@ function bankPath(sign, material) {
   return new Mesh(path, material);
 }
 
-export function createRiversideLandscape(scene) {
+export function createRiversideLandscape(scene, { width = 220 } = {}) {
   const group = new Group();
   group.name = 'Quay, earth terraces and riverbank vegetation';
   const soil = new MeshLambertMaterial();
@@ -79,11 +79,11 @@ export function createRiversideLandscape(scene) {
   fill.position.set(12, 6, -16);
   scene.fog = new Fog(0xdad6c2, 36, 143);
   scene.add(hemisphere, sun, fill);
-  group.add(groundMesh(true, soil), groundMesh(false, soil));
+  group.add(groundMesh(true, soil, width), groundMesh(false, soil, width));
 
   for (const sign of [-1, 1]) {
-    group.add(bankPath(sign, paving));
-    const edge = new Mesh(new BoxGeometry(220, 1.85, 1.1), stone);
+    group.add(bankPath(sign, paving, width));
+    const edge = new Mesh(new BoxGeometry(width, 1.85, 1.1), stone);
     edge.position.set(0, .275, sign * 13.53);
     group.add(edge);
   }

@@ -1,0 +1,664 @@
+{
+  "phase": "11B",
+  "recordDate": "2026-12-12 Asia/Taipei",
+  "base": "179170cbd43d5e3af734c5bb0bc64437caff6ba7",
+  "commands": [
+    {
+      "command": "npm.cmd ci --cache .npm-cache --no-audit --no-fund",
+      "exitCode": 0,
+      "result": "2 pinned dependencies installed"
+    },
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-11b/final-site",
+      "exitCode": 0,
+      "result": "109 files"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "result": "110 passed"
+    },
+    {
+      "command": "npm.cmd run test:geography",
+      "exitCode": 0,
+      "result": "4 passed with PAINTINGS_BUILD_OUTPUT set to isolated build"
+    },
+    {
+      "command": "python -X utf8 tools/validate_assignments.py <manifest>",
+      "exitCode": 0,
+      "result": "empty bootstrap and separate physically staged synthetic units valid"
+    },
+    {
+      "command": "node tests/phase-11b-layout-report.mjs",
+      "exitCode": 0,
+      "result": "6 main routes and 7 branches passed in both directions"
+    },
+    {
+      "command": "node tests/phase-10-functional.mjs --root <isolated build>",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root <accepted Phase 11A link-refinement build> --traversals 4",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed on accepted runtime"
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root <isolated build>",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --work-dir <isolated comparison> --baseline-archive <accepted Phase 11A ZIP> --baseline-sha256 e0b0f307828a683a7ee52c223b72918680c9590c0b951dfab05a473dec8597a1",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/browser-review.mjs --root <isolated build>",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/phase-7-static.mjs --root <verification-extracted> --publication <verification-synthetic>",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <verification-extracted> --browser <channel> --mode smoke",
+      "exitCode": 0,
+      "result": "Chrome and Edge passed"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <final-site> --browser chrome --mode captures",
+      "exitCode": 0,
+      "result": "31 captures and matched camera receipt"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <final-site> --browser <channel> --mode measure",
+      "exitCode": 0,
+      "result": "72 total windows passed, Chrome headed and Edge headless"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <isolated build> --browser <channel> --mode walk",
+      "exitCode": 0,
+      "result": "Chrome and Edge completed the normal eastbound walk and accelerated return across all six regions"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "candidateRegionalCases": {
+        "keyboard": [
+          {
+            "from": [
+              -221,
+              24,
+              "rural-bank"
+            ],
+            "to": [
+              -209.24203999999975,
+              2.86,
+              24
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              0,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              0,
+              2.86,
+              -23.735789999999948
+            ],
+            "endSupport": "far-bank"
+          },
+          {
+            "from": [
+              103,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              118.85397999999992,
+              2.86,
+              -24
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              320,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              23.738639999999926
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              320,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              -23.73521999999995
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              462,
+              24,
+              "garden-bank"
+            ],
+            "to": [
+              486.75737999999967,
+              4.46,
+              24
+            ],
+            "endSupport": "garden-terrace"
+          }
+        ],
+        "originalViewFromRegions": [
+          "R1",
+          "R2a",
+          "R2b",
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "render": {
+          "low": "a",
+          "fallback": "a",
+          "restored": "b",
+          "motionCanAdvanceAndPause": true,
+          "prototype": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          }
+        }
+      },
+      "phase10Functional": {
+        "passed": true,
+        "reducedMotion": true,
+        "isolatedResources": 38
+      },
+      "phase11ABaseline": {
+        "crossings": 4,
+        "contextLost": false
+      },
+      "multiworld": {
+        "urlNetworkCases": 11,
+        "historyCases": 8,
+        "paintingRestorations": 16,
+        "completedStressSwitches": 20,
+        "artworkTabs": [
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          },
+          {
+            "painting": "qingming-riverside",
+            "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+            "detachedOpener": true
+          },
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          }
+        ]
+      },
+      "starryBehaviorPassed": true,
+      "starryMatchedRenders": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 2,
+          "above8": 0,
+          "maximum": 3,
+          "meanChannelDifference": 2.666666666666667e-06
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 8,
+          "above8": 0,
+          "maximum": 6,
+          "meanChannelDifference": 6.912294238683127e-06
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 1,
+          "above8": 0,
+          "maximum": 4,
+          "meanChannelDifference": 9.645061728395062e-07
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 64,
+          "above8": 19,
+          "maximum": 13,
+          "meanChannelDifference": 0.00011043595679012346
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 962,
+          "above8": 332,
+          "maximum": 23,
+          "meanChannelDifference": 0.001436792695473251
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 1350,
+          "above8": 567,
+          "maximum": 23,
+          "meanChannelDifference": 0.0027719907407407407
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        }
+      },
+      "extractedArchive": {
+        "rootWalk": true,
+        "nestedWalk": true,
+        "deepDemoQuestionCounts": [
+          4,
+          5
+        ],
+        "physicalSyntheticQuestionCounts": [
+          4,
+          5
+        ]
+      }
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "candidateRegionalCases": {
+        "keyboard": [
+          {
+            "from": [
+              -221,
+              24,
+              "rural-bank"
+            ],
+            "to": [
+              -209.24374999999992,
+              2.86,
+              24
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              0,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              0,
+              2.86,
+              -23.740919999999974
+            ],
+            "endSupport": "far-bank"
+          },
+          {
+            "from": [
+              103,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              118.85341000000014,
+              2.86,
+              -24
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              320,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              23.738069999999976
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              320,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              -23.73692999999992
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              462,
+              24,
+              "garden-bank"
+            ],
+            "to": [
+              486.75908999999956,
+              4.46,
+              24
+            ],
+            "endSupport": "garden-terrace"
+          }
+        ],
+        "originalViewFromRegions": [
+          "R1",
+          "R2a",
+          "R2b",
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "render": {
+          "low": "a",
+          "fallback": "a",
+          "restored": "b",
+          "motionCanAdvanceAndPause": true,
+          "prototype": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          }
+        }
+      },
+      "phase10Functional": {
+        "passed": true,
+        "reducedMotion": true,
+        "isolatedResources": 38
+      },
+      "phase11ABaseline": {
+        "crossings": 4,
+        "contextLost": false
+      },
+      "multiworld": {
+        "urlNetworkCases": 11,
+        "historyCases": 8,
+        "paintingRestorations": 16,
+        "completedStressSwitches": 20,
+        "artworkTabs": [
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          },
+          {
+            "painting": "qingming-riverside",
+            "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+            "detachedOpener": true
+          },
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          }
+        ]
+      },
+      "starryBehaviorPassed": true,
+      "starryMatchedRenders": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        }
+      },
+      "extractedArchive": {
+        "rootWalk": true,
+        "nestedWalk": true,
+        "deepDemoQuestionCounts": [
+          4,
+          5
+        ],
+        "physicalSyntheticQuestionCounts": [
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "staticMimeHeadersByMount": {
+    "/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/review/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/course/digital-electronics/into-the-paintings/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    }
+  },
+  "resultsLocation": "Local .review-output/phase-11b/ and tracked aggregate evidence",
+  "limitations": [
+    "Loopback HTTP, synthetic learning and no live Form submission.",
+    "No independent university TLS check.",
+    "Short performance windows on one PC.",
+    "Candidate early browser evidence preceded a garden-only visual seam patch. Final extracted smoke and performance verified the final build."
+  ]
+}

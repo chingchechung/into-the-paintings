@@ -1,0 +1,5982 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Taipei",
+  "root": ".review-output/phase-11b/final-site",
+  "warmupMs": 350,
+  "common": {
+    "backend": "WebGL 2",
+    "three": "r187",
+    "l2": true,
+    "motionTimeS": 6,
+    "reducedMotion": true,
+    "reviewWater": "B",
+    "lowWater": "A",
+    "fixture": "Empty bootstrap, no active practice unit, loopback HTTP"
+  },
+  "browsers": [
+    {
+      "channel": "chrome",
+      "version": "159.0.8154.58",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "headed": true,
+      "mode": "measure",
+      "render": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "firstRenderMs": 654.1000000014901,
+      "firstSubmitMs": 150.70000000298023,
+      "assetReadyMs": 481,
+      "result": {
+        "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+        "os": "10.0.26300",
+        "gpu": [
+          {
+            "vendorId": 32902,
+            "deviceId": 18048,
+            "subSysId": 2257850435,
+            "revision": 12,
+            "vendorString": "",
+            "deviceString": "Intel(R) UHD Graphics 770",
+            "driverVendor": "Intel",
+            "driverVersion": "30.0.101.1002"
+          },
+          {
+            "vendorId": 32902,
+            "deviceId": 18048,
+            "subSysId": 2257850435,
+            "revision": 12,
+            "vendorString": "",
+            "deviceString": "Intel(R) UHD Graphics 770",
+            "driverVendor": "Intel",
+            "driverVersion": "30.0.101.1002"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.26100.10248"
+          }
+        ],
+        "sampleMs": 2000,
+        "repetitions": 2,
+        "trials": [
+          {
+            "id": "r1-rural-overview",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999727,
+            "p95Ms": 31.700000000000273,
+            "p99Ms": 32.09999999999991,
+            "samples": 65,
+            "durationMs": 2031.2000000000003,
+            "gpuMedianMs": 6.530781,
+            "gpuP95Ms": 8.768802,
+            "gpuP99Ms": 10.275208,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.100000001490116,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 128,
+            "triangleMedian": 33294,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.15264797507797,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 137,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.199999999999818,
+            "p95Ms": 31.800000000000182,
+            "p99Ms": 32.100000000000364,
+            "samples": 64,
+            "durationMs": 2000,
+            "gpuMedianMs": 10.294947,
+            "gpuP95Ms": 12.82776,
+            "gpuP99Ms": 13.153385,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.2000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 105,
+            "triangleMedian": 45308,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.152647975077528,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 139,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.199999999999818,
+            "p95Ms": 31.799999999999272,
+            "p99Ms": 32,
+            "samples": 64,
+            "durationMs": 2000.0999999999995,
+            "gpuMedianMs": 15.413229,
+            "gpuP95Ms": 17.34875,
+            "gpuP99Ms": 17.526822,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.3000000044703484,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 94,
+            "triangleMedian": 228102,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 140,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.600000000000364,
+            "p99Ms": 32.099999999998545,
+            "samples": 64,
+            "durationMs": 2000,
+            "gpuMedianMs": 6.536354,
+            "gpuP95Ms": 9.99052,
+            "gpuP99Ms": 11.486562,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 102,
+            "triangleMedian": 68584,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.152647975079294,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 163,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.799999999999272,
+            "p99Ms": 31.900000000001455,
+            "samples": 64,
+            "durationMs": 2000.199999999999,
+            "gpuMedianMs": 11.028385,
+            "gpuP95Ms": 11.979895,
+            "gpuP99Ms": 12.423906,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.8000000044703484,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 91,
+            "triangleMedian": 38416,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.34796238244371,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 165,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 31.899999999999636,
+            "p99Ms": 32.100000000000364,
+            "samples": 64,
+            "durationMs": 2000.2999999999993,
+            "gpuMedianMs": 8.116562,
+            "gpuP95Ms": 10.716041,
+            "gpuP99Ms": 10.926562,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.2999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 126,
+            "triangleMedian": 38872,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.152647975077528,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 197,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.80000000000291,
+            "p99Ms": 32.100000000000364,
+            "samples": 65,
+            "durationMs": 2031.0000000000018,
+            "gpuMedianMs": 9.834583,
+            "gpuP95Ms": 10.636093,
+            "gpuP99Ms": 11.038697,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.2000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 57,
+            "triangleMedian": 12318,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.152647975077528,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.799999999999272,
+            "p99Ms": 32.19999999999709,
+            "samples": 64,
+            "durationMs": 2000.2999999999993,
+            "gpuMedianMs": 14.221822,
+            "gpuP95Ms": 14.92052,
+            "gpuP99Ms": 15.229791,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.2999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 182,
+            "triangleMedian": 268964,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.05590062112082,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 30,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.700000000000728,
+            "p99Ms": 32,
+            "samples": 64,
+            "durationMs": 2000.2999999999993,
+            "gpuMedianMs": 6.84151,
+            "gpuP95Ms": 9.344739,
+            "gpuP99Ms": 9.634947,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.2999999970197678,
+            "actorMedianMs": 0.5,
+            "walkingSamples": 65,
+            "walkingP50Ms": 0.10000000149011612,
+            "walkingP95Ms": 0.29999999701976776,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.20000000298023224,
+            "drawCallMedian": 102,
+            "triangleMedian": 38886,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.0632689700649,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.71970000000022,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 61.89999999999782,
+            "p99Ms": 63.10000000000218,
+            "samples": 61,
+            "durationMs": 2031.2000000000007,
+            "gpuMedianMs": 7.270364,
+            "gpuP95Ms": 7.844427,
+            "gpuP99Ms": 8.026614,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 56,
+            "triangleMedian": 15018,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.84786053882671,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 62,
+            "p99Ms": 62.39999999999782,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 8.360781,
+            "gpuP95Ms": 9.21776,
+            "gpuP99Ms": 9.416562,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 65,
+            "triangleMedian": 26238,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16.025641025641587,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 61.89999999999782,
+            "p99Ms": 62.599999999998545,
+            "samples": 61,
+            "durationMs": 2030.699999999997,
+            "gpuMedianMs": 16.380104,
+            "gpuP95Ms": 17.65552,
+            "gpuP99Ms": 18.087395,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 61,
+            "triangleMedian": 143830,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.974440894569062,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 62.599999999998545,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 7.631354,
+            "gpuP95Ms": 8.479166,
+            "gpuP99Ms": 9.015937,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 64,
+            "triangleMedian": 48654,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.200000000004366,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000.7000000000044,
+            "gpuMedianMs": 7.29927,
+            "gpuP95Ms": 8.000052,
+            "gpuP99Ms": 8.4025,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 54,
+            "triangleMedian": 24826,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62.099999999998545,
+            "p99Ms": 62.400000000001455,
+            "samples": 60,
+            "durationMs": 2000.199999999997,
+            "gpuMedianMs": 6.719843,
+            "gpuP95Ms": 7.251197,
+            "gpuP99Ms": 7.59625,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.7999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 73,
+            "triangleMedian": 21320,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16.025641025640653,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.099999999998545,
+            "p99Ms": 62.599999999998545,
+            "samples": 61,
+            "durationMs": 2031,
+            "gpuMedianMs": 6.605833,
+            "gpuP95Ms": 7.388177,
+            "gpuP99Ms": 7.923697,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.6000000014901161,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 39,
+            "triangleMedian": 7248,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.974440894569062,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62.400000000001455,
+            "p99Ms": 63.19999999999709,
+            "samples": 61,
+            "durationMs": 2031,
+            "gpuMedianMs": 14.947916,
+            "gpuP95Ms": 17.385416,
+            "gpuP99Ms": 17.805625,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.2000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 112,
+            "triangleMedian": 169004,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.822784810127311,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 24,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.700000000004366,
+            "samples": 61,
+            "durationMs": 2031.199999999997,
+            "gpuMedianMs": 5.92901,
+            "gpuP95Ms": 7.690312,
+            "gpuP99Ms": 8.811302,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.7000000029802322,
+            "actorMedianMs": 0.29999999701976776,
+            "walkingSamples": 62,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.19999999552965164,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 65,
+            "triangleMedian": 25750,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.94896331738326,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.1799289700646,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.83635999999996,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.700000000004366,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 7.003385,
+            "gpuP95Ms": 7.717187,
+            "gpuP99Ms": 7.794114,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 56,
+            "triangleMedian": 15018,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.94896331738326,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62,
+            "p99Ms": 62.900000000001455,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 7.95526,
+            "gpuP95Ms": 8.948177,
+            "gpuP99Ms": 9.517708,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 65,
+            "triangleMedian": 26238,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.898251192368472,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62,
+            "p99Ms": 62.599999999998545,
+            "samples": 61,
+            "durationMs": 2031.4000000000015,
+            "gpuMedianMs": 16.001354,
+            "gpuP95Ms": 17.694375,
+            "gpuP99Ms": 18.897187,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.5999999940395355,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 61,
+            "triangleMedian": 143830,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.974440894569062,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62.5,
+            "p99Ms": 63.099999999998545,
+            "samples": 61,
+            "durationMs": 2062.5999999999985,
+            "gpuMedianMs": 7.784479,
+            "gpuP95Ms": 8.522968,
+            "gpuP99Ms": 8.686354,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 64,
+            "triangleMedian": 48654,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.847860538827623,
+            "over33msPercent": 8.19672131147541,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62.5,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 7.319531,
+            "gpuP95Ms": 8.289635,
+            "gpuP99Ms": 8.447031,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 54,
+            "triangleMedian": 24826,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.5,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 6.667968,
+            "gpuP95Ms": 7.282656,
+            "gpuP99Ms": 7.50276,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.8000000044703484,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 73,
+            "triangleMedian": 21320,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.30000000000291,
+            "p99Ms": 62.69999999999709,
+            "samples": 61,
+            "durationMs": 2031.0999999999985,
+            "gpuMedianMs": 6.489635,
+            "gpuP95Ms": 7.402968,
+            "gpuP99Ms": 7.640729,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 39,
+            "triangleMedian": 7248,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.948963317385111,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62,
+            "p99Ms": 62.799999999995634,
+            "samples": 61,
+            "durationMs": 2030.7999999999956,
+            "gpuMedianMs": 14.64125,
+            "gpuP95Ms": 17.604427,
+            "gpuP99Ms": 17.752187,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 112,
+            "triangleMedian": 169004,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.923566878982,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 24,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62.10000000000582,
+            "p99Ms": 62.80000000000291,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 5.91125,
+            "gpuP95Ms": 7.50927,
+            "gpuP99Ms": 8.540677,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.6000000014901161,
+            "actorMedianMs": 0.20000000298023224,
+            "walkingSamples": 61,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.10000000149011612,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 65,
+            "triangleMedian": 25750,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.923566878980154,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.06136897006456,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.7177999999999,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.79999999998836,
+            "p99Ms": 31.90000000000873,
+            "samples": 64,
+            "durationMs": 2000.9000000000087,
+            "gpuMedianMs": 9.495416,
+            "gpuP95Ms": 10.440208,
+            "gpuP99Ms": 10.839791,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.100000001490116,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 130,
+            "triangleMedian": 33298,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.34796238243656,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.20000000001164,
+            "p95Ms": 31.90000000000873,
+            "p99Ms": 32.10000000000582,
+            "samples": 64,
+            "durationMs": 2000.1000000000058,
+            "gpuMedianMs": 11.429687,
+            "gpuP95Ms": 12.094166,
+            "gpuP99Ms": 12.394427,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.100000001490116,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 107,
+            "triangleMedian": 47338,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.15264797507223,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.20000000001164,
+            "p95Ms": 31.60000000000582,
+            "p99Ms": 31.89999999999418,
+            "samples": 65,
+            "durationMs": 2031,
+            "gpuMedianMs": 13.933854,
+            "gpuP95Ms": 15.83875,
+            "gpuP99Ms": 16.457291,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 98,
+            "triangleMedian": 228110,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.347962382450863,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.5,
+            "p99Ms": 31.69999999999709,
+            "samples": 65,
+            "durationMs": 2031,
+            "gpuMedianMs": 6.51151,
+            "gpuP95Ms": 8.250364,
+            "gpuP99Ms": 8.264583,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 104,
+            "triangleMedian": 68588,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.54574132492403,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.69999999999709,
+            "p99Ms": 32.5,
+            "samples": 64,
+            "durationMs": 2000.199999999997,
+            "gpuMedianMs": 8.746302,
+            "gpuP95Ms": 11.450885,
+            "gpuP99Ms": 11.704531,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 92,
+            "triangleMedian": 38418,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 30.76923076923077,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.60000000000582,
+            "p99Ms": 62.39999999999418,
+            "samples": 63,
+            "durationMs": 2000.3999999999942,
+            "gpuMedianMs": 7.556718,
+            "gpuP95Ms": 9.75151,
+            "gpuP99Ms": 10.126979,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.6000000014901161,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 130,
+            "triangleMedian": 39804,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 16.02564102564252,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 31.70000000001164,
+            "p99Ms": 32.09999999999127,
+            "samples": 64,
+            "durationMs": 2000.800000000003,
+            "gpuMedianMs": 9.580625,
+            "gpuP95Ms": 10.397083,
+            "gpuP99Ms": 10.700208,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.3999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 68,
+            "triangleMedian": 13246,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.152647975086357,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.69999999999709,
+            "p99Ms": 31.80000000000291,
+            "samples": 65,
+            "durationMs": 2030.9000000000087,
+            "gpuMedianMs": 15.56302,
+            "gpuP95Ms": 16.014947,
+            "gpuP99Ms": 16.368125,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 182,
+            "triangleMedian": 268964,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.446540880500265,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 30,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.80000000000291,
+            "p99Ms": 32,
+            "samples": 64,
+            "durationMs": 2000.1000000000058,
+            "gpuMedianMs": 7.867604,
+            "gpuP95Ms": 10.16302,
+            "gpuP99Ms": 12.240364,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.3999999985098839,
+            "actorMedianMs": 0.5,
+            "walkingSamples": 65,
+            "walkingP50Ms": 0.09999999403953552,
+            "walkingP95Ms": 0.20000000298023224,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 102,
+            "triangleMedian": 38886,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1919,
+              1079
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.06250897006447,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.7189399999998,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          }
+        ]
+      },
+      "transfer": {
+        "navigation": [
+          {
+            "transferSize": 10676,
+            "encodedBodySize": 10376,
+            "duration": 55.5
+          }
+        ],
+        "resources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/style.css",
+            "transferSize": 6530,
+            "encodedBodySize": 6230
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+            "transferSize": 3795,
+            "encodedBodySize": 3495
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/main.js",
+            "transferSize": 3587,
+            "encodedBodySize": 3287
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/document-lifecycle.js",
+            "transferSize": 1006,
+            "encodedBodySize": 706
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/painting-registry.js",
+            "transferSize": 1728,
+            "encodedBodySize": 1428
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/visual-prototype.js",
+            "transferSize": 21796,
+            "encodedBodySize": 21496
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+            "transferSize": 1729,
+            "encodedBodySize": 1429
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js",
+            "transferSize": 659200,
+            "encodedBodySize": 658900
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/measure.js",
+            "transferSize": 2674,
+            "encodedBodySize": 2374
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/marker-display.js",
+            "transferSize": 10274,
+            "encodedBodySize": 9974
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+            "transferSize": 13796,
+            "encodedBodySize": 13496
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/render-viewport.js",
+            "transferSize": 1564,
+            "encodedBodySize": 1264
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/player-config.js",
+            "transferSize": 482,
+            "encodedBodySize": 182
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/navigation.js",
+            "transferSize": 3936,
+            "encodedBodySize": 3636
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/world-controls.js",
+            "transferSize": 2560,
+            "encodedBodySize": 2260
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/bridge-prototype.js",
+            "transferSize": 10753,
+            "encodedBodySize": 10453
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/architecture-prototype.js",
+            "transferSize": 22968,
+            "encodedBodySize": 22668
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-cells.js",
+            "transferSize": 1621,
+            "encodedBodySize": 1321
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-east.js",
+            "transferSize": 20873,
+            "encodedBodySize": 20573
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-city.js",
+            "transferSize": 15721,
+            "encodedBodySize": 15421
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "transferSize": 6462,
+            "encodedBodySize": 6162
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-layout.js",
+            "transferSize": 8799,
+            "encodedBodySize": 8499
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-west.js",
+            "transferSize": 14343,
+            "encodedBodySize": 14043
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/landscape-prototype.js",
+            "transferSize": 7654,
+            "encodedBodySize": 7354
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/population-prototype.js",
+            "transferSize": 17830,
+            "encodedBodySize": 17530
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-markers.js",
+            "transferSize": 1206,
+            "encodedBodySize": 906
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/river-prototype.js",
+            "transferSize": 26786,
+            "encodedBodySize": 26486
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+            "transferSize": 2812,
+            "encodedBodySize": 2512
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+            "transferSize": 3737,
+            "encodedBodySize": 3437
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/session.js",
+            "transferSize": 1787,
+            "encodedBodySize": 1487
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+            "transferSize": 3305,
+            "encodedBodySize": 3005
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "transferSize": 39453,
+            "encodedBodySize": 39153
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/greybox-parts.js",
+            "transferSize": 3982,
+            "encodedBodySize": 3682
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-surfaces.js",
+            "transferSize": 14553,
+            "encodedBodySize": 14253
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+            "transferSize": 1475099,
+            "encodedBodySize": 1474799
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+            "transferSize": 8528,
+            "encodedBodySize": 8228
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assignments/manifest.json",
+            "transferSize": 344,
+            "encodedBodySize": 44
+          }
+        ]
+      },
+      "errors": [],
+      "contextLost": false
+    },
+    {
+      "channel": "msedge",
+      "version": "159.0.4402.55",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "headed": false,
+      "mode": "measure",
+      "render": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "firstRenderMs": 665.6000000014901,
+      "firstSubmitMs": 154.19999999552965,
+      "assetReadyMs": 496.70000000298023,
+      "result": {
+        "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+        "os": "10.0.26300",
+        "gpu": [
+          {
+            "vendorId": 32902,
+            "deviceId": 18048,
+            "subSysId": 2257850435,
+            "revision": 12,
+            "vendorString": "",
+            "deviceString": "Intel(R) UHD Graphics 770",
+            "driverVendor": "Intel",
+            "driverVersion": "30.0.101.1002"
+          },
+          {
+            "vendorId": 32902,
+            "deviceId": 18048,
+            "subSysId": 2257850435,
+            "revision": 12,
+            "vendorString": "",
+            "deviceString": "Intel(R) UHD Graphics 770",
+            "driverVendor": "Intel",
+            "driverVersion": "30.0.101.1002"
+          },
+          {
+            "vendorId": 5140,
+            "deviceId": 140,
+            "subSysId": 0,
+            "revision": 0,
+            "vendorString": "",
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVendor": "Microsoft",
+            "driverVersion": "10.0.26100.10248"
+          }
+        ],
+        "sampleMs": 2000,
+        "repetitions": 2,
+        "trials": [
+          {
+            "id": "r1-rural-overview",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999727,
+            "p95Ms": 31.700000000000045,
+            "p99Ms": 62.20000000000027,
+            "samples": 63,
+            "durationMs": 2000,
+            "gpuMedianMs": 5.264427,
+            "gpuP95Ms": 5.423072,
+            "gpuP99Ms": 8.540885,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 128,
+            "triangleMedian": 33294,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 16.07717041800636,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 137,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 32.100000000000364,
+            "p99Ms": 32.29999999999927,
+            "samples": 64,
+            "durationMs": 2000.5999999999995,
+            "gpuMedianMs": 7.199791,
+            "gpuP95Ms": 7.355989,
+            "gpuP99Ms": 7.446041,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 3.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 105,
+            "triangleMedian": 45308,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 30.959752321982123,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 139,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 31.899999999999636,
+            "p99Ms": 62.30000000000018,
+            "samples": 63,
+            "durationMs": 2000.000000000001,
+            "gpuMedianMs": 14.755833,
+            "gpuP95Ms": 15.632447,
+            "gpuP99Ms": 16.012239,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.8000000044703484,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 94,
+            "triangleMedian": 228102,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 16.05136436597106,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 140,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 31.899999999999636,
+            "p99Ms": 32.100000000000364,
+            "samples": 64,
+            "durationMs": 2001,
+            "gpuMedianMs": 4.979843,
+            "gpuP95Ms": 6.580729,
+            "gpuP99Ms": 8.111718,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 102,
+            "triangleMedian": 68584,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.152647975077528,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 163,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 32,
+            "p99Ms": 32.399999999999636,
+            "samples": 65,
+            "durationMs": 2031.300000000001,
+            "gpuMedianMs": 6.30177,
+            "gpuP95Ms": 6.340937,
+            "gpuP99Ms": 6.345625,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 4.399999998509884,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 91,
+            "triangleMedian": 38416,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 30.864197530864544,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 165,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 31.80000000000109,
+            "p99Ms": 32.100000000000364,
+            "samples": 65,
+            "durationMs": 2031,
+            "gpuMedianMs": 5.084166,
+            "gpuP95Ms": 5.190208,
+            "gpuP99Ms": 5.223229,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.7999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 126,
+            "triangleMedian": 38872,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.152647975077528,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 197,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 32,
+            "p99Ms": 32.29999999999927,
+            "samples": 64,
+            "durationMs": 2000,
+            "gpuMedianMs": 4.935781,
+            "gpuP95Ms": 4.997239,
+            "gpuP99Ms": 5.386718,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.2999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 57,
+            "triangleMedian": 12318,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 30.959752321982123,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 32.099999999998545,
+            "p99Ms": 32.5,
+            "samples": 65,
+            "durationMs": 2030.8999999999978,
+            "gpuMedianMs": 15.236145,
+            "gpuP95Ms": 17.653177,
+            "gpuP99Ms": 22.028645,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 3.600000001490116,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 182,
+            "triangleMedian": 268964,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 30.76923076923077,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 30,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "review",
+            "repeat": 1,
+            "medianMs": 31.200000000000728,
+            "p95Ms": 32,
+            "p99Ms": 32.5,
+            "samples": 64,
+            "durationMs": 2000,
+            "gpuMedianMs": 6.347239,
+            "gpuP95Ms": 7.315,
+            "gpuP99Ms": 7.608437,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.7000000029802322,
+            "actorMedianMs": 0.8000000044703484,
+            "walkingSamples": 65,
+            "walkingP50Ms": 0.10000000149011612,
+            "walkingP95Ms": 0.30000000447034836,
+            "supportP50Ms": 0.09999999403953552,
+            "supportP95Ms": 0.19999999552965164,
+            "drawCallMedian": 102,
+            "triangleMedian": 38886,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 30.76923076923077,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.06212897006475,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.71856000000008,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.399999999997817,
+            "p95Ms": 61.89999999999782,
+            "p99Ms": 62.5,
+            "samples": 61,
+            "durationMs": 2031.2999999999993,
+            "gpuMedianMs": 2.234166,
+            "gpuP95Ms": 3.331458,
+            "gpuP99Ms": 4.459635,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.2999999970197678,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 56,
+            "triangleMedian": 15018,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.5,
+            "samples": 61,
+            "durationMs": 2030.7999999999993,
+            "gpuMedianMs": 3.265052,
+            "gpuP95Ms": 3.465989,
+            "gpuP99Ms": 3.704531,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.3999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 65,
+            "triangleMedian": 26238,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.399999999997817,
+            "p95Ms": 61.89999999999782,
+            "p99Ms": 62.29999999999927,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 11.992708,
+            "gpuP95Ms": 13.570468,
+            "gpuP99Ms": 16.364739,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 61,
+            "triangleMedian": 143830,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16.051364365971295,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999999272,
+            "p95Ms": 62.20000000000073,
+            "p99Ms": 62.70000000000073,
+            "samples": 60,
+            "durationMs": 2000.2000000000007,
+            "gpuMedianMs": 2.863177,
+            "gpuP95Ms": 3.230625,
+            "gpuP99Ms": 3.344895,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.0999999940395355,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 64,
+            "triangleMedian": 48654,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.948963317384186,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.299999999995634,
+            "p99Ms": 62.599999999998545,
+            "samples": 60,
+            "durationMs": 2000.4000000000015,
+            "gpuMedianMs": 2.842916,
+            "gpuP95Ms": 3.551145,
+            "gpuP99Ms": 4.026666,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.1999999955296516,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 54,
+            "triangleMedian": 24826,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.974440894569062,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 61.900000000001455,
+            "p99Ms": 62.89999999999418,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 1.880677,
+            "gpuP95Ms": 2.391093,
+            "gpuP99Ms": 3.001666,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.3999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 73,
+            "triangleMedian": 21320,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.89825119237031,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 206,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.5,
+            "samples": 60,
+            "durationMs": 2000,
+            "gpuMedianMs": 1.811979,
+            "gpuP95Ms": 2.661041,
+            "gpuP99Ms": 3.330833,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 39,
+            "triangleMedian": 7248,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62.10000000000582,
+            "p99Ms": 62.700000000004366,
+            "samples": 60,
+            "durationMs": 2000.300000000003,
+            "gpuMedianMs": 10.873593,
+            "gpuP95Ms": 12.117291,
+            "gpuP99Ms": 13.491979,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 3.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 112,
+            "triangleMedian": 169004,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.94896331738326,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 24,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "low",
+            "repeat": 1,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 61.599999999998545,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000.7999999999956,
+            "gpuMedianMs": 3.247187,
+            "gpuP95Ms": 3.739947,
+            "gpuP99Ms": 3.832916,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.7999999970197678,
+            "actorMedianMs": 0.6000000014901161,
+            "walkingSamples": 61,
+            "walkingP50Ms": 0.10000000149011612,
+            "walkingP95Ms": 0.20000000298023224,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 65,
+            "triangleMedian": 25750,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.06554897006464,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.72197999999997,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62.19999999999709,
+            "p99Ms": 62.5,
+            "samples": 60,
+            "durationMs": 2000.199999999997,
+            "gpuMedianMs": 2.274166,
+            "gpuP95Ms": 3.134479,
+            "gpuP99Ms": 4.915729,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.1000000014901161,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 56,
+            "triangleMedian": 15018,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 16,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 61.900000000001455,
+            "p99Ms": 62.80000000000291,
+            "samples": 61,
+            "durationMs": 2031.199999999997,
+            "gpuMedianMs": 3.35375,
+            "gpuP95Ms": 3.638802,
+            "gpuP99Ms": 3.925625,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 65,
+            "triangleMedian": 26238,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.923566878980154,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 61.400000000001455,
+            "p99Ms": 62.599999999998545,
+            "samples": 60,
+            "durationMs": 2000.4000000000015,
+            "gpuMedianMs": 11.82401,
+            "gpuP95Ms": 14.627187,
+            "gpuP99Ms": 19.884739,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 3.399999998509884,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 61,
+            "triangleMedian": 143830,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.974440894569062,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 61.900000000001455,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000.199999999997,
+            "gpuMedianMs": 2.885989,
+            "gpuP95Ms": 3.361145,
+            "gpuP99Ms": 5.09552,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.9000000059604645,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 64,
+            "triangleMedian": 48654,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62,
+            "p99Ms": 63.299999999995634,
+            "samples": 60,
+            "durationMs": 2000.2999999999956,
+            "gpuMedianMs": 2.799322,
+            "gpuP95Ms": 3.335468,
+            "gpuP99Ms": 4.241822,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.1000000014901161,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 54,
+            "triangleMedian": 24826,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.79778830963774,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.10000000000582,
+            "p99Ms": 62.69999999999709,
+            "samples": 60,
+            "durationMs": 2000.300000000003,
+            "gpuMedianMs": 1.919375,
+            "gpuP95Ms": 2.626145,
+            "gpuP99Ms": 4.829218,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 0.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 73,
+            "triangleMedian": 21320,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.948963317385111,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.200000000004366,
+            "p95Ms": 62.200000000004366,
+            "p99Ms": 62.900000000001455,
+            "samples": 61,
+            "durationMs": 2030.7999999999956,
+            "gpuMedianMs": 1.849218,
+            "gpuP95Ms": 3.642708,
+            "gpuP99Ms": 7.573385,
+            "gpuSamples": 61,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.0999999940395355,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 39,
+            "triangleMedian": 7248,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.898251192368472,
+            "over33msPercent": 6.557377049180328,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 62.599999999998545,
+            "p99Ms": 62.799999999995634,
+            "samples": 58,
+            "durationMs": 2030.5,
+            "gpuMedianMs": 12.340052,
+            "gpuP95Ms": 12.629843,
+            "gpuP99Ms": 12.988333,
+            "gpuSamples": 58,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.5,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 112,
+            "triangleMedian": 169004,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.923566878982,
+            "over33msPercent": 12.068965517241379,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 24,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "low",
+            "repeat": 2,
+            "medianMs": 31.299999999995634,
+            "p95Ms": 62.5,
+            "p99Ms": 63,
+            "samples": 60,
+            "durationMs": 2000.0999999999913,
+            "gpuMedianMs": 3.234895,
+            "gpuP95Ms": 6.303385,
+            "gpuP99Ms": 10.315572,
+            "gpuSamples": 60,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.2999999970197678,
+            "actorMedianMs": 0.4000000059604645,
+            "walkingSamples": 61,
+            "walkingP50Ms": 0.10000000149011612,
+            "walkingP95Ms": 0.20000000298023224,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 65,
+            "triangleMedian": 25750,
+            "reflectionPassesTotal": 0,
+            "lowOnePercentFps": 15.873015873015873,
+            "over33msPercent": 6.666666666666667,
+            "res": [
+              1382,
+              777
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 0
+            },
+            "passes": 0,
+            "reflectionTarget": null,
+            "reflectionBytes": 0,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.0636489700646,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.72007999999997,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r1-rural-overview",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.89999999999418,
+            "p99Ms": 32,
+            "samples": 64,
+            "durationMs": 2000.1000000000058,
+            "gpuMedianMs": 4.853541,
+            "gpuP95Ms": 5.28125,
+            "gpuP99Ms": 9.553802,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.5999999940395355,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 130,
+            "triangleMedian": 33298,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R1",
+              "routeStation": 7,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-1",
+                "land-2",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -250,
+                9.4,
+                39
+              ],
+              "yaw": -1.2812926548335084,
+              "pitch": -0.1497649104861709
+            },
+            "support": null
+          },
+          {
+            "id": "r2a-dock-quay",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.79999999998836,
+            "p99Ms": 32,
+            "samples": 65,
+            "durationMs": 2031.1000000000058,
+            "gpuMedianMs": 6.429583,
+            "gpuP95Ms": 6.678593,
+            "gpuP99Ms": 6.772656,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.6999999955296516,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 107,
+            "triangleMedian": 47338,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2a",
+              "routeStation": 152,
+              "visibleCells": [
+                "land-1",
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "reflectiveCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "R1 · Opening fields and orchard",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                -105,
+                4.8,
+                19
+              ],
+              "yaw": 1.0121970114513341,
+              "pitch": -0.17314829688675057
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-crown",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.20000000001164,
+            "p95Ms": 32,
+            "p99Ms": 62.30000000000291,
+            "samples": 63,
+            "durationMs": 2000.5,
+            "gpuMedianMs": 14.138333,
+            "gpuP95Ms": 17.505104,
+            "gpuP99Ms": 18.47526,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.7000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 98,
+            "triangleMedian": 228110,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 16.051364365970358,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 281.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "land-6",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "land-5",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 12,
+            "pose": {
+              "position": [
+                0,
+                8.11,
+                0
+              ],
+              "yaw": 0,
+              "pitch": -0.20267838458794935
+            },
+            "support": "bridge-deck"
+          },
+          {
+            "id": "r3-gate-exterior",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.70000000001164,
+            "p99Ms": 62.30000000000291,
+            "samples": 63,
+            "durationMs": 2000.300000000003,
+            "gpuMedianMs": 5.343906,
+            "gpuP95Ms": 5.612031,
+            "gpuP99Ms": 6.542708,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.2000000029802322,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 104,
+            "triangleMedian": 68588,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 16.051364365970358,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 399.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                94,
+                4.6,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.08216752236170004
+            },
+            "support": null
+          },
+          {
+            "id": "r3-commercial",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.29999999998836,
+            "p95Ms": 31.69999999999709,
+            "p99Ms": 31.89999999999418,
+            "samples": 65,
+            "durationMs": 2031.199999999997,
+            "gpuMedianMs": 5.786302,
+            "gpuP95Ms": 6.166458,
+            "gpuP99Ms": 7.809531,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.8999999985098839,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 92,
+            "triangleMedian": 38418,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 31.347962382450863,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 456.34356897006467,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                151,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0.004827548704174969
+            },
+            "support": "city-bank"
+          },
+          {
+            "id": "r4-timber-exterior",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.79999999998836,
+            "p99Ms": 32,
+            "samples": 64,
+            "durationMs": 2000.199999999997,
+            "gpuMedianMs": 4.836979,
+            "gpuP95Ms": 6.618437,
+            "gpuP99Ms": 10.380052,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 2.399999998509884,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 130,
+            "triangleMedian": 39804,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.25,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R4",
+              "routeStation": 594.3435689700647,
+              "visibleCells": [
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-6",
+                "land-7",
+                "land-8",
+                "land-9",
+                "city-market",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                289,
+                5,
+                -19
+              ],
+              "yaw": -2.0931997585114255,
+              "pitch": -0.0262552519914427
+            },
+            "support": null
+          },
+          {
+            "id": "r5-pool",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.20000000001164,
+            "p95Ms": 31.80000000000291,
+            "p99Ms": 31.89999999999418,
+            "samples": 64,
+            "durationMs": 2000.0999999999913,
+            "gpuMedianMs": 4.605156,
+            "gpuP95Ms": 9.40052,
+            "gpuP99Ms": 10.828541,
+            "gpuSamples": 64,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 1.1999999955296516,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 68,
+            "triangleMedian": 13246,
+            "reflectionPassesTotal": 65,
+            "lowOnePercentFps": 31.347962382450863,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R5",
+              "routeStation": 779.3435689700647,
+              "visibleCells": [
+                "land-7",
+                "land-8",
+                "land-9",
+                "land-10",
+                "city-east-street",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "reflectiveCells": [
+                "land-8",
+                "land-9",
+                "land-10",
+                "working-waterfront",
+                "jinming-entrance",
+                "jinming-gardens"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                426,
+                8.4,
+                34
+              ],
+              "yaw": -2.117585167684144,
+              "pitch": -0.23335967912269298
+            },
+            "support": null
+          },
+          {
+            "id": "r2b-canonical",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.30000000000291,
+            "p95Ms": 31.89999999999418,
+            "p99Ms": 62.69999999999709,
+            "samples": 63,
+            "durationMs": 2000.5,
+            "gpuMedianMs": 13.901822,
+            "gpuP95Ms": 14.594322,
+            "gpuP99Ms": 14.815,
+            "gpuSamples": 63,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 5.299999997019768,
+            "actorMedianMs": 0,
+            "walkingSamples": 0,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 182,
+            "triangleMedian": 268964,
+            "reflectionPassesTotal": 64,
+            "lowOnePercentFps": 15.948963317385111,
+            "over33msPercent": 1.5873015873015872,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R2b",
+              "routeStation": 234.34356897006467,
+              "visibleCells": [
+                "land-2",
+                "land-3",
+                "land-4",
+                "land-5",
+                "R1 · Village and theater clearing",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach",
+                "city-market"
+              ],
+              "reflectiveCells": [
+                "land-3",
+                "land-4",
+                "R2a · Timber landing and storage yards",
+                "R2a · Fenced river lane and shop fronts",
+                "city-gate-approach"
+              ],
+              "totalCells": 20
+            },
+            "population": 30,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            },
+            "support": "near-bank"
+          },
+          {
+            "id": "r3-continuous-walk",
+            "quality": "review",
+            "repeat": 2,
+            "medianMs": 31.19999999999709,
+            "p95Ms": 31.70000000001164,
+            "p99Ms": 32.30000000000291,
+            "samples": 65,
+            "durationMs": 2030.699999999997,
+            "gpuMedianMs": 6.399791,
+            "gpuP95Ms": 7.330625,
+            "gpuP99Ms": 7.563125,
+            "gpuSamples": 65,
+            "gpuDisjoint": false,
+            "cpuSubmitMedianMs": 3,
+            "actorMedianMs": 1,
+            "walkingSamples": 66,
+            "walkingP50Ms": 0.10000000149011612,
+            "walkingP95Ms": 0.20000000298023224,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.10000000149011612,
+            "drawCallMedian": 102,
+            "triangleMedian": 38886,
+            "reflectionPassesTotal": 66,
+            "lowOnePercentFps": 30.959752321978634,
+            "over33msPercent": 0,
+            "res": [
+              1920,
+              1080
+            ],
+            "allocations": {
+              "geometries": 207,
+              "textures": 1
+            },
+            "passes": 1,
+            "reflectionTarget": [
+              640,
+              360
+            ],
+            "reflectionBytes": 1843200,
+            "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "handscroll": {
+              "region": "R3",
+              "routeStation": 461.17840897006465,
+              "visibleCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "land-8",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street",
+                "working-waterfront"
+              ],
+              "reflectiveCells": [
+                "land-4",
+                "land-5",
+                "land-6",
+                "land-7",
+                "city-gate-approach",
+                "city-market",
+                "city-east-street"
+              ],
+              "totalCells": 20
+            },
+            "population": 0,
+            "pose": {
+              "position": [
+                155.83483999999999,
+                2.86,
+                -24
+              ],
+              "yaw": -1.5707963267948966,
+              "pitch": 0
+            },
+            "support": "city-bank"
+          }
+        ]
+      },
+      "transfer": {
+        "navigation": [
+          {
+            "transferSize": 10676,
+            "encodedBodySize": 10376,
+            "duration": 60.5
+          }
+        ],
+        "resources": [
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/style.css",
+            "transferSize": 6530,
+            "encodedBodySize": 6230
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+            "transferSize": 3795,
+            "encodedBodySize": 3495
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/main.js",
+            "transferSize": 3587,
+            "encodedBodySize": 3287
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/document-lifecycle.js",
+            "transferSize": 1006,
+            "encodedBodySize": 706
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/painting-registry.js",
+            "transferSize": 1728,
+            "encodedBodySize": 1428
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/visual-prototype.js",
+            "transferSize": 21796,
+            "encodedBodySize": 21496
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+            "transferSize": 1729,
+            "encodedBodySize": 1429
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+            "transferSize": 13796,
+            "encodedBodySize": 13496
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js",
+            "transferSize": 659200,
+            "encodedBodySize": 658900
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/marker-display.js",
+            "transferSize": 10274,
+            "encodedBodySize": 9974
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/measure.js",
+            "transferSize": 2674,
+            "encodedBodySize": 2374
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/player-config.js",
+            "transferSize": 482,
+            "encodedBodySize": 182
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/navigation.js",
+            "transferSize": 3936,
+            "encodedBodySize": 3636
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/render-viewport.js",
+            "transferSize": 1564,
+            "encodedBodySize": 1264
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/world-controls.js",
+            "transferSize": 2560,
+            "encodedBodySize": 2260
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/architecture-prototype.js",
+            "transferSize": 22968,
+            "encodedBodySize": 22668
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-cells.js",
+            "transferSize": 1621,
+            "encodedBodySize": 1321
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/bridge-prototype.js",
+            "transferSize": 10753,
+            "encodedBodySize": 10453
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-city.js",
+            "transferSize": 15721,
+            "encodedBodySize": 15421
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-layout.js",
+            "transferSize": 8799,
+            "encodedBodySize": 8499
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-east.js",
+            "transferSize": 20873,
+            "encodedBodySize": 20573
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "transferSize": 6462,
+            "encodedBodySize": 6162
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-west.js",
+            "transferSize": 14343,
+            "encodedBodySize": 14043
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/landscape-prototype.js",
+            "transferSize": 7654,
+            "encodedBodySize": 7354
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/population-prototype.js",
+            "transferSize": 17830,
+            "encodedBodySize": 17530
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/river-prototype.js",
+            "transferSize": 26786,
+            "encodedBodySize": 26486
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-markers.js",
+            "transferSize": 1206,
+            "encodedBodySize": 906
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+            "transferSize": 3305,
+            "encodedBodySize": 3005
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+            "transferSize": 2812,
+            "encodedBodySize": 2512
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+            "transferSize": 3737,
+            "encodedBodySize": 3437
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/session.js",
+            "transferSize": 1787,
+            "encodedBodySize": 1487
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "transferSize": 39453,
+            "encodedBodySize": 39153
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/greybox-parts.js",
+            "transferSize": 3982,
+            "encodedBodySize": 3682
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-surfaces.js",
+            "transferSize": 14553,
+            "encodedBodySize": 14253
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+            "transferSize": 1475099,
+            "encodedBodySize": 1474799
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+            "transferSize": 8528,
+            "encodedBodySize": 8228
+          },
+          {
+            "path": "/course/digital-electronics/into-the-paintings/assignments/manifest.json",
+            "transferSize": 344,
+            "encodedBodySize": 44
+          }
+        ]
+      },
+      "errors": [],
+      "contextLost": false
+    }
+  ]
+}

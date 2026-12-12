@@ -7,8 +7,8 @@ const sites = [
   ['Q05', 0, -29, 'far-bank'],
 ];
 
-export function createQingmingMarkerOptions(walkingSurface) {
-  const markerAnchors = sites.map(([id, x, z, supportId]) => {
+export function createQingmingMarkerOptions(walkingSurface, locations = sites) {
+  const markerAnchors = locations.map(([id, x, z, supportId]) => {
     const y = walkingSurface.sampleHeight(supportId, x, z);
     if (!Number.isFinite(y) || !walkingSurface.canStand(x, z, supportId)) {
       throw new RangeError(`Qingming marker ${id} needs a clear position on ${supportId}.`);

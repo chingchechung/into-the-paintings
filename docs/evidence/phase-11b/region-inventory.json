@@ -1,0 +1,595 @@
+{
+  "phase": "11B",
+  "units": "metres",
+  "source": "Live Qingming runtime modules, without browser rendering",
+  "countsNote": "Cell triangle counts are raw geometry and instance counts; they are not rendered frame measurements.",
+  "populationNote": "Track counts are the authored regional targets. R2b uses the accepted population implementation.",
+  "sharedBridgeGeometry": {
+    "meshBatches": 17,
+    "triangles": 12288
+  },
+  "regions": [
+    {
+      "id": "R1",
+      "name": "Rural landscape",
+      "station": [
+        0,
+        105
+      ],
+      "minX": -257,
+      "maxX": -152,
+      "activity": 8,
+      "nominalStationM": [
+        0,
+        105
+      ],
+      "implementedPlanStationsM": [
+        0,
+        105
+      ],
+      "implementedPlanLengthM": 105,
+      "implementedCenterlineLength3dM": 105,
+      "uninterruptedWalkSeconds": 27.6316,
+      "uninterruptedSprintSeconds": 18.4211,
+      "primaryRoadId": "rural-road",
+      "optionalRoadIds": [
+        "field-loop",
+        "theater-loop"
+      ],
+      "questionIds": [
+        "Q02"
+      ],
+      "landmarkIds": [
+        "orchard-shed",
+        "far-rural-cottage",
+        "scholar-crossing",
+        "rural-theater",
+        "stage-village-farmhouse",
+        "stage-village-outbuilding",
+        "rural-river-shelter"
+      ],
+      "supportIds": [
+        "rural-bank",
+        "near-bank",
+        "rural-inland",
+        "near-inland",
+        "far-bank",
+        "far-inland",
+        "near-west-quay",
+        "far-west-quay",
+        "rural-crossing"
+      ],
+      "cells": [
+        {
+          "id": "land-1",
+          "centerX": -236.5,
+          "halfSpan": 24.5,
+          "centerRegion": "R1",
+          "meshBatches": 13,
+          "triangles": 1616
+        },
+        {
+          "id": "land-2",
+          "centerX": -174,
+          "halfSpan": 38,
+          "centerRegion": "R1",
+          "meshBatches": 14,
+          "triangles": 2350
+        },
+        {
+          "id": "R1 · Opening fields and orchard",
+          "centerX": -229,
+          "halfSpan": null,
+          "centerRegion": "R1",
+          "meshBatches": 4,
+          "triangles": 4128
+        },
+        {
+          "id": "R1 · Village and theater clearing",
+          "centerX": -179,
+          "halfSpan": null,
+          "centerRegion": "R1",
+          "meshBatches": 4,
+          "triangles": 2700
+        }
+      ],
+      "localPopulationTracks": [
+        {
+          "region": "R1",
+          "min": -184,
+          "max": -154,
+          "center": 26.4,
+          "radius": 1.1,
+          "speed": 0.81,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "R2a",
+      "name": "Riverside settlements and docks",
+      "station": [
+        105,
+        205
+      ],
+      "minX": -152,
+      "maxX": -52,
+      "activity": 16,
+      "nominalStationM": [
+        105,
+        205
+      ],
+      "implementedPlanStationsM": [
+        105,
+        205
+      ],
+      "implementedPlanLengthM": 100,
+      "implementedCenterlineLength3dM": 100,
+      "uninterruptedWalkSeconds": 26.3158,
+      "uninterruptedSprintSeconds": 17.5439,
+      "primaryRoadId": "settlement-road",
+      "optionalRoadIds": [
+        "landing-spur"
+      ],
+      "questionIds": [],
+      "landmarkIds": [
+        "west-dock",
+        "west-quay-store",
+        "west-storage-wing",
+        "quay-side-workshop",
+        "far-bank-long-house",
+        "moored-cargo-vessel",
+        "west-inn-front",
+        "west-river-dwelling",
+        "bridgeward-shop-row",
+        "far-bank-outlying-shops"
+      ],
+      "supportIds": [
+        "near-bank",
+        "near-inland",
+        "far-bank",
+        "far-inland",
+        "near-west-quay",
+        "far-west-quay",
+        "west-dock"
+      ],
+      "cells": [
+        {
+          "id": "land-3",
+          "centerX": -111,
+          "halfSpan": 25,
+          "centerRegion": "R2a",
+          "meshBatches": 13,
+          "triangles": 1580
+        },
+        {
+          "id": "R2a · Timber landing and storage yards",
+          "centerX": -123,
+          "halfSpan": null,
+          "centerRegion": "R2a",
+          "meshBatches": 6,
+          "triangles": 2808
+        },
+        {
+          "id": "R2a · Fenced river lane and shop fronts",
+          "centerX": -81,
+          "halfSpan": null,
+          "centerRegion": "R2a",
+          "meshBatches": 5,
+          "triangles": 4316
+        }
+      ],
+      "localPopulationTracks": [
+        {
+          "region": "R2a",
+          "min": -137,
+          "max": -93,
+          "center": 18.6,
+          "radius": 0.9,
+          "speed": 0.92,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "R2b",
+      "name": "Rainbow Bridge market",
+      "station": [
+        205,
+        355
+      ],
+      "minX": -52,
+      "maxX": 52,
+      "activity": 40,
+      "nominalStationM": [
+        205,
+        355
+      ],
+      "implementedPlanStationsM": [
+        205,
+        357.3436
+      ],
+      "implementedPlanLengthM": 152.3436,
+      "implementedCenterlineLength3dM": 154.1074,
+      "uninterruptedWalkSeconds": 40.0904,
+      "uninterruptedSprintSeconds": 26.7269,
+      "primaryRoadId": "rainbow-market-route",
+      "optionalRoadIds": [],
+      "questionIds": [
+        "Q01"
+      ],
+      "landmarkIds": [
+        "rainbow-bridge",
+        "near-dock",
+        "far-dock",
+        "rainbow-cargo",
+        "rainbow-skiff"
+      ],
+      "supportIds": [
+        "near-bank",
+        "near-inland",
+        "far-bank",
+        "far-inland",
+        "near-west-quay",
+        "near-east-quay",
+        "far-west-quay",
+        "far-east-quay",
+        "near-approach",
+        "bridge-deck",
+        "far-approach",
+        "near-dock",
+        "far-dock"
+      ],
+      "cells": [
+        {
+          "id": "land-4",
+          "centerX": 0,
+          "halfSpan": 86,
+          "centerRegion": "R2b",
+          "meshBatches": 0,
+          "triangles": 0
+        }
+      ],
+      "localPopulationTracks": []
+    },
+    {
+      "id": "R3",
+      "name": "City gate and commercial streets",
+      "station": [
+        355,
+        575
+      ],
+      "minX": 52,
+      "maxX": 272,
+      "activity": 28,
+      "nominalStationM": [
+        355,
+        575
+      ],
+      "implementedPlanStationsM": [
+        357.3436,
+        577.3436
+      ],
+      "implementedPlanLengthM": 220,
+      "implementedCenterlineLength3dM": 220,
+      "uninterruptedWalkSeconds": 57.8947,
+      "uninterruptedSprintSeconds": 38.5965,
+      "primaryRoadId": "city-street",
+      "optionalRoadIds": [
+        "city-side-street-loop",
+        "city-courtyard-approach"
+      ],
+      "questionIds": [
+        "Q03"
+      ],
+      "landmarkIds": [
+        "city-short-crossing",
+        "city-gate",
+        "city-wall",
+        "city-inn-proxy",
+        "city-domed-pavilion",
+        "city-residential-courtyard",
+        "city-shop-123",
+        "city-shop-128",
+        "city-shop-153",
+        "city-shop-155",
+        "city-shop-174",
+        "city-shop-182",
+        "city-shop-189",
+        "city-shop-198",
+        "city-shop-206",
+        "city-shop-215",
+        "city-shop-220",
+        "city-shop-242",
+        "city-shop-247",
+        "city-shop-255",
+        "city-shop-262",
+        "city-shop-266"
+      ],
+      "supportIds": [
+        "near-bank",
+        "near-inland",
+        "far-bank",
+        "city-bank",
+        "far-inland",
+        "city-inland",
+        "near-east-quay",
+        "far-east-quay",
+        "gate-crossing"
+      ],
+      "cells": [
+        {
+          "id": "land-5",
+          "centerX": 119.5,
+          "halfSpan": 33.5,
+          "centerRegion": "R3",
+          "meshBatches": 17,
+          "triangles": 2392
+        },
+        {
+          "id": "land-6",
+          "centerX": 191,
+          "halfSpan": 38,
+          "centerRegion": "R3",
+          "meshBatches": 13,
+          "triangles": 2348
+        },
+        {
+          "id": "land-7",
+          "centerX": 267,
+          "halfSpan": 38,
+          "centerRegion": "R3",
+          "meshBatches": 14,
+          "triangles": 2350
+        },
+        {
+          "id": "city-gate-approach",
+          "centerX": 89.5,
+          "halfSpan": null,
+          "centerRegion": "R3",
+          "meshBatches": 5,
+          "triangles": 3828
+        },
+        {
+          "id": "city-market",
+          "centerX": 164,
+          "halfSpan": null,
+          "centerRegion": "R3",
+          "meshBatches": 5,
+          "triangles": 3460
+        },
+        {
+          "id": "city-east-street",
+          "centerX": 236.5,
+          "halfSpan": null,
+          "centerRegion": "R3",
+          "meshBatches": 3,
+          "triangles": 3280
+        }
+      ],
+      "localPopulationTracks": [
+        {
+          "region": "R3",
+          "min": 122,
+          "max": 181,
+          "center": -24.4,
+          "radius": 1.45,
+          "speed": 0.96,
+          "count": 15
+        },
+        {
+          "region": "R3",
+          "min": 184,
+          "max": 248,
+          "center": -24.4,
+          "radius": 1.5,
+          "speed": 1.02,
+          "count": 13
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "Songzhu Hall and working waterfront",
+      "station": [
+        575,
+        720
+      ],
+      "minX": 272,
+      "maxX": 367,
+      "activity": 16,
+      "nominalStationM": [
+        575,
+        720
+      ],
+      "implementedPlanStationsM": [
+        577.3436,
+        720.3436
+      ],
+      "implementedPlanLengthM": 143,
+      "implementedCenterlineLength3dM": 143.8821,
+      "uninterruptedWalkSeconds": 37.6316,
+      "uninterruptedSprintSeconds": 25.0877,
+      "primaryRoadId": "timber-waterfront-route",
+      "optionalRoadIds": [
+        "waterfront-dock-turnout"
+      ],
+      "questionIds": [
+        "Q04"
+      ],
+      "landmarkIds": [
+        "songzhu-hall-candidate",
+        "working-bank-storehouse",
+        "working-bank-shop",
+        "waterside-school-candidate",
+        "bank-bathhouse-candidate",
+        "waterfront-yard",
+        "eastern-bank-shop",
+        "overbank-timber-house",
+        "large-wooden-bridge",
+        "working-waterfront-dock",
+        "working-waterfront-moored-junk",
+        "waterfront-low-arch"
+      ],
+      "supportIds": [
+        "near-bank",
+        "garden-bank",
+        "near-inland",
+        "waterfront-inland",
+        "city-bank",
+        "city-inland",
+        "near-east-quay",
+        "near-timber-quay",
+        "far-east-quay",
+        "far-timber-quay",
+        "timber-near-ramp",
+        "timber-deck",
+        "timber-far-ramp",
+        "waterfront-crossing",
+        "waterfront-dock"
+      ],
+      "cells": [
+        {
+          "id": "land-8",
+          "centerX": 343,
+          "halfSpan": 38,
+          "centerRegion": "R4",
+          "meshBatches": 20,
+          "triangles": 2398
+        },
+        {
+          "id": "working-waterfront",
+          "centerX": 319,
+          "halfSpan": 47,
+          "centerRegion": "R4",
+          "meshBatches": 6,
+          "triangles": 7536
+        }
+      ],
+      "localPopulationTracks": [
+        {
+          "region": "R4",
+          "min": 326,
+          "max": 342,
+          "center": 24.3,
+          "radius": 1.15,
+          "speed": 0.9,
+          "count": 8
+        },
+        {
+          "region": "R4",
+          "min": 281,
+          "max": 313,
+          "center": -19.5,
+          "radius": 0.8,
+          "speed": 0.87,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "Jinming Pool and gardens",
+      "station": [
+        720,
+        840
+      ],
+      "minX": 367,
+      "maxX": 487,
+      "activity": 9,
+      "nominalStationM": [
+        720,
+        840
+      ],
+      "implementedPlanStationsM": [
+        720.3436,
+        840.3436
+      ],
+      "implementedPlanLengthM": 120,
+      "implementedCenterlineLength3dM": 120.1411,
+      "uninterruptedWalkSeconds": 31.5789,
+      "uninterruptedSprintSeconds": 21.0526,
+      "primaryRoadId": "jinming-promenade",
+      "optionalRoadIds": [
+        "garden-pool-causeway"
+      ],
+      "questionIds": [
+        "Q05"
+      ],
+      "landmarkIds": [
+        "jinming-ceremonial-gate",
+        "jinming-wall-390",
+        "jinming-wall-414",
+        "jinming-garden-crossing",
+        "jinming-island-pavilion",
+        "garden-palace-central",
+        "garden-palace-wing",
+        "garden-palace-south-gate",
+        "garden-final-outlook",
+        "garden-outlook-pavilion",
+        "jinming-pool-quay",
+        "jinming-pool-boat"
+      ],
+      "supportIds": [
+        "garden-bank",
+        "waterfront-inland",
+        "pool-west",
+        "pool-east",
+        "pool-backwalk",
+        "city-bank",
+        "city-inland",
+        "near-timber-quay",
+        "far-timber-quay",
+        "garden-ramp",
+        "garden-terrace",
+        "pool-causeway",
+        "pool-island"
+      ],
+      "cells": [
+        {
+          "id": "land-9",
+          "centerX": 419,
+          "halfSpan": 38,
+          "centerRegion": "R5",
+          "meshBatches": 16,
+          "triangles": 2390
+        },
+        {
+          "id": "land-10",
+          "centerX": 473.5,
+          "halfSpan": 16.5,
+          "centerRegion": "R5",
+          "meshBatches": 17,
+          "triangles": 1216
+        },
+        {
+          "id": "jinming-entrance",
+          "centerX": 389,
+          "halfSpan": 46,
+          "centerRegion": "R5",
+          "meshBatches": 6,
+          "triangles": 1800
+        },
+        {
+          "id": "jinming-gardens",
+          "centerX": 446,
+          "halfSpan": 47,
+          "centerRegion": "R5",
+          "meshBatches": 4,
+          "triangles": 4296
+        }
+      ],
+      "localPopulationTracks": [
+        {
+          "region": "R5",
+          "min": 395,
+          "max": 452,
+          "center": 25.5,
+          "radius": 1,
+          "speed": 0.82,
+          "count": 9
+        }
+      ]
+    }
+  ]
+}

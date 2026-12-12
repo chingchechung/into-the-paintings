@@ -1,0 +1,47 @@
+{
+  "archivesPreserved": {
+    "v1.0.0": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+    "phase9": "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+    "phase10": "e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61",
+    "phase10Refinement": "c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7",
+    "phase11A": "e0b0f307828a683a7ee52c223b72918680c9590c0b951dfab05a473dec8597a1"
+  },
+  "protectedAssetAndVendorFiles": 36,
+  "freshStageBuildsByteIdentical": true,
+  "archiveMatchesBuiltFiles": 109,
+  "changedFromPhase11APackage": [
+    "src/painting-registry.js",
+    "src/worlds/qingming-riverside/landscape-prototype.js",
+    "src/worlds/qingming-riverside/population-prototype.js",
+    "src/worlds/qingming-riverside/river-prototype.js",
+    "src/worlds/qingming-riverside/visual-prototype.js",
+    "src/worlds/qingming-riverside/walking-layout.js",
+    "src/worlds/qingming-riverside/walking-markers.js",
+    "src/worlds/qingming-riverside/walking-surfaces.js"
+  ],
+  "addedPaths": [
+    "src/worlds/qingming-riverside/greybox-parts.js",
+    "src/worlds/qingming-riverside/handscroll-cells.js",
+    "src/worlds/qingming-riverside/handscroll-city.js",
+    "src/worlds/qingming-riverside/handscroll-east.js",
+    "src/worlds/qingming-riverside/handscroll-layout.js",
+    "src/worlds/qingming-riverside/handscroll-terrain.js",
+    "src/worlds/qingming-riverside/handscroll-west.js"
+  ],
+  "bootstrapOnly": true,
+  "package": {
+    "archive": "into-the-paintings-phase-11b-verification-web.zip",
+    "zipBytes": 4936160,
+    "zipSha256": "ebb250b750b5084b3ce928c2caf90a3f3e8421f1c7ee35728fa261eb574b8d9a",
+    "runtimeBytes": 10983375
+  },
+  "preShorelineDiffPaths": [
+    "src/worlds/qingming-riverside/handscroll-terrain.js"
+  ],
+  "localResearchReferenceHashesVerified": 22,
+  "registryByteIdenticalToPhase11ALinkRefinement": true,
+  "phase11AArchiveLineEndingsOnly": [
+    "src/worlds/qingming-riverside/walking-layout.js",
+    "src/worlds/qingming-riverside/walking-surfaces.js"
+  ]
+}
