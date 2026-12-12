@@ -1,0 +1,818 @@
+{
+  "phase": "11C",
+  "localDate": "2026-12-12 (Asia/Taipei)",
+  "base": "cab66cfba428698950a6d8e4f2d4c1c7aa39c354",
+  "acceptedPhase11B": "2547199d6fb0a634bec7a13142d483d44f358ce7",
+  "instructorPhase11BChecksPassed": 14,
+  "commands": [
+    {
+      "command": "npm.cmd ci --cache .npm-cache --no-audit --no-fund",
+      "exitCode": 0,
+      "result": "2 pinned packages; Three.js 0.187.0 and playwright-core 1.65.2"
+    },
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-11c/final-site",
+      "exitCode": 0,
+      "result": "109 files"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "result": "122 passed"
+    },
+    {
+      "command": "npm.cmd run test:geography",
+      "exitCode": 0,
+      "result": "4 passed against the final extraction"
+    },
+    {
+      "command": "python -X utf8 tools/validate_assignments.py <manifest>",
+      "exitCode": 0,
+      "result": "bootstrap and physically staged synthetic assignment manifests valid"
+    },
+    {
+      "command": "node tests/phase-11c-timing-fixture.mjs",
+      "exitCode": 0,
+      "result": "deterministic callback patterns replayed"
+    },
+    {
+      "command": "node tests/phase-11b-layout-report.mjs .review-output/phase-11c/spatial-audit",
+      "exitCode": 0,
+      "result": "acceptance road, support and question evidence reproduced, 6 main and 7 branches tested both ways"
+    },
+    {
+      "command": "node tests/phase-10-functional.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "both browsers passed after assigning the new review camera a test lens and retaining C1/C2/C3"
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "both browsers passed including artwork tab safety, v1/v2 and history stress"
+    },
+    {
+      "command": "node tests/browser-review.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "Starry Night navigation and renderer regression passed in both browsers"
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --baseline-archive <verified Phase 11B ZIP>",
+      "exitCode": 0,
+      "result": "14/14 exact canvas pairs in each browser"
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root <accepted 11A link refinement> --traversals 4",
+      "exitCode": 0,
+      "result": "both browsers passed on accepted Phase 11A runtime"
+    },
+    {
+      "command": "node tests/phase-7-static.mjs --root <extracted> --publication <synthetic copy>",
+      "exitCode": 0,
+      "result": "root and nested paths, missing files, MIME and physical synthetic v1/v2 passed both browsers"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <extracted> --mode smoke --browser <channel>",
+      "exitCode": 0,
+      "result": "current extracted regional controls and six resets passed both browsers"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <final-site> --mode comparison --browser chrome",
+      "exitCode": 0,
+      "result": "30 validated captures and actual accepted and candidate walking departure"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <final-site> --mode session --seconds 900 --browser chrome --headed",
+      "exitCode": 0,
+      "result": "926.219 s complete session, with two full routes followed by four painting switches"
+    },
+    {
+      "command": "node tests/phase-11c-performance.mjs --mode diagnose --browser <channel>",
+      "exitCode": 0,
+      "result": "12 matched five-second timing investigation windows, baseline and candidate"
+    },
+    {
+      "command": "node tests/phase-11c-performance.mjs --mode matrix --browser <channel>",
+      "exitCode": 0,
+      "result": "30 final headed workload windows, 548.337 seconds total"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <extracted> --mode walk --browser msedge",
+      "exitCode": 0,
+      "result": "both complete keyboard directions passed"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "phase10Opening": {
+        "candidates": [
+          {
+            "id": "c1",
+            "fov": 44,
+            "pose": {
+              "position": [
+                -19.2,
+                3.301309518916238,
+                16.2
+              ],
+              "yaw": -0.9423066007622575,
+              "pitch": 0.0145382247957148
+            }
+          },
+          {
+            "id": "c2",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            }
+          },
+          {
+            "id": "c3",
+            "fov": 56,
+            "pose": {
+              "position": [
+                22,
+                2.86,
+                22.6
+              ],
+              "yaw": 0.7831808721309163,
+              "pitch": 0.026333965787399632
+            }
+          },
+          {
+            "id": "c2-refined",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -22.6,
+                4.521078860522236,
+                23.4
+              ],
+              "yaw": -0.8032534085370009,
+              "pitch": -0.06841714989587996
+            }
+          }
+        ],
+        "fixedFrame": [
+          1250,
+          1000
+        ],
+        "renderedL1L2Different": true,
+        "beforeReset": {
+          "camera": "c3",
+          "fov": 56,
+          "style": "l1",
+          "water": "a",
+          "population": "sparse",
+          "technique": "individual",
+          "time": 18,
+          "motion": false
+        },
+        "reset": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "selectedPaintingResourceCases": 11,
+      "historyScenarios": 8,
+      "paintingHistoryRestorations": 16,
+      "completedStressSwitches": 20,
+      "artworkTabs": [
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        },
+        {
+          "painting": "qingming-riverside",
+          "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+          "detachedOpener": true
+        },
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        }
+      ],
+      "pastAccepted11ABridgeCrossings": 4,
+      "currentExtractedRegionsRestored": [
+        "R1",
+        "R2a",
+        "R2b",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "currentExtractedKeyboardCrossings": [
+        {
+          "from": [
+            -221,
+            24,
+            "rural-bank"
+          ],
+          "to": [
+            -209.28877999999997,
+            2.86,
+            24
+          ],
+          "endSupport": "near-bank"
+        },
+        {
+          "from": [
+            0,
+            24,
+            "near-bank"
+          ],
+          "to": [
+            0,
+            2.86,
+            -23.763149999999946
+          ],
+          "endSupport": "far-bank"
+        },
+        {
+          "from": [
+            103,
+            -24,
+            "city-bank"
+          ],
+          "to": [
+            118.81977999999992,
+            2.86,
+            -24
+          ],
+          "endSupport": "city-bank"
+        },
+        {
+          "from": [
+            320,
+            -24,
+            "city-bank"
+          ],
+          "to": [
+            320,
+            2.86,
+            23.714699999999958
+          ],
+          "endSupport": "near-bank"
+        },
+        {
+          "from": [
+            320,
+            24,
+            "near-bank"
+          ],
+          "to": [
+            320,
+            2.86,
+            -23.746619999999993
+          ],
+          "endSupport": "city-bank"
+        },
+        {
+          "from": [
+            462,
+            24,
+            "garden-bank"
+          ],
+          "to": [
+            486.7950000000004,
+            4.46,
+            24
+          ],
+          "endSupport": "garden-terrace"
+        }
+      ],
+      "currentExtractedRendering": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "starryNightMatchedViews": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        }
+      },
+      "starryNightBrowserNavigationPassed": true,
+      "staticMounts": {
+        "root": true,
+        "nested": true,
+        "bootstrapDemos": [
+          4,
+          5
+        ],
+        "physicalSyntheticAssignments": [
+          4,
+          5
+        ]
+      }
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "phase10Opening": {
+        "candidates": [
+          {
+            "id": "c1",
+            "fov": 44,
+            "pose": {
+              "position": [
+                -19.2,
+                3.301309518916238,
+                16.2
+              ],
+              "yaw": -0.9423066007622575,
+              "pitch": 0.0145382247957148
+            }
+          },
+          {
+            "id": "c2",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            }
+          },
+          {
+            "id": "c3",
+            "fov": 56,
+            "pose": {
+              "position": [
+                22,
+                2.86,
+                22.6
+              ],
+              "yaw": 0.7831808721309163,
+              "pitch": 0.026333965787399632
+            }
+          },
+          {
+            "id": "c2-refined",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -22.6,
+                4.521078860522236,
+                23.4
+              ],
+              "yaw": -0.8032534085370009,
+              "pitch": -0.06841714989587996
+            }
+          }
+        ],
+        "fixedFrame": [
+          1250,
+          1000
+        ],
+        "renderedL1L2Different": true,
+        "beforeReset": {
+          "camera": "c3",
+          "fov": 56,
+          "style": "l1",
+          "water": "a",
+          "population": "sparse",
+          "technique": "individual",
+          "time": 18,
+          "motion": false
+        },
+        "reset": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "selectedPaintingResourceCases": 11,
+      "historyScenarios": 8,
+      "paintingHistoryRestorations": 16,
+      "completedStressSwitches": 20,
+      "artworkTabs": [
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        },
+        {
+          "painting": "qingming-riverside",
+          "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+          "detachedOpener": true
+        },
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        }
+      ],
+      "pastAccepted11ABridgeCrossings": 4,
+      "currentExtractedRegionsRestored": [
+        "R1",
+        "R2a",
+        "R2b",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "currentExtractedKeyboardCrossings": [
+        {
+          "from": [
+            -221,
+            24,
+            "rural-bank"
+          ],
+          "to": [
+            -209.19016999999997,
+            2.86,
+            24
+          ],
+          "endSupport": "near-bank"
+        },
+        {
+          "from": [
+            0,
+            24,
+            "near-bank"
+          ],
+          "to": [
+            0,
+            2.86,
+            -23.801339999999996
+          ],
+          "endSupport": "far-bank"
+        },
+        {
+          "from": [
+            103,
+            -24,
+            "city-bank"
+          ],
+          "to": [
+            118.81351000000001,
+            2.86,
+            -24
+          ],
+          "endSupport": "city-bank"
+        },
+        {
+          "from": [
+            320,
+            -24,
+            "city-bank"
+          ],
+          "to": [
+            320,
+            2.86,
+            23.758019999999966
+          ],
+          "endSupport": "near-bank"
+        },
+        {
+          "from": [
+            320,
+            24,
+            "near-bank"
+          ],
+          "to": [
+            320,
+            2.86,
+            -23.735219999999963
+          ],
+          "endSupport": "city-bank"
+        },
+        {
+          "from": [
+            462,
+            24,
+            "garden-bank"
+          ],
+          "to": [
+            486.7408499999997,
+            4.46,
+            24
+          ],
+          "endSupport": "garden-terrace"
+        }
+      ],
+      "currentExtractedRendering": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "starryNightMatchedViews": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        }
+      },
+      "starryNightBrowserNavigationPassed": true,
+      "staticMounts": {
+        "root": true,
+        "nested": true,
+        "bootstrapDemos": [
+          4,
+          5
+        ],
+        "physicalSyntheticAssignments": [
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "staticMimeHeadersByMount": {
+    "/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/review/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/course/digital-electronics/into-the-paintings/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    }
+  },
+  "limits": [
+    "Synthetic assignments and loopback servers only.",
+    "Actual Form submission and university TLS were outside the test set.",
+    "The occasional >250 ms continuous-session intervals have no resolved cause.",
+    "The bounded profiling windows and reported allocations do not establish sustained 60 FPS or exclude longer-term memory retention."
+  ],
+  "edgeFullTraversal": [
+    {
+      "direction": "forward",
+      "distance": 839.0726800000373,
+      "activeSeconds": 220.80860000000823,
+      "elapsedSeconds": 221.5611,
+      "frameCount": 11463,
+      "rejectedSubsteps": 0,
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ]
+    },
+    {
+      "direction": "reverse",
+      "distance": 839.2366499999973,
+      "activeSeconds": 147.23450000000284,
+      "elapsedSeconds": 147.21550000000002,
+      "frameCount": 7859,
+      "rejectedSubsteps": 0,
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ]
+    }
+  ]
+}

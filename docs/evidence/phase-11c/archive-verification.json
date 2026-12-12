@@ -1,0 +1,40 @@
+{
+  "phase11BBaselineSha256": "ebb250b750b5084b3ce928c2caf90a3f3e8421f1c7ee35728fa261eb574b8d9a",
+  "earlierArchivesVerified": {
+    "v1.0.0": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+    "phase9": "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+    "phase10": "e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61",
+    "phase10Refinement": "c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7",
+    "phase11A": "e0b0f307828a683a7ee52c223b72918680c9590c0b951dfab05a473dec8597a1"
+  },
+  "releaseCandidate2Verified": true,
+  "freshBuildArchivesByteIdentical": true,
+  "matchesIndependentlyBuiltRuntime": true,
+  "identicalRuntimePaths": 100,
+  "changedRuntimePaths": [
+    "src/worlds/qingming-riverside/greybox-parts.js",
+    "src/worlds/qingming-riverside/handscroll-cells.js",
+    "src/worlds/qingming-riverside/handscroll-city.js",
+    "src/worlds/qingming-riverside/handscroll-east.js",
+    "src/worlds/qingming-riverside/handscroll-layout.js",
+    "src/worlds/qingming-riverside/handscroll-terrain.js",
+    "src/worlds/qingming-riverside/handscroll-west.js",
+    "src/worlds/qingming-riverside/population-prototype.js",
+    "src/worlds/qingming-riverside/visual-prototype.js"
+  ],
+  "assetVendorFilesByteIdentical": 36,
+  "researchOriginalsVerified": 22,
+  "onlyEmptyBootstrapManifest": true,
+  "package": {
+    "archive": "into-the-paintings-phase-11c-verification-web.zip",
+    "zipBytes": 4938713,
+    "zipSha256": "c1374a3084b2e515bac5d8f10bc20c90badfb054f5f67f52503aecee258c6aac",
+    "runtimeBytes": 10993081,
+    "files": 109
+  },
+  "windowsLineEndingOnlyPaths": [
+    "src/worlds/qingming-riverside/greybox-parts.js",
+    "src/worlds/qingming-riverside/handscroll-cells.js",
+    "src/worlds/qingming-riverside/handscroll-layout.js"
+  ]
+}

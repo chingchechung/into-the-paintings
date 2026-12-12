@@ -166,7 +166,8 @@ function addShop(batch, footprints, groundY, [x, z, width, depth, height, tint],
   addFootprint(footprints, 'city-shop', x, y, z, width + .25, height, depth + .25);
   batch.box(x, y + .12, frontZ + .23 * front, width * .82, .24, .62, colors.base);
   if (index % 3 === 1) {
-    batch.box(x, y + 2.34, frontZ + .62 * front, width * .82, .16, 1.27, 0x9c7254);
+    const awning = width >= 12 ? 0x7e7355 : 0x9c7254;
+    batch.box(x, y + 2.34, frontZ + .62 * front, width * .82, .16, 1.27, awning);
     for (const sign of [-1, 1]) {
       const postX = x + sign * width * .38;
       const postZ = frontZ + .99 * front;
@@ -263,12 +264,12 @@ function createDome(batch, footprints, groundY) {
 
 const shopRows = [
   [123, -33, 9.4, 7.4, 3.8, 0xc7b293], [128, -17.7, 7.7, 5.7, 4.0, 0xc8b79a],
-  [153, -32.9, 8.3, 7, 3.9, 0xd1bea0], [155, -17.8, 10.4, 5.2, 4.3, 0xc3ad8c],
-  [166, -32.8, 12, 7.5, 5.4, 0xc8b494], [174, -17.4, 12, 5.2, 4.8, 0xcfb998],
-  [182, -33, 11.5, 7.4, 4.2, 0xc6b494], [189, -17.7, 12.6, 5.0, 5.0, 0xbfab8d],
-  [198, -33.7, 11.5, 7.3, 4.7, 0xd2bb97], [206, -17.9, 12.3, 5.8, 4.0, 0xc5b596],
-  [215, -32.8, 12, 7.5, 4.5, 0xcebca1], [220, -17.7, 9.6, 5.3, 4.1, 0xd2bb9a],
-  [242, -32.7, 10.3, 7.2, 4.2, 0xc6b393], [247, -17.6, 10.7, 5.4, 4.0, 0xbfae94],
+  [153, -34.5, 8.3, 6.9, 3.6, 0xd1bea0], [155, -17.8, 10.4, 5.2, 4.0, 0xc3ad8c],
+  [166, -33.6, 12, 7.2, 5.8, 0xc8b494], [174, -17.3, 11.6, 5.2, 4.4, 0xcfb998],
+  [182, -33.9, 10.6, 6.8, 3.75, 0xc6b494], [189, -17.7, 11.8, 5.0, 5.3, 0xbfab8d],
+  [198, -33.2, 9.5, 7.1, 3.9, 0xd2bb97], [206, -17.5, 12.3, 5.5, 3.7, 0xc5b596],
+  [215, -33.5, 10.4, 7.0, 4.65, 0xcebca1], [220, -17.7, 9.6, 5.3, 4.3, 0xd2bb9a],
+  [242, -33.25, 9.5, 7.0, 4.5, 0xc6b393], [247, -17.6, 10.7, 5.4, 3.8, 0xbfae94],
   [255, -34.4, 9.6, 7.5, 3.7, 0xc9ba9d], [262, -17.8, 7.8, 5.4, 3.4, 0xc6b492],
   [266, -34, 7.4, 5.8, 3.2, 0xbeb195],
 ];
@@ -284,18 +285,17 @@ export function createCityReach({ groundY }) {
       passage: { width: 5.6, depth: 7.2, springClearance: 2.8, crownClearance: 4.9 } },
     { id: 'city-wall', region: 'R3', position: [111, 1.2, -32], size: [7.2, 8.22, 38], yaw: 0,
       role: 'Stone city wall and battlements flanking the maintained entrance', groundContact: 'Far-bank ground' },
-    { id: 'city-inn-proxy', region: 'R3', position: [166, 1.2, -32.8], size: [13, 7.45, 8.64], yaw: 0,
-      role: 'Commercial building envelope with sheltered street frontage', groundContact: 'Commercial street shoulder' },
     { id: 'city-domed-pavilion', region: 'R3', position: [193, 1.2, -46], size: [8.2, 8.46, 6.17], yaw: 0,
       role: 'Pale domed roof and round-window variant', groundContact: 'Side-street rear frontage' },
     { id: 'city-residential-courtyard', region: 'R3', position: [243, 1.2, -46], size: [13.6, 4.08, 7.19], yaw: 0,
       role: 'Residential court and rear hall envelope', entrance: '+Z', groundContact: 'Side-street ground' },
   ];
   shopRows.forEach(([x, z, width, depth, height]) => {
-    if (x === 166) return;
-    landmarks.push({ id: 'city-shop-' + x, region: 'R3', position: [x, groundY(x, z), z],
+    const inn = x === 166;
+    landmarks.push({ id: inn ? 'city-inn-proxy' : 'city-shop-' + x, region: 'R3', position: [x, groundY(x, z), z],
       size: [width + 1, 1 + height * 1.19, depth + 1.14], yaw: 0,
-      role: 'Representative commercial frontage', groundContact: 'Commercial street shoulder' });
+      role: inn ? 'Commercial building envelope with sheltered street frontage' : 'Representative commercial frontage',
+      groundContact: 'Commercial street shoulder' });
   });
   for (const [minX, maxX, id] of [[52, 127, 'city-gate-approach'], [127, 201, 'city-market'], [201, 272, 'city-east-street']]) {
     const batch = createProxyBatch();
@@ -312,7 +312,11 @@ export function createCityReach({ groundY }) {
       if (entry[0] >= minX && entry[0] < maxX) addShop(batch, footprints, groundY, entry, index);
     });
     buildSideStreet(batch, footprints, groundY, minX, maxX);
-    if (id === 'city-market') extra.push(...createDome(batch, footprints, groundY));
+    if (id === 'city-market') {
+      batch.box(145, groundY(145, -29.2) + .018, -29.2, 7.3, .034, 4.4, 0xb19b76);
+      batch.box(166, groundY(166, -28.6) + .018, -28.6, 10.8, .034, 3.1, 0xb7a180);
+      extra.push(...createDome(batch, footprints, groundY));
+    }
     if (id === 'city-east-street') addCourtyard(batch, footprints, groundY);
     const group = batch.finish(id);
     if (extra.length) group.add(...extra);

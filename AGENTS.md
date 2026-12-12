@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 11B QINGMING HANDSCROLL GREYBOX.** Gate 11A was accepted after the artwork link refinement. Start `feature/phase-11b-qingming-handscroll-greybox` from the verified PR #12 merge `179170cbd43d5e3af734c5bb0bc64437caff6ba7`. Connect the six Qingming regions in one scene and verify traversal, composition, rendering, learning isolation and the protected Starry Night runtime. Preserve historical research and prior archives. Submit a draft PR and stop for Gate 11B instructor review. Phase 11C, production assets, release and deployment require separate authorization. [Acceptance and scope](docs/decision-log.md) · [Gate 11B checklist](docs/phase-11b-instructor-review.md)
+**CURRENT SCOPE — GATE 11C CLOSEOUT.** On 2026-12-12 (Asia/Taipei), the instructor passed all 12 Gate 11C checks on `0cd1cb6c5fa76212d82a32174eea4c319421106b` and selected C2 Refined. Activate the full selected composition in `feature/phase-11c-qingming-spatial-refinement`, verify both entry modes, update existing PR #14 and stop for independent final review. Protect the 840.344 m world, support graph, L2, Water B, frame scheduling, Starry Night and shared coursework. Phase 12A requires the PR #14 merge and separate implementation instructions. [Gate 11C record](docs/phase-11c-instructor-review.md#教師驗收紀錄)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -31,7 +31,7 @@ Preserve the confirmed requirements R01–R09 in `Plan.md`:
 
 Do not assume fixed town dimensions, model counts, exact marker points, renderer, sky algorithm, interiors, mobile support, extra roads, flight mode or pure art mode. These are review items or proposed defaults. No multiplayer, AI NPC service, login system, tracking, real-time external geographic API, VR or other large scope additions without explicit approval.
 
-For the second world, use the National Palace Museum Qing Court version dated 1736. The approved direction is a continuous walkable interpretation of the full scroll with Rainbow Bridge as the canonical composition, and Auspicious Clouds and Ruyi motifs for Qingming ground markers. Painting Selection starts a fresh education session on switching or revisiting. Preserve in-world Original Painting View and the identical public assignment contract, plus the released Starry Night camera, routes, assets, controls and six-petal rosette. Exact world and asset dimensions, section limits, camera parameters and renderer details remain proposed. The Phase 9 question anchors and arrows serve placeholder testing. Keep the Phase 8.1 collection, crops and annotated images under ignored `research-data/` for local research. [Direct artwork findings](docs/research/qingming-riverside/12-direct-artwork-image-analysis.md)
+For the second world, use the National Palace Museum Qing Court version dated 1736. The approved direction is a continuous walkable interpretation of the full scroll with Rainbow Bridge as the canonical composition, and Auspicious Clouds and Ruyi motifs for Qingming ground markers. Painting Selection starts a fresh education session on switching or revisiting. Preserve in-world Original Painting View and the identical public assignment contract, plus the released Starry Night camera, routes, assets, controls and six-petal rosette. Gate 11B accepted the six regions and 840.344 m route. Detailed asset dimensions, camera refinements and the current five regional question anchors remain working specifications. Keep the Phase 8.1 collection, crops and annotated images under ignored `research-data/` for local research. [Direct artwork findings](docs/research/qingming-riverside/12-direct-artwork-image-analysis.md)
 
 ## 3. Before work and repository discipline
 
@@ -105,7 +105,7 @@ For every phase report, record commands actually executed, exit status/results, 
 
 ## 8. Packaging and release guardrails
 
-For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 11B verification uses `.review-output/phase-11b/`, separate from the Phase 9, Phase 10, Phase 11A and v1.0.0 archives.
+For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 11C verification uses `.review-output/phase-11c/`, separate from the protected Phase 11B and earlier archives.
 
 Compute SHA-256 on the actual ZIP bytes. For an authorized release, verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree. The v1.0.0 release and local RC archives are rollback references. The instructor controls merges, tags, release publication, actual school deployment and real course publication.
 
@@ -120,9 +120,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 11B checklist
+## 10. Gate 11C checklist
 
-- Verify the six-region layout, shared support graph, major and minor crossings, regional question pockets and protected Rainbow Bridge camera using the actual runtime.
-- Record route, resource and frame-timing evidence alongside both browsers' multi-world and Starry Night checks. Keep all coursework and local artwork references out of the runtime, evidence and Git.
-- Push only the Phase 11B branch and open a draft PR to `main`. The instructor owns spatial acceptance and any subsequent authorization. [Instructor checks](docs/phase-11b-instructor-review.md)
+- Verify C2 Refined in ordinary and review modes, including backdrop, porter, comparison reset and grounded departures. Preserve Original C2 in the engineering comparison.
+- Verify the shared workflows and Starry Night. Save refinement captures and timing receipts separately from the accepted Phase 11C evidence and archive.
+- Update the accepted asset specifications and Rainbow Bridge brief. Push to the existing Phase 11C branch and update PR #14 for independent final review. [Instructor checks](docs/phase-11c-instructor-review.md)
 

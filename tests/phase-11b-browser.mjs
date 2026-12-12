@@ -3,6 +3,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
+import { setTimeout as pause } from 'node:timers/promises';
 import { chromium } from 'playwright-core';
 import { serveSite } from '../scripts/serve.mjs';
 import { demoAssignments } from '../src/education/demo.js';
@@ -16,7 +17,7 @@ const { values: options } = parseArgs({ options: {
 } });
 assert(options.root && options.output, 'Supply an isolated static root and output directory.');
 assert(['chrome', 'msedge'].includes(options.browser));
-assert(['smoke', 'walk', 'captures', 'measure'].includes(options.mode));
+assert(['smoke', 'walk', 'captures', 'measure', 'comparison', 'session'].includes(options.mode));
 assert(['forward', 'reverse', 'both'].includes(options.direction));
 const sampleMs = Number(options.seconds) * 1000;
 assert(Number.isFinite(sampleMs) && sampleMs >= 500);
@@ -339,8 +340,12 @@ async function captures(page, browser) {
       if (hideInterface) await activePage.evaluate(() => window.__skyReview.setCapture(false));
     }
   }
+  // The archived Phase 11B comparisons use Original C2.
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
   await shot('r2b-canonical-expanded');
-  const expanded = await openReview(page, site.url + query + '&frame=painting');
+  await openReview(page, site.url + query + '&frame=painting');
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
+  const expanded = await state(page);
   await shot('r2b-canonical-fixed-expanded', page, true);
   if (options.baseline) {
     const baseline = await serveSite({ port: 0, root: options.baseline, mount, quiet: true });
@@ -357,6 +362,7 @@ async function captures(page, browser) {
     }
   }
   await openReview(page);
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
   for (const [id, position, target] of views) {
     if (walkingViews.has(id)) {
       const [x, z, support, points] = walkingViews.get(id);
@@ -387,6 +393,167 @@ async function captures(page, browser) {
     await shot('marker-' + id.toLowerCase());
   }
   return images;
+}
+
+async function phase11cComparison(page, browser) {
+  assert(options.baseline, 'Supply the verified Phase 11B extraction');
+  const baseline = await serveSite({ port: 0, root: options.baseline, mount, quiet: true });
+  const original = await browser.newPage({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' });
+  const images = [];
+  async function record(active, file, { canvasOnly = false, engineering = true } = {}) {
+    const output = { path: join(options.output, file + '.jpg'), quality: 88, type: 'jpeg' };
+    if (canvasOnly) await active.evaluate(() => window.__skyReview.setCapture(true));
+    let before;
+    let after;
+    try {
+      await frames(active);
+      before = engineering ? await state(active) : null;
+      if (canvasOnly) await get(active, 'world').screenshot(output);
+      else await active.screenshot(output);
+      after = engineering ? await state(active) : null;
+    } finally {
+      if (canvasOnly) await active.evaluate(() => window.__skyReview.setCapture(false));
+    }
+    images.push({ file: file + '.jpg', viewport, engineering, canvasOnly,
+      ...(before ? { pose: before.pose, fov: before.fov, res: before.res, support: before.support.supportId,
+        prototype: before.prototype, captureEndTime: after.prototype.time, water: before.river.actualMode,
+        quality: before.quality, cameraMode: before.cameraMode, population: before.population.count,
+        configuredRegional: before.population.configuredRegional, visibleActors: before.population.visibleCount,
+        cells: before.handscroll, calls: before.drawCalls, triangles: before.triangles } : {}) });
+  }
+  try {
+    for (const fixed of [true, false]) {
+      const args = query + (fixed ? '&frame=painting' : '');
+      const suffix = fixed ? '1250x1000' : '1920x1080';
+      await openReview(original, baseline.url + args);
+      await openReview(page, site.url + args);
+      // Keep the first Phase 11C comparison reproducible after the default changes.
+      await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
+      const originalC2 = await state(page);
+      assert.deepEqual(originalC2.pose, (await state(original)).pose);
+      await record(original, 'c2-accepted-' + suffix, { canvasOnly: true });
+      await record(page, 'c2-default-' + suffix, { canvasOnly: true });
+      await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2-refined' }));
+      await record(page, 'c2-refined-' + suffix, { canvasOnly: true });
+      assert.notDeepEqual((await state(page)).pose, originalC2.pose);
+    }
+    for (const [active, name] of [[original, 'accepted'], [page, 'refined']]) {
+      const before = await state(active);
+      await withKeys(active, ['w'], () => active.waitForFunction((start) => {
+        const now = window.__skyReview.state();
+        return now.cameraMode === 'WALKING_VIEW' && Math.hypot(now.pose.position[0] - start[0], now.pose.position[2] - start[2]) > 3;
+      }, before.pose.position));
+      const departure = await state(active);
+      assert(['near-bank', 'near-west-quay'].includes(departure.support.supportId));
+      assert.equal(departure.support.rejectedSteps, 0);
+      await record(active, 'c2-' + name + '-departure', { canvasOnly: true });
+      await get(active, 'restore').click();
+      await active.evaluate(() => window.__skyReview.setEnvironmentMotion(true));
+      await active.waitForFunction(() => window.__skyReview.state().prototype.time >= 8);
+      await record(active, 'c2-' + name + '-motion', { canvasOnly: true });
+    }
+    for (const active of [original, page]) await active.evaluate(() => {
+      window.__skyReview.setPrototype({ camera: 'c2' });
+      window.__skyReview.setTime(6);
+    });
+    const locations = [
+      ['r1-rural-overview', [-250, 9.4, 39], [-203, 2, 25]],
+      ['r2a-settlement', [-145, 4.9, 24], [-108, 3.2, 22]],
+      ['r3-commercial', [151, 2.86, -24], [180, 3, -24]],
+      ['r3-through-gate', [110, 2.86, -24], [128, 2.35, -24]],
+      ['r4-timber-approach', [289, 5, -19], [322, 4, 0]],
+      ['r5-pool', [426, 8.4, 34], [449, 2, 48]],
+      ['r5-outlook', [487, 4.46, 26.2], [458, 2.3, 56]],
+      ['r1-west-boundary', [-253, 2.86, 29], [-268, 2.6, 42]],
+      ['r5-east-boundary', [487, 4.46, 24], [501, 3.1, 38]],
+    ];
+    for (const [name, eye, target] of locations) {
+      await setView(original, eye, target);
+      await record(original, name + '-accepted');
+      await setView(page, eye, target);
+      await record(page, name + '-refined');
+    }
+    await setQuality(page, 'low');
+    await setView(page, locations[5][1], locations[5][2]);
+    await record(page, 'r5-pool-low-water-a');
+    await page.goto(site.url + '?painting=qingming-riverside&environment-motion=off');
+    await ready(page);
+    assert.equal(await page.evaluate(() => Boolean(window.__skyReview)), false);
+    await record(page, 'r2b-ordinary-c2', { engineering: false });
+    await openReview(page);
+  } finally {
+    await original.close();
+    await new Promise((resolve) => baseline.server.close(resolve));
+  }
+  return images;
+}
+
+async function phase11cSession(page, canonical) {
+  assert(sampleMs >= 900000, 'Use at least a 15-minute continuous Qingming session');
+  const started = performance.now();
+  const timing = page.evaluate((duration) => window.__skyReview.measure(duration), sampleMs);
+  // Route and timing use the same live document. Consider a failed page an ordinary test failure.
+  void timing.catch(() => {});
+  await frames(page);
+  const completeRoutes = [];
+  for (const direction of ['forward', 'reverse']) {
+    const result = await traversal(page, direction, canonical);
+    assert.equal(result.rejectedSubsteps, 0);
+    completeRoutes.push(result);
+  }
+  const inspections = [
+    { site: 'city-side-street', from: [142, -24, 'city-bank'], path: [[142, -40], [231, -40], [231, -24]], end: 'city-bank' },
+    { site: 'settlement-dock', from: [-113, 24, 'near-bank'], path: [[-113, 9.2], [-113, 24]], end: 'near-bank' },
+    { site: 'pool-island', from: [439, 24, 'garden-bank'], path: [[439, 46]], end: 'pool-island' },
+    { site: 'rural-field-loop', from: [-249, 24, 'rural-bank'], path: [[-249, 34], [-224, 34], [-224, 24]], end: 'rural-bank' },
+  ];
+  const checkpoints = [];
+  let round = 0;
+  do {
+    const stop = inspections[round % inspections.length];
+    await setQuality(page, round % 2 ? 'review' : 'low');
+    await page.evaluate(() => window.__skyReview.setEnvironmentMotion(true));
+    await setGrounded(page, ...stop.from);
+    const before = await state(page);
+    await walkPoints(page, stop.path, Boolean(round % 2));
+    const reached = await state(page);
+    assert.equal(reached.support.supportId, stop.end);
+    assert.deepEqual(reached.learning.passedIds, ['Q02', 'Q03', 'Q05']);
+    assert(reached.prototype.time > before.prototype.time);
+    assert.equal(reached.contextLost, false);
+    assert(reached.handscroll.visibleCells.length > 0 && reached.handscroll.visibleCells.length < reached.handscroll.totalCells);
+    await page.evaluate(() => window.__skyReview.setEnvironmentMotion(false));
+    const restored = await assertRestore(page, canonical);
+    const home = await state(page);
+    assert.deepEqual(home.handscroll.visibleCells, canonical.handscroll.visibleCells);
+    checkpoints.push({ site: stop.site, wallSeconds: (performance.now() - started) / 1000,
+      reached: reached.pose, support: reached.support.supportId, quality: reached.quality, water: reached.river.actualMode,
+      cells: reached.handscroll, geometry: reached.allocations, environmentTime: reached.prototype.time, restored });
+    round += 1;
+    console.log('session', stop.site, reached.quality, checkpoints.at(-1).wallSeconds.toFixed(1) + ' s');
+    if (performance.now() - started < sampleMs) await pause(12000);
+  } while (checkpoints.length < inspections.length || performance.now() - started < sampleMs);
+  const continuous = await timing;
+  const seconds = (performance.now() - started) / 1000;
+  const transfer = [...await page.evaluate(() => performance.getEntriesByType('resource').map(({ name }) => new URL(name).pathname))];
+  assert(!transfer.some((path) => path.endsWith('/starry-night.js') || path.includes('/assets/')));
+
+  const switches = [];
+  for (const painting of ['starry-night', 'qingming-riverside', 'starry-night', 'qingming-riverside']) {
+    await get(page, 'painting-selection').click();
+    await page.locator('[data-painting-id="' + painting + '"]').click();
+    await page.waitForURL((url) => url.search === '?painting=' + painting);
+    await ready(page);
+    assert.equal(await page.locator('html').getAttribute('data-painting'), painting);
+    assert.equal(await get(page, 'learning-demo').isVisible(), false);
+    await page.locator('#learning > summary').click();
+    assert.equal(await get(page, 'learning-demo').isVisible(), true);
+    await page.locator('#learning > summary').click();
+    switches.push(painting);
+  }
+  await openReview(page);
+  assert.deepEqual((await state(page)).learning.passedIds, []);
+  return { seconds, completeRoutes, checkpoints, switches, continuous, transfer };
 }
 
 const metricFields = ['medianMs', 'p95Ms', 'p99Ms', 'samples', 'durationMs', 'gpuMedianMs', 'gpuP95Ms', 'gpuP99Ms',
@@ -452,6 +619,8 @@ try {
         firstRenderMs: canonical.firstRenderMs, firstSubmitMs: canonical.firstSubmitMs, assetReadyMs: canonical.assetReadyMs };
       report.result = options.mode === 'smoke' ? await smoke(page, canonical)
         : options.mode === 'captures' ? await captures(page, browser)
+          : options.mode === 'comparison' ? await phase11cComparison(page, browser)
+            : options.mode === 'session' ? await phase11cSession(page, canonical)
           : options.mode === 'measure' ? await measurements(page, browser) : [];
       if (options.mode === 'walk') {
         for (const dir of options.direction === 'both' ? ['forward', 'reverse'] : [options.direction]) {
@@ -463,7 +632,9 @@ try {
       resources: performance.getEntriesByType('resource').map(({ name, transferSize, encodedBodySize }) =>
         ({ path: new URL(name).pathname, transferSize, encodedBodySize })) }));
       assert([...requested].some((path) => path.endsWith('/handscroll-layout.js')));
-      assert(![...requested].some((path) => path.endsWith('/starry-night.js') || path.includes('/assets/')));
+      if (options.mode !== 'session') {
+        assert(![...requested].some((path) => path.endsWith('/starry-night.js') || path.includes('/assets/')));
+      }
       assert.deepEqual(errors, []);
       report.errors = errors;
       report.contextLost = (await state(page)).contextLost;

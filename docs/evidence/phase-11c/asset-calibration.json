@@ -1,0 +1,71 @@
+{
+  "assetId": "qingming-coordinate-fixture",
+  "bytes": 5540,
+  "sha256": "d0ec2d81337e2270e4d233d048e00f9f7ef5721813df493fab95b47205da1f9e",
+  "generator": "Khronos glTF Blender I/O v4.5.51",
+  "localFront": "+Z",
+  "localPivotM": [
+    0,
+    0,
+    0
+  ],
+  "localFrontMarkerM": [
+    0.3499999940395355,
+    0.20000000298023224,
+    1.600000023841858
+  ],
+  "sizeM": [
+    2.4000000953674316,
+    3,
+    3.200000047683716
+  ],
+  "boundsM": {
+    "min": [
+      -1.2000000476837158,
+      0,
+      -1.600000023841858
+    ],
+    "max": [
+      1.2000000476837158,
+      3,
+      1.600000023841858
+    ]
+  },
+  "meshCount": 3,
+  "triangles": 36,
+  "materials": [
+    "calibration_surface"
+  ],
+  "images": [
+    {
+      "name": "Calibration checker",
+      "mimeType": "image/png",
+      "width": 2,
+      "height": 2,
+      "bytes": 183,
+      "sha256": "d1fe178f35486757bb439809c84ceefefbc4941c517a98de2d95410f5ecd4f9e"
+    }
+  ],
+  "textureCount": 1,
+  "verifiedOpeningCount": 1,
+  "deck": {
+    "samples": 3,
+    "maxDifferenceM": 0
+  },
+  "authoring": {
+    "blender": "4.5.17 LTS",
+    "software": "Three.js r187 offline GLTFLoader",
+    "synthetic": true
+  },
+  "khronosValidator": {
+    "version": "2.0.0-dev.3.10",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  }
+}

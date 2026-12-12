@@ -1,0 +1,652 @@
+{
+  "phase": "11C refinement",
+  "reviewedHead": "0cd1cb6c5fa76212d82a32174eea4c319421106b",
+  "localDate": "2026-12-12 (Asia/Taipei)",
+  "commands": [
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-11c/refinement/site",
+      "exitCode": 0,
+      "result": "109 runtime files"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "result": "122 passed"
+    },
+    {
+      "command": "npm.cmd run test:geography",
+      "exitCode": 0,
+      "result": "four passed against isolated output"
+    },
+    {
+      "command": "python -X utf8 tools/validate_assignments.py <empty manifest>",
+      "exitCode": 0,
+      "result": "passed"
+    },
+    {
+      "command": "node tests/phase-11c-refinement.mjs --root <site> --baseline <verified reviewed extraction> --output <browser>",
+      "exitCode": 0,
+      "result": "both browsers matched ordinary with explicit reviewed settings and ran timing sanity checks"
+    },
+    {
+      "command": "node tests/phase-10-functional.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "both browsers passed including walking at normal and Shift pace and Water A fallback"
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "both browsers passed all resource, history, controls and synthetic learning cases"
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --baseline-archive <reviewed Phase 11C ZIP>",
+      "exitCode": 0,
+      "result": "14 matched views passed in each browser"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <extracted> --mode smoke --browser <channel>",
+      "exitCode": 0,
+      "result": "both browsers passed six regional canonical resets"
+    },
+    {
+      "command": "node tests/phase-7-static.mjs --root <extracted>",
+      "exitCode": 0,
+      "result": "both browsers passed root and nested mounts, MIME, missing files and bootstrap demos"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root <extracted> --baseline <verified Phase 11B extraction> --mode comparison --browser chrome",
+      "exitCode": 0,
+      "result": "Original C2 historical comparison still passed after explicit selection"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "cameraAndControlsPassed": true,
+      "movement": {
+        "ordinary": 3.8,
+        "accelerated": 5.7,
+        "walkingFov": 62,
+        "boundaries": {
+          "river": {
+            "limit": 13.32,
+            "stoppedAt": 13.372960000000006
+          },
+          "ramp": {
+            "supportId": "near-approach",
+            "footY": 1.317565382775348,
+            "eyeY": 2.9775653827753477,
+            "eyeHeight": 1.66,
+            "bodyHeight": 1.8,
+            "grade": 0.12585446916235896,
+            "transitions": [],
+            "lastRejection": null,
+            "rejectedSteps": 0,
+            "transitionCount": 1
+          }
+        }
+      },
+      "regionalRestores": [
+        {
+          "region": "R1",
+          "support": "rural-bank",
+          "pose": {
+            "position": [
+              -239,
+              2.86,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R2a",
+          "support": "near-bank",
+          "pose": {
+            "position": [
+              -112,
+              2.86,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R2b",
+          "support": "bridge-deck",
+          "pose": {
+            "position": [
+              0,
+              8.11,
+              0
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R3",
+          "support": "city-bank",
+          "pose": {
+            "position": [
+              177,
+              2.86,
+              -24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R4",
+          "support": "timber-deck",
+          "pose": {
+            "position": [
+              320,
+              5.5600000000000005,
+              0
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R5",
+          "support": "garden-terrace",
+          "pose": {
+            "position": [
+              487,
+              4.46,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        }
+      ],
+      "waterWithFallback": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "worldHistory": {
+        "urlAndResourceCases": 11,
+        "scenarios": 8,
+        "restorations": 16,
+        "stressSwitches": 20,
+        "ordinaryControls": {
+          "starry-night": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          },
+          "qingming-riverside": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          }
+        },
+        "artworkTabs": [
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          },
+          {
+            "painting": "qingming-riverside",
+            "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+            "detachedOpener": true
+          },
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          }
+        ]
+      },
+      "starryNightMatchedViews": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        }
+      },
+      "static": {
+        "root": true,
+        "nested": true,
+        "bootstrapDemos": [
+          4,
+          5
+        ]
+      }
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "cameraAndControlsPassed": true,
+      "movement": {
+        "ordinary": 3.8,
+        "accelerated": 5.7,
+        "walkingFov": 62,
+        "boundaries": {
+          "river": {
+            "limit": 13.32,
+            "stoppedAt": 13.373339999999999
+          },
+          "ramp": {
+            "supportId": "near-approach",
+            "footY": 1.3169248127283721,
+            "eyeY": 2.976924812728372,
+            "eyeHeight": 1.66,
+            "bodyHeight": 1.8,
+            "grade": 0.11892470103216729,
+            "transitions": [],
+            "lastRejection": null,
+            "rejectedSteps": 0,
+            "transitionCount": 1
+          }
+        }
+      },
+      "regionalRestores": [
+        {
+          "region": "R1",
+          "support": "rural-bank",
+          "pose": {
+            "position": [
+              -239,
+              2.86,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R2a",
+          "support": "near-bank",
+          "pose": {
+            "position": [
+              -112,
+              2.86,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R2b",
+          "support": "bridge-deck",
+          "pose": {
+            "position": [
+              0,
+              8.11,
+              0
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R3",
+          "support": "city-bank",
+          "pose": {
+            "position": [
+              177,
+              2.86,
+              -24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R4",
+          "support": "timber-deck",
+          "pose": {
+            "position": [
+              320,
+              5.5600000000000005,
+              0
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        },
+        {
+          "region": "R5",
+          "support": "garden-terrace",
+          "pose": {
+            "position": [
+              487,
+              4.46,
+              24
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "retained": []
+        }
+      ],
+      "waterWithFallback": {
+        "low": "a",
+        "fallback": "a",
+        "restored": "b",
+        "motionCanAdvanceAndPause": true,
+        "prototype": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "worldHistory": {
+        "urlAndResourceCases": 11,
+        "scenarios": 8,
+        "restorations": 16,
+        "stressSwitches": 20,
+        "ordinaryControls": {
+          "starry-night": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          },
+          "qingming-riverside": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          }
+        },
+        "artworkTabs": [
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          },
+          {
+            "painting": "qingming-riverside",
+            "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+            "detachedOpener": true
+          },
+          {
+            "painting": "starry-night",
+            "url": "https://www.moma.org/collection/works/79802",
+            "detachedOpener": true
+          }
+        ]
+      },
+      "starryNightMatchedViews": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 7,
+          "above8": 1,
+          "maximum": 10
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 7,
+          "above8": 4,
+          "maximum": 11
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 4,
+          "above8": 2,
+          "maximum": 11
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 84,
+          "above8": 2,
+          "maximum": 9
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 1061,
+          "above8": 332,
+          "maximum": 27
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 499,
+          "above8": 50,
+          "maximum": 24
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 1,
+          "above8": 1,
+          "maximum": 17
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 421,
+          "above8": 57,
+          "maximum": 24
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 616,
+          "above8": 8,
+          "maximum": 14
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 4,
+          "above8": 3,
+          "maximum": 11
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 4,
+          "above8": 3,
+          "maximum": 11
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 4,
+          "above8": 3,
+          "maximum": 11
+        }
+      },
+      "static": {
+        "root": true,
+        "nested": true,
+        "bootstrapDemos": [
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "staticMime": {
+    "/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/review/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    },
+    "/course/digital-electronics/into-the-paintings/": {
+      "index.html": "text/html; charset=utf-8",
+      "src/main.js": "application/javascript; charset=utf-8",
+      "src/style.css": "text/css; charset=utf-8",
+      "assignments/manifest.json": "application/json; charset=utf-8",
+      "assets/models/church.glb": "model/gltf-binary",
+      "assets/materials/ground/ground-cover.png": "image/png",
+      "assets/sky/night-panorama.webp": "image/webp",
+      "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+    }
+  }
+}

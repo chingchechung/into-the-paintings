@@ -1,0 +1,270 @@
+{
+  "chrome": {
+    "channel": "chrome",
+    "version": "159.0.8154.58",
+    "headless": true,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "matches": [
+      {
+        "width": 1250,
+        "height": 1000,
+        "pose": {
+          "position": [
+            -22.6,
+            4.521078860522236,
+            23.4
+          ],
+          "yaw": -0.8032534085370009,
+          "pitch": -0.06841714989587996
+        },
+        "support": "near-bank",
+        "settings": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        },
+        "ordinaryToExplicit": {
+          "identicalPng": true,
+          "changedPixels": 0,
+          "meanRgb": 0
+        },
+        "ordinaryToReviewed": {
+          "identicalPng": false,
+          "changedPixels": 41,
+          "meanRgb": 0.0003336
+        }
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "pose": {
+          "position": [
+            -22.6,
+            4.521078860522236,
+            23.4
+          ],
+          "yaw": -0.8032534085370009,
+          "pitch": -0.06841714989587996
+        },
+        "support": "near-bank",
+        "settings": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        },
+        "ordinaryToExplicit": {
+          "identicalPng": true,
+          "changedPixels": 0,
+          "meanRgb": 0
+        },
+        "ordinaryToReviewed": {
+          "identicalPng": false,
+          "changedPixels": 1,
+          "meanRgb": 6.751543209876544e-06
+        }
+      }
+    ],
+    "images": [
+      "ordinary-1250x1000.jpg",
+      "ordinary-1920x1080.jpg",
+      "review-explicit-1920x1080.jpg",
+      "ordinary-walking.jpg",
+      "ordinary-clean-view.jpg",
+      "ordinary-motion-enabled.jpg",
+      "ordinary-low-water-a.jpg"
+    ],
+    "departure": {
+      "identicalPng": false,
+      "changedPixels": 1251678,
+      "meanRgb": 18.09637956532922
+    },
+    "motion": {
+      "identicalPng": false,
+      "changedPixels": 244388,
+      "meanRgb": 2.971252411265432
+    },
+    "sceneryAndPorterAtSamePose": {
+      "identicalPng": false,
+      "changedPixels": 69988,
+      "meanRgb": 1.2197579089506172
+    },
+    "reset": {
+      "identicalPng": true,
+      "changedPixels": 0,
+      "meanRgb": 0
+    },
+    "repeatedReturns": 6,
+    "afterReturns": {
+      "allocations": {
+        "geometries": 110,
+        "textures": 1
+      },
+      "drawCalls": 197,
+      "triangles": 275810
+    },
+    "ordinaryCallbacks": {
+      "durationMs": 5000.3,
+      "callbacks": 159,
+      "p50Ms": 31.200000000000045,
+      "p95Ms": 32.19999999999982,
+      "p99Ms": 33.19999999999982,
+      "maxMs": 62.5,
+      "visible": true
+    },
+    "reviewSubmitted": {
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "durationMs": 5000.4,
+      "samples": 160,
+      "p50Ms": 31.199999999999818,
+      "p95Ms": 31.90000000000009,
+      "p99Ms": 32.5,
+      "maxMs": 32.80000000000018,
+      "gpuMedianMs": 15.706458,
+      "reflectionPasses": 161
+    },
+    "errors": []
+  },
+  "msedge": {
+    "channel": "msedge",
+    "version": "159.0.4402.55",
+    "headless": true,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "matches": [
+      {
+        "width": 1250,
+        "height": 1000,
+        "pose": {
+          "position": [
+            -22.6,
+            4.521078860522236,
+            23.4
+          ],
+          "yaw": -0.8032534085370009,
+          "pitch": -0.06841714989587996
+        },
+        "support": "near-bank",
+        "settings": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        },
+        "ordinaryToExplicit": {
+          "identicalPng": true,
+          "changedPixels": 0,
+          "meanRgb": 0
+        },
+        "ordinaryToReviewed": {
+          "identicalPng": false,
+          "changedPixels": 41,
+          "meanRgb": 0.0003336
+        }
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "pose": {
+          "position": [
+            -22.6,
+            4.521078860522236,
+            23.4
+          ],
+          "yaw": -0.8032534085370009,
+          "pitch": -0.06841714989587996
+        },
+        "support": "near-bank",
+        "settings": {
+          "camera": "c2-refined",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        },
+        "ordinaryToExplicit": {
+          "identicalPng": true,
+          "changedPixels": 0,
+          "meanRgb": 0
+        },
+        "ordinaryToReviewed": {
+          "identicalPng": false,
+          "changedPixels": 1,
+          "meanRgb": 6.751543209876544e-06
+        }
+      }
+    ],
+    "images": [],
+    "departure": {
+      "identicalPng": false,
+      "changedPixels": 1251175,
+      "meanRgb": 18.09310731738683
+    },
+    "motion": {
+      "identicalPng": false,
+      "changedPixels": 246146,
+      "meanRgb": 3.0151212062757202
+    },
+    "sceneryAndPorterAtSamePose": {
+      "identicalPng": false,
+      "changedPixels": 69988,
+      "meanRgb": 1.2197579089506172
+    },
+    "reset": {
+      "identicalPng": true,
+      "changedPixels": 0,
+      "meanRgb": 0
+    },
+    "repeatedReturns": 6,
+    "afterReturns": {
+      "allocations": {
+        "geometries": 110,
+        "textures": 1
+      },
+      "drawCalls": 197,
+      "triangles": 275810
+    },
+    "ordinaryCallbacks": {
+      "durationMs": 5030.7,
+      "callbacks": 161,
+      "p50Ms": 31.199999999999818,
+      "p95Ms": 32,
+      "p99Ms": 32.399999999999636,
+      "maxMs": 32.70000000000027,
+      "visible": true
+    },
+    "reviewSubmitted": {
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "durationMs": 5030.1,
+      "samples": 160,
+      "p50Ms": 31.199999999999818,
+      "p95Ms": 31.800000000000182,
+      "p99Ms": 32,
+      "maxMs": 63,
+      "gpuMedianMs": 13.172603,
+      "reflectionPasses": 161
+    },
+    "errors": []
+  }
+}

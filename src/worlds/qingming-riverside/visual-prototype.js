@@ -9,6 +9,7 @@ import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewpo
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
+import { createProxyBatch } from './greybox-parts.js';
 import { createHandscrollCells } from './handscroll-cells.js';
 import { createCityReach } from './handscroll-city.js';
 import { createEastReach } from './handscroll-east.js';
@@ -33,17 +34,18 @@ export const cameraCandidates = Object.freeze({
   c1: { ...bankPose(-19.2, 16.2, [.2, 3.65, 2.1]), supportId: 'near-west-quay' },
   c2: { ...bankPose(-23.0, 21.4, [1.1, 3.75, 1.7]), supportId: 'near-bank' },
   c3: { ...bankPose(22.0, 22.6, [-.5, 3.7, .0]), supportId: 'near-bank' },
+  'c2-refined': { ...bankPose(-22.6, 23.4, [.2, 2.35, 1.4]), supportId: 'near-bank' },
 });
 
 export const recommendedPrototype = Object.freeze({
-  camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
+  camera: 'c2-refined', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
 });
 const reviewOptions = {
-  camera: ['c1', 'c2', 'c3'], fov: [44, 50, 56], style: ['l1', 'l2'],
+  camera: ['c1', 'c2', 'c3', 'c2-refined'], fov: [44, 50, 56], style: ['l1', 'l2'],
   water: ['a', 'b'], population: ['sparse', 'medium', 'dense'], technique: ['batched', 'individual'],
 };
 const reviewLabels = {
-  camera: ['C1 · Low bank', 'C2 · Raised bank', 'C3 · Opposite angle'],
+  camera: ['C1 · Low bank', 'C2 · Raised bank', 'C3 · Opposite angle', 'C2 refinement · Lower framing'],
   fov: ['44°', '50°', '56°'],
   style: ['L1 · Qing Court', 'L2 · Natural daylight'],
   water: ['A · Procedural river', 'B · Selective reflection'],
@@ -54,9 +56,29 @@ const controlLabels = { camera: 'Composition', fov: 'Vertical field of view', st
   water: 'Water', population: 'Population', technique: 'Actors' };
 const elapsedDelta = (now, previous) => (now - (previous ?? now)) / 1000;
 
+function createCompositionBackdrop() {
+  const batch = createProxyBatch();
+  batch.building(16, 1.2, -54, 8.2, 4.1, 5.8, { yaw: -.09, wall: 0xb5ae8e });
+  batch.building(28, 1.2, -57, 7.1, 3.6, 5.4, { yaw: .17, wall: 0xbdb497 });
+  for (const [x, z, height] of [[8, -55, 7.4], [20, -57, 8.5], [24, -54, 6.8], [34, -56, 7.9]]) {
+    batch.tree(x, 1.2, z, height, 0x798c69);
+  }
+  const backdrop = batch.finish('Review composition roofs and willow silhouettes');
+  backdrop.visible = false;
+  return backdrop;
+}
+
 function rendererAdapter(context) {
   const debug = context.getExtension('WEBGL_debug_renderer_info');
   return debug ? context.getParameter(debug.UNMASKED_RENDERER_WEBGL) : context.getParameter(context.RENDERER);
+}
+
+function summarizeTiming(samples) {
+  return {
+    p50Ms: percentile(samples, .5), p95Ms: percentile(samples, .95), p99Ms: percentile(samples, .99),
+    maxMs: samples.length ? samples.reduce((max, value) => Math.max(max, value), 0) : null,
+    samples: samples.length,
+  };
 }
 
 function createSupportOverlay(walkingSurface) {
@@ -152,6 +174,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   let firstRender;
   let manualCamera = false;
   const reviewFields = new Map();
+  const compositionBackdrop = createCompositionBackdrop();
+  landscape.group.add(compositionBackdrop);
 
   function setPlayerPose(pose, requireGround) {
     const [x, y, z] = pose.position;
@@ -206,7 +230,12 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     if (values.water !== undefined) river.setMode(requested.water);
     if (values.population !== undefined) population.setDensity(requested.population);
     if (values.technique !== undefined) population.setTechnique(requested.technique);
-    if (reviewOptions.camera.includes(values.camera) || reviewOptions.fov.includes(values.fov)) restore();
+    if (reviewOptions.camera.includes(values.camera) || reviewOptions.fov.includes(values.fov)) {
+      const refined = requested.camera === 'c2-refined';
+      population.setCompositionRefinement(refined);
+      compositionBackdrop.visible = refined;
+      restore();
+    }
   }
   function stepCamera(seconds, forward = 0, right = 0, accelerated = false) {
     manualCamera = true;
@@ -233,24 +262,77 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     };
   }
 
-  function measure(durationMs) {
+  function measure(durationMs, { gpu: timeGpu = true, raw = false } = {}) {
     if (measurement) throw new Error('A prototype measurement is already running.');
     if (!Number.isFinite(durationMs) || durationMs < 500) throw new RangeError('Supply a measurement duration in milliseconds.');
     return new Promise((resolve) => {
-      measurement = { durationMs, timer: createGpuTimer(context), first: null, previous: null,
+      const longTasks = [];
+      const longTaskSupported = PerformanceObserver.supportedEntryTypes.includes('longtask');
+      const collectLongTasks = (entries) => {
+        for (const { startTime, duration } of entries) longTasks.push({ startTime, duration });
+      };
+      const observer = longTaskSupported ? new PerformanceObserver((list) => collectLongTasks(list.getEntries())) : null;
+      observer?.observe({ type: 'longtask' });
+      measurement = { durationMs, raw, timer: timeGpu ? createGpuTimer(context) : null, first: null, previous: null,
+        lastCallback: null, callbacks: [], movementDeltas: [], hiddenCallbacks: 0, skipped: 0, visibility: [],
+        longTasks, observer, collectLongTasks, memoryStart: performance.memory?.usedJSHeapSize ?? null,
         intervals: [], submit: [], actors: [], draws: [], triangles: [], reflection: [],
-        walkingTimes: [], supportTimes: [], resolve };
+        reflectionDraws: [], reflectionTriangles: [], walkingTimes: [], supportTimes: [], resolve };
     });
+  }
+
+  function finishMeasurement(probe, now) {
+    if (probe.observer) {
+      probe.collectLongTasks(probe.observer.takeRecords());
+      probe.observer.disconnect();
+    }
+    const overMs = Object.fromEntries([33, 50, 100, 250].map((limit) =>
+      [limit, probe.intervals.filter((sample) => sample > limit).length]));
+    probe.resolve({
+      ...readState(), ...summarizeIntervals(probe.intervals), durationMs: now - probe.first,
+      cpuSubmitMedianMs: percentile(probe.submit, .5), actorMedianMs: percentile(probe.actors, .5),
+      drawCallMedian: percentile(probe.draws, .5), triangleMedian: percentile(probe.triangles, .5),
+      walkingSamples: probe.walkingTimes.length,
+      walkingP50Ms: percentile(probe.walkingTimes, .5), walkingP95Ms: percentile(probe.walkingTimes, .95),
+      supportP50Ms: percentile(probe.supportTimes, .5), supportP95Ms: percentile(probe.supportTimes, .95),
+      reflectionPassesTotal: probe.reflection.reduce((sum, value) => sum + value, 0),
+      ...(probe.timer?.finalize({ tails: true }) ?? { gpuMedianMs: null, gpuP95Ms: null, gpuP99Ms: null, gpuSamples: 0 }),
+      timing: {
+        callbackIntervals: summarizeTiming(probe.callbacks), submittedIntervals: summarizeTiming(probe.intervals),
+        movementDeltas: summarizeTiming(probe.movementDeltas), intentionalSkips: probe.skipped,
+        hiddenCallbacks: probe.hiddenCallbacks, visibility: probe.visibility, overMs,
+        cpuSubmit: summarizeTiming(probe.submit), actorUpdate: summarizeTiming(probe.actors),
+        movementUpdate: summarizeTiming(probe.walkingTimes), supportResolution: summarizeTiming(probe.supportTimes),
+        reflectionDrawsMedian: percentile(probe.reflectionDraws, .5),
+        reflectionTrianglesMedian: percentile(probe.reflectionTriangles, .5),
+        longTasks: probe.observer ? probe.longTasks : null,
+        jsHeapStartBytes: probe.memoryStart, jsHeapEndBytes: performance.memory?.usedJSHeapSize ?? null,
+        ...(probe.raw ? { raw: { callbackMs: probe.callbacks, submittedMs: probe.intervals,
+          movementDeltaMs: probe.movementDeltas } } : {}),
+      },
+    });
+    measurement = undefined;
   }
 
   function frame(now) {
     if (!lifecycle.active || contextLost) return;
     animationFrame = requestAnimationFrame(frame);
-    if (document.hidden) return;
+    const probe = measurement;
+    if (probe) {
+      if (probe.lastCallback !== null) probe.callbacks.push(now - probe.lastCallback);
+      probe.lastCallback = now;
+    }
+    if (document.hidden) {
+      if (probe) probe.hiddenCallbacks += 1;
+      return;
+    }
     const { interval } = qualityOptions[quality];
     if (interval) {
       nextLowFrame ??= now;
-      if (now + 1 < nextLowFrame) return;
+      if (now + 1 < nextLowFrame) {
+        if (probe) probe.skipped += 1;
+        return;
+      }
       nextLowFrame = Math.max(nextLowFrame + interval, now);
     } else {
       nextLowFrame = null;
@@ -259,10 +341,12 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     lastFrame = now;
     const delta = Math.min(PLAYER.maxDelta, elapsed);
     if (motionActive()) time += delta;
-    const probe = measurement;
     const walkingStarted = probe ? performance.now() : 0;
     const moving = navigation.update(delta);
-    if (probe && moving) probe.walkingTimes.push(performance.now() - walkingStarted);
+    if (probe) {
+      probe.movementDeltas.push(delta * 1000);
+      if (moving) probe.walkingTimes.push(performance.now() - walkingStarted);
+    }
     if (walkingTrace && moving) {
       const { x, y, z } = camera.position;
       const { supportId, footY, lastRejection, rejectedSteps } = walkingSurface.state(x, z);
@@ -286,6 +370,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     probe?.timer?.begin();
     const submit = performance.now();
     river.renderReflection({ renderer, scene, camera, quality });
+    if (probe) {
+      probe.reflectionDraws.push(renderer.info.render.calls);
+      probe.reflectionTriangles.push(renderer.info.render.triangles);
+    }
     renderer.render(scene, camera);
     const submitElapsed = performance.now() - submit;
     probe?.timer?.end();
@@ -305,19 +393,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       probe.draws.push(renderer.info.render.calls);
       probe.triangles.push(renderer.info.render.triangles);
       probe.reflection.push(river.state().reflectionPasses);
-      if (now - probe.first >= probe.durationMs) {
-        probe.resolve({
-          ...readState(), ...summarizeIntervals(probe.intervals), durationMs: now - probe.first,
-          cpuSubmitMedianMs: percentile(probe.submit, .5), actorMedianMs: percentile(probe.actors, .5),
-          drawCallMedian: percentile(probe.draws, .5), triangleMedian: percentile(probe.triangles, .5),
-          walkingSamples: probe.walkingTimes.length,
-          walkingP50Ms: percentile(probe.walkingTimes, .5), walkingP95Ms: percentile(probe.walkingTimes, .95),
-          supportP50Ms: percentile(probe.supportTimes, .5), supportP95Ms: percentile(probe.supportTimes, .95),
-          reflectionPassesTotal: probe.reflection.reduce((sum, value) => sum + value, 0),
-          ...(probe.timer?.finalize({ tails: true }) ?? { gpuMedianMs: null, gpuP95Ms: null, gpuP99Ms: null, gpuSamples: 0 }),
-        });
-        measurement = undefined;
-      }
+      if (now - probe.first >= probe.durationMs) finishMeasurement(probe, now);
     }
     if (controls.showDiagnostics && now - lastDiagnostics > 330) {
       const { res, drawCalls, triangles, support, handscroll } = readState();
@@ -349,7 +425,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   $('environment-motion').addEventListener('change', (event) => setEnvironmentMotion(event.target.checked));
   reducedMotion.addEventListener('change', refreshMotion);
   window.addEventListener('resize', sizeFrame);
-  document.addEventListener('visibilitychange', () => { lastFrame = nextLowFrame = null; });
+  document.addEventListener('visibilitychange', () => {
+    lastFrame = nextLowFrame = null;
+    measurement?.visibility.push({ atMs: performance.now(), hidden: document.hidden });
+  });
   canvas.addEventListener('webglcontextlost', () => {
     if (!lifecycle.active) return;
     contextLost = true;
