@@ -1,5 +1,9 @@
 # Gate 11A 教師驗收清單
 
+## 教師驗收紀錄
+
+教師於 2026-12-12（Asia/Taipei）親自測試 `1fc605b1dea4e29a1483f9a56aa05d06c6882d13`，回報整體操作未發現問題。Gate 11A 的驗收以完成教師指定的作品連結更新及驗證為條件。以下原有清單保留供複查。 [教師選定的故宮作品頁](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988)
+
 在 Windows PowerShell 從專案根目錄啟動獨立站點。專案的研究檔與既有網站封裝可留在原處。
 
 ```powershell
@@ -33,4 +37,4 @@ node --test tests/phase-11a-surfaces.test.mjs tests/phase-11a-markers.test.mjs
 node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/instructor-web --output .review-output/phase-11a/instructor-browser
 ```
 
-請回報通行、碰撞與作答結果，以及需要調整的坡道或攤位。Gate 11A 等待教師明確驗收，Phase 11B 另行授權。 [成果與證據](phase-11a-results.md)
+作品連結已通過驗證。Chrome 與 Edge 確認切換畫作後連結指向對應的故宮或 MoMA 作品頁，並以新分頁開啟。新版故宮網址另經實際 HTTPS 請求確認回傳 HTTP 200。PR #12 已備妥，交由教師合併。Phase 11B 的六區連續灰盒仍為提案，須另行授權。 [成果與驗證](phase-11a-results.md#gate-11a-acceptance-and-artwork-link)

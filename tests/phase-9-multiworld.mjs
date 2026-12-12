@@ -18,6 +18,10 @@ const switchCount = Number(options.switches);
 assert(Number.isInteger(switchCount) && switchCount >= 1);
 const night = 'starry-night';
 const day = 'qingming-riverside';
+const artworkReferences = {
+  [night]: { url: 'https://www.moma.org/collection/works/79802', label: 'Original at MoMA' },
+  [day]: { url: 'https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988', label: 'Original at National Palace Museum, Taipei' },
+};
 const nested = '/course/digital-electronics/into-the-paintings/';
 const viewport = { width: 1280, height: 800 };
 const video = 'https://www.youtube.com/watch?v=aB3dE5fG7hI';
@@ -110,11 +114,20 @@ async function review(page, base, painting) {
   await page.waitForFunction(() => window.__skyReview?.state().learning.listStatus === 'ready');
 }
 
+async function assertArtworkReference(page, painting) {
+  const { url, label } = artworkReferences[painting];
+  const link = byId(page, 'museum-link');
+  assert.equal(await link.getAttribute('href'), url);
+  assert.equal(await byId(page, 'museum-name').innerText(), label);
+  assert.equal(await link.getAttribute('target'), '_blank');
+  const rel = await link.getAttribute('rel');
+  assert.deepEqual(new Set(rel?.split(/\s+/)), new Set(['noopener', 'noreferrer']));
+}
+
 async function openedWith(page, painting) {
   await ready(page);
   assert.equal(await selectedPainting(page), painting);
-  assert.equal(await page.locator('.upper-actions a').getAttribute('href'), painting === night
-    ? 'https://www.moma.org/collection/works/79802' : 'https://digitalarchive.npm.gov.tw/Collection/Detail/3782?dep=P');
+  await assertArtworkReference(page, painting);
   if (painting === day) {
     assert.match(await page.locator('body').innerText(), /Along the River During the Qingming Festival/);
     assert.match(await page.locator('body').innerText(), /Development visual prototype/);
@@ -172,6 +185,38 @@ async function selectWorld(page, destination, { rapid = false, keyboard = false 
   await arrivals;
   await fresh(page, destination);
   assert.equal(new URL(page.url()).search, '?painting=' + destination);
+  await assertArtworkReference(page, destination);
+}
+
+async function checkArtworkTabs(browser, site) {
+  // Keep interception out of the context used for the history and BFCache tests.
+  const context = await browser.newContext({ viewport, reducedMotion: 'reduce' });
+  const urls = new Set(Object.values(artworkReferences).map(({ url }) => url));
+  try {
+    await context.route((url) => urls.has(url.href), (route) => route.fulfill({
+      contentType: 'text/plain', body: 'Artwork reference test destination',
+    }));
+    const page = await context.newPage();
+    await page.goto(site.nestedURL);
+    await fresh(page, night);
+    const tabs = [];
+    for (const painting of [night, day, night]) {
+      if (await selectedPainting(page) !== painting) await selectWorld(page, painting);
+      await assertArtworkReference(page, painting);
+      const originalURL = page.url();
+      const [tab] = await Promise.all([context.waitForEvent('page'), byId(page, 'museum-link').click()]);
+      const { url } = artworkReferences[painting];
+      await tab.waitForURL(url, { waitUntil: 'domcontentloaded' });
+      assert.notEqual(tab, page);
+      assert.equal(page.url(), originalURL);
+      assert.equal(await tab.evaluate(() => window.opener), null);
+      tabs.push({ painting, url: tab.url(), detachedOpener: true });
+      await tab.close();
+    }
+    return tabs;
+  } finally {
+    await context.close();
+  }
 }
 
 async function panel(page, open) {
@@ -552,6 +597,7 @@ async function verify(channel, site) {
     result.notRestored = notRestored;
     result.errors = errors;
     assert.deepEqual(errors, []);
+    result.artworkTabs = await checkArtworkTabs(browser, site);
     return result;
   } catch (error) {
     await writeFile(join(options.output, channel + '-failure.json'), JSON.stringify({

@@ -30,11 +30,11 @@ npm.cmd run build -- --output .review-output/phase-11a-web
 npm.cmd run serve -- 8080 /review/phase-11a/ .review-output/phase-11a-web
 ```
 
-The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The museum link for the selected painting opens in a separate tab. [Nested test entry](http://localhost:8080/review/phase-11a/)
+The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8080/review/phase-11a/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
 
 ## Local verification archives
 
-The Phase 11A ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-11a/zip/` directory. The instructor can also build Phase 11A directly using the commands above. [Phase 11A archive audit](docs/phase-11a-regression-results.md#verification-archive)
+The previously reviewed Phase 11A ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-11a/zip/` directory. Use the build commands above to see the updated artwork link. [Phase 11A archive audit](docs/phase-11a-regression-results.md#verification-archive)
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 

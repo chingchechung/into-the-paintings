@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 11A QINGMING WALKING SURFACES.** The instructor accepted Gate 10 after independent review and merged PR #11 at `9f5a78597288fb36180e424c4fa4aa974d98d488`. On `feature/phase-11a-qingming-walking-surfaces`, implement and verify both directions of Rainbow Bridge traversal, layered support and collision, and support-aware temporary Qingming questions within the bounded prototype. Preserve L2, Review Water B and Low/unavailable-target Water A, the working C2 composition and actor defaults, and the shared static entry, coursework contract and painting/history isolation. Protect Starry Night art, movement and the [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0). Submit a draft PR and stop for explicit Gate 11A approval. Phase 11B, official release and deployment require separate authorization. [Decisions D55–D58](docs/decision-log.md)
+**CURRENT SCOPE — GATE 11A ARTWORK LINK REFINEMENT.** The instructor tested `1fc605b1dea4e29a1483f9a56aa05d06c6882d13` on 2026-12-12 (Asia/Taipei) and reported no operational problems. Gate 11A acceptance is subject to the selected Qingming artwork link and its verification. On `feature/phase-11a-qingming-walking-surfaces`, update the public museum destination, verify both worlds' links and the isolated build, and update existing draft PR #12 for instructor-controlled merge. Preserve the accepted worlds, historical research citations, provenance, learning isolation and prior archives. Phase 11B, official release and deployment require separate authorization. [Acceptance and scope](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -120,10 +120,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 11A checklist
+## 10. Gate 11A closeout checklist
 
-- Verify the PR #11 merge and fetch/fast-forward `main` before branching. Preserve research data, instructor files, previous evidence and archives, and Starry Night.
-- Verify support identity, connected seams, height continuity, rail/stall/river clearance, boat envelopes and two-way real keyboard traversal. Use the stacked solver fixture to exercise disconnected overlaps.
-- Verify L2, both water paths, layer-aware questions and progress preservation. Record actual browser captures, route coordinates, timings and regression. Use an empty manifest and synthetic fixtures in isolated outputs.
-- Push only the Phase 11A branch and submit a draft PR for Gate 11A. [Instructor checklist](docs/phase-11a-instructor-review.md)
+- Record the instructor's general operational acceptance of the reviewed commit. Retain the historical traversal, geometry and performance evidence.
+- Verify both museum destinations, labels, new-tab behavior, link security attributes and Painting Selection in Chrome and Edge. Use the isolated static build and existing registry tests.
+- Push only the existing Phase 11A branch and update draft PR #12 for teacher-controlled merge. Keep Phase 11B as a proposal. [Instructor acceptance and checks](docs/phase-11a-instructor-review.md)
 
