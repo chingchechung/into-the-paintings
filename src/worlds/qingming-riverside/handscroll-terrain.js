@@ -8,6 +8,7 @@ export const coreHalfWidth = 86;
 const soil = new MeshLambertMaterial({ color: 0xa5a176 });
 const stone = new MeshLambertMaterial({ color: 0x998d73 });
 const revetment = 0x998d73;
+const distantSoil = new MeshLambertMaterial({ color: 0x8e916d });
 const roadColors = { R1: 0xab9268, R2a: 0xbcaa7c, R2b: 0xbfac88, R3: 0xbeb092, R4: 0xbfac88, R5: 0xc4ae86 };
 const pavement = Object.fromEntries(Object.entries(roadColors).map(([id, color]) => [id, new MeshLambertMaterial({ color })]));
 const ditches = [[-218, -212, 21, 51, false], [93, 99, -51, -21, true], [344, 348, 21, 51, false]];
@@ -38,6 +39,33 @@ function roadPiece(start, end, width, material, height) {
   return new Mesh(geo, material);
 }
 
+function outerRelief(start, end, side) {
+  const zOrigin = side < 0 ? 80 : 86;
+  const columns = Math.ceil((end - start) / 14);
+  const offsets = [0, 10, 23, 38];
+  const positions = [];
+  const indices = [];
+  for (let column = 0; column <= columns; column += 1) {
+    const x = start + (end - start) * column / columns;
+    const rise = 3.15 + Math.sin(x * .048 + side) * 1.15 + Math.cos(x * .123) * .65;
+    for (const [band, offset] of offsets.entries()) {
+      positions.push(x, 1.18 + rise * [0, .20, .82, 1.20][band], side * (zOrigin + offset));
+      if (column === 0 || band === 0) continue;
+      const near = (column - 1) * offsets.length + band - 1;
+      const next = near + offsets.length;
+      if (side > 0) indices.push(near, next + 1, next, near, near + 1, next + 1);
+      else indices.push(near, next, next + 1, near, next + 1, near + 1);
+    }
+  }
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new Float32BufferAttribute(positions, 3));
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+  const mesh = new Mesh(geometry, distantSoil);
+  mesh.name = 'Outer landform behind the playable edge';
+  return mesh;
+}
+
 export function createHandscrollTerrain() {
   const cells = [];
   const { minX, maxX } = handscrollLimits;
@@ -63,14 +91,43 @@ export function createHandscrollTerrain() {
           endOfQuay - start, 1.85, 1.1, 0x998d73);
         group.add(slab(start, end, side > 0 ? (start < 370 ? 51 : 70) : -80,
           side > 0 ? 86 : -51, () => 1.18, extended));
-        for (let x = start + 5; x < end; x += 12) {
-          const z = side * (side > 0 && start >= 370 ? 73 : 52.5);
-          views.tree(x, 1.18, 4.8 + Math.sin(x) * 1.25, 0x809062);
+        group.add(outerRelief(start, end, side));
+        for (let center = start + 8; center < end; center += 23) {
+          for (const [offset, depth, size, tint] of [[0, 3.2, 4.3, 0x7d8f61], [4.1, 7.8, 5.5, 0x87936a]]) {
+            const x = center + offset;
+            if (x >= end) continue;
+            const edge = side > 0 && x >= 370 ? 70 : 51;
+            const z = side * (edge + depth + Math.sin(x * .24) * .85);
+            views.tree(x, 1.18, z, size + Math.sin(x * .38) * .6, tint);
+          }
         }
       }
+    } else {
+      group.add(slab(start, end, -80, -55, () => 1.2, extended),
+        slab(start, end, 55, 86, () => 1.2, extended), outerRelief(start, end, -1), outerRelief(start, end, 1));
+      for (const [x, z, h] of [[-66, -61, 4.8], [-62, -66, 6.0], [-35, -68, 5.1],
+        [-9, -63, 4.8], [12, -58, 4.9], [17, -65, 5.8], [54, -67, 5.2],
+        [-47, 63, 4.3], [-41, 70, 5.4], [29, 61, 4.3], [35, 66, 5.0]]) views.tree(x, 1.2, z, h, 0x839368);
+    }
+    if (start === minX) {
+      const head = riverReach.minX;
+      group.add(slab(head - 24, minX, -80, -13, () => 1.18, extended),
+        slab(head - 24, minX, 13, 86, () => 1.18, extended),
+        slab(head - 24, head, -13, 13, (x) => x === head ? .04 : 1.18, extended));
+      for (const [x, z, h] of [[-284, 18, 5.6], [-276, 33, 6.5], [-268, 44, 4.1],
+        [-285, -16, 5.8], [-272, -28, 6.2], [-286, -44, 4.7]]) views.tree(x, 1.18, z, h, 0x7e8b60);
+    }
+    if (end === maxX) {
+      group.add(slab(maxX, maxX + 24, -80, 86, () => 1.18, extended));
+      for (const [x, z, h] of [[497, 26, 5.2], [507, 29, 7.2], [503, 43, 6.6],
+        [499, 55, 6.7], [507, 65, 5.4], [505, -41, 5.0]]) views.tree(x, 1.18, z, h, 0x76896a);
     }
     if (start >= riverReach.maxX || end > riverReach.maxX) {
-      group.add(slab(Math.max(start, riverReach.maxX), end, -13, 13, () => .0, extended));
+      const endSlope = riverReach.maxX + 8;
+      const bankHeight = (x) => 1.18 * Math.min(1, (x - riverReach.maxX) / (endSlope - riverReach.maxX));
+      const first = Math.max(start, riverReach.maxX);
+      if (first < endSlope) group.add(slab(first, Math.min(end, endSlope), -13, 13, bankHeight, extended));
+      if (end > endSlope) group.add(slab(Math.max(first, endSlope), end, -13, 13, bankHeight, extended));
     }
     const poolStart = Math.max(start, poolBounds.minX), poolEnd = Math.min(end, poolBounds.maxX);
     if (poolEnd > poolStart) {

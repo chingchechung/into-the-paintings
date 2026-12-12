@@ -1,0 +1,662 @@
+{
+  "channel": "msedge",
+  "version": "159.0.4402.55",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "headed": false,
+  "mode": "walk",
+  "render": {
+    "low": "a",
+    "fallback": "a",
+    "restored": "b",
+    "motionCanAdvanceAndPause": true,
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l2",
+      "water": "b",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    }
+  },
+  "firstRenderMs": 637.8999999910593,
+  "firstSubmitMs": 179.70000000298023,
+  "assetReadyMs": 439.8999999910593,
+  "result": [
+    {
+      "direction": "forward",
+      "speed": 3.8,
+      "distance": 839.0726800000373,
+      "activeSeconds": 220.80860000000823,
+      "elapsedSeconds": 221.5611,
+      "frameCount": 11463,
+      "regions": [
+        "R1",
+        "R2a",
+        "R2b",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "supports": [
+        "rural-bank",
+        "rural-crossing",
+        "near-bank",
+        "near-approach",
+        "bridge-deck",
+        "far-approach",
+        "far-bank",
+        "gate-crossing",
+        "city-bank",
+        "timber-far-ramp",
+        "timber-deck",
+        "timber-near-ramp",
+        "near-bank",
+        "waterfront-crossing",
+        "garden-bank",
+        "garden-ramp",
+        "garden-terrace"
+      ],
+      "transitions": [
+        {
+          "frame": 0,
+          "distance": 0.06839999999999691,
+          "x": -256.9316,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "rural-bank"
+        },
+        {
+          "frame": 539,
+          "distance": 39.05488000000017,
+          "x": -217.94511999999983,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "rural-crossing"
+        },
+        {
+          "frame": 619,
+          "distance": 45.03190000000009,
+          "x": -211.9680999999999,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 3420,
+          "distance": 260.1362200000006,
+          "x": -0.22932545739647775,
+          "y": 1.2009288599896721,
+          "z": 20.93672643803672,
+          "supportId": "near-approach"
+        },
+        {
+          "frame": 3528,
+          "distance": 268.0953200000006,
+          "x": -0.18870833582656868,
+          "y": 2.8742325032537894,
+          "z": 12.977730077977572,
+          "supportId": "bridge-deck"
+        },
+        {
+          "frame": 3872,
+          "distance": 294.08124000000026,
+          "x": -0.05609619730011165,
+          "y": 2.863154438559326,
+          "z": -13.007851544666831,
+          "supportId": "far-approach"
+        },
+        {
+          "frame": 3980,
+          "distance": 302.13344000000035,
+          "x": -0.015003964974193162,
+          "y": 1.2,
+          "z": -21.05994669241827,
+          "supportId": "far-bank"
+        },
+        {
+          "frame": 5298,
+          "distance": 397.86760000000135,
+          "x": 93.03361084492273,
+          "y": 1.2,
+          "z": -23.999999772547287,
+          "supportId": "gate-crossing"
+        },
+        {
+          "frame": 5382,
+          "distance": 403.8712200000016,
+          "x": 99.03723084492266,
+          "y": 1.2,
+          "z": -23.999999990635665,
+          "supportId": "city-bank"
+        },
+        {
+          "frame": 8523,
+          "distance": 627.6167400000134,
+          "x": 319.74029491732654,
+          "y": 1.2202800047029125,
+          "z": -20.939911097176555,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "frame": 8635,
+          "distance": 635.5891400000125,
+          "x": 319.78636617511347,
+          "y": 3.9000000000000004,
+          "z": -12.967644217599174,
+          "supportId": "timber-deck"
+        },
+        {
+          "frame": 8999,
+          "distance": 661.6050800000103,
+          "x": 319.93670824002555,
+          "y": 3.8838467852333,
+          "z": 13.04786137708652,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "frame": 9110,
+          "distance": 669.5733000000098,
+          "x": 319.98275534224206,
+          "y": 1.2,
+          "z": 21.015948326460087,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 9479,
+          "distance": 696.3405000000138,
+          "x": 344.0445011291327,
+          "y": 1.2,
+          "z": 23.87140594213052,
+          "supportId": "waterfront-crossing"
+        },
+        {
+          "frame": 9536,
+          "distance": 700.3506400000141,
+          "x": 348.0545782092869,
+          "y": 1.2,
+          "z": 23.893869931565348,
+          "supportId": "garden-bank"
+        },
+        {
+          "frame": 11146,
+          "distance": 816.3365200000353,
+          "x": 464.0401651463024,
+          "y": 1.2071404704537598,
+          "z": 23.999999999148137,
+          "supportId": "garden-ramp"
+        },
+        {
+          "frame": 11273,
+          "distance": 825.3584800000368,
+          "x": 473.06212514630244,
+          "y": 2.8,
+          "z": 23.999999999979327,
+          "supportId": "garden-terrace"
+        }
+      ],
+      "gradeResidual": 0,
+      "start": {
+        "position": [
+          -257,
+          2.86,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          486.77632514630255,
+          4.46,
+          23.99999999999997
+        ],
+        "yaw": -1.570796326795021,
+        "pitch": -0.03
+      },
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ],
+      "rejectedSubsteps": 0,
+      "restored": {
+        "support": "garden-terrace",
+        "pose": {
+          "position": [
+            486.77632514630255,
+            4.46,
+            23.99999999999997
+          ],
+          "yaw": -1.570796326795021,
+          "pitch": -0.03
+        },
+        "retained": [
+          "Q02",
+          "Q03",
+          "Q05"
+        ]
+      },
+      "trackedCsv": "traversed-edge-forward.csv"
+    },
+    {
+      "direction": "reverse",
+      "speed": 5.699999999999999,
+      "distance": 839.2366499999973,
+      "activeSeconds": 147.23450000000284,
+      "elapsedSeconds": 147.21550000000002,
+      "frameCount": 7859,
+      "regions": [
+        "R5",
+        "R4",
+        "R3",
+        "R2b",
+        "R2a",
+        "R1"
+      ],
+      "supports": [
+        "garden-terrace",
+        "garden-ramp",
+        "garden-bank",
+        "waterfront-crossing",
+        "near-bank",
+        "timber-near-ramp",
+        "timber-deck",
+        "timber-far-ramp",
+        "city-bank",
+        "gate-crossing",
+        "far-bank",
+        "far-approach",
+        "bridge-deck",
+        "near-approach",
+        "near-bank",
+        "rural-crossing",
+        "rural-bank"
+      ],
+      "transitions": [
+        {
+          "frame": 0,
+          "distance": 0.10829999999998563,
+          "x": 486.8917,
+          "y": 2.8,
+          "z": 24,
+          "supportId": "garden-terrace"
+        },
+        {
+          "frame": 132,
+          "distance": 14.089260000000422,
+          "x": 472.9107399999996,
+          "y": 2.7841315555554806,
+          "z": 24,
+          "supportId": "garden-ramp"
+        },
+        {
+          "frame": 217,
+          "distance": 23.09697000000051,
+          "x": 463.9030299999995,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "garden-bank"
+        },
+        {
+          "frame": 1301,
+          "distance": 139.0868400000029,
+          "x": 347.9131599999971,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "waterfront-crossing"
+        },
+        {
+          "frame": 1338,
+          "distance": 143.02896000000317,
+          "x": 343.97103999999683,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 1590,
+          "distance": 169.81839000000372,
+          "x": 320.24773551204385,
+          "y": 1.228040548591723,
+          "z": 20.91691689306156,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "frame": 1665,
+          "distance": 177.77502000000368,
+          "x": 320.20385204979107,
+          "y": 3.9000000000000004,
+          "z": 12.960407909930822,
+          "supportId": "timber-deck"
+        },
+        {
+          "frame": 1909,
+          "distance": 203.74251000000308,
+          "x": 320.0606327009924,
+          "y": 3.897743091640117,
+          "z": -13.006687135881135,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "frame": 1984,
+          "distance": 211.74930000000302,
+          "x": 320.01647258964636,
+          "y": 1.2,
+          "z": -21.01335535610012,
+          "supportId": "city-bank"
+        },
+        {
+          "frame": 4077,
+          "distance": 435.5546699999975,
+          "x": 98.98908676507145,
+          "y": 1.2,
+          "z": -23.99999999999998,
+          "supportId": "gate-crossing"
+        },
+        {
+          "frame": 4134,
+          "distance": 441.6046499999976,
+          "x": 92.93910676507122,
+          "y": 1.2,
+          "z": -23.999999999999993,
+          "supportId": "far-bank"
+        },
+        {
+          "frame": 5029,
+          "distance": 537.3760499999963,
+          "x": 0.16991446879600675,
+          "y": 1.2001991865255688,
+          "z": -20.986431495480524,
+          "supportId": "far-approach"
+        },
+        {
+          "frame": 5103,
+          "distance": 545.3663099999966,
+          "x": 0.13973534468411053,
+          "y": 2.867377441489776,
+          "z": -12.996228488793786,
+          "supportId": "bridge-deck"
+        },
+        {
+          "frame": 5348,
+          "distance": 571.3782599999998,
+          "x": 0.041488495715184225,
+          "y": 2.860389203160169,
+          "z": 13.015535971910682,
+          "supportId": "near-approach"
+        },
+        {
+          "frame": 5423,
+          "distance": 579.4118400000001,
+          "x": 0.011145752439890808,
+          "y": 1.2,
+          "z": 21.049058669602275,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 7439,
+          "distance": 794.4962100000016,
+          "x": -212.0285964567298,
+          "y": 1.2,
+          "z": 23.999999999997875,
+          "supportId": "rural-crossing"
+        },
+        {
+          "frame": 7495,
+          "distance": 800.4749400000007,
+          "x": -218.0073264567292,
+          "y": 1.2,
+          "z": 23.999999999998685,
+          "supportId": "rural-bank"
+        }
+      ],
+      "gradeResidual": 0,
+      "start": {
+        "position": [
+          487,
+          4.46,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          -256.76903645672763,
+          2.86,
+          23.999999999999993
+        ],
+        "yaw": 1.5707963267949385,
+        "pitch": -0.03
+      },
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ],
+      "rejectedSubsteps": 0,
+      "restored": {
+        "support": "rural-bank",
+        "pose": {
+          "position": [
+            -256.76903645672763,
+            2.86,
+            23.999999999999993
+          ],
+          "yaw": 1.5707963267949385,
+          "pitch": -0.03
+        },
+        "retained": [
+          "Q02",
+          "Q03",
+          "Q05"
+        ]
+      },
+      "trackedCsv": "traversed-edge-reverse.csv"
+    }
+  ],
+  "transfer": {
+    "navigation": [
+      {
+        "transferSize": 10676,
+        "encodedBodySize": 10376,
+        "duration": 51.8999999910593
+      }
+    ],
+    "resources": [
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/style.css",
+        "transferSize": 6530,
+        "encodedBodySize": 6230
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/learning.css",
+        "transferSize": 3795,
+        "encodedBodySize": 3495
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/main.js",
+        "transferSize": 3587,
+        "encodedBodySize": 3287
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/document-lifecycle.js",
+        "transferSize": 1006,
+        "encodedBodySize": 706
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/painting-registry.js",
+        "transferSize": 1728,
+        "encodedBodySize": 1428
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/visual-prototype.js",
+        "transferSize": 25826,
+        "encodedBodySize": 25526
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.module.js",
+        "transferSize": 659200,
+        "encodedBodySize": 658900
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/camera-view.js",
+        "transferSize": 1729,
+        "encodedBodySize": 1429
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/learning.js",
+        "transferSize": 13796,
+        "encodedBodySize": 13496
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/marker-display.js",
+        "transferSize": 10274,
+        "encodedBodySize": 9974
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/measure.js",
+        "transferSize": 2674,
+        "encodedBodySize": 2374
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/navigation.js",
+        "transferSize": 3936,
+        "encodedBodySize": 3636
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/player-config.js",
+        "transferSize": 482,
+        "encodedBodySize": 182
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/render-viewport.js",
+        "transferSize": 1564,
+        "encodedBodySize": 1264
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/world-controls.js",
+        "transferSize": 2560,
+        "encodedBodySize": 2260
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/bridge-prototype.js",
+        "transferSize": 10753,
+        "encodedBodySize": 10453
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/architecture-prototype.js",
+        "transferSize": 22968,
+        "encodedBodySize": 22668
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/greybox-parts.js",
+        "transferSize": 4068,
+        "encodedBodySize": 3768
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-cells.js",
+        "transferSize": 1656,
+        "encodedBodySize": 1356
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-terrain.js",
+        "transferSize": 9736,
+        "encodedBodySize": 9436
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-city.js",
+        "transferSize": 16165,
+        "encodedBodySize": 15865
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-layout.js",
+        "transferSize": 8964,
+        "encodedBodySize": 8664
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-east.js",
+        "transferSize": 21390,
+        "encodedBodySize": 21090
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/landscape-prototype.js",
+        "transferSize": 7654,
+        "encodedBodySize": 7354
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/handscroll-west.js",
+        "transferSize": 15115,
+        "encodedBodySize": 14815
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/population-prototype.js",
+        "transferSize": 18213,
+        "encodedBodySize": 17913
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/river-prototype.js",
+        "transferSize": 26786,
+        "encodedBodySize": 26486
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-markers.js",
+        "transferSize": 1206,
+        "encodedBodySize": 906
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/demo.js",
+        "transferSize": 2812,
+        "encodedBodySize": 2512
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/loader.js",
+        "transferSize": 3737,
+        "encodedBodySize": 3437
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/session.js",
+        "transferSize": 1787,
+        "encodedBodySize": 1487
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/world/walking.js",
+        "transferSize": 3305,
+        "encodedBodySize": 3005
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+        "transferSize": 39453,
+        "encodedBodySize": 39153
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/worlds/qingming-riverside/walking-surfaces.js",
+        "transferSize": 14553,
+        "encodedBodySize": 14253
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/src/education/contract.js",
+        "transferSize": 8528,
+        "encodedBodySize": 8228
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/vendor/three/three.core.js",
+        "transferSize": 1475099,
+        "encodedBodySize": 1474799
+      },
+      {
+        "path": "/course/digital-electronics/into-the-paintings/assignments/manifest.json",
+        "transferSize": 344,
+        "encodedBodySize": 44
+      }
+    ]
+  },
+  "errors": [],
+  "contextLost": false
+}

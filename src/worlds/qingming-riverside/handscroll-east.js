@@ -170,8 +170,8 @@ function shoreDock(batch, footprints) {
 function workingBuildings(batch, footprints, landmark, groundY) {
   const buildings = [
     ['songzhu-hall-candidate', 288, -37, 14.0, 4.6, 8.8, 'Songzhu Hall candidate envelope'],
-    ['working-bank-storehouse', 280, -16.8, 10.4, 3.15, 4.7, 'Riverside timber storehouse'],
-    ['working-bank-shop', 306, -16.9, 10.2, 3.25, 4.9, 'Waterfront workshop'],
+    ['working-bank-storehouse', 280, -15.9, 10.4, 3.15, 4.4, 'Riverside timber storehouse'],
+    ['working-bank-shop', 303.4, -15.85, 9.0, 2.85, 4.25, 'Waterfront workshop'],
     ['waterside-school-candidate', 334, -38, 12.0, 4.35, 8.1, 'School candidate envelope'],
     ['bank-bathhouse-candidate', 337, 35.3, 9.5, 3.6, 8.8, 'Bathhouse candidate envelope'],
     ['waterfront-yard', 357, 36, 11.1, 3.5, 7.2, 'Yard and storage building'],
@@ -190,8 +190,8 @@ function workingBuildings(batch, footprints, landmark, groundY) {
     footprint(footprints, 'waterfront-cargo', x + .25, z + .12, 1.5, .93, 1.2, 1.87);
   }
   for (const [x, z, h] of [
-    [276, -47, 7.2], [301, -41, 6], [309, -44, 7.5], [320, -44, 6],
-    [341, -48, 7.2], [358, -40, 7.7], [282, 47, 7], [303, 34, 6.3], [312, 39, 7.6],
+    [276, -47, 7.2], [301, -41, 6], [309, -44, 7.5], [324.5, -46, 5.4],
+    [341, -48, 7.2], [358, -40, 7.7], [282, 47, 7], [303, 37, 5.5], [311, 42, 7.6],
     [333, 43, 6.8], [354, 44, 8.5], [363, 33, 7],
   ]) {
     const y = groundY(x, z);
@@ -328,7 +328,7 @@ function outlook(batch, footprints, landmark) {
   batch.box(489.8, y + .42, 25.5, .40, .84, 11, stone);
   footprint(footprints, 'outlook-end-rail', 489.8, 25.5, .40, 11, y, y + .84);
   landmark('garden-final-outlook', 'R5', 481.5, y, 25.5, 17, .86, 11, 'Walkable final terrace and path outlook', 0, {
-    entries: [[473, y, 24]], adjacent: ['garden-ramp'], viewTarget: [449, 0, 48],
+    entries: [[473, y, 24]], adjacent: ['garden-ramp'], viewTarget: [458, 2.3, 56],
   });
   landmark('garden-outlook-pavilion', 'R5', 480, y, 24.7, 11.24, 7.10, 9.25, 'Open two-tier pavilion');
 }
@@ -341,6 +341,7 @@ function palaceBackdrop(batch, footprints, landmark) {
   ]) {
     const y = 1.2;
     batch.box(x, y + .38, z, w + .82, .76, d + .83, stoneDark);
+    batch.box(x, y + .60, z, w + .86, .12, d + .87, 0xbcb094);
     batch.building(x, y + .76, z, w, h, d, { wall: 0xddbd90, tile: 0x5a7564, timber: vermilion });
     batch.roof(x, y + h + 1.17, z, w + 1.3, 1.3, d + 1.32, 0xc3a36a);
     footprint(footprints, id, x, z, w + .82, d + .83, y, y + h + 1.35);
@@ -351,8 +352,8 @@ function palaceBackdrop(batch, footprints, landmark) {
 function gardenPlanting(batchForX, footprints) {
   for (const [x, z, h, blossom] of [
     [373, 35, 5.6], [380, 39, 6.5], [392, 32, 4.9, true], [396, 43, 5.8],
-    [403, 30.5, 5.4, true], [418, 29.5, 4.3, true], [426, 31.0, 5.2], [447, 30.5, 6.5],
-    [456, 31.0, 5.5, true], [464, 33.7, 5.8], [476, 36.3, 5.9, true], [483, 41, 7.2],
+    [403, 30.5, 5.4, true], [418, 29.5, 4.3, true], [426, 31.0, 5.2], [445.8, 31.1, 4.7],
+    [452.2, 32.6, 4.1, true], [466.8, 37.4, 4.1], [486.3, 41.7, 5.9, true], [487.4, 55.3, 7.2],
   ]) {
     batchForX(x).tree(x, 1.2, z, h, blossom ? 0xc09898 : 0x698356);
     footprints.push({ id: 'garden-tree', x, z, radius: h * .048, minY: 1.2, maxY: 1.2 + h });
@@ -360,7 +361,7 @@ function gardenPlanting(batchForX, footprints) {
   for (const [x, z, w, h, d, turn] of [
     [399, 29, 2.5, 1.2, 2.1, .3], [406.5, 30.9, 2.8, 1.8, 1.7, -.5],
     [423, 32.45, 3.2, 2.2, 2.3, .64], [449, 31, 3.1, 1.4, 2.1, .55],
-    [458, 31.1, 2.7, 1.9, 1.9, .42], [467.2, 35.1, 2.4, 1.38, 1.9, 1.18],
+    [457, 32.7, 2.4, 1.33, 1.8, .42], [471.7, 36.7, 2.45, 1.48, 1.9, 1.18],
   ]) {
     const batch = batchForX(x);
     batch.crown(x, 1.2 + h / 2, z, w, h, d, 0x899481, turn);

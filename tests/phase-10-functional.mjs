@@ -160,8 +160,13 @@ async function cameraAndStyle(page) {
   await settings(page).click();
   assert.equal(await byId(page, 'qingming-review').isVisible(), true);
   const candidates = [];
-  for (const [index, [id, pose]] of Object.entries(cameraCandidates).entries()) {
-    const lens = [44, 50, 56][index];
+  const lenses = { c1: 44, c2: 50, c3: 56, 'c2-refined': 50 };
+  const available = await byId(page, 'qingming-camera').locator('option').evaluateAll((options) => options.map(({ value }) => value));
+  for (const id of ['c1', 'c2', 'c3']) assert(available.includes(id), id + ' is a required Phase 10 comparison');
+  for (const id of available) {
+    const lens = lenses[id];
+    const pose = cameraCandidates[id];
+    assert(lens && pose, 'Expected an explicit pose and lens for ' + id);
     await byId(page, 'qingming-camera').selectOption(id);
     await byId(page, 'qingming-fov').selectOption(String(lens));
     const chosen = await state(page);
@@ -171,6 +176,8 @@ async function cameraAndStyle(page) {
     assertPose(chosen.pose, pose);
     candidates.push({ id, fov: lens, pose: chosen.pose });
   }
+  await byId(page, 'qingming-camera').selectOption('c3');
+  await byId(page, 'qingming-fov').selectOption('56');
   await byId(page, 'composition').check();
   assert.deepEqual((await state(page)).res, [1250, 1000]);
   await byId(page, 'composition').uncheck();

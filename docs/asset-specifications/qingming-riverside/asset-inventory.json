@@ -1,0 +1,4294 @@
+{
+  "schemaVersion": 1,
+  "worldId": "qingming-riverside",
+  "basedOn": "Phase 11C runtime proxy inventory and Gate 11B protected engineering baseline",
+  "unit": "metre",
+  "dimensionBasis": "Rounded working proxy asset envelopes. The quantities represent proposed initial installs, including current variants. Architecture dimensions express project choices. Placement pivots and explicitly noted structural extents can differ from walking-support rectangles. Current owned and neighboring collider IDs describe integration checks.",
+  "localCoordinateSystem": {
+    "units": "m",
+    "width": "+X",
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "assetClasses": [
+    {
+      "id": "rainbow-bridge",
+      "worldId": "qingming-riverside",
+      "category": "unique-hero",
+      "regions": [
+        "R2b"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_8.jpg",
+        "img3_9.jpg",
+        "tile-08-whole-bridge-and-channel",
+        "tile-08-arch-ring-and-intrados",
+        "tile-08-deck-stalls-and-railing",
+        "tile-09-cityward-outer-landing"
+      ],
+      "directlyObserved": "A single stone opening, raised concentric arch bands, readable block joints, timber rails, paired market rows and a moving cargo craft in the channel.",
+      "inferredOrAuthored": "The protected prototype defines the profile, rail envelopes, aisle width, landing heights and dock ties. Hidden foundations, joint measurements and timber attachment details remain design choices.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "rainbow-bridge",
+          "region": "R2b",
+          "worldOriginM": [
+            0,
+            1.2,
+            0
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            8.6,
+            5.25,
+            42
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "bridge-side-railing",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-post",
+            "stall-canopy",
+            "stall-canopy-eave",
+            "bridge-banner-post"
+          ],
+          "existingOpenings": [
+            [
+              0,
+              1.2,
+              21
+            ],
+            [
+              0,
+              1.2,
+              -21
+            ]
+          ],
+          "note": "5.25 m denotes walking crown rise over the landing. Rails, soffit and stalls add separate vertical extent."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Midspan centered on the landing datum, local +Z toward the near bank.",
+      "groundContact": "World [0, 1.2, 0] uses the landing datum. Negative local Y contains masonry and soffit below the walking deck.",
+      "walkableSurfaces": "Preserve deckHeight on Z = −21…+21 m and the three existing support patches. Ground both bank seams at Y 1.20 m and the crown at Y 6.45 m.",
+      "collisionFootprints": "Retain the bridge-side rail and stall footprints with height functions sampled from the accepted deck. Rendering mesh and solver profile remain independent.",
+      "requiredEntryOpenings": "Retain the approximately 3.6 m market aisle and both approach seams. Preserve one 20 m-wide arch opening.",
+      "overheadClearance": "Keep the full aisle clear at player standing height. Cargo must retain the accepted triangulated soffit and passing space.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Old cargo clearance 0.60452 m to mesh soffit. Moving envelope outer |Z| 6.1536 m and top Y 3.4606 m include tilt and bob.",
+      "requiredMaterialSlots": [
+        "stone_body",
+        "stone_arch_trim",
+        "stone_paving",
+        "timber_rail"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 26000,
+        "lod1": 10920,
+        "lod2": 4160
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 2,
+        "maxEdgePx": 2048,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/rainbow-bridge.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/rainbow-bridge.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          8.75,
+          9.3,
+          42.23
+        ],
+        "deckRaySamplesM": [
+          [
+            0,
+            0,
+            -21
+          ],
+          [
+            0,
+            0.45612,
+            -17
+          ],
+          [
+            0,
+            1.66598,
+            -13
+          ],
+          [
+            0,
+            2.82117,
+            -10
+          ],
+          [
+            0,
+            4.54926,
+            -5
+          ],
+          [
+            0,
+            5.25,
+            0
+          ],
+          [
+            0,
+            4.54926,
+            5
+          ],
+          [
+            0,
+            2.82117,
+            10
+          ],
+          [
+            0,
+            1.66598,
+            13
+          ],
+          [
+            0,
+            0.45612,
+            17
+          ],
+          [
+            0,
+            0,
+            21
+          ]
+        ],
+        "deckToleranceM": 0.025,
+        "protectedBoxesM": [
+          {
+            "label": "cargo swept clearance",
+            "min": [
+              -4.31,
+              -1.2,
+              -6.1536
+            ],
+            "max": [
+              4.31,
+              2.86512,
+              6.1536
+            ]
+          }
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12A"
+    },
+    {
+      "id": "large-wooden-bridge",
+      "worldId": "qingming-riverside",
+      "category": "unique-hero",
+      "regions": [
+        "R4"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_15.jpg",
+        "tile-15-deck-supports-and-rail",
+        "tile-15-bank-neighborhood-in-context"
+      ],
+      "directlyObserved": "Inclined timber ends flank a flatter center, side rails and repeated trestles with diagonal bracing.",
+      "inferredOrAuthored": "The greybox fixes the walkable footprint, dry approach slope, open center bay and trestle placement. Below-water construction is unresolved.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "large-wooden-bridge",
+          "region": "R4",
+          "worldOriginM": [
+            320,
+            1.2,
+            0
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9,
+            3.86,
+            42
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "timber-side-railing"
+          ],
+          "existingOpenings": [
+            [
+              320,
+              1.2,
+              -21
+            ],
+            [
+              320,
+              1.2,
+              21
+            ]
+          ]
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Midspan at the landing datum. Local +Z points toward the near bank.",
+      "groundContact": "World [320, 1.2, 0], timber landing datum.",
+      "walkableSurfaces": "Reuse timberHeight and the two 8 m ramps. The 26 m center deck remains at world Y 3.90 m.",
+      "collisionFootprints": "Keep elevation-aware timber-side-railing, bounded deck supports and existing disconnection from water.",
+      "requiredEntryOpenings": "Retain both 9 m-wide deck landing envelopes and the open central corridor. Existing rail collision limit at the right is X 323.90 m.",
+      "overheadClearance": "Deck top is uncovered. Midspan soffit at world Y 3.64 m. Keep trestles clear of the center bay.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Commercial river at Y 0 m. Preserve the existing 3.64 m midspan soffit and open bay. Cargo traffic here is reserved for a later review.",
+      "requiredMaterialSlots": [
+        "deck_planks",
+        "frame_timber",
+        "rail_timber",
+        "stone_footing"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 19000,
+        "lod1": 7980,
+        "lod2": 3040
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 2048,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/large-wooden-bridge.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/large-wooden-bridge.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/large-wooden-bridge.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          9.23,
+          5.6,
+          42.35
+        ],
+        "deckRaySamplesM": [
+          [
+            0,
+            0,
+            -21
+          ],
+          [
+            0,
+            1.35,
+            -17
+          ],
+          [
+            0,
+            2.7,
+            -13
+          ],
+          [
+            0,
+            2.7,
+            -8
+          ],
+          [
+            0,
+            2.7,
+            0
+          ],
+          [
+            0,
+            2.7,
+            8
+          ],
+          [
+            0,
+            2.7,
+            13
+          ],
+          [
+            0,
+            1.35,
+            17
+          ],
+          [
+            0,
+            0,
+            21
+          ]
+        ],
+        "deckToleranceM": 0.025,
+        "protectedBoxesM": [
+          {
+            "label": "open timber bay at midspan",
+            "min": [
+              -4.45,
+              -1.17,
+              -0.35
+            ],
+            "max": [
+              4.45,
+              2.42,
+              0.35
+            ]
+          }
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "city-gate-and-tower",
+      "worldId": "qingming-riverside",
+      "category": "unique-hero",
+      "regions": [
+        "R3"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_11.jpg",
+        "tile-11-wall-tower-and-through-route",
+        "tile-11-tower-eaves-and-columns",
+        "tile-11-portal-masonry-and-stonework"
+      ],
+      "directlyObserved": "A stone wall with a recessed arched portal and studded leaves supports layered tiled roofs, a tower and regular battlements.",
+      "inferredOrAuthored": "The tunnel, open leaf positions, blocked wall-top and tower proportions are playable-world decisions.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-gate",
+          "region": "R3",
+          "worldOriginM": [
+            111,
+            1.2,
+            -24
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            14.5,
+            16.8,
+            13.1
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-wall",
+            "city-gate-vault",
+            "city-gate-open-leaf"
+          ],
+          "existingOpenings": [
+            "+/-X"
+          ],
+          "note": "Working gate-and-tower envelope in local axes. Through-passage is 7.2 m deep."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Passage center at road grade. Local +Z points along the main road to world +X.",
+      "groundContact": "World [111, 1.2, −24], centered at the existing street floor.",
+      "walkableSurfaces": "Ground stays on city-bank through the entire tunnel. No door motion or interior levels.",
+      "collisionFootprints": "Keep city-wall side bodies, opened-leaf footprints, and the conservative city-gate-vault soffit.",
+      "requiredEntryOpenings": "Nominal masonry width 5.60 m, tunnel depth 7.20 m. Both ends remain open.",
+      "overheadClearance": "Protect the 2.80 m spring line and 4.90 m crown above road datum. Compare full arch profile before approval.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "wall_masonry",
+        "stone_trim",
+        "tile_roof",
+        "timber_frame",
+        "painted_fascia",
+        "door_timber"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 21000,
+        "lod1": 8820,
+        "lod2": 3360
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 2,
+        "maxEdgePx": 2048,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/city-gate-and-tower.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/city-gate-and-tower.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/city-gate-and-tower.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          14.85,
+          17.15,
+          13.45
+        ],
+        "protectedBoxesM": [
+          {
+            "label": "main portal below spring",
+            "min": [
+              -2.57,
+              0.035,
+              -3.605
+            ],
+            "max": [
+              2.57,
+              2.75,
+              3.605
+            ]
+          },
+          {
+            "label": "portal crown",
+            "min": [
+              -0.18,
+              2.7,
+              -3.605
+            ],
+            "max": [
+              0.18,
+              4.86,
+              3.605
+            ]
+          }
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "city-wall-modules",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R3"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_11.jpg",
+        "tile-11-wall-tower-and-through-route",
+        "tile-11-roof-timber-and-city-stone"
+      ],
+      "directlyObserved": "Regular crenellation, long courses and pale footings continue from the gate along the bank.",
+      "inferredOrAuthored": "The proxy reserves 38 m along the far bank, split around the gate. Reusable straight sections and end caps use this combined envelope.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-wall",
+          "region": "R3",
+          "worldOriginM": [
+            111,
+            1.2,
+            -32
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            7.2,
+            8.22,
+            38
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-wall",
+            "city-gate-vault",
+            "city-gate-open-leaf"
+          ],
+          "existingOpenings": [],
+          "note": "Combined span. Keep separate module placement anchors within the flanks when the kit is approved."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Keep the two city-wall flank volumes. No wall-top player access.",
+      "requiredEntryOpenings": "Leave the city-gate opening, drainage crossing and both through approaches intact.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "wall_masonry",
+        "stone_footing",
+        "stone_coping"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 3400,
+        "lod1": 1428,
+        "lod2": 544
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 2,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/city-wall-modules.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/city-wall-modules.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/city-wall-modules.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          7.55,
+          8.57,
+          38.35
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "small-wooden-crossings",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R1"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_2.jpg",
+        "tile-02-scholar-crossing"
+      ],
+      "directlyObserved": "A short wooden crossing joins raised field paths across a narrow break.",
+      "inferredOrAuthored": "Level plank crossing, side guards and the X-aligned approach complete the primary route.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "scholar-crossing",
+          "region": "R1",
+          "worldOriginM": [
+            -215,
+            1.2,
+            24.5
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            7,
+            1,
+            6
+          ],
+          "adjacentRoads": [
+            "rural-road",
+            "field-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "scholar-crossing-rail"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Center of finished deck; local +Z points along the eastbound route.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Retain rural-crossing support over X −218…−212 m at Z 21–28 m.",
+      "collisionFootprints": "Keep scholar-crossing-rail on both sides; leave both ends unobstructed.",
+      "requiredEntryOpenings": "7 m-wide deck envelope, with clear center through both bank seams.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "worn_planks",
+        "post_timber",
+        "stone_abutment"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 2700,
+        "lod1": 1134,
+        "lod2": 432
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/small-wooden-crossings.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/small-wooden-crossings.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/small-wooden-crossings.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          7.35,
+          1.35,
+          6.35
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "small-stone-crossings",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_11.jpg",
+        "img3_16.jpg",
+        "img3_19.jpg",
+        "tile-16-secondary-low-arch",
+        "tile-19-causeway-and-island"
+      ],
+      "directlyObserved": "At least one low opening has a stone intrados. A different stone deck and rails lead to an island platform.",
+      "inferredOrAuthored": "Use variants for the drainage approaches and garden causeway while retaining their three distinct spans and support IDs.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-short-crossing",
+          "region": "R3",
+          "worldOriginM": [
+            96,
+            1.2,
+            -24.5
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            7,
+            1.02,
+            6
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "city-drainage"
+          ],
+          "nearbyColliderIds": [
+            "city-short-crossing-parapet"
+          ],
+          "existingOpenings": [
+            "+/-X"
+          ]
+        },
+        {
+          "proxyId": "waterfront-low-arch",
+          "region": "R4",
+          "worldOriginM": [
+            346,
+            1.2,
+            24.5
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            7,
+            0.88,
+            4
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "low-arch-parapet"
+          ],
+          "existingOpenings": [
+            [
+              344,
+              1.2,
+              24
+            ],
+            [
+              348,
+              1.2,
+              24
+            ]
+          ]
+        },
+        {
+          "proxyId": "jinming-garden-crossing",
+          "region": "R5",
+          "worldOriginM": [
+            439,
+            1.2,
+            38.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            4,
+            0.76,
+            9
+          ],
+          "adjacentRoads": [
+            "jinming-promenade",
+            "garden-pool-causeway"
+          ],
+          "adjacentWater": [
+            "jinming-pool"
+          ],
+          "nearbyColliderIds": [
+            "pool-causeway-railing"
+          ],
+          "existingOpenings": [
+            [
+              439,
+              1.2,
+              34
+            ],
+            [
+              439,
+              1.2,
+              43
+            ]
+          ]
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Deck center at finished floor. Local +Z follows the route.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Retain gate-crossing, waterfront-crossing and pool-causeway supports at Y 1.20 m. Keep separate island landing.",
+      "collisionFootprints": "Retain stone parapets and pool-causeway-railing. Keep the minor crossing notched where the drainage cut requires it.",
+      "requiredEntryOpenings": "Keep the stone footbridge central routes at existing widths. Causeway clear width 3.49 m between rails.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "masonry",
+        "deck_stone",
+        "parapet_or_rail"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 4100,
+        "lod1": 1722,
+        "lod2": 656
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 3,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/small-stone-crossings.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/small-stone-crossings.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/small-stone-crossings.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          7.35,
+          1.37,
+          9.35
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "riverside-shop-modules",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2a",
+        "R4"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_4.jpg",
+        "img3_7.jpg",
+        "img3_9.jpg",
+        "tile-04-quays-and-fields",
+        "tile-09-cityward-outer-landing"
+      ],
+      "directlyObserved": "Simple timber posts and tiled or awning-covered waterside shopfronts sit behind open bank routes.",
+      "inferredOrAuthored": "Modular bays vary eave height, frontage and trim. Preserve setbacks toward the bridge rather than repeating one mass.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "west-quay-store",
+          "region": "R2a",
+          "worldOriginM": [
+            -121,
+            1.2,
+            33.3
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            14.2,
+            5.403,
+            7.94
+          ],
+          "adjacentRoads": [
+            "settlement-road",
+            "landing-spur"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "west-quay-store"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "west-storage-wing",
+          "region": "R2a",
+          "worldOriginM": [
+            -137,
+            1.2,
+            35.4
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9.9,
+            4.689,
+            7.54
+          ],
+          "adjacentRoads": [
+            "settlement-road"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "west-storage-wing"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "quay-side-workshop",
+          "region": "R2a",
+          "worldOriginM": [
+            -128,
+            1.2,
+            15.25
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.3,
+            4.57,
+            4.84
+          ],
+          "adjacentRoads": [
+            "settlement-road",
+            "landing-spur"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "quay-side-workshop"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "west-river-dwelling",
+          "region": "R2a",
+          "worldOriginM": [
+            -86.4,
+            1.2,
+            36
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9.5,
+            4.5105,
+            6.64
+          ],
+          "adjacentRoads": [
+            "settlement-road"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "west-river-dwelling"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "bridgeward-shop-row",
+          "region": "R2a",
+          "worldOriginM": [
+            -72.5,
+            1.2,
+            31.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            13.4,
+            5.641,
+            7.44
+          ],
+          "adjacentRoads": [
+            "settlement-road"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "bridgeward-shop-row"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "far-bank-outlying-shops",
+          "region": "R2a",
+          "worldOriginM": [
+            -95,
+            1.2,
+            -26.55
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            16.1,
+            6.0575,
+            8.04
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "far-bank-outlying-shops"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "working-bank-storehouse",
+          "region": "R4",
+          "worldOriginM": [
+            280,
+            1.2,
+            -15.9
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            11.4,
+            4.7485,
+            5.54
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "working-bank-storehouse"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "working-bank-shop",
+          "region": "R4",
+          "worldOriginM": [
+            303.4,
+            1.2,
+            -15.85
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10,
+            4.3915,
+            5.39
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "working-bank-shop"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "eastern-bank-shop",
+          "region": "R4",
+          "worldOriginM": [
+            360,
+            1.2,
+            -18
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.9,
+            4.8675,
+            7.94
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "eastern-bank-shop"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Retain the relevant current simplified footprints and body-height intervals.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "timber_frame",
+        "wall_infill",
+        "roof_tile",
+        "awning"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 4200,
+        "lod1": 1764,
+        "lod2": 672
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 9,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/riverside-shop-modules.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/riverside-shop-modules.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/riverside-shop-modules.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          16.45,
+          6.4075,
+          8.39
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "rural-houses",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R1"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_1.jpg",
+        "img3_2.jpg",
+        "img3_4.jpg",
+        "tile-01-fields-and-road",
+        "tile-02-orchard-and-planting",
+        "tile-04-temple-stage"
+      ],
+      "directlyObserved": "Low field shelters and spaced tiled roofs sit in broad cultivated land and tree pockets.",
+      "inferredOrAuthored": "Vary the cottage, orchard shed and farm outbuilding as a family. The theater remains a separate raised proxy.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "orchard-shed",
+          "region": "R1",
+          "worldOriginM": [
+            -235,
+            1.2,
+            47.8
+          ],
+          "worldYawRadians": -0.13,
+          "localDimensionsM": [
+            7.1,
+            3.856,
+            5.14
+          ],
+          "adjacentRoads": [
+            "field-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "field-divider",
+            "orchard-shed"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "far-rural-cottage",
+          "region": "R1",
+          "worldOriginM": [
+            -219,
+            1.2,
+            -43.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9.2,
+            4.332,
+            6.74
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "far-rural-cottage"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "stage-village-farmhouse",
+          "region": "R1",
+          "worldOriginM": [
+            -190.3,
+            1.2,
+            45
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9.7,
+            4.57,
+            7.74
+          ],
+          "adjacentRoads": [
+            "theater-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "stage-village-farmhouse"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "stage-village-outbuilding",
+          "region": "R1",
+          "worldOriginM": [
+            -179.4,
+            1.2,
+            46.7
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            6.8,
+            3.975,
+            5.34
+          ],
+          "adjacentRoads": [
+            "theater-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "stage-village-outbuilding"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "rural-river-shelter",
+          "region": "R1",
+          "worldOriginM": [
+            -158.1,
+            1.2,
+            17.25
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            7.2,
+            4.0345,
+            5.84
+          ],
+          "adjacentRoads": [
+            "rural-road",
+            "theater-loop"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "rural-river-shelter"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Retain the relevant current simplified footprints and body-height intervals.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "lime_wall",
+        "timber_frame",
+        "roof_tile",
+        "stone_threshold"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 3500,
+        "lod1": 1470,
+        "lod2": 560
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 5,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/rural-houses.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/rural-houses.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/rural-houses.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          10.05,
+          4.92,
+          8.09
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "commercial-buildings",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R3"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_12.jpg",
+        "img3_13.jpg",
+        "tile-12-street-compound-and-shopfronts",
+        "tile-14-shops-and-street"
+      ],
+      "directlyObserved": "Continuous public frontages combine tiled end profiles, shop openings and awnings of different widths.",
+      "inferredOrAuthored": "Play-space frontages mix setbacks, awning strips, corner shop heights and sign positions. Optional interiors remain out of scope.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-shop-123",
+          "region": "R3",
+          "worldOriginM": [
+            123,
+            1.2,
+            -33
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.4,
+            5.522,
+            8.54
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-128",
+          "region": "R3",
+          "worldOriginM": [
+            128,
+            1.2,
+            -17.7
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            8.7,
+            5.76,
+            6.84
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-153",
+          "region": "R3",
+          "worldOriginM": [
+            153,
+            1.2,
+            -34.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            9.3,
+            5.284,
+            8.04
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-155",
+          "region": "R3",
+          "worldOriginM": [
+            155,
+            1.2,
+            -17.8
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            11.4,
+            5.76,
+            6.34
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-174",
+          "region": "R3",
+          "worldOriginM": [
+            174,
+            1.2,
+            -17.3
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            12.6,
+            6.236,
+            6.34
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-182",
+          "region": "R3",
+          "worldOriginM": [
+            182,
+            1.2,
+            -33.9
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            11.6,
+            5.4625,
+            7.94
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-189",
+          "region": "R3",
+          "worldOriginM": [
+            189,
+            1.2,
+            -17.7
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            12.8,
+            7.307,
+            6.14
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-198",
+          "region": "R3",
+          "worldOriginM": [
+            198,
+            1.2,
+            -33.2
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.5,
+            5.641,
+            8.24
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-206",
+          "region": "R3",
+          "worldOriginM": [
+            206,
+            1.2,
+            -17.5
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            13.3,
+            5.403,
+            6.64
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-215",
+          "region": "R3",
+          "worldOriginM": [
+            215,
+            1.2,
+            -33.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            11.4,
+            6.5335,
+            8.14
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-220",
+          "region": "R3",
+          "worldOriginM": [
+            220,
+            1.2,
+            -17.7
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            10.6,
+            6.117,
+            6.44
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-242",
+          "region": "R3",
+          "worldOriginM": [
+            242,
+            1.2,
+            -33.25
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.5,
+            6.355,
+            8.14
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop",
+            "city-courtyard-approach"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-247",
+          "region": "R3",
+          "worldOriginM": [
+            247,
+            1.2,
+            -17.6
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            11.7,
+            5.522,
+            6.54
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-255",
+          "region": "R3",
+          "worldOriginM": [
+            255,
+            1.2,
+            -34.4
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.6,
+            5.403,
+            8.64
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-courtyard-approach"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-262",
+          "region": "R3",
+          "worldOriginM": [
+            262,
+            1.2,
+            -17.8
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            8.8,
+            5.046,
+            6.54
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "city-shop"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        },
+        {
+          "proxyId": "city-shop-266",
+          "region": "R3",
+          "worldOriginM": [
+            266,
+            1.2,
+            -34
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            8.4,
+            4.808,
+            6.94
+          ],
+          "adjacentRoads": [
+            "city-street"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": [],
+          "note": "Proposed Local +Z faces the street. The existing procedural main body is symmetric, with front props instantiated on the street-facing side."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Use city-shop solids and individual city-awning-post footprints where present; retain associated allowances for adjacent routes and Q03.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "rendered_wall",
+        "timber_frame",
+        "tile_roof",
+        "cloth_awning",
+        "painted_sign"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 5400,
+        "lod1": 2268,
+        "lod2": 864
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 16,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/commercial-buildings.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/commercial-buildings.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/commercial-buildings.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          13.65,
+          7.657,
+          8.99
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "inns-and-restaurants",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R3",
+        "R2a"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_12.jpg",
+        "img3_14.jpg",
+        "tile-12-street-compound-and-shopfronts",
+        "tile-14-shops-and-street"
+      ],
+      "directlyObserved": "Taller street-side volumes and sheltered fronts punctuate rows of smaller shops.",
+      "inferredOrAuthored": "The western inn-front and city inn are visual planning roles. Their identification and interior use remain uncertain.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-inn-proxy",
+          "region": "R3",
+          "worldOriginM": [
+            166,
+            1.2,
+            -33.6
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            13,
+            7.902,
+            8.34
+          ],
+          "adjacentRoads": [
+            "city-street",
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-shop",
+            "city-awning-post"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "west-inn-front",
+          "region": "R2a",
+          "worldOriginM": [
+            -101,
+            1.2,
+            32.8
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            12.3,
+            5.165,
+            7.84
+          ],
+          "adjacentRoads": [
+            "settlement-road",
+            "landing-spur"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "west-inn-front"
+          ],
+          "existingOpenings": [],
+          "note": "Front faces the settlement road."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Retain the relevant current simplified footprints and body-height intervals.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "plaster_wall",
+        "timber_gallery",
+        "roof_tile",
+        "stone_sill",
+        "awning"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 7600,
+        "lod1": 3192,
+        "lod2": 1216
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 2,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/inns-and-restaurants.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/inns-and-restaurants.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/inns-and-restaurants.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          13.35,
+          8.252,
+          8.69
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "courtyard-buildings",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R3"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_13.jpg",
+        "tile-13-courtyard-and-upper-roofs",
+        "tile-12-street-compound-and-shopfronts"
+      ],
+      "directlyObserved": "Successive walls, courts and varied roof silhouettes appear behind the commercial frontage.",
+      "inferredOrAuthored": "The current city court permits a short public approach. The neighboring pale domed volume is a separate visual variant with uncertain use.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "city-residential-courtyard",
+          "region": "R3",
+          "worldOriginM": [
+            243,
+            1.2,
+            -46
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            13.6,
+            4.08,
+            7.19
+          ],
+          "adjacentRoads": [
+            "city-side-street-loop",
+            "city-courtyard-approach"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-courtyard-wall",
+            "city-courtyard-rear-hall",
+            "city-courtyard-post"
+          ],
+          "existingOpenings": [
+            "+Z"
+          ]
+        },
+        {
+          "proxyId": "city-domed-pavilion",
+          "region": "R3",
+          "worldOriginM": [
+            193,
+            1.2,
+            -46
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            8.2,
+            8.46,
+            6.17
+          ],
+          "adjacentRoads": [
+            "city-side-street-loop"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "city-domed-pavilion"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Retain approach from city-side-street-loop to the court, with the closed rear hall outside the route.",
+      "collisionFootprints": "Retain city-courtyard-wall, city-courtyard-post, city-courtyard-rear-hall and the distinct domed structure.",
+      "requiredEntryOpenings": "Preserve the currently open court entry from +Z and the individual portal column clearance. This excludes interiors.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "court_wall",
+        "weathered_plaster",
+        "roof_tile",
+        "courtyard_paving",
+        "round_window_trim"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 7400,
+        "lod1": 3108,
+        "lod2": 1184
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 2,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/courtyard-buildings.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/courtyard-buildings.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/courtyard-buildings.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          13.95,
+          8.81,
+          7.54
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "songzhu-hall-candidate",
+      "worldId": "qingming-riverside",
+      "category": "unique-hero",
+      "regions": [
+        "R4"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_14.jpg",
+        "tile-14-songzhu-approach-candidate",
+        "tile-15-bank-neighborhood-in-context"
+      ],
+      "directlyObserved": "The selected reach contains roofed compounds, planted forecourts and legible commercial approaches.",
+      "inferredOrAuthored": "The placement is a candidate envelope for Songzhu Hall. Roof layering and forecourt massing are proposals. Its identification is unverified.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "songzhu-hall-candidate",
+          "region": "R4",
+          "worldOriginM": [
+            288,
+            1.2,
+            -37
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            15,
+            6.474,
+            9.94
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "songzhu-hall-candidate"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Retain the relevant current simplified footprints and body-height intervals.",
+      "requiredEntryOpenings": "Public street frontage only. Preserve the working-waterfront view toward the timber crossing.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "timber_frame",
+        "tile_roof",
+        "wall_infill",
+        "stone_plinth"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 13000,
+        "lod1": 5460,
+        "lod2": 2080
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 2048,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/songzhu-hall-candidate.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/songzhu-hall-candidate.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/songzhu-hall-candidate.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          15.35,
+          6.824,
+          10.29
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "garden-ceremonial-gateway",
+      "worldId": "qingming-riverside",
+      "category": "unique-hero",
+      "regions": [
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_18.jpg",
+        "tile-18-jinming-threshold-and-quay",
+        "tile-18-wall-and-pavilions"
+      ],
+      "directlyObserved": "A vermilion, braced, roofed gate marks the threshold beside a long warmly colored wall and quay.",
+      "inferredOrAuthored": "The gate frames the continuous land route and retains a central clear bay. No exact historical bay dimensions are assumed.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "jinming-ceremonial-gate",
+          "region": "R5",
+          "worldOriginM": [
+            386,
+            1.2,
+            24
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            14,
+            6.72,
+            4
+          ],
+          "adjacentRoads": [
+            "jinming-promenade"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "ceremonial-gate-overhead"
+          ],
+          "existingOpenings": [
+            [
+              384,
+              1.2,
+              24
+            ],
+            [
+              388,
+              1.2,
+              24
+            ]
+          ],
+          "note": "Local +Z turns toward the eastbound approach axis."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Central walkway datum at Y 1.20 m.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Keep the garden-bank support continuous through both portals.",
+      "collisionFootprints": "Preserve column plinths, side braces and overhead center beam.",
+      "requiredEntryOpenings": "5.26 m clear opening between plinths; entry in both directions.",
+      "overheadClearance": "Keep 4.44 m clear above the walkway in the central bay.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "vermilion_timber",
+        "painted_fascia",
+        "tile_roof",
+        "stone_plinth"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 10800,
+        "lod1": 4536,
+        "lod2": 1728
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 2048,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 1,
+      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/garden-ceremonial-gateway.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/garden-ceremonial-gateway.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/garden-ceremonial-gateway.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          14.35,
+          7.07,
+          4.35
+        ],
+        "protectedBoxesM": [
+          {
+            "label": "garden gateway opening",
+            "min": [
+              -2.6,
+              0.035,
+              -2
+            ],
+            "max": [
+              2.6,
+              4.4,
+              2
+            ]
+          }
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "garden-pavilions",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_19.jpg",
+        "img3_20.jpg",
+        "tile-19-causeway-and-island",
+        "tile-20-garden-roofs-terraces-and-rocks"
+      ],
+      "directlyObserved": "Open column bays and roofed structures stand on rail-edged island and terrace platforms.",
+      "inferredOrAuthored": "Offer one open island and one two-tier terrace variation. Keep the garden overlook clear across water toward the palace.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "jinming-island-pavilion",
+          "region": "R5",
+          "worldOriginM": [
+            439,
+            1.2,
+            47.1
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            6.84,
+            4.22,
+            6.05
+          ],
+          "adjacentRoads": [
+            "garden-pool-causeway"
+          ],
+          "adjacentWater": [
+            "jinming-pool"
+          ],
+          "nearbyColliderIds": [
+            "island-pavilion-post",
+            "island-pavilion-canopy"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "garden-outlook-pavilion",
+          "region": "R5",
+          "worldOriginM": [
+            480,
+            2.8,
+            24.7
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            11.24,
+            7.1,
+            9.25
+          ],
+          "adjacentRoads": [
+            "jinming-promenade"
+          ],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "outlook-pavilion-post",
+            "outlook-pavilion-canopy",
+            "outlook-terrace-parapet"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Retain pool-island and garden-terrace supports with their respective land/causeway and ramp entries.",
+      "collisionFootprints": "Keep post plinths, canopy height bands and platform-edge rails.",
+      "requiredEntryOpenings": "Preserve open column bays and the garden-pool-causeway approach. Keep the Q05 approach on the raised terrace.",
+      "overheadClearance": "Island canopy soffit about 2.85 m above its support; preserve terrace canopy clearance.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "painted_timber",
+        "stone_plinth",
+        "roof_tile_green",
+        "roof_tile_gold"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 9300,
+        "lod1": 3906,
+        "lod2": 1488
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 2,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/garden-pavilions.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/garden-pavilions.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/garden-pavilions.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          11.59,
+          7.45,
+          9.6
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "palace-buildings",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_20.jpg",
+        "img3_21.jpg",
+        "tile-20-garden-roofs-terraces-and-rocks",
+        "tile-21-palace-quay-and-boats"
+      ],
+      "directlyObserved": "Layered roof masses rise behind formal steps, terraces, painted timber and planted rocks.",
+      "inferredOrAuthored": "Use modular base, hall and wing components in the approved waterside sightline. Interiors and unshown rear elevations remain open.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "garden-palace-central",
+          "region": "R5",
+          "worldOriginM": [
+            476,
+            1.2,
+            49
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            18.3,
+            8.9,
+            11.32
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "garden-palace-central"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "garden-palace-wing",
+          "region": "R5",
+          "worldOriginM": [
+            466.8,
+            1.2,
+            59.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            11.3,
+            7.115,
+            8.32
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [
+            "jinming-pool"
+          ],
+          "nearbyColliderIds": [
+            "garden-palace-wing"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "garden-palace-south-gate",
+          "region": "R5",
+          "worldOriginM": [
+            475,
+            1.2,
+            41.1
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10.8,
+            5.806,
+            6.22
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [],
+          "nearbyColliderIds": [
+            "garden-palace-south-gate"
+          ],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Keep existing solid podium/body footprints and garden promenade separation.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "stone_podium",
+        "warm_wall",
+        "colored_timber",
+        "roof_tile",
+        "corbel_trim"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 14500,
+        "lod1": 6090,
+        "lod2": 2320
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 3,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/palace-buildings.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/palace-buildings.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/palace-buildings.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          18.65,
+          9.25,
+          11.67
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12B"
+    },
+    {
+      "id": "quays-and-docks",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2a",
+        "R2b",
+        "R4",
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_4.jpg",
+        "img3_7.jpg",
+        "img3_18.jpg",
+        "tile-04-quays-and-fields",
+        "tile-18-water-revetment-and-bank"
+      ],
+      "directlyObserved": "Water-contact stonework, quay faces, timber landing structures and working space separate the waterline from nearby paths.",
+      "inferredOrAuthored": "Author dock and bank-wall kits independently. The recorded sites include solid shore revetment as well as walkable decks.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "west-dock",
+          "region": "R2a",
+          "worldOriginM": [
+            -113,
+            1.2,
+            10.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            6,
+            2.14,
+            5
+          ],
+          "adjacentRoads": [
+            "settlement-road",
+            "landing-spur"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "west-dock-side"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "near-dock",
+          "region": "R2b",
+          "worldOriginM": [
+            17.4,
+            1.2,
+            11.16
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.45,
+            1.48,
+            4.23
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "dock-post"
+          ],
+          "existingOpenings": [
+            [
+              17.4,
+              1.2,
+              13
+            ]
+          ],
+          "note": "Structural envelope includes posts down to Y −0.10 and joists beyond the walkable board edge."
+        },
+        {
+          "proxyId": "far-dock",
+          "region": "R2b",
+          "worldOriginM": [
+            -18.9,
+            1.2,
+            -11.16
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.45,
+            1.48,
+            4.23
+          ],
+          "adjacentRoads": [],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "dock-post"
+          ],
+          "existingOpenings": [
+            [
+              -18.9,
+              1.2,
+              -13
+            ]
+          ],
+          "note": "Structural envelope includes posts down to Y −0.10 and joists beyond the walkable board edge."
+        },
+        {
+          "proxyId": "working-waterfront-dock",
+          "region": "R4",
+          "worldOriginM": [
+            300,
+            1.2,
+            11.2
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            4,
+            2.08,
+            3.6
+          ],
+          "adjacentRoads": [
+            "waterfront-dock-turnout"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "waterfront-dock-rail",
+            "waterfront-dock-end"
+          ],
+          "existingOpenings": []
+        },
+        {
+          "proxyId": "jinming-pool-quay",
+          "region": "R5",
+          "worldOriginM": [
+            415,
+            1.2,
+            33.52
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            10,
+            0.55,
+            1.02
+          ],
+          "adjacentRoads": [
+            "jinming-promenade"
+          ],
+          "adjacentWater": [
+            "jinming-pool"
+          ],
+          "nearbyColliderIds": [],
+          "existingOpenings": []
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Deck midpoint at finished top; visible members may extend below the pivot.",
+      "groundContact": "Finished deck sits at world Y 1.20 m with posts descending toward water Y 0.",
+      "walkableSurfaces": "Link west-dock, near-dock, far-dock and waterfront-dock only through their existing shore portals. Revetment is scenery.",
+      "collisionFootprints": "Keep side and outer rail limits per location, land ends open, and water excluded from player supports.",
+      "requiredEntryOpenings": "Maintain flush entry matching bank datum and dock bounds for each site.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Maintain lower posts and joists inside the approved hull clearance. At the core docks retain the existing 3.061 m conservative cargo-to-dock margin.",
+      "requiredMaterialSlots": [
+        "quay_stone",
+        "deck_planks",
+        "cut_timber",
+        "iron_fastening"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 4400,
+        "lod1": 1848,
+        "lod2": 704
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 5,
+      "authoringSource": "blender/worlds/qingming-riverside/architecture/quays-and-docks.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/quays-and-docks.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/quays-and-docks.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          10.35,
+          3.25,
+          5.35
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "working-cargo-boats",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2b",
+        "R2a",
+        "R4"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_5.jpg",
+        "img3_8.jpg",
+        "tile-05-cargo-masts-and-hull",
+        "tile-08-passage-cargo-rigging"
+      ],
+      "directlyObserved": "Loaded planked hulls carry low covered sections and working rigging. Lines, loads and oars frame the passing vessel.",
+      "inferredOrAuthored": "The bridge vessel uses a lowered-rig route variant, translational loop and deterministic bob/roll/pitch. Moored landings have separate smaller envelopes.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "rainbow-cargo",
+          "region": "R2b",
+          "worldOriginM": [
+            -8.84,
+            0.0176,
+            3.15
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            5.22,
+            3.56,
+            14.96
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-post",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child."
+        },
+        {
+          "proxyId": "moored-cargo-vessel",
+          "region": "R2a",
+          "worldOriginM": [
+            -124,
+            0,
+            8.1
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.9,
+            2.6,
+            9.4
+          ],
+          "adjacentRoads": [
+            "settlement-road",
+            "landing-spur"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [],
+          "existingOpenings": [],
+          "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child."
+        },
+        {
+          "proxyId": "working-waterfront-moored-junk",
+          "region": "R4",
+          "worldOriginM": [
+            287.2,
+            0,
+            -9.1
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.25,
+            1.82,
+            7.5
+          ],
+          "adjacentRoads": [
+            "timber-waterfront-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [],
+          "existingOpenings": [],
+          "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Waterline, longitudinal and beam center. Local +Z bow.",
+      "groundContact": "World water datum Y 0. Authored hull can extend below the waterline.",
+      "walkableSurfaces": "Decorative/non-boardable. Player retains the existing land, bridge and dock solver.",
+      "collisionFootprints": "Do not add a player collider or move existing support limits. Preserve boat-clearance volume used by the river route.",
+      "requiredEntryOpenings": "Keep the river channel and both working quay entry paths.",
+      "overheadClearance": "Preserve low-rig shape and height budget throughout the arch crossing.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Moving cargo model extents local ±2.61 m beam, ±7.48 m longitudinal, Y -0.53…3.03 m before animation. Preserve measured boat margins.",
+      "requiredMaterialSlots": [
+        "hull_planks",
+        "rigging",
+        "cloth_cover",
+        "cargo",
+        "timber_deck"
+      ],
+      "animationRequirements": "Runtime deterministic boat root animation. Keep named oar pivots if the approved motion is reused. No required baked animation.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 10600,
+        "lod1": 4452,
+        "lod2": 1696
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 3,
+      "authoringSource": "blender/worlds/qingming-riverside/boats/working-cargo-boats.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/working-cargo-boats.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/boats/working-cargo-boats.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          5.57,
+          3.91,
+          15.31
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "small-covered-boats",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2b",
+        "R5"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_6.jpg",
+        "img3_10.jpg",
+        "img3_21.jpg",
+        "tile-06-small-covered-vessel",
+        "tile-10-decorated-river-boat",
+        "tile-21-palace-quay-and-boats"
+      ],
+      "directlyObserved": "Covered river craft and smaller waterside boats carry curved canopies, with a different silhouette from the cargo junk.",
+      "inferredOrAuthored": "Keep the far-bank skiff and the Jinming Pool ornamental craft distinct. Pool craft stays apart from the commercial routing.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "rainbow-skiff",
+          "region": "R2b",
+          "worldOriginM": [
+            27,
+            0.0114,
+            -9
+          ],
+          "worldYawRadians": 1.7608,
+          "localDimensionsM": [
+            3.16,
+            2.65,
+            7.1
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [],
+          "existingOpenings": [],
+          "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child."
+        },
+        {
+          "proxyId": "jinming-pool-boat",
+          "region": "R5",
+          "worldOriginM": [
+            449,
+            0,
+            55.1
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2,
+            1.82,
+            6.8
+          ],
+          "adjacentRoads": [
+            "garden-pool-causeway"
+          ],
+          "adjacentWater": [
+            "jinming-pool"
+          ],
+          "nearbyColliderIds": [],
+          "existingOpenings": [],
+          "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Waterline centered at the hull; local +Z bow.",
+      "groundContact": "Waterline Y 0 with the existing mooring offsets and optional visual bob.",
+      "walkableSurfaces": "Decorative/non-boardable.",
+      "collisionFootprints": "No walking collider. Preserve existing separation from docks and moving cargo.",
+      "requiredEntryOpenings": "Exterior access only. Keep paths and street frontage clear.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Core skiff extents local ±1.58 m beam, ±3.55 m longitudinal and Y -0.42…2.23 m before motion.",
+      "requiredMaterialSlots": [
+        "hull_planks",
+        "woven_cover",
+        "timber_posts",
+        "rope"
+      ],
+      "animationRequirements": "Keep the skiff’s floating pose. Pool craft can use its existing stationary pose.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 4800,
+        "lod1": 2016,
+        "lod2": 768
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 2,
+      "authoringSource": "blender/worlds/qingming-riverside/boats/small-covered-boats.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/small-covered-boats.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/boats/small-covered-boats.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          3.51,
+          3,
+          7.45
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "market-stalls",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2b"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_8.jpg",
+        "img3_9.jpg",
+        "tile-08-deck-stalls-and-railing",
+        "tile-09-cityward-outer-landing"
+      ],
+      "directlyObserved": "Market activity uses repetitive but varied pitched cloth, stall furniture and goods, lining the center aisle.",
+      "inferredOrAuthored": "Three batched visual cloth variants share a registered footprint. Each bridge member conforms to sampled deck height as currently implemented.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "market-stall-1",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            1.90074,
+            -16
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-2",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            3.10815,
+            -12.35
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-3",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            4.52324,
+            -8.7
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-4",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            5.73514,
+            -5.05
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-5",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            6.38752,
+            -1.4
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-6",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            6.29787,
+            2.25
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-7",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            5.4906,
+            5.9
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-8",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            4.19674,
+            9.55
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-9",
+          "region": "R2b",
+          "worldOriginM": [
+            -2.87,
+            2.79401,
+            13.2
+          ],
+          "worldYawRadians": 1.5708,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-10",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            2.2989,
+            -14.65
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-11",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            3.62883,
+            -11
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-12",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            5.01557,
+            -7.35
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-13",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            6.05439,
+            -3.7
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-14",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            6.44872,
+            -0.05
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-15",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            6.07563,
+            3.6
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-16",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            5.05059,
+            7.25
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-17",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            3.66807,
+            10.9
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-18",
+          "region": "R2b",
+          "worldOriginM": [
+            2.87,
+            2.33049,
+            14.55
+          ],
+          "worldYawRadians": 4.71239,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-19",
+          "region": "R2b",
+          "worldOriginM": [
+            -12,
+            1.2,
+            25.7
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-20",
+          "region": "R2b",
+          "worldOriginM": [
+            -6.4,
+            1.2,
+            28.6
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-21",
+          "region": "R2b",
+          "worldOriginM": [
+            7.5,
+            1.2,
+            26.3
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-22",
+          "region": "R2b",
+          "worldOriginM": [
+            12.2,
+            1.2,
+            29.6
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-23",
+          "region": "R2b",
+          "worldOriginM": [
+            25,
+            1.2,
+            25.7
+          ],
+          "worldYawRadians": 3.14159,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-24",
+          "region": "R2b",
+          "worldOriginM": [
+            -17,
+            1.2,
+            -19.4
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-25",
+          "region": "R2b",
+          "worldOriginM": [
+            -9,
+            1.2,
+            -24
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-26",
+          "region": "R2b",
+          "worldOriginM": [
+            8,
+            1.2,
+            -21.5
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        },
+        {
+          "proxyId": "market-stall-27",
+          "region": "R2b",
+          "worldOriginM": [
+            21,
+            1.2,
+            -20
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            2.32,
+            2.185,
+            1.76
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "stall-post",
+            "counter-body",
+            "counter-top",
+            "cargo-crate",
+            "cargo-lid",
+            "stall-canopy",
+            "stall-canopy-eave"
+          ],
+          "existingOpenings": [],
+          "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Finished floor at stall center. Local +Z is the aisle-facing eave.",
+      "groundContact": "Bank at Y 1.20 m, bridge at the authoritative deck slope sampled across each base.",
+      "walkableSurfaces": "Keep stall footprints separate while leaving the 3.6 m nominal center aisle and both approach ramps open.",
+      "collisionFootprints": "Accept existing solid boxes, posts, covers and eaves. Fit cargo props inside the occupied stall footprint.",
+      "requiredEntryOpenings": "Shop counter faces existing aisle; retain free space around both ends of the deck market.",
+      "overheadClearance": "Keep canopies, valances and banners out of the open market centerline.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "cloth_canopy",
+        "timber_post",
+        "goods_ceramic",
+        "wood_crate"
+      ],
+      "animationRequirements": "Static meshes.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 1900,
+        "lod1": 798,
+        "lod2": 304
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 27,
+      "authoringSource": "blender/worlds/qingming-riverside/props/market-stalls.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/market-stalls.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/props/market-stalls.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          2.67,
+          2.535,
+          2.11
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    },
+    {
+      "id": "street-props",
+      "worldId": "qingming-riverside",
+      "category": "modular-family",
+      "regions": [
+        "R2b"
+      ],
+      "artisticReference": "Along the River During the Qingming Festival, National Palace Museum Qing Court version (1736)",
+      "localResearchImages": [
+        "img3_8.jpg",
+        "img3_14.jpg",
+        "tile-08-shop-and-deck-groups",
+        "tile-14-small-team-and-street-barrows"
+      ],
+      "directlyObserved": "Street and quay activities include baskets, portable signs, stacked goods and timber supports. Props reinforce the working scale.",
+      "inferredOrAuthored": "Start with reusable flags, signs and selected cargo silhouettes. Larger animal or cart systems stay future work.",
+      "currentWorldPlacement": [
+        {
+          "proxyId": "rainbow-market-banner-1",
+          "region": "R2b",
+          "worldOriginM": [
+            -3.8,
+            5.13688,
+            -7
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            0.78,
+            3.55,
+            0.2
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "bridge-banner-post"
+          ],
+          "existingOpenings": [],
+          "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint."
+        },
+        {
+          "proxyId": "rainbow-market-banner-2",
+          "region": "R2b",
+          "worldOriginM": [
+            3.8,
+            3.62883,
+            11
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            0.78,
+            3.55,
+            0.2
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "bridge-banner-post"
+          ],
+          "existingOpenings": [],
+          "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint."
+        },
+        {
+          "proxyId": "rainbow-market-banner-3",
+          "region": "R2b",
+          "worldOriginM": [
+            -5.4,
+            1.2,
+            25
+          ],
+          "worldYawRadians": 0,
+          "localDimensionsM": [
+            0.78,
+            3.55,
+            0.2
+          ],
+          "adjacentRoads": [
+            "rainbow-market-route"
+          ],
+          "adjacentWater": [
+            "main-river"
+          ],
+          "nearbyColliderIds": [
+            "bridge-banner-post"
+          ],
+          "existingOpenings": [],
+          "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint."
+        }
+      ],
+      "orientation": "Positive world yaw turns local +Z toward world +X. Loaded assets use unit scale at their placement transforms.",
+      "dimensionsOrder": [
+        "localXWidth",
+        "localYHeight",
+        "localZLength"
+      ],
+      "localCoordinateSystem": {
+        "units": "m",
+        "width": "+X",
+        "up": "+Y",
+        "forward": "+Z",
+        "handedness": "right"
+      },
+      "originAndPivot": "Local origin centered on the ground footprint.",
+      "groundContact": "Ground contact at the authored base elevation of each placement.",
+      "walkableSurfaces": "Existing route stays on the surrounding support. No public interiors.",
+      "collisionFootprints": "Use individual pole footprints or the existing containing crate/sign volume. Pure decoration has no new collider.",
+      "requiredEntryOpenings": "Keep all low props out of road and question reach envelopes.",
+      "overheadClearance": "Preserve the approach clearance of the existing proxy.",
+      "nearbyRoadsAndTerrain": "See each instance’s adjacent road IDs and the current ground datum. Register both against the Phase 11C support layout before replacing a proxy.",
+      "waterAndBoatClearance": "Keep the current separation from the water or drainage edge.",
+      "requiredMaterialSlots": [
+        "painted_sign",
+        "cloth",
+        "wood",
+        "woven_goods"
+      ],
+      "animationRequirements": "Reuse time-controlled banner motion if the new flag geometry remains compatible.",
+      "suggestedLod": [
+        "LOD0: public eye-level approach and canonical silhouette with openings visible.",
+        "LOD1: main roof, span, openings and silhouette. Bake fine detail.",
+        "LOD2: combined far silhouette with preserved negative space at landmarks."
+      ],
+      "proposedTriangleBudget": {
+        "lod0": 1200,
+        "lod1": 504,
+        "lod2": 192
+      },
+      "proposedTextureBudget": {
+        "sharedAtlasSets": 1,
+        "maxEdgePx": 1024,
+        "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
+      },
+      "expectedInitialInstanceCount": 3,
+      "authoringSource": "blender/worlds/qingming-riverside/props/street-props.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/street-props.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/props/street-props.glb",
+      "validationRequirements": [
+        "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
+        "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
+        "Review near, middle and distant compositions in L2 and observe Water B where applicable. Record the GLB SHA-256 and measured resource counts."
+      ],
+      "machineClearanceChecks": {
+        "maxLocalSizeM": [
+          1.13,
+          3.9,
+          0.55
+        ]
+      },
+      "approvalStatus": "working-specification",
+      "proposedPhase": "12C"
+    }
+  ]
+}

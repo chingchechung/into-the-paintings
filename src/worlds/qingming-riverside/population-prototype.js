@@ -28,6 +28,7 @@ const defaultVendorSites = [
   [-12, 24.4], [7.5, 25], [-6.4, 27.3], [12.2, 28.3], [25, 24.4],
   [-9, -22.75], [8, -20.25], [-17, -18.2], [21, -18.8],
 ];
+const foregroundPorterIndex = 10;
 
 function setTrackPose(track, time, progress, pose) {
   const left = track.min + track.radius;
@@ -303,6 +304,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
   const tint = new Color();
   let density = 'sparse';
   let technique = 'batched';
+  let compositionRefinement = false;
   let dirty = true;
   let visibleCount = 0;
   let visibleRegional = 0;
@@ -328,6 +330,12 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       dirty = true;
     }
     return true;
+  }
+
+  function setCompositionRefinement(enabled) {
+    if (compositionRefinement === enabled) return;
+    compositionRefinement = enabled;
+    dirty = true;
   }
 
   function update(time, camera, quality = 'review') {
@@ -359,7 +367,10 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
           || camera.position.x < track.min - farDistance || camera.position.x > track.max + farDistance
           || Math.abs(camera.position.z - track.center) > farDistance + track.radius) continue;
       } else if (index >= count) continue;
-      if (track) setTrackPose(track, time, actor.progress, pose);
+      if (track) {
+        const offset = compositionRefinement && index === foregroundPorterIndex ? .5 : 0;
+        setTrackPose(track, time, actor.progress + offset, pose);
+      }
       else {
         [pose.x, pose.z] = site;
         pose.heading = pose.z > 0 ? Math.PI : 0;
@@ -406,5 +417,5 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       configuredRegional: regionalTracks.reduce((total, track) => total + Math.ceil(track.count * counts[density] / counts.medium), 0) };
   }
 
-  return { group, setDensity, setTechnique, update, state };
+  return { group, setDensity, setTechnique, setCompositionRefinement, update, state };
 }
