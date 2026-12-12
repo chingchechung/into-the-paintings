@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { archMeshClearance, bridgeDimensions, deckHeight } from '../../src/worlds/qingming-riverside/bridge-prototype.js';
 import { timberBridge, timberHeight } from '../../src/worlds/qingming-riverside/handscroll-layout.js';
 import { prototypeBoatClearance } from '../../src/worlds/qingming-riverside/river-prototype.js';
+import { cameraCandidates, recommendedPrototype } from '../../src/worlds/qingming-riverside/visual-prototype.js';
 
 const worldId = 'qingming-riverside';
 const round = (value) => Number(value.toFixed(5));
@@ -316,6 +317,7 @@ export function prepareInventory(layout) {
     dimensionBasis: 'Rounded working proxy asset envelopes. The quantities represent proposed initial installs, including current variants. Architecture dimensions express project choices.' +
       ' Placement pivots and explicitly noted structural extents can differ from walking-support rectangles. Current owned and neighboring collider IDs describe integration checks.',
     localCoordinateSystem,
+    canonicalComposition: { ...recommendedPrototype, ...cameraCandidates[recommendedPrototype.camera] },
     assetClasses: entries,
   };
 }

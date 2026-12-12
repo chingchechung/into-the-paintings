@@ -10,6 +10,8 @@ The version 1 inventory covers twenty asset classes for `qingming-riverside`. Cu
 
 `currentWorldPlacement` identifies existing proxy variants and their candidate asset transforms. `expectedInitialInstanceCount` is the proposed installed count across those named sites. A city-wall register entry represents the combined span, with two proposed flanks. The inventory distinguishes the load-bearing ground or water datum from the vertical extent of rails, foundations and roofs. [Authoring conventions](asset-conventions.md) · [Asset QA](asset-validation.md)
 
+`canonicalComposition` records the instructor-selected C2 Refined settings and grounded pose directly from the Qingming runtime. Use it for production review at both 1250 × 1000 and 1920 × 1080. The established proxy footprints and budgets remain the starting constraints. [Canonical reference](../../phase-11c-canonical-composition.md) · [Gate 11C acceptance](../../phase-11c-instructor-review.md#教師驗收紀錄)
+
 Regenerate from the current runtime in a fresh ignored output directory to preserve the accepted Phase 11B records.
 
 ```powershell

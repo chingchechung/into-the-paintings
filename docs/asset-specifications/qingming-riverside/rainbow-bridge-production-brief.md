@@ -27,7 +27,9 @@ Propose LOD0 with the main modeled bands, rail silhouettes and larger paving blo
 
 ## Phase 12A acceptance checklist
 
-- [ ] Compare actual static runtime frames at accepted C2 and the instructor-selected option if one has been approved. Check both 1250 × 1000 and 1920 × 1080, with L2 / Water B, Medium Batched and the same fixed time.
+The instructor selected **C2 Refined — Lower Framing** as the working view for Phase 12A. Use eye position `[-22.6, 4.521079, 23.4]` m on `near-bank`, target `[0.2, 2.35, 1.4]` m, 50° vertical FOV, L2, Water B, Medium Batched and a fixed environment time of 6 s. Retain the reviewed porter phase, two background roof masses and four foliage groups in the paired frames. [Runtime reference](../../evidence/phase-11c/refinement/README.md)
+
+- [ ] Compare actual static runtime frames of the proxy and replacement at C2 Refined in both 1250 × 1000 and 1920 × 1080 with the same lighting, water, time and population. Include Blender-to-GLB placement and capture receipts.
 - [ ] Look from both banks, from the cargo channel and from the bridge crown. Check the outlines, arch bands, approach slopes, rails and paving at appropriate viewing distances.
 - [ ] Walk from bank to bank both ways with normal and Shift movement. Verify rail boundaries, clear aisle, unchanged temporary question access and canonical return with retained progress.
 - [ ] Compare the visible deck against the accepted support at the approach, span and crown sample points. Verify the moving boat and its low rig cross the opening without collision. Run the replacement clearance probes and report asset and texture costs on target browsers.

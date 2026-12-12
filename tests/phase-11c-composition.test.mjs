@@ -14,9 +14,9 @@ import { createRiversideLandscape, groundY } from '../src/worlds/qingming-rivers
 import { createPopulationPrototype } from '../src/worlds/qingming-riverside/population-prototype.js';
 import { cameraCandidates, recommendedPrototype } from '../src/worlds/qingming-riverside/visual-prototype.js';
 
-test('accepted C2 remains the default and both C2 compositions have a walkable departure', async () => {
+test('accepted C2 Refined is the default and both C2 compositions have a walkable departure', async () => {
   const baseline = JSON.parse(await readFile(new URL('../docs/evidence/phase-11b/world-layout.json', import.meta.url)));
-  assert.equal(recommendedPrototype.camera, 'c2');
+  assert.equal(recommendedPrototype.camera, 'c2-refined');
   assert.equal(recommendedPrototype.fov, baseline.canonicalCamera.fov);
   const { id, fov, position, yaw, pitch, supportId } = baseline.canonicalCamera;
   assert.equal(id, 'c2');

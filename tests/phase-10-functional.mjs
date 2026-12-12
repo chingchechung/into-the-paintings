@@ -26,7 +26,7 @@ const settings = (page) => page.locator('#settings > summary');
 const ready = (page) => page.locator('#stage[data-ready="true"]:not([inert])').waitFor();
 const close = (actual, expected, message) => assert(Math.abs(actual - expected) < 1e-6, message);
 const selectedDefaults = {
-  camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
+  camera: 'c2-refined', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
 };
 assert.deepEqual(recommendedPrototype, selectedDefaults);
 
@@ -76,7 +76,7 @@ function assertSelectedDefaults(frame, quality, actualWater) {
   for (const [name, value] of Object.entries(selectedDefaults)) {
     assert.equal(frame.prototype[name], value, name);
   }
-  assertPose(frame.pose, cameraCandidates.c2);
+  assertPose(frame.pose, cameraCandidates[selectedDefaults.camera]);
   assert.equal(frame.fov, 50);
   assert.equal(frame.quality, quality);
   assert.equal(frame.population.count, 40);

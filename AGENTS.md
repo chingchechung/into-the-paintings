@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 11C QINGMING SPATIAL REFINEMENT.** The instructor passed all 14 Gate 11B checks and accepted the 840.344 m six-region route as the production foundation. Start `feature/phase-11c-qingming-spatial-refinement` from verified PR #13 merge `cab66cfba428698950a6d8e4f2d4c1c7aa39c354`. Refine local proxy placement and boundaries, compare a review-only Rainbow Bridge composition, measure frame pacing and prepare Blender asset specifications. Protect the existing C2 default, L2, Water B, route, supports, Starry Night and coursework contract. Submit a draft PR and stop for Gate 11C review. Production modeling, release and deployment require separate authorization. [Gate 11B acceptance](docs/phase-11b-instructor-review.md#教師驗收紀錄) · [Gate 11C review](docs/phase-11c-instructor-review.md)
+**CURRENT SCOPE — GATE 11C CLOSEOUT.** On 2026-12-12 (Asia/Taipei), the instructor passed all 12 Gate 11C checks on `0cd1cb6c5fa76212d82a32174eea4c319421106b` and selected C2 Refined. Activate the full selected composition in `feature/phase-11c-qingming-spatial-refinement`, verify both entry modes, update existing PR #14 and stop for independent final review. Protect the 840.344 m world, support graph, L2, Water B, frame scheduling, Starry Night and shared coursework. Phase 12A requires the PR #14 merge and separate implementation instructions. [Gate 11C record](docs/phase-11c-instructor-review.md#教師驗收紀錄)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -122,7 +122,7 @@ At the end of each authorized work package, report:
 
 ## 10. Gate 11C checklist
 
-- Compare the accepted and candidate camera in the real world. Verify the accepted route, supports, bridges, gate, side streets, pool and education after local refinements.
-- Record separate callback and render timing, matched reflection and population costs, sustained-session measurements and Starry Night and multi-world results. Preserve research sources and private coursework.
-- Deliver asset specifications and a Rainbow Bridge production brief for instructor review. Push only the Phase 11C branch and open a draft PR to `main`. [Instructor checks](docs/phase-11c-instructor-review.md)
+- Verify C2 Refined in ordinary and review modes, including backdrop, porter, comparison reset and grounded departures. Preserve Original C2 in the engineering comparison.
+- Verify the shared workflows and Starry Night. Save refinement captures and timing receipts separately from the accepted Phase 11C evidence and archive.
+- Update the accepted asset specifications and Rainbow Bridge brief. Push to the existing Phase 11C branch and update PR #14 for independent final review. [Instructor checks](docs/phase-11c-instructor-review.md)
 

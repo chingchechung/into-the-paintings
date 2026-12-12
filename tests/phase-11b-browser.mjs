@@ -340,8 +340,12 @@ async function captures(page, browser) {
       if (hideInterface) await activePage.evaluate(() => window.__skyReview.setCapture(false));
     }
   }
+  // The archived Phase 11B comparisons use Original C2.
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
   await shot('r2b-canonical-expanded');
-  const expanded = await openReview(page, site.url + query + '&frame=painting');
+  await openReview(page, site.url + query + '&frame=painting');
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
+  const expanded = await state(page);
   await shot('r2b-canonical-fixed-expanded', page, true);
   if (options.baseline) {
     const baseline = await serveSite({ port: 0, root: options.baseline, mount, quiet: true });
@@ -358,6 +362,7 @@ async function captures(page, browser) {
     }
   }
   await openReview(page);
+  await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
   for (const [id, position, target] of views) {
     if (walkingViews.has(id)) {
       const [x, z, support, points] = walkingViews.get(id);
@@ -421,13 +426,16 @@ async function phase11cComparison(page, browser) {
       const args = query + (fixed ? '&frame=painting' : '');
       const suffix = fixed ? '1250x1000' : '1920x1080';
       await openReview(original, baseline.url + args);
-      const defaultState = await openReview(page, site.url + args);
-      assert.deepEqual(defaultState.pose, (await state(original)).pose);
+      await openReview(page, site.url + args);
+      // Keep the first Phase 11C comparison reproducible after the default changes.
+      await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2' }));
+      const originalC2 = await state(page);
+      assert.deepEqual(originalC2.pose, (await state(original)).pose);
       await record(original, 'c2-accepted-' + suffix, { canvasOnly: true });
       await record(page, 'c2-default-' + suffix, { canvasOnly: true });
       await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2-refined' }));
       await record(page, 'c2-refined-' + suffix, { canvasOnly: true });
-      assert.notDeepEqual((await state(page)).pose, defaultState.pose);
+      assert.notDeepEqual((await state(page)).pose, originalC2.pose);
     }
     for (const [active, name] of [[original, 'accepted'], [page, 'refined']]) {
       const before = await state(active);

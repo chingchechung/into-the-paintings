@@ -38,7 +38,7 @@ export const cameraCandidates = Object.freeze({
 });
 
 export const recommendedPrototype = Object.freeze({
-  camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
+  camera: 'c2-refined', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
 });
 const reviewOptions = {
   camera: ['c1', 'c2', 'c3', 'c2-refined'], fov: [44, 50, 56], style: ['l1', 'l2'],
@@ -174,8 +174,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   let firstRender;
   let manualCamera = false;
   const reviewFields = new Map();
-  const compositionBackdrop = review ? createCompositionBackdrop() : null;
-  if (compositionBackdrop) landscape.group.add(compositionBackdrop);
+  const compositionBackdrop = createCompositionBackdrop();
+  landscape.group.add(compositionBackdrop);
 
   function setPlayerPose(pose, requireGround) {
     const [x, y, z] = pose.position;
@@ -233,7 +233,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     if (reviewOptions.camera.includes(values.camera) || reviewOptions.fov.includes(values.fov)) {
       const refined = requested.camera === 'c2-refined';
       population.setCompositionRefinement(refined);
-      if (compositionBackdrop) compositionBackdrop.visible = refined;
+      compositionBackdrop.visible = refined;
       restore();
     }
   }
