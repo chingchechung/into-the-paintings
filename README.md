@@ -40,6 +40,10 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## Review the Phase 12A.1 Rainbow Bridge samples
+
+The separate review gallery compares two stonework, two paving and two railing treatments, plus a bridge-to-bank approach. A second view compares the central masonry under the same C2 Refined camera and Water B. The ordinary site continues to use the accepted greybox. Follow the Blender and static review commands to generate the sample files, then open the gallery. [Workflow](docs/phase-12a-blender-workflow.md) · [Review gallery](http://localhost:8080/review/phase-12a/rainbow-bridge.html) · [Screenshots and checks](docs/evidence/phase-12a/samples/README.md) · [Instructor checklist](docs/phase-12a-sample-instructor-review.md)
+
 ## Local geographic research data
 
 The preserved offline source is `research-data/IGN/RGE_ALTI/original-dem.bil`. Move the local `research-data/` directory with the checkout if you plan to regenerate geographic evidence. Git and the static build exclude it. The website uses the tracked derived profile. With Python on PATH and the preserved raster available, run `python scripts/geography/derive_alpilles.py --check`. After building, `npm.cmd run test:geography` verifies the data, derivation and exclusions. [Source and reproduction](docs/phase-2-geographic-data.md)

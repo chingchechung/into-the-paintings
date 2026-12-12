@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>虹橋樣品比較 · 走進名畫</title>
+  <link rel="stylesheet" href="./rainbow-bridge.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+  <header>
+    <a href="./rainbow-bridge.html" class="project">走進名畫</a>
+    <h1>虹橋樣品比較</h1>
+    <span class="phase">Phase 12A.1</span>
+  </header>
+  <main>
+    <aside aria-label="樣品與視角控制">
+      <label for="family">樣品類別</label>
+      <select id="family">
+        <option value="masonry">石砌與單孔拱</option>
+        <option value="paving">橋面石鋪</option>
+        <option value="railing">木欄杆</option>
+        <option value="approach">登橋坡道與橋臺</option>
+      </select>
+      <fieldset id="variants"><legend>款式</legend></fieldset>
+      <label for="view">視角</label>
+      <select id="view"></select>
+      <label for="quality">畫質</label>
+      <select id="quality"><option value="review">Review · Water B</option><option value="low">Low · Water A</option></select>
+      <p class="hint">拖曳旋轉，滾輪縮放。</p>
+      <nav aria-label="虹橋原畫比較">
+        <h2>C2 Refined 原畫</h2>
+        <a href="./context/index.html?painting=qingming-riverside&review=1&environment-motion=off&frame=painting">既有虹橋</a>
+        <a href="./context/index.html?painting=qingming-riverside&review=1&environment-motion=off&frame=painting&bridge-sample=m1">M1 局部替換</a>
+        <a href="./context/index.html?painting=qingming-riverside&review=1&environment-motion=off&frame=painting&bridge-sample=m2">M2 局部替換</a>
+      </nav>
+    </aside>
+    <section aria-label="樣品 3D 預覽" id="preview">
+      <canvas id="sample-canvas" aria-label="虹橋模型檢視"></canvas>
+      <div id="sample-caption"><strong id="sample-name"></strong><span id="sample-status" role="status"></span></div>
+    </section>
+  </main>
+  <script type="module" src="./rainbow-bridge-preview.js"></script>
+</body>
+</html>
