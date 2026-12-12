@@ -1,0 +1,5934 @@
+{
+  "phase": "11B",
+  "units": "metres",
+  "source": "Live Qingming runtime modules, without browser rendering",
+  "traceMethod": "Centered polyline followed with the production layered solver in steps of at most 0.09 m; these are geometric checks. Browser traversal evidence is separate.",
+  "bounds": {
+    "minX": -261,
+    "maxX": 490,
+    "minZ": -51,
+    "maxZ": 70
+  },
+  "scaleCandidates": [
+    {
+      "nominalM": 620,
+      "uninterruptedWalkSeconds": 163.1579,
+      "uninterruptedSprintSeconds": 108.7719
+    },
+    {
+      "nominalM": 840,
+      "uninterruptedWalkSeconds": 221.0526,
+      "uninterruptedSprintSeconds": 147.3684
+    },
+    {
+      "nominalM": 1100,
+      "uninterruptedWalkSeconds": 289.4737,
+      "uninterruptedSprintSeconds": 192.9825
+    }
+  ],
+  "primaryPlanLengthM": 840.3436,
+  "continuousCenterlineForward": {
+    "followed": true,
+    "length3dM": 843.1307,
+    "planDistanceReachedM": 840.3436,
+    "ascentM": 11.0344,
+    "descentM": 9.4344,
+    "maximumSampleGrade": 0.3923,
+    "supportId": "garden-terrace",
+    "footY": 2.8,
+    "eyeY": 4.46,
+    "eyeHeight": 1.66,
+    "bodyHeight": 1.8,
+    "grade": 0,
+    "transitions": [],
+    "lastRejection": null,
+    "rejectedSteps": 0,
+    "transitionCount": 16,
+    "supportRuns": [
+      {
+        "stationM": 0,
+        "position": [
+          -257,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 39.0719,
+        "position": [
+          -217.9281,
+          1.2,
+          24
+        ],
+        "supportId": "rural-crossing"
+      },
+      {
+        "stationM": 45.0897,
+        "position": [
+          -211.9103,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 260.3997,
+        "position": [
+          0,
+          1.2008,
+          20.9438
+        ],
+        "supportId": "near-approach"
+      },
+      {
+        "stationM": 268.3997,
+        "position": [
+          0,
+          2.8868,
+          12.9438
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 294.3773,
+        "position": [
+          0,
+          2.8539,
+          -13.0337
+        ],
+        "supportId": "far-approach"
+      },
+      {
+        "stationM": 302.3773,
+        "position": [
+          0,
+          1.2,
+          -21.0337
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 398.4331,
+        "position": [
+          93.0896,
+          1.2,
+          -24
+        ],
+        "supportId": "gate-crossing"
+      },
+      {
+        "stationM": 404.4331,
+        "position": [
+          99.0896,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 628.3997,
+        "position": [
+          320,
+          1.219,
+          -20.9438
+        ],
+        "supportId": "timber-far-ramp"
+      },
+      {
+        "stationM": 636.3997,
+        "position": [
+          320,
+          3.9,
+          -12.9438
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 662.3773,
+        "position": [
+          320,
+          3.8886,
+          13.0337
+        ],
+        "supportId": "timber-near-ramp"
+      },
+      {
+        "stationM": 670.3773,
+        "position": [
+          320,
+          1.2,
+          21.0337
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 697.4277,
+        "position": [
+          344.0841,
+          1.2,
+          24
+        ],
+        "supportId": "waterfront-crossing"
+      },
+      {
+        "stationM": 701.3818,
+        "position": [
+          348.0382,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 817.4336,
+        "position": [
+          464.09,
+          1.216,
+          24
+        ],
+        "supportId": "garden-ramp"
+      },
+      {
+        "stationM": 826.4333,
+        "position": [
+          473.0897,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      }
+    ],
+    "samples": [
+      {
+        "stationM": 0,
+        "position": [
+          -257,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 10.0599,
+        "position": [
+          -246.9401,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 20.1198,
+        "position": [
+          -236.8802,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 30.1796,
+        "position": [
+          -226.8204,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 40.2395,
+        "position": [
+          -216.7605,
+          1.2,
+          24
+        ],
+        "supportId": "rural-crossing"
+      },
+      {
+        "stationM": 50.2915,
+        "position": [
+          -206.7085,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 60.3363,
+        "position": [
+          -196.6637,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 70.3933,
+        "position": [
+          -186.6067,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 80.4607,
+        "position": [
+          -176.5393,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 90.5281,
+        "position": [
+          -166.4719,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 100.5955,
+        "position": [
+          -156.4045,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 110.6629,
+        "position": [
+          -146.3371,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 120.7303,
+        "position": [
+          -136.2697,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 130.7978,
+        "position": [
+          -126.2022,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 140.8652,
+        "position": [
+          -116.1348,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 150.9377,
+        "position": [
+          -106.0623,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 161.0138,
+        "position": [
+          -95.9862,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 171.0899,
+        "position": [
+          -85.9101,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 181.164,
+        "position": [
+          -75.836,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 191.2381,
+        "position": [
+          -65.7619,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 201.3122,
+        "position": [
+          -55.6878,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 211.3638,
+        "position": [
+          -45.8209,
+          1.2,
+          22.5
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 221.3936,
+        "position": [
+          -35.791,
+          1.234,
+          22.5
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 231.4236,
+        "position": [
+          -25.92,
+          2.5307,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 241.5036,
+        "position": [
+          -15.84,
+          1.9156,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 251.5836,
+        "position": [
+          -5.76,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 261.6582,
+        "position": [
+          0,
+          1.2523,
+          19.6854
+        ],
+        "supportId": "near-approach"
+      },
+      {
+        "stationM": 271.7256,
+        "position": [
+          0,
+          4.1703,
+          9.618
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 281.793,
+        "position": [
+          0,
+          6.4385,
+          -0.4494
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 291.8604,
+        "position": [
+          0,
+          3.8184,
+          -10.5169
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 301.9278,
+        "position": [
+          0,
+          1.2061,
+          -20.5843
+        ],
+        "supportId": "far-approach"
+      },
+      {
+        "stationM": 312.001,
+        "position": [
+          6.6574,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 322.0771,
+        "position": [
+          16.7336,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 332.1533,
+        "position": [
+          26.8097,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 342.2294,
+        "position": [
+          36.8858,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 352.3055,
+        "position": [
+          46.9619,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 362.3806,
+        "position": [
+          57.037,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 372.4547,
+        "position": [
+          67.1111,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 382.5288,
+        "position": [
+          77.1852,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 392.6,
+        "position": [
+          87.2564,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 402.6421,
+        "position": [
+          97.2985,
+          1.2,
+          -24
+        ],
+        "supportId": "gate-crossing"
+      },
+      {
+        "stationM": 412.6719,
+        "position": [
+          107.3284,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 422.7233,
+        "position": [
+          117.3797,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 432.787,
+        "position": [
+          127.4435,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 442.8508,
+        "position": [
+          137.5072,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 452.922,
+        "position": [
+          147.5784,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 462.9991,
+        "position": [
+          157.6555,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 473.0762,
+        "position": [
+          167.7326,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 483.1536,
+        "position": [
+          177.81,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 493.2336,
+        "position": [
+          187.89,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 503.3136,
+        "position": [
+          197.97,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 513.3936,
+        "position": [
+          208.05,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 523.4736,
+        "position": [
+          218.13,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 533.5536,
+        "position": [
+          228.21,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 543.6265,
+        "position": [
+          238.2829,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 553.6966,
+        "position": [
+          248.3531,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 563.7668,
+        "position": [
+          258.4232,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 573.837,
+        "position": [
+          268.4934,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 583.9054,
+        "position": [
+          278.5618,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 593.9728,
+        "position": [
+          288.6292,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 604.0402,
+        "position": [
+          298.6966,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 614.1076,
+        "position": [
+          308.764,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 624.175,
+        "position": [
+          318.8315,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 634.2424,
+        "position": [
+          320,
+          3.1909,
+          -15.1011
+        ],
+        "supportId": "timber-far-ramp"
+      },
+      {
+        "stationM": 644.3099,
+        "position": [
+          320,
+          3.9,
+          -5.0337
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 654.3773,
+        "position": [
+          320,
+          3.9,
+          5.0337
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 664.4447,
+        "position": [
+          320,
+          3.1909,
+          15.1011
+        ],
+        "supportId": "timber-near-ramp"
+      },
+      {
+        "stationM": 674.5118,
+        "position": [
+          321.1683,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 684.5768,
+        "position": [
+          331.2333,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 694.6418,
+        "position": [
+          341.2983,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 704.7069,
+        "position": [
+          351.3633,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 714.7719,
+        "position": [
+          361.4283,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 724.8247,
+        "position": [
+          371.4811,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 734.8624,
+        "position": [
+          381.5189,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 744.9225,
+        "position": [
+          391.5789,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 755.0006,
+        "position": [
+          401.657,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 765.0787,
+        "position": [
+          411.7351,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 775.1568,
+        "position": [
+          421.8132,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 785.2349,
+        "position": [
+          431.8913,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 795.3112,
+        "position": [
+          441.9676,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 805.3831,
+        "position": [
+          452.0396,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 815.4551,
+        "position": [
+          462.1115,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 825.5336,
+        "position": [
+          472.19,
+          2.656,
+          24
+        ],
+        "supportId": "garden-ramp"
+      },
+      {
+        "stationM": 835.5872,
+        "position": [
+          482.2436,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      },
+      {
+        "stationM": 840.3436,
+        "position": [
+          487,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      }
+    ]
+  },
+  "continuousCenterlineReverse": {
+    "followed": true,
+    "length3dM": 843.1307,
+    "planDistanceReachedM": 840.3436,
+    "ascentM": 9.4344,
+    "descentM": 11.0344,
+    "maximumSampleGrade": 0.3923,
+    "supportId": "rural-bank",
+    "footY": 1.2,
+    "eyeY": 2.86,
+    "eyeHeight": 1.66,
+    "bodyHeight": 1.8,
+    "grade": 0,
+    "transitions": [],
+    "lastRejection": null,
+    "rejectedSteps": 0,
+    "transitionCount": 16,
+    "supportRuns": [
+      {
+        "stationM": 0,
+        "position": [
+          487,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      },
+      {
+        "stationM": 14.09,
+        "position": [
+          472.91,
+          2.784,
+          24
+        ],
+        "supportId": "garden-ramp"
+      },
+      {
+        "stationM": 23.0899,
+        "position": [
+          463.9101,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 139.0516,
+        "position": [
+          347.9484,
+          1.2,
+          24
+        ],
+        "supportId": "waterfront-crossing"
+      },
+      {
+        "stationM": 143.0057,
+        "position": [
+          343.9943,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 170.0562,
+        "position": [
+          320,
+          1.219,
+          20.9438
+        ],
+        "supportId": "timber-near-ramp"
+      },
+      {
+        "stationM": 178.0562,
+        "position": [
+          320,
+          3.9,
+          12.9438
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 204.0337,
+        "position": [
+          320,
+          3.8886,
+          -13.0337
+        ],
+        "supportId": "timber-far-ramp"
+      },
+      {
+        "stationM": 212.0337,
+        "position": [
+          320,
+          1.2,
+          -21.0337
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 436.0896,
+        "position": [
+          98.9104,
+          1.2,
+          -24
+        ],
+        "supportId": "gate-crossing"
+      },
+      {
+        "stationM": 442.0897,
+        "position": [
+          92.9103,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 538.0562,
+        "position": [
+          0,
+          1.2008,
+          -20.9438
+        ],
+        "supportId": "far-approach"
+      },
+      {
+        "stationM": 546.0562,
+        "position": [
+          0,
+          2.8868,
+          -12.9438
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 572.0337,
+        "position": [
+          0,
+          2.8539,
+          13.0337
+        ],
+        "supportId": "near-approach"
+      },
+      {
+        "stationM": 580.0337,
+        "position": [
+          0,
+          1.2,
+          21.0337
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 795.4334,
+        "position": [
+          -212.0898,
+          1.2,
+          24
+        ],
+        "supportId": "rural-crossing"
+      },
+      {
+        "stationM": 801.3615,
+        "position": [
+          -218.018,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      }
+    ],
+    "samples": [
+      {
+        "stationM": 0,
+        "position": [
+          487,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      },
+      {
+        "stationM": 10.0513,
+        "position": [
+          476.9487,
+          2.8,
+          24
+        ],
+        "supportId": "garden-terrace"
+      },
+      {
+        "stationM": 20.12,
+        "position": [
+          466.88,
+          1.712,
+          24
+        ],
+        "supportId": "garden-ramp"
+      },
+      {
+        "stationM": 30.1942,
+        "position": [
+          456.8058,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 40.2662,
+        "position": [
+          446.7338,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 50.3396,
+        "position": [
+          436.6604,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 60.4177,
+        "position": [
+          426.5823,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 70.4958,
+        "position": [
+          416.5042,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 80.5739,
+        "position": [
+          406.4261,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 90.652,
+        "position": [
+          396.348,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 100.7301,
+        "position": [
+          386.2699,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 110.7689,
+        "position": [
+          376.2311,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 120.8088,
+        "position": [
+          366.1912,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 130.8738,
+        "position": [
+          356.1262,
+          1.2,
+          24
+        ],
+        "supportId": "garden-bank"
+      },
+      {
+        "stationM": 140.9388,
+        "position": [
+          346.0612,
+          1.2,
+          24
+        ],
+        "supportId": "waterfront-crossing"
+      },
+      {
+        "stationM": 151.0038,
+        "position": [
+          335.9962,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 161.0688,
+        "position": [
+          325.9312,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 171.1348,
+        "position": [
+          320,
+          1.583,
+          19.8652
+        ],
+        "supportId": "timber-near-ramp"
+      },
+      {
+        "stationM": 181.2022,
+        "position": [
+          320,
+          3.9,
+          9.7978
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 191.2697,
+        "position": [
+          320,
+          3.9,
+          -0.2697
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 201.3371,
+        "position": [
+          320,
+          3.9,
+          -10.3371
+        ],
+        "supportId": "timber-deck"
+      },
+      {
+        "stationM": 211.4045,
+        "position": [
+          320,
+          1.401,
+          -20.4045
+        ],
+        "supportId": "timber-far-ramp"
+      },
+      {
+        "stationM": 221.4719,
+        "position": [
+          313.5281,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 231.5393,
+        "position": [
+          303.4607,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 241.6067,
+        "position": [
+          293.3933,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 251.6742,
+        "position": [
+          283.3258,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 261.7416,
+        "position": [
+          273.2584,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 271.8114,
+        "position": [
+          263.1886,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 281.8816,
+        "position": [
+          253.1184,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 291.9518,
+        "position": [
+          243.0482,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 302.0219,
+        "position": [
+          232.9781,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 312.1,
+        "position": [
+          222.9,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 322.18,
+        "position": [
+          212.82,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 332.26,
+        "position": [
+          202.74,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 342.34,
+        "position": [
+          192.66,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 352.42,
+        "position": [
+          182.58,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 362.4987,
+        "position": [
+          172.5013,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 372.5758,
+        "position": [
+          162.4242,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 382.653,
+        "position": [
+          152.347,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 392.7301,
+        "position": [
+          142.2699,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 402.7942,
+        "position": [
+          132.2058,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 412.858,
+        "position": [
+          122.142,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 422.9217,
+        "position": [
+          112.0783,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 432.9552,
+        "position": [
+          102.0448,
+          1.2,
+          -24
+        ],
+        "supportId": "city-bank"
+      },
+      {
+        "stationM": 442.9872,
+        "position": [
+          92.0128,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 453.0476,
+        "position": [
+          81.9524,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 463.1217,
+        "position": [
+          71.8783,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 473.1958,
+        "position": [
+          61.8042,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 483.2699,
+        "position": [
+          51.7301,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 493.346,
+        "position": [
+          41.654,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 503.4221,
+        "position": [
+          31.5779,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 513.4983,
+        "position": [
+          21.5017,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 523.5744,
+        "position": [
+          11.4256,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 533.6505,
+        "position": [
+          1.3495,
+          1.2,
+          -24
+        ],
+        "supportId": "far-bank"
+      },
+      {
+        "stationM": 543.7191,
+        "position": [
+          0,
+          2.1047,
+          -15.2809
+        ],
+        "supportId": "far-approach"
+      },
+      {
+        "stationM": 553.7865,
+        "position": [
+          0,
+          5.689,
+          -5.2135
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 563.8539,
+        "position": [
+          0,
+          5.7858,
+          4.8539
+        ],
+        "supportId": "bridge-deck"
+      },
+      {
+        "stationM": 573.9213,
+        "position": [
+          0,
+          2.2132,
+          14.9213
+        ],
+        "supportId": "near-approach"
+      },
+      {
+        "stationM": 583.99,
+        "position": [
+          -0.99,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 594.07,
+        "position": [
+          -11.07,
+          1.2786,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 604.15,
+        "position": [
+          -21.15,
+          2.6214,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 614.2059,
+        "position": [
+          -31.1125,
+          1.8536,
+          23.1187
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 624.2335,
+        "position": [
+          -41.0746,
+          1.2,
+          22.5
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 634.268,
+        "position": [
+          -50.9565,
+          1.2,
+          23.7391
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 644.3383,
+        "position": [
+          -60.9947,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 654.4124,
+        "position": [
+          -71.0688,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 664.4864,
+        "position": [
+          -81.1429,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 674.5616,
+        "position": [
+          -91.218,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 684.6377,
+        "position": [
+          -101.2941,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 694.7138,
+        "position": [
+          -111.3702,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 704.7818,
+        "position": [
+          -121.4382,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 714.8492,
+        "position": [
+          -131.5056,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 724.9166,
+        "position": [
+          -141.573,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 734.984,
+        "position": [
+          -151.6404,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 745.0514,
+        "position": [
+          -161.7079,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 755.1188,
+        "position": [
+          -171.7753,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 765.1863,
+        "position": [
+          -181.8427,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 775.2537,
+        "position": [
+          -191.9101,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 785.2987,
+        "position": [
+          -201.9552,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 795.3436,
+        "position": [
+          -212,
+          1.2,
+          24
+        ],
+        "supportId": "near-bank"
+      },
+      {
+        "stationM": 805.4034,
+        "position": [
+          -222.0599,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 815.4633,
+        "position": [
+          -232.1198,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 825.5232,
+        "position": [
+          -242.1796,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 835.5831,
+        "position": [
+          -252.2395,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      },
+      {
+        "stationM": 840.3436,
+        "position": [
+          -257,
+          1.2,
+          24
+        ],
+        "supportId": "rural-bank"
+      }
+    ]
+  },
+  "nominalToImplementedNote": "Station plans remain 840 m nominal. Calculated travel times assume continuous maximum horizontal speed and exclude observation stops. Road widths are authored path widths.",
+  "times": {
+    "walkMps": 3.8,
+    "sprintMps": 5.7,
+    "endpointToEndpoint": {
+      "uninterruptedWalkSeconds": 221.143,
+      "uninterruptedSprintSeconds": 147.4287
+    },
+    "canonicalProjectionToWest": {
+      "uninterruptedWalkSeconds": 61.6694,
+      "uninterruptedSprintSeconds": 41.1129
+    },
+    "canonicalProjectionToEast": {
+      "uninterruptedWalkSeconds": 159.4737,
+      "uninterruptedSprintSeconds": 106.3158
+    }
+  },
+  "citySideStreetDetour": {
+    "routeId": "city-side-street-loop",
+    "detourM": 121,
+    "replacedPrimaryM": 89,
+    "extraDistanceM": 32,
+    "uninterruptedWalkSeconds": 8.4211,
+    "uninterruptedSprintSeconds": 5.614
+  },
+  "walkingBody": {
+    "radiusM": 0.32,
+    "heightM": 1.8,
+    "maxGrade": 0.42,
+    "maxStepM": 0.1
+  },
+  "roads": [
+    {
+      "kind": "primary",
+      "id": "rural-road",
+      "region": "R1",
+      "width": 4.2,
+      "points": [
+        [
+          -257,
+          24
+        ],
+        [
+          -227,
+          24
+        ],
+        [
+          -212,
+          24
+        ],
+        [
+          -192,
+          24
+        ],
+        [
+          -152,
+          24
+        ]
+      ],
+      "planLengthM": 105,
+      "adjacentRoadIds": [
+        "settlement-road",
+        "field-loop",
+        "theater-loop"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 105,
+        "planDistanceReachedM": 105,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -257,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 39.0719,
+            "position": [
+              -217.9281,
+              1.2,
+              24
+            ],
+            "supportId": "rural-crossing"
+          },
+          {
+            "stationM": 45.0897,
+            "position": [
+              -211.9103,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -257,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 10.0599,
+            "position": [
+              -246.9401,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 20.1198,
+            "position": [
+              -236.8802,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 30.1796,
+            "position": [
+              -226.8204,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 40.2395,
+            "position": [
+              -216.7605,
+              1.2,
+              24
+            ],
+            "supportId": "rural-crossing"
+          },
+          {
+            "stationM": 50.2915,
+            "position": [
+              -206.7085,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.3363,
+            "position": [
+              -196.6637,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 70.3933,
+            "position": [
+              -186.6067,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 80.4607,
+            "position": [
+              -176.5393,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 90.5281,
+            "position": [
+              -166.4719,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 100.5955,
+            "position": [
+              -156.4045,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 105,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 105,
+        "planDistanceReachedM": 105,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "rural-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.0898,
+            "position": [
+              -212.0898,
+              1.2,
+              24
+            ],
+            "supportId": "rural-crossing"
+          },
+          {
+            "stationM": 66.018,
+            "position": [
+              -218.018,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              -162.0674,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.1348,
+            "position": [
+              -172.1348,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.2022,
+            "position": [
+              -182.2022,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.2691,
+            "position": [
+              -192.2691,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.3139,
+            "position": [
+              -202.3139,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.3593,
+            "position": [
+              -212.3593,
+              1.2,
+              24
+            ],
+            "supportId": "rural-crossing"
+          },
+          {
+            "stationM": 70.4192,
+            "position": [
+              -222.4192,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 80.479,
+            "position": [
+              -232.479,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 90.5389,
+            "position": [
+              -242.5389,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 100.5988,
+            "position": [
+              -252.5988,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 105,
+            "position": [
+              -257,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "primary",
+      "id": "settlement-road",
+      "region": "R2a",
+      "width": 5,
+      "points": [
+        [
+          -152,
+          24
+        ],
+        [
+          -112,
+          24
+        ],
+        [
+          -86,
+          24
+        ],
+        [
+          -52,
+          24
+        ]
+      ],
+      "planLengthM": 100,
+      "adjacentRoadIds": [
+        "rural-road",
+        "rainbow-market-route",
+        "landing-spur"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 100,
+        "planDistanceReachedM": 100,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              -141.9326,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.1348,
+            "position": [
+              -131.8652,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.2022,
+            "position": [
+              -121.7978,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.2699,
+            "position": [
+              -111.7301,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.346,
+            "position": [
+              -101.654,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.4221,
+            "position": [
+              -91.5779,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 70.4974,
+            "position": [
+              -81.5026,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 80.5714,
+            "position": [
+              -71.4286,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 90.6455,
+            "position": [
+              -61.3545,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 100,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 100,
+        "planDistanceReachedM": 100,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10.0741,
+            "position": [
+              -62.0741,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.1481,
+            "position": [
+              -72.1481,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.2222,
+            "position": [
+              -82.2222,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.2976,
+            "position": [
+              -92.2976,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.3737,
+            "position": [
+              -102.3737,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.4494,
+            "position": [
+              -112.4494,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 70.5169,
+            "position": [
+              -122.5169,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 80.5843,
+            "position": [
+              -132.5843,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 90.6517,
+            "position": [
+              -142.6517,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 100,
+            "position": [
+              -152,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "primary",
+      "id": "rainbow-market-route",
+      "region": "R2b",
+      "width": 3.6,
+      "points": [
+        [
+          -52,
+          24
+        ],
+        [
+          -46,
+          22.5
+        ],
+        [
+          -34,
+          22.5
+        ],
+        [
+          -27,
+          24
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          -24
+        ],
+        [
+          52,
+          -24
+        ]
+      ],
+      "planLengthM": 152.3436,
+      "adjacentRoadIds": [
+        "settlement-road",
+        "city-street"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 154.1074,
+        "planDistanceReachedM": 152.3436,
+        "ascentM": 6.7344,
+        "descentM": 6.7344,
+        "maximumSampleGrade": 0.3923,
+        "supportId": "far-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 4,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 55.3997,
+            "position": [
+              0,
+              1.2008,
+              20.9438
+            ],
+            "supportId": "near-approach"
+          },
+          {
+            "stationM": 63.3997,
+            "position": [
+              0,
+              2.8868,
+              12.9438
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 89.3773,
+            "position": [
+              0,
+              2.8539,
+              -13.0337
+            ],
+            "supportId": "far-approach"
+          },
+          {
+            "stationM": 97.3773,
+            "position": [
+              0,
+              1.2,
+              -21.0337
+            ],
+            "supportId": "far-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10.0354,
+            "position": [
+              -42.1493,
+              1.2,
+              22.5
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.0639,
+            "position": [
+              -32.1625,
+              1.6767,
+              22.8938
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.1136,
+            "position": [
+              -22.23,
+              2.6734,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.1936,
+            "position": [
+              -12.15,
+              1.3778,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.2736,
+            "position": [
+              -2.07,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 60.3436,
+            "position": [
+              0,
+              1.9007,
+              16
+            ],
+            "supportId": "near-approach"
+          },
+          {
+            "stationM": 70.411,
+            "position": [
+              0,
+              5.4805,
+              5.9326
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 80.4784,
+            "position": [
+              0,
+              5.962,
+              -4.1348
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 90.5458,
+            "position": [
+              0,
+              2.4453,
+              -14.2022
+            ],
+            "supportId": "far-approach"
+          },
+          {
+            "stationM": 100.6135,
+            "position": [
+              0.2699,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 110.6896,
+            "position": [
+              10.346,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 120.7657,
+            "position": [
+              20.4221,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 130.8418,
+            "position": [
+              30.4983,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 140.918,
+            "position": [
+              40.5744,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 150.9941,
+            "position": [
+              50.6505,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 152.3436,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 154.1074,
+        "planDistanceReachedM": 152.3436,
+        "ascentM": 6.7344,
+        "descentM": 6.7344,
+        "maximumSampleGrade": 0.3923,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 4,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 55.0562,
+            "position": [
+              0,
+              1.2008,
+              -20.9438
+            ],
+            "supportId": "far-approach"
+          },
+          {
+            "stationM": 63.0562,
+            "position": [
+              0,
+              2.8868,
+              -12.9438
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 89.0337,
+            "position": [
+              0,
+              2.8539,
+              13.0337
+            ],
+            "supportId": "near-approach"
+          },
+          {
+            "stationM": 97.0337,
+            "position": [
+              0,
+              1.2,
+              21.0337
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 10.0761,
+            "position": [
+              41.9239,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 20.1522,
+            "position": [
+              31.8478,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 30.2284,
+            "position": [
+              21.7716,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 40.3045,
+            "position": [
+              11.6955,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 50.3806,
+            "position": [
+              1.6194,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 60.4494,
+            "position": [
+              0,
+              2.0255,
+              -15.5506
+            ],
+            "supportId": "far-approach"
+          },
+          {
+            "stationM": 70.5169,
+            "position": [
+              0,
+              5.6128,
+              -5.4831
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 80.5843,
+            "position": [
+              0,
+              5.8531,
+              4.5843
+            ],
+            "supportId": "bridge-deck"
+          },
+          {
+            "stationM": 90.6517,
+            "position": [
+              0,
+              2.2984,
+              14.6517
+            ],
+            "supportId": "near-approach"
+          },
+          {
+            "stationM": 100.72,
+            "position": [
+              -0.72,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 110.8,
+            "position": [
+              -10.8,
+              1.2597,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 120.88,
+            "position": [
+              -20.88,
+              2.602,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 130.9374,
+            "position": [
+              -30.85,
+              1.898,
+              23.175
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 140.9649,
+            "position": [
+              -40.806,
+              1.2,
+              22.5
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 150.9991,
+            "position": [
+              -50.6957,
+              1.2,
+              23.6739
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 152.3436,
+            "position": [
+              -52,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "primary",
+      "id": "city-street",
+      "region": "R3",
+      "width": 5.4,
+      "points": [
+        [
+          52,
+          -24
+        ],
+        [
+          86,
+          -24
+        ],
+        [
+          93,
+          -24
+        ],
+        [
+          99,
+          -24
+        ],
+        [
+          111,
+          -24
+        ],
+        [
+          142,
+          -24
+        ],
+        [
+          177,
+          -24
+        ],
+        [
+          231,
+          -24
+        ],
+        [
+          272,
+          -24
+        ]
+      ],
+      "planLengthM": 220,
+      "adjacentRoadIds": [
+        "rainbow-market-route",
+        "timber-waterfront-route",
+        "city-side-street-loop"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 220,
+        "planDistanceReachedM": 220,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "city-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 41.0896,
+            "position": [
+              93.0896,
+              1.2,
+              -24
+            ],
+            "supportId": "gate-crossing"
+          },
+          {
+            "stationM": 47.0896,
+            "position": [
+              99.0896,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 10.0741,
+            "position": [
+              62.0741,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 20.1481,
+            "position": [
+              72.1481,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 30.2222,
+            "position": [
+              82.2222,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 40.2821,
+            "position": [
+              92.2821,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 50.3134,
+            "position": [
+              102.3134,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 60.3478,
+            "position": [
+              112.3478,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 70.4116,
+            "position": [
+              122.4116,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 80.4754,
+            "position": [
+              132.4754,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 90.5398,
+            "position": [
+              142.5398,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 100.617,
+            "position": [
+              152.617,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 110.6941,
+            "position": [
+              162.6941,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 120.7712,
+            "position": [
+              172.7712,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 130.85,
+            "position": [
+              182.85,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 140.93,
+            "position": [
+              192.93,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 151.01,
+            "position": [
+              203.01,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 161.09,
+            "position": [
+              213.09,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 171.17,
+            "position": [
+              223.17,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 181.2478,
+            "position": [
+              233.2478,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 191.318,
+            "position": [
+              243.318,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 201.3882,
+            "position": [
+              253.3882,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 211.4583,
+            "position": [
+              263.4583,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 220,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 220,
+        "planDistanceReachedM": 220,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "far-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 173.0896,
+            "position": [
+              98.9104,
+              1.2,
+              -24
+            ],
+            "supportId": "gate-crossing"
+          },
+          {
+            "stationM": 179.0897,
+            "position": [
+              92.9103,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0702,
+            "position": [
+              261.9298,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 20.1404,
+            "position": [
+              251.8596,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 30.2105,
+            "position": [
+              241.7895,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 40.2807,
+            "position": [
+              231.7193,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 50.36,
+            "position": [
+              221.64,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 60.44,
+            "position": [
+              211.56,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 70.52,
+            "position": [
+              201.48,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 80.6,
+            "position": [
+              191.4,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 90.68,
+            "position": [
+              181.32,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 100.7584,
+            "position": [
+              171.2416,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 110.8355,
+            "position": [
+              161.1645,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 120.9126,
+            "position": [
+              151.0874,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 130.9884,
+            "position": [
+              141.0116,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 141.0522,
+            "position": [
+              130.9478,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 151.1159,
+            "position": [
+              120.8841,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 161.1791,
+            "position": [
+              110.8209,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 171.209,
+            "position": [
+              100.791,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 181.2436,
+            "position": [
+              90.7564,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 191.3069,
+            "position": [
+              80.6931,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 201.381,
+            "position": [
+              70.619,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 211.455,
+            "position": [
+              60.545,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          },
+          {
+            "stationM": 220,
+            "position": [
+              52,
+              1.2,
+              -24
+            ],
+            "supportId": "far-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "primary",
+      "id": "timber-waterfront-route",
+      "region": "R4",
+      "width": 4.4,
+      "points": [
+        [
+          272,
+          -24
+        ],
+        [
+          320,
+          -24
+        ],
+        [
+          320,
+          24
+        ],
+        [
+          367,
+          24
+        ]
+      ],
+      "planLengthM": 143,
+      "adjacentRoadIds": [
+        "city-street",
+        "jinming-promenade"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 143.8821,
+        "planDistanceReachedM": 143,
+        "ascentM": 2.7,
+        "descentM": 2.7,
+        "maximumSampleGrade": 0.3375,
+        "supportId": "garden-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 6,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 51.0562,
+            "position": [
+              320,
+              1.219,
+              -20.9438
+            ],
+            "supportId": "timber-far-ramp"
+          },
+          {
+            "stationM": 59.0562,
+            "position": [
+              320,
+              3.9,
+              -12.9438
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 85.0337,
+            "position": [
+              320,
+              3.8886,
+              13.0337
+            ],
+            "supportId": "timber-near-ramp"
+          },
+          {
+            "stationM": 93.0337,
+            "position": [
+              320,
+              1.2,
+              21.0337
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 120.0841,
+            "position": [
+              344.0841,
+              1.2,
+              24
+            ],
+            "supportId": "waterfront-crossing"
+          },
+          {
+            "stationM": 124.0382,
+            "position": [
+              348.0382,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              282.0674,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 20.1348,
+            "position": [
+              292.1348,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 30.2022,
+            "position": [
+              302.2022,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 40.2697,
+            "position": [
+              312.2697,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 50.3371,
+            "position": [
+              320,
+              1.2,
+              -21.6629
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 60.4045,
+            "position": [
+              320,
+              3.9,
+              -11.5955
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 70.4719,
+            "position": [
+              320,
+              3.9,
+              -1.5281
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 80.5393,
+            "position": [
+              320,
+              3.9,
+              8.5393
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 90.6067,
+            "position": [
+              320,
+              2.0077,
+              18.6067
+            ],
+            "supportId": "timber-near-ramp"
+          },
+          {
+            "stationM": 100.673,
+            "position": [
+              324.673,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 110.738,
+            "position": [
+              334.738,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 120.8031,
+            "position": [
+              344.8031,
+              1.2,
+              24
+            ],
+            "supportId": "waterfront-crossing"
+          },
+          {
+            "stationM": 130.8681,
+            "position": [
+              354.8681,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 140.9331,
+            "position": [
+              364.9331,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 143,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 143.8821,
+        "planDistanceReachedM": 143,
+        "ascentM": 2.7,
+        "descentM": 2.7,
+        "maximumSampleGrade": 0.3375,
+        "supportId": "city-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 6,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 19.0516,
+            "position": [
+              347.9484,
+              1.2,
+              24
+            ],
+            "supportId": "waterfront-crossing"
+          },
+          {
+            "stationM": 23.0057,
+            "position": [
+              343.9943,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.0562,
+            "position": [
+              320,
+              1.219,
+              20.9438
+            ],
+            "supportId": "timber-near-ramp"
+          },
+          {
+            "stationM": 58.0562,
+            "position": [
+              320,
+              3.9,
+              12.9438
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 84.0337,
+            "position": [
+              320,
+              3.8886,
+              -13.0337
+            ],
+            "supportId": "timber-far-ramp"
+          },
+          {
+            "stationM": 92.0337,
+            "position": [
+              320,
+              1.2,
+              -21.0337
+            ],
+            "supportId": "city-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 10.065,
+            "position": [
+              356.935,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 20.13,
+            "position": [
+              346.87,
+              1.2,
+              24
+            ],
+            "supportId": "waterfront-crossing"
+          },
+          {
+            "stationM": 30.195,
+            "position": [
+              336.805,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.26,
+            "position": [
+              326.74,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.3258,
+            "position": [
+              320,
+              1.31,
+              20.6742
+            ],
+            "supportId": "timber-near-ramp"
+          },
+          {
+            "stationM": 60.3933,
+            "position": [
+              320,
+              3.9,
+              10.6067
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 70.4607,
+            "position": [
+              320,
+              3.9,
+              0.5393
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 80.5281,
+            "position": [
+              320,
+              3.9,
+              -9.5281
+            ],
+            "supportId": "timber-deck"
+          },
+          {
+            "stationM": 90.5955,
+            "position": [
+              320,
+              1.674,
+              -19.5955
+            ],
+            "supportId": "timber-far-ramp"
+          },
+          {
+            "stationM": 100.6629,
+            "position": [
+              314.3371,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 110.7303,
+            "position": [
+              304.2697,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 120.7978,
+            "position": [
+              294.2022,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 130.8652,
+            "position": [
+              284.1348,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 140.9326,
+            "position": [
+              274.0674,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 143,
+            "position": [
+              272,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "primary",
+      "id": "jinming-promenade",
+      "region": "R5",
+      "width": 4.2,
+      "points": [
+        [
+          367,
+          24
+        ],
+        [
+          386,
+          24
+        ],
+        [
+          439,
+          24
+        ],
+        [
+          464,
+          24
+        ],
+        [
+          473,
+          24
+        ],
+        [
+          487,
+          24
+        ]
+      ],
+      "planLengthM": 120,
+      "adjacentRoadIds": [
+        "timber-waterfront-route",
+        "garden-pool-causeway"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 120.1411,
+        "planDistanceReachedM": 120,
+        "ascentM": 1.6,
+        "descentM": 0,
+        "maximumSampleGrade": 0.1778,
+        "supportId": "garden-terrace",
+        "footY": 2.8,
+        "eyeY": 4.46,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 97.09,
+            "position": [
+              464.09,
+              1.216,
+              24
+            ],
+            "supportId": "garden-ramp"
+          },
+          {
+            "stationM": 106.0897,
+            "position": [
+              473.0897,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 10.0377,
+            "position": [
+              377.0377,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 20.0798,
+            "position": [
+              387.0798,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 30.1579,
+            "position": [
+              397.1579,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 40.236,
+            "position": [
+              407.236,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 50.3141,
+            "position": [
+              417.3141,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 60.3922,
+            "position": [
+              427.3922,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 70.4703,
+            "position": [
+              437.4703,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 80.5432,
+            "position": [
+              447.5432,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 90.6151,
+            "position": [
+              457.6151,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 100.69,
+            "position": [
+              467.69,
+              1.856,
+              24
+            ],
+            "supportId": "garden-ramp"
+          },
+          {
+            "stationM": 110.7564,
+            "position": [
+              477.7564,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          },
+          {
+            "stationM": 120,
+            "position": [
+              487,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 120.1411,
+        "planDistanceReachedM": 120,
+        "ascentM": 0,
+        "descentM": 1.6,
+        "maximumSampleGrade": 0.1778,
+        "supportId": "garden-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              487,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          },
+          {
+            "stationM": 14.09,
+            "position": [
+              472.91,
+              2.784,
+              24
+            ],
+            "supportId": "garden-ramp"
+          },
+          {
+            "stationM": 23.0899,
+            "position": [
+              463.9101,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              487,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          },
+          {
+            "stationM": 10.0513,
+            "position": [
+              476.9487,
+              2.8,
+              24
+            ],
+            "supportId": "garden-terrace"
+          },
+          {
+            "stationM": 20.12,
+            "position": [
+              466.88,
+              1.712,
+              24
+            ],
+            "supportId": "garden-ramp"
+          },
+          {
+            "stationM": 30.1942,
+            "position": [
+              456.8058,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 40.2662,
+            "position": [
+              446.7338,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 50.3396,
+            "position": [
+              436.6604,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 60.4177,
+            "position": [
+              426.5823,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 70.4958,
+            "position": [
+              416.5042,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 80.5739,
+            "position": [
+              406.4261,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 90.652,
+            "position": [
+              396.348,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 100.7301,
+            "position": [
+              386.2699,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 110.7689,
+            "position": [
+              376.2311,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 120,
+            "position": [
+              367,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "field-loop",
+      "region": "R1",
+      "points": [
+        [
+          -249,
+          24
+        ],
+        [
+          -249,
+          34
+        ],
+        [
+          -224,
+          34
+        ],
+        [
+          -224,
+          24
+        ]
+      ],
+      "width": 2.5,
+      "role": "Optional orchard and field path rejoining the main lane",
+      "planLengthM": 45,
+      "adjacentRoadIds": [
+        "rural-road"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 45,
+        "planDistanceReachedM": 45,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "rural-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -249,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -249,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              -249,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 20.0719,
+            "position": [
+              -238.9281,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 30.1439,
+            "position": [
+              -228.8561,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 40.1786,
+            "position": [
+              -224,
+              1.2,
+              28.8214
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 45,
+            "position": [
+              -224,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 45,
+        "planDistanceReachedM": 45,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "rural-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -224,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -224,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              -224,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 20.0719,
+            "position": [
+              -234.0719,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 30.1439,
+            "position": [
+              -244.1439,
+              1.2,
+              34
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 40.1786,
+            "position": [
+              -249,
+              1.2,
+              28.8214
+            ],
+            "supportId": "rural-bank"
+          },
+          {
+            "stationM": 45,
+            "position": [
+              -249,
+              1.2,
+              24
+            ],
+            "supportId": "rural-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "theater-loop",
+      "region": "R1",
+      "points": [
+        [
+          -196,
+          24
+        ],
+        [
+          -196,
+          34
+        ],
+        [
+          -157,
+          34
+        ],
+        [
+          -157,
+          24
+        ]
+      ],
+      "width": 2.9,
+      "role": "Open audience-side path with two junctions onto the main lane",
+      "planLengthM": 59,
+      "adjacentRoadIds": [
+        "rural-road"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 59,
+        "planDistanceReachedM": 59,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -196,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -196,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              -196,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.0645,
+            "position": [
+              -185.9355,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.129,
+            "position": [
+              -175.871,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.1935,
+            "position": [
+              -165.8065,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.25,
+            "position": [
+              -157,
+              1.2,
+              32.75
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 59,
+            "position": [
+              -157,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 59,
+        "planDistanceReachedM": 59,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -157,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -157,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              -157,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 20.0645,
+            "position": [
+              -167.0645,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 30.129,
+            "position": [
+              -177.129,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 40.1935,
+            "position": [
+              -187.1935,
+              1.2,
+              34
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 50.25,
+            "position": [
+              -196,
+              1.2,
+              32.75
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 59,
+            "position": [
+              -196,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "landing-spur",
+      "region": "R2a",
+      "points": [
+        [
+          -113,
+          24
+        ],
+        [
+          -113,
+          17
+        ],
+        [
+          -113,
+          14.1
+        ]
+      ],
+      "width": 3.9,
+      "role": "Short quay approach to the west dock",
+      "planLengthM": 9.9,
+      "adjacentRoadIds": [
+        "settlement-road"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 9.9,
+        "planDistanceReachedM": 9.9,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-west-quay",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [
+          "west-dock"
+        ],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 1,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -113,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 3.0513,
+            "position": [
+              -113,
+              1.2,
+              20.9487
+            ],
+            "supportId": "near-west-quay"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -113,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 9.9,
+            "position": [
+              -113,
+              1.2,
+              14.1
+            ],
+            "supportId": "near-west-quay"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 9.9,
+        "planDistanceReachedM": 9.9,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 1,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              -113,
+              1.2,
+              14.1
+            ],
+            "supportId": "near-west-quay"
+          },
+          {
+            "stationM": 6.9385,
+            "position": [
+              -113,
+              1.2,
+              21.0385
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              -113,
+              1.2,
+              14.1
+            ],
+            "supportId": "near-west-quay"
+          },
+          {
+            "stationM": 9.9,
+            "position": [
+              -113,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "city-side-street-loop",
+      "region": "R3",
+      "points": [
+        [
+          142,
+          -24
+        ],
+        [
+          142,
+          -40
+        ],
+        [
+          231,
+          -40
+        ],
+        [
+          231,
+          -24
+        ]
+      ],
+      "width": 4.5,
+      "role": "Connected commercial detour and courtyards",
+      "planLengthM": 121,
+      "adjacentRoadIds": [
+        "city-street",
+        "city-courtyard-approach"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 121,
+        "planDistanceReachedM": 121,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "city-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              142,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              142,
+              1.2,
+              -34.0674
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 111.0225,
+            "position": [
+              231,
+              1.2,
+              -33.9775
+            ],
+            "supportId": "city-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              142,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              142,
+              1.2,
+              -34.0674
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 20.1395,
+            "position": [
+              146.1395,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 30.2184,
+            "position": [
+              156.2184,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 40.2973,
+            "position": [
+              166.2973,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 50.3761,
+            "position": [
+              176.3761,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 60.455,
+            "position": [
+              186.455,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 70.5339,
+            "position": [
+              196.5339,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 80.6127,
+            "position": [
+              206.6127,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 90.6916,
+            "position": [
+              216.6916,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 100.7705,
+            "position": [
+              226.7705,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 110.8427,
+            "position": [
+              231,
+              1.2,
+              -34.1573
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 120.9101,
+            "position": [
+              231,
+              1.2,
+              -24.0899
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 121,
+            "position": [
+              231,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 121,
+        "planDistanceReachedM": 121,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "city-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              231,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              231,
+              1.2,
+              -34.0674
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 111.0225,
+            "position": [
+              142,
+              1.2,
+              -33.9775
+            ],
+            "supportId": "city-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              231,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 10.0674,
+            "position": [
+              231,
+              1.2,
+              -34.0674
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 20.1395,
+            "position": [
+              226.8605,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 30.2184,
+            "position": [
+              216.7816,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 40.2973,
+            "position": [
+              206.7027,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 50.3761,
+            "position": [
+              196.6239,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 60.455,
+            "position": [
+              186.545,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 70.5339,
+            "position": [
+              176.4661,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 80.6127,
+            "position": [
+              166.3873,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 90.6916,
+            "position": [
+              156.3084,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 100.7705,
+            "position": [
+              146.2295,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 110.8427,
+            "position": [
+              142,
+              1.2,
+              -34.1573
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 120.9101,
+            "position": [
+              142,
+              1.2,
+              -24.0899
+            ],
+            "supportId": "city-bank"
+          },
+          {
+            "stationM": 121,
+            "position": [
+              142,
+              1.2,
+              -24
+            ],
+            "supportId": "city-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "city-courtyard-approach",
+      "region": "R3",
+      "points": [
+        [
+          231,
+          -40
+        ],
+        [
+          243,
+          -40
+        ],
+        [
+          243,
+          -44
+        ]
+      ],
+      "width": 3.4,
+      "role": "Courtyard approach from the side street",
+      "planLengthM": 16,
+      "adjacentRoadIds": [
+        "city-side-street-loop"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 16,
+        "planDistanceReachedM": 16,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "city-inland",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              231,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              231,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 10.0299,
+            "position": [
+              241.0299,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 16,
+            "position": [
+              243,
+              1.2,
+              -44
+            ],
+            "supportId": "city-inland"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 16,
+        "planDistanceReachedM": 16,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "city-inland",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 0,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              243,
+              1.2,
+              -44
+            ],
+            "supportId": "city-inland"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              243,
+              1.2,
+              -44
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              237,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          },
+          {
+            "stationM": 16,
+            "position": [
+              231,
+              1.2,
+              -40
+            ],
+            "supportId": "city-inland"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "waterfront-dock-turnout",
+      "region": "R4",
+      "points": [
+        [
+          300,
+          24
+        ],
+        [
+          300,
+          13
+        ],
+        [
+          300,
+          10.7
+        ]
+      ],
+      "width": 3,
+      "role": "Optional walk onto the near-bank timber dock",
+      "planLengthM": 13.3,
+      "adjacentRoadIds": [],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 13.3,
+        "planDistanceReachedM": 13.3,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "waterfront-dock",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              300,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 3.0407,
+            "position": [
+              300,
+              1.2,
+              20.9593
+            ],
+            "supportId": "near-east-quay"
+          },
+          {
+            "stationM": 11.0885,
+            "position": [
+              300,
+              1.2,
+              12.9115
+            ],
+            "supportId": "waterfront-dock"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              300,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          },
+          {
+            "stationM": 10.0163,
+            "position": [
+              300,
+              1.2,
+              13.9837
+            ],
+            "supportId": "near-east-quay"
+          },
+          {
+            "stationM": 13.3,
+            "position": [
+              300,
+              1.2,
+              10.7
+            ],
+            "supportId": "waterfront-dock"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 13.3,
+        "planDistanceReachedM": 13.3,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "near-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              300,
+              1.2,
+              10.7
+            ],
+            "supportId": "waterfront-dock"
+          },
+          {
+            "stationM": 2.3894,
+            "position": [
+              300,
+              1.2,
+              13.0894
+            ],
+            "supportId": "near-east-quay"
+          },
+          {
+            "stationM": 10.3488,
+            "position": [
+              300,
+              1.2,
+              21.0488
+            ],
+            "supportId": "near-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              300,
+              1.2,
+              10.7
+            ],
+            "supportId": "waterfront-dock"
+          },
+          {
+            "stationM": 10.0805,
+            "position": [
+              300,
+              1.2,
+              20.7805
+            ],
+            "supportId": "near-east-quay"
+          },
+          {
+            "stationM": 13.3,
+            "position": [
+              300,
+              1.2,
+              24
+            ],
+            "supportId": "near-bank"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "optional",
+      "id": "garden-pool-causeway",
+      "region": "R5",
+      "points": [
+        [
+          439,
+          24
+        ],
+        [
+          439,
+          34
+        ],
+        [
+          439,
+          43
+        ],
+        [
+          439,
+          47
+        ]
+      ],
+      "width": 3.1,
+      "role": "Optional causeway from garden path to island pavilion",
+      "planLengthM": 23,
+      "adjacentRoadIds": [
+        "jinming-promenade"
+      ],
+      "centerlineSolverForward": {
+        "followed": true,
+        "length3dM": 23,
+        "planDistanceReachedM": 23,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "pool-island",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              439,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 10.09,
+            "position": [
+              439,
+              1.2,
+              34.09
+            ],
+            "supportId": "pool-causeway"
+          },
+          {
+            "stationM": 19.0889,
+            "position": [
+              439,
+              1.2,
+              43.0889
+            ],
+            "supportId": "pool-island"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              439,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 10,
+            "position": [
+              439,
+              1.2,
+              34
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 20.0667,
+            "position": [
+              439,
+              1.2,
+              44.0667
+            ],
+            "supportId": "pool-island"
+          },
+          {
+            "stationM": 23,
+            "position": [
+              439,
+              1.2,
+              47
+            ],
+            "supportId": "pool-island"
+          }
+        ]
+      },
+      "centerlineSolverReverse": {
+        "followed": true,
+        "length3dM": 23,
+        "planDistanceReachedM": 23,
+        "ascentM": 0,
+        "descentM": 0,
+        "maximumSampleGrade": 0,
+        "supportId": "garden-bank",
+        "footY": 1.2,
+        "eyeY": 2.86,
+        "eyeHeight": 1.66,
+        "bodyHeight": 1.8,
+        "grade": 0,
+        "transitions": [],
+        "lastRejection": null,
+        "rejectedSteps": 0,
+        "transitionCount": 2,
+        "supportRuns": [
+          {
+            "stationM": 0,
+            "position": [
+              439,
+              1.2,
+              47
+            ],
+            "supportId": "pool-island"
+          },
+          {
+            "stationM": 4.09,
+            "position": [
+              439,
+              1.2,
+              42.91
+            ],
+            "supportId": "pool-causeway"
+          },
+          {
+            "stationM": 13.0893,
+            "position": [
+              439,
+              1.2,
+              33.9107
+            ],
+            "supportId": "garden-bank"
+          }
+        ],
+        "samples": [
+          {
+            "stationM": 0,
+            "position": [
+              439,
+              1.2,
+              47
+            ],
+            "supportId": "pool-island"
+          },
+          {
+            "stationM": 10.03,
+            "position": [
+              439,
+              1.2,
+              36.97
+            ],
+            "supportId": "pool-causeway"
+          },
+          {
+            "stationM": 20.0536,
+            "position": [
+              439,
+              1.2,
+              26.9464
+            ],
+            "supportId": "garden-bank"
+          },
+          {
+            "stationM": 23,
+            "position": [
+              439,
+              1.2,
+              24
+            ],
+            "supportId": "garden-bank"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+import { Group } from 'three';
+
+export function createHandscrollCells(cells, rainbow) {
+  const group = new Group();
+  group.name = 'Handscroll landscape cells';
+  const entries = cells.map(({ id, centerX, halfSpan = 40, group: contents }) => {
+    group.add(contents);
+    const meshes = [];
+    contents.traverse((object) => { if (object.isMesh) meshes.push(object); });
+    return { id, centerX, halfSpan, contents, meshes, reflective: false };
+  });
+  function update(x) {
+    const coreVisible = Math.abs(x) < 246;
+    for (const object of rainbow) object.visible = coreVisible;
+    for (const entry of entries) {
+      const distance = Math.max(0, Math.abs(x - entry.centerX) - entry.halfSpan);
+      entry.contents.visible = distance < 154;
+      const reflective = distance < 106;
+      if (entry.reflective === reflective) continue;
+      entry.reflective = reflective;
+      for (const mesh of entry.meshes) {
+        if (reflective) mesh.layers.enable(2);
+        else mesh.layers.disable(2);
+      }
+    }
+  }
+  function state() {
+    return {
+      visibleCells: entries.filter(({ contents }) => contents.visible).map(({ id }) => id),
+      reflectiveCells: entries.filter(({ reflective }) => reflective).map(({ id }) => id),
+      totalCells: entries.length,
+    };
+  }
+  return { group, update, state };
+}

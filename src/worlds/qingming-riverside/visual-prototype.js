@@ -9,10 +9,15 @@ import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewpo
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
+import { createHandscrollCells } from './handscroll-cells.js';
+import { createCityReach } from './handscroll-city.js';
+import { createEastReach } from './handscroll-east.js';
+import { createHandscrollWalkingSurface, poolBounds, questionSites, regionAt, regionalTracks, riverReach, routeStation } from './handscroll-layout.js';
+import { coreHalfWidth, createHandscrollTerrain } from './handscroll-terrain.js';
+import { createWestReach } from './handscroll-west.js';
 import { createRiversideLandscape, groundY } from './landscape-prototype.js';
 import { createPopulationPrototype } from './population-prototype.js';
 import { createRiverPrototype } from './river-prototype.js';
-import { createRiversideWalkingSurface } from './walking-layout.js';
 import { createQingmingMarkerOptions } from './walking-markers.js';
 
 export function bankPose(x, z, [targetX, targetY, targetZ]) {
@@ -77,8 +82,9 @@ function createSupportOverlay(walkingSurface) {
     line(id, maxX, maxZ, minX, maxZ, tint, .09);
     line(id, minX, maxZ, minX, minZ, tint, .09);
   }
-  for (const { from, at, min, max } of walkingSurface.transitions) {
-    line(from, min, at, max, at, 0x9cfc8f, .13);
+  for (const { from, axis, at, min, max } of walkingSurface.transitions) {
+    if (axis === 'x') line(from, at, min, at, max, 0x9cfc8f, .13);
+    else line(from, min, at, max, at, 0x9cfc8f, .13);
   }
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new Float32BufferAttribute(positions, 3));
@@ -95,17 +101,21 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   renderer.info.autoReset = false;
   const gpu = rendererAdapter(context);
   const scene = new Scene();
-  const landscape = createRiversideLandscape(scene);
+  const landscape = createRiversideLandscape(scene, { width: coreHalfWidth * 2 });
   const architecture = createRiversideArchitecture();
   const bridge = createRainbowBridge(architecture.createMarketStalls);
-  const river = createRiverPrototype();
-  const population = createPopulationPrototype({ deckHeight, groundY });
-  scene.add(landscape.group, architecture.group, bridge.group, river.group, population.group);
+  const river = createRiverPrototype({ reach: riverReach, pool: poolBounds });
+  const population = createPopulationPrototype({ deckHeight, groundY, regionalTracks });
+  const reaches = [createWestReach({ groundY }), createCityReach({ groundY }), createEastReach({ groundY })];
+  const terrain = createHandscrollTerrain();
+  const rainbow = [landscape.group, architecture.group, bridge.group];
+  const cells = createHandscrollCells([...terrain.cells, ...reaches.flatMap((reach) => reach.cells)], rainbow);
+  scene.add(...rainbow, river.group, population.group, cells.group);
   for (const light of scene.children.filter((child) => child.isLight)) light.layers.enable(2);
   for (const object of [...landscape.reflectionObjects, architecture.group, bridge.group]) {
     object.traverse((child) => { if (child.isMesh) child.layers.enable(2); });
   }
-  const walkingSurface = createRiversideWalkingSurface({ bridge, landscape, architecture });
+  const walkingSurface = createHandscrollWalkingSurface({ bridge, landscape, architecture, reaches });
   const requested = { ...recommendedPrototype };
   const camera = new PerspectiveCamera(requested.fov, 1, .08, 180);
   let grounded = false;
@@ -123,7 +133,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     },
   });
   const cameraView = createCameraView(camera, requested, { fov: 62, transitionSeconds: 1.5 });
-  const markers = createMarkerDisplay(scene, createQingmingMarkerOptions(walkingSurface));
+  const markers = createMarkerDisplay(scene, createQingmingMarkerOptions(walkingSurface, questionSites));
   const learning = createLearning({ canvas, setInputEnabled: navigation.setEnabled, onMarkers: markers.setAttempt });
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const resize = createFrameSizer(renderer, camera, stage, $('viewport'));
@@ -188,6 +198,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     }
     if (values.style !== undefined) {
       landscape.setStyle(requested.style);
+      terrain.setStyle(requested.style);
       architecture.setStyle(requested.style.toUpperCase());
       bridge.setStyle(requested.style);
       river.setStyle(requested.style);
@@ -210,6 +221,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       ...cameraView.state(), backend, gpu, quality, composition, contextLost,
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, res: bufferSize.toArray(),
       support: walkingSurface.state(camera.position.x, camera.position.z),
+      handscroll: { region: regionAt(camera.position.x).id, routeStation: routeStation(camera.position.x, camera.position.z),
+        ...cells.state() },
       supportOverlay: supportOverlay?.visible ?? false,
       prototype: { ...requested, time, motion: motionActive() },
       learning: learning.state(), markers: markers.state(), audio: { enabled: false, playing: false, status: 'unsupported' },
@@ -253,19 +266,22 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     if (walkingTrace && moving) {
       const { x, y, z } = camera.position;
       const { supportId, footY, lastRejection, rejectedSteps } = walkingSurface.state(x, z);
-      walkingTrace.push({ time: now, delta, x, y, z, footY, supportId, lastRejection, rejectedSteps });
+      walkingTrace.push({ time: now, delta, x, y, z, footY, supportId, region: regionAt(x).id, lastRejection, rejectedSteps });
     }
     if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
     const { cameraMode } = cameraView.state();
     const walking = !controls.clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
     const nearest = markers.update({ camera, walking, reducedMotion: reducedMotion.matches, delta, quality });
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
+    cells.update(camera.position.x);
     const actorStart = performance.now();
     population.update(time, camera, quality);
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
-    architecture.update(time);
-    bridge.update(time);
+    if (bridge.group.visible) {
+      architecture.update(time);
+      bridge.update(time);
+    }
     renderer.info.reset();
     probe?.timer?.begin();
     const submit = performance.now();
@@ -304,7 +320,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       }
     }
     if (controls.showDiagnostics && now - lastDiagnostics > 330) {
-      const { res, drawCalls, triangles, support } = readState();
+      const { res, drawCalls, triangles, support, handscroll } = readState();
       const water = river.state();
       const rows = [backend + ' · ' + res.join(' × '),
         drawCalls + ' draws · ' + triangles.toLocaleString() + ' tris',
@@ -313,7 +329,9 @@ export function mountWorld({ lifecycle, params, setStatus }) {
         const { x, y, z } = camera.position;
         const nearest = markers.state();
         const anchor = nearest.anchors.find(({ id }) => id === nearest.nearestId);
-        rows.push('Support ' + (support.supportId ?? '–') + ' · ' + [x, y, z].map((value) => value.toFixed(2)).join(', '),
+        rows.push('Region ' + handscroll.region + ' · route ' + handscroll.routeStation.toFixed(1) + ' m',
+          'Cells ' + handscroll.visibleCells.length + '/' + handscroll.totalCells + ' · reflection ' + handscroll.reflectiveCells.length,
+          'Support ' + (support.supportId ?? '–') + ' · ' + [x, y, z].map((value) => value.toFixed(2)).join(', '),
           'Foot ' + (support.footY?.toFixed(2) ?? '–') + ' · eye ' + y.toFixed(2) + ' · grade ' + (support.grade?.toFixed(3) ?? '–'),
           'Nearby transitions ' + (support.transitions.join(', ') || '–'),
           'Eligible marker ' + (anchor ? anchor.id + ' · ' + anchor.supportId : '–'),

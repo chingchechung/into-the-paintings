@@ -1,0 +1,1051 @@
+{
+  "phase": "11B",
+  "units": "metres",
+  "source": "Live Qingming runtime modules, without browser rendering",
+  "coordinateSystem": "X follows the scroll reading direction; Y up; positive Z toward the near bank",
+  "reviewBounds": {
+    "minX": -261,
+    "maxX": 490,
+    "minZ": -51,
+    "maxZ": 70
+  },
+  "water": [
+    {
+      "id": "main-river",
+      "minX": -266,
+      "maxX": 391,
+      "minZ": -13,
+      "maxZ": 13,
+      "surfaceY": 0
+    },
+    {
+      "id": "jinming-pool",
+      "minX": 405,
+      "maxX": 462,
+      "minZ": 34,
+      "maxZ": 64,
+      "surfaceY": 0
+    },
+    {
+      "id": "city-drainage",
+      "minX": 93,
+      "maxX": 99,
+      "minZ": -51,
+      "maxZ": -21,
+      "note": "Wet-colored drainage cut beneath the level stone crossing"
+    }
+  ],
+  "regions": [
+    {
+      "id": "R1",
+      "name": "Rural landscape",
+      "minX": -257,
+      "maxX": -152,
+      "nominalStationM": [
+        0,
+        105
+      ]
+    },
+    {
+      "id": "R2a",
+      "name": "Riverside settlements and docks",
+      "minX": -152,
+      "maxX": -52,
+      "nominalStationM": [
+        105,
+        205
+      ]
+    },
+    {
+      "id": "R2b",
+      "name": "Rainbow Bridge market",
+      "minX": -52,
+      "maxX": 52,
+      "nominalStationM": [
+        205,
+        355
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "City gate and commercial streets",
+      "minX": 52,
+      "maxX": 272,
+      "nominalStationM": [
+        355,
+        575
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "Songzhu Hall and working waterfront",
+      "minX": 272,
+      "maxX": 367,
+      "nominalStationM": [
+        575,
+        720
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "Jinming Pool and gardens",
+      "minX": 367,
+      "maxX": 487,
+      "nominalStationM": [
+        720,
+        840
+      ]
+    }
+  ],
+  "roadIds": [
+    "rural-road",
+    "settlement-road",
+    "rainbow-market-route",
+    "city-street",
+    "timber-waterfront-route",
+    "jinming-promenade",
+    "field-loop",
+    "theater-loop",
+    "landing-spur",
+    "city-side-street-loop",
+    "city-courtyard-approach",
+    "waterfront-dock-turnout",
+    "garden-pool-causeway"
+  ],
+  "majorCrossings": {
+    "rainbow": {
+      "halfWidth": 4.3,
+      "halfLength": 21,
+      "halfOpening": 10,
+      "waterHalfWidth": 13,
+      "rampInner": 13,
+      "landingHeight": 1.2,
+      "aisleWidth": 3.6
+    },
+    "timber": {
+      "x": 320,
+      "halfWidth": 4.5,
+      "landing": 21,
+      "rampInner": 13,
+      "deckHeight": 3.9
+    },
+    "cityShortCrossing": {
+      "minX": 93,
+      "maxX": 99,
+      "minZ": -28,
+      "maxZ": -21,
+      "deckY": 1.2
+    },
+    "cityGate": {
+      "x": 111,
+      "z": -24,
+      "floorY": 1.2,
+      "depth": 7.2,
+      "openingWidth": 5.6,
+      "springY": 4,
+      "crownY": 6.1,
+      "wallTop": 8.8
+    }
+  },
+  "canonicalCamera": {
+    "id": "c2",
+    "position": [
+      -23,
+      4.81,
+      21.4
+    ],
+    "yaw": -0.885518895423816,
+    "pitch": -0.03404070867319617,
+    "supportId": "near-bank",
+    "fov": 50,
+    "nearestPlanRouteStationM": 234.3436
+  },
+  "temporaryQuestions": [
+    {
+      "id": "Q01",
+      "x": -19.4,
+      "y": 2.369533215713389,
+      "z": 18.5,
+      "supportId": "near-west-quay",
+      "region": "R2b",
+      "nearestPlanRouteStationM": 237.9436,
+      "playerCanStand": true
+    },
+    {
+      "id": "Q02",
+      "x": -192,
+      "y": 1.2,
+      "z": 25.6,
+      "supportId": "near-bank",
+      "region": "R1",
+      "nearestPlanRouteStationM": 65,
+      "playerCanStand": true
+    },
+    {
+      "id": "Q03",
+      "x": 177,
+      "y": 1.2,
+      "z": -24,
+      "supportId": "city-bank",
+      "region": "R3",
+      "nearestPlanRouteStationM": 482.3436,
+      "playerCanStand": true
+    },
+    {
+      "id": "Q04",
+      "x": 330,
+      "y": 1.2,
+      "z": 25,
+      "supportId": "near-bank",
+      "region": "R4",
+      "nearestPlanRouteStationM": 683.3436,
+      "playerCanStand": true
+    },
+    {
+      "id": "Q05",
+      "x": 483,
+      "y": 2.8,
+      "z": 24,
+      "supportId": "garden-terrace",
+      "region": "R5",
+      "nearestPlanRouteStationM": 836.3436,
+      "playerCanStand": true
+    }
+  ],
+  "supports": [
+    {
+      "id": "rural-bank",
+      "minX": -261,
+      "maxX": -218,
+      "minZ": 21,
+      "maxZ": 34,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-bank",
+      "minX": -212,
+      "maxX": 344,
+      "minZ": 21,
+      "maxZ": 34,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "garden-bank",
+      "minX": 348,
+      "maxX": 464,
+      "minZ": 21,
+      "maxZ": 34,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "rural-inland",
+      "minX": -261,
+      "maxX": -218,
+      "minZ": 34,
+      "maxZ": 51,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-inland",
+      "minX": -212,
+      "maxX": 344,
+      "minZ": 34,
+      "maxZ": 51,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "waterfront-inland",
+      "minX": 348,
+      "maxX": 370,
+      "minZ": 34,
+      "maxZ": 51,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "pool-west",
+      "minX": 370,
+      "maxX": 405,
+      "minZ": 34,
+      "maxZ": 70,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "pool-east",
+      "minX": 462,
+      "maxX": 490,
+      "minZ": 34,
+      "maxZ": 70,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "pool-backwalk",
+      "minX": 405,
+      "maxX": 462,
+      "minZ": 64,
+      "maxZ": 70,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-bank",
+      "minX": -261,
+      "maxX": 93,
+      "minZ": -34,
+      "maxZ": -21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "city-bank",
+      "minX": 99,
+      "maxX": 490,
+      "minZ": -34,
+      "maxZ": -21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-inland",
+      "minX": -261,
+      "maxX": 93,
+      "minZ": -51,
+      "maxZ": -34,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "city-inland",
+      "minX": 99,
+      "maxX": 490,
+      "minZ": -51,
+      "maxZ": -34,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-west-quay",
+      "minX": -261,
+      "maxX": -4.3,
+      "minZ": 13,
+      "maxZ": 21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-east-quay",
+      "minX": 4.3,
+      "maxX": 315.5,
+      "minZ": 13,
+      "maxZ": 21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-timber-quay",
+      "minX": 324.5,
+      "maxX": 490,
+      "minZ": 13,
+      "maxZ": 21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-west-quay",
+      "minX": -261,
+      "maxX": -4.3,
+      "minZ": -21,
+      "maxZ": -13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-east-quay",
+      "minX": 4.3,
+      "maxX": 315.5,
+      "minZ": -21,
+      "maxZ": -13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-timber-quay",
+      "minX": 324.5,
+      "maxX": 490,
+      "minZ": -21,
+      "maxZ": -13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-approach",
+      "minX": -4.3,
+      "maxX": 4.3,
+      "minZ": 13,
+      "maxZ": 21,
+      "centerY": 1.6561,
+      "cornerY": [
+        2.866,
+        1.2,
+        2.866,
+        1.2
+      ]
+    },
+    {
+      "id": "bridge-deck",
+      "minX": -4.3,
+      "maxX": 4.3,
+      "minZ": -13,
+      "maxZ": 13,
+      "centerY": 6.45,
+      "cornerY": [
+        2.866,
+        2.866,
+        2.866,
+        2.866
+      ]
+    },
+    {
+      "id": "far-approach",
+      "minX": -4.3,
+      "maxX": 4.3,
+      "minZ": -21,
+      "maxZ": -13,
+      "centerY": 1.6561,
+      "cornerY": [
+        1.2,
+        2.866,
+        1.2,
+        2.866
+      ]
+    },
+    {
+      "id": "timber-near-ramp",
+      "minX": 315.5,
+      "maxX": 324.5,
+      "minZ": 13,
+      "maxZ": 21,
+      "centerY": 2.55,
+      "cornerY": [
+        3.9,
+        1.2,
+        3.9,
+        1.2
+      ]
+    },
+    {
+      "id": "timber-deck",
+      "minX": 315.5,
+      "maxX": 324.5,
+      "minZ": -13,
+      "maxZ": 13,
+      "centerY": 3.9,
+      "cornerY": [
+        3.9,
+        3.9,
+        3.9,
+        3.9
+      ]
+    },
+    {
+      "id": "timber-far-ramp",
+      "minX": 315.5,
+      "maxX": 324.5,
+      "minZ": -21,
+      "maxZ": -13,
+      "centerY": 2.55,
+      "cornerY": [
+        1.2,
+        3.9,
+        1.2,
+        3.9
+      ]
+    },
+    {
+      "id": "rural-crossing",
+      "minX": -218,
+      "maxX": -212,
+      "minZ": 21,
+      "maxZ": 28,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "gate-crossing",
+      "minX": 93,
+      "maxX": 99,
+      "minZ": -28,
+      "maxZ": -21,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "waterfront-crossing",
+      "minX": 344,
+      "maxX": 348,
+      "minZ": 21,
+      "maxZ": 28,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "garden-ramp",
+      "minX": 464,
+      "maxX": 473,
+      "minZ": 20,
+      "maxZ": 31,
+      "centerY": 2,
+      "cornerY": [
+        1.2,
+        1.2,
+        2.8,
+        2.8
+      ]
+    },
+    {
+      "id": "garden-terrace",
+      "minX": 473,
+      "maxX": 490,
+      "minZ": 20,
+      "maxZ": 31,
+      "centerY": 2.8,
+      "cornerY": [
+        2.8,
+        2.8,
+        2.8,
+        2.8
+      ]
+    },
+    {
+      "id": "pool-causeway",
+      "minX": 437,
+      "maxX": 441,
+      "minZ": 34,
+      "maxZ": 43,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "pool-island",
+      "minX": 433,
+      "maxX": 445,
+      "minZ": 43,
+      "maxZ": 51,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "west-dock",
+      "minX": -116,
+      "maxX": -110,
+      "minZ": 8,
+      "maxZ": 13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "waterfront-dock",
+      "minX": 298,
+      "maxX": 302,
+      "minZ": 9.4,
+      "maxZ": 13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "near-dock",
+      "minX": 16.174999999999997,
+      "maxX": 18.625,
+      "minZ": 9.32,
+      "maxZ": 13,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "far-dock",
+      "minX": -20.125,
+      "maxX": -17.674999999999997,
+      "minZ": -13,
+      "maxZ": -9.32,
+      "centerY": 1.2,
+      "cornerY": [
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "rural-bank",
+      "to": "rural-inland",
+      "axis": "z",
+      "at": 34,
+      "min": -261,
+      "max": -218
+    },
+    {
+      "from": "rural-bank",
+      "to": "near-west-quay",
+      "axis": "z",
+      "at": 21,
+      "min": -261,
+      "max": -218
+    },
+    {
+      "from": "rural-bank",
+      "to": "rural-crossing",
+      "axis": "x",
+      "at": -218,
+      "min": 21,
+      "max": 28
+    },
+    {
+      "from": "near-bank",
+      "to": "near-inland",
+      "axis": "z",
+      "at": 34,
+      "min": -212,
+      "max": 344
+    },
+    {
+      "from": "near-bank",
+      "to": "near-west-quay",
+      "axis": "z",
+      "at": 21,
+      "min": -212,
+      "max": -4.3
+    },
+    {
+      "from": "near-bank",
+      "to": "near-east-quay",
+      "axis": "z",
+      "at": 21,
+      "min": 4.3,
+      "max": 315.5
+    },
+    {
+      "from": "near-bank",
+      "to": "near-timber-quay",
+      "axis": "z",
+      "at": 21,
+      "min": 324.5,
+      "max": 344
+    },
+    {
+      "from": "near-bank",
+      "to": "near-approach",
+      "axis": "z",
+      "at": 21,
+      "min": -4.3,
+      "max": 4.3
+    },
+    {
+      "from": "near-bank",
+      "to": "timber-near-ramp",
+      "axis": "z",
+      "at": 21,
+      "min": 315.5,
+      "max": 324.5
+    },
+    {
+      "from": "near-bank",
+      "to": "rural-crossing",
+      "axis": "x",
+      "at": -212,
+      "min": 21,
+      "max": 28
+    },
+    {
+      "from": "near-bank",
+      "to": "waterfront-crossing",
+      "axis": "x",
+      "at": 344,
+      "min": 21,
+      "max": 28
+    },
+    {
+      "from": "garden-bank",
+      "to": "waterfront-inland",
+      "axis": "z",
+      "at": 34,
+      "min": 348,
+      "max": 370
+    },
+    {
+      "from": "garden-bank",
+      "to": "pool-west",
+      "axis": "z",
+      "at": 34,
+      "min": 370,
+      "max": 405
+    },
+    {
+      "from": "garden-bank",
+      "to": "pool-east",
+      "axis": "z",
+      "at": 34,
+      "min": 462,
+      "max": 464
+    },
+    {
+      "from": "garden-bank",
+      "to": "near-timber-quay",
+      "axis": "z",
+      "at": 21,
+      "min": 348,
+      "max": 464
+    },
+    {
+      "from": "garden-bank",
+      "to": "waterfront-crossing",
+      "axis": "x",
+      "at": 348,
+      "min": 21,
+      "max": 28
+    },
+    {
+      "from": "garden-bank",
+      "to": "garden-ramp",
+      "axis": "x",
+      "at": 464,
+      "min": 21,
+      "max": 31
+    },
+    {
+      "from": "garden-bank",
+      "to": "pool-causeway",
+      "axis": "z",
+      "at": 34,
+      "min": 437,
+      "max": 441
+    },
+    {
+      "from": "waterfront-inland",
+      "to": "pool-west",
+      "axis": "x",
+      "at": 370,
+      "min": 34,
+      "max": 51
+    },
+    {
+      "from": "pool-west",
+      "to": "pool-backwalk",
+      "axis": "x",
+      "at": 405,
+      "min": 64,
+      "max": 70
+    },
+    {
+      "from": "pool-east",
+      "to": "pool-backwalk",
+      "axis": "x",
+      "at": 462,
+      "min": 64,
+      "max": 70
+    },
+    {
+      "from": "far-bank",
+      "to": "far-inland",
+      "axis": "z",
+      "at": -34,
+      "min": -261,
+      "max": 93
+    },
+    {
+      "from": "far-bank",
+      "to": "far-west-quay",
+      "axis": "z",
+      "at": -21,
+      "min": -261,
+      "max": -4.3
+    },
+    {
+      "from": "far-bank",
+      "to": "far-east-quay",
+      "axis": "z",
+      "at": -21,
+      "min": 4.3,
+      "max": 93
+    },
+    {
+      "from": "far-bank",
+      "to": "far-approach",
+      "axis": "z",
+      "at": -21,
+      "min": -4.3,
+      "max": 4.3
+    },
+    {
+      "from": "far-bank",
+      "to": "gate-crossing",
+      "axis": "x",
+      "at": 93,
+      "min": -28,
+      "max": -21
+    },
+    {
+      "from": "city-bank",
+      "to": "city-inland",
+      "axis": "z",
+      "at": -34,
+      "min": 99,
+      "max": 490
+    },
+    {
+      "from": "city-bank",
+      "to": "far-east-quay",
+      "axis": "z",
+      "at": -21,
+      "min": 99,
+      "max": 315.5
+    },
+    {
+      "from": "city-bank",
+      "to": "far-timber-quay",
+      "axis": "z",
+      "at": -21,
+      "min": 324.5,
+      "max": 490
+    },
+    {
+      "from": "city-bank",
+      "to": "timber-far-ramp",
+      "axis": "z",
+      "at": -21,
+      "min": 315.5,
+      "max": 324.5
+    },
+    {
+      "from": "city-bank",
+      "to": "gate-crossing",
+      "axis": "x",
+      "at": 99,
+      "min": -28,
+      "max": -21
+    },
+    {
+      "from": "near-west-quay",
+      "to": "west-dock",
+      "axis": "z",
+      "at": 13,
+      "min": -116,
+      "max": -110
+    },
+    {
+      "from": "near-east-quay",
+      "to": "waterfront-dock",
+      "axis": "z",
+      "at": 13,
+      "min": 298,
+      "max": 302
+    },
+    {
+      "from": "near-east-quay",
+      "to": "near-dock",
+      "axis": "z",
+      "at": 13,
+      "min": 16.174999999999997,
+      "max": 18.625
+    },
+    {
+      "from": "far-west-quay",
+      "to": "far-dock",
+      "axis": "z",
+      "at": -13,
+      "min": -20.125,
+      "max": -17.674999999999997
+    },
+    {
+      "from": "near-approach",
+      "to": "bridge-deck",
+      "axis": "z",
+      "at": 13,
+      "min": -4.3,
+      "max": 4.3
+    },
+    {
+      "from": "bridge-deck",
+      "to": "far-approach",
+      "axis": "z",
+      "at": -13,
+      "min": -4.3,
+      "max": 4.3
+    },
+    {
+      "from": "timber-near-ramp",
+      "to": "timber-deck",
+      "axis": "z",
+      "at": 13,
+      "min": 315.5,
+      "max": 324.5
+    },
+    {
+      "from": "timber-deck",
+      "to": "timber-far-ramp",
+      "axis": "z",
+      "at": -13,
+      "min": 315.5,
+      "max": 324.5
+    },
+    {
+      "from": "garden-ramp",
+      "to": "garden-terrace",
+      "axis": "x",
+      "at": 473,
+      "min": 20,
+      "max": 31
+    },
+    {
+      "from": "pool-causeway",
+      "to": "pool-island",
+      "axis": "z",
+      "at": 43,
+      "min": 437,
+      "max": 441
+    }
+  ]
+}

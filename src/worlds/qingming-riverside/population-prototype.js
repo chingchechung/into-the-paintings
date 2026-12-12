@@ -68,7 +68,7 @@ function setTrackPose(track, time, progress, pose) {
   pose.heading = track.deck ? Math.atan2(dAcross, dAlong) : Math.atan2(dAlong, dAcross);
 }
 
-function buildRoster(vendorSites) {
+function buildRoster(vendorSites, regionalTracks) {
   let seed = 0x0e5117;
   const random = () => {
     seed = (Math.imul(1664525, seed) + 1013904223) >>> 0;
@@ -98,6 +98,18 @@ function buildRoster(vendorSites) {
       phase: random() * tau,
     });
     if (vendor) vendorIndex += 1;
+  }
+  for (const track of regionalTracks) {
+    for (let rank = 0; rank < track.count * 2; rank += 1) {
+      const regional = { rank, count: track.count, id: track.region };
+      roster.push({
+        role: 'pedestrian', track, regional, site: null, progress: (rank * 0.61803398875) % 1,
+        coat: coatColors[Math.floor(random() * coatColors.length)],
+        trousers: trouserColors[Math.floor(random() * trouserColors.length)],
+        skin: skinColors[Math.floor(random() * skinColors.length)],
+        scale: .94 + random() * .12, longCoat: random() > .45, strawHat: false, phase: random() * tau,
+      });
+    }
   }
   return roster;
 }
@@ -246,7 +258,7 @@ function geometrySize(geometry) {
   return bytes;
 }
 
-export function createPopulationPrototype({ deckHeight, groundY, vendorSites = defaultVendorSites }) {
+export function createPopulationPrototype({ deckHeight, groundY, vendorSites = defaultVendorSites, regionalTracks = [] }) {
   const group = new Group();
   group.name = 'Rainbow Bridge decorative population';
   const individual = new Group();
@@ -262,7 +274,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
     return materials.get(color);
   }
 
-  const actors = buildRoster(vendorSites).map((person) => createActor(person, geometry, materialFor));
+  const actors = buildRoster(vendorSites, regionalTracks).map((person) => createActor(person, geometry, materialFor));
   const slots = new Map();
   for (const actor of actors) {
     individual.add(actor.root);
@@ -293,6 +305,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
   let technique = 'batched';
   let dirty = true;
   let visibleCount = 0;
+  let visibleRegional = 0;
   let perUpdateMs = 0;
   let lastTime;
   let lastQuality;
@@ -331,6 +344,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
     lastQuality = quality;
     frustum.setFromProjectionMatrix(viewProjection);
     visibleCount = 0;
+    visibleRegional = 0;
     const count = counts[density];
     const nearDistance = quality === 'low' ? 13 : 19;
     const farDistance = quality === 'low' ? 47 : 76;
@@ -339,8 +353,12 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
     for (let index = 0; index < actors.length; index += 1) {
       const actor = actors[index];
       actor.root.visible = false;
-      if (index >= count) continue;
-      const { pose, track, site } = actor;
+      const { pose, track, site, regional } = actor;
+      if (regional) {
+        if (regional.rank >= regional.count * count / counts.medium
+          || camera.position.x < track.min - farDistance || camera.position.x > track.max + farDistance
+          || Math.abs(camera.position.z - track.center) > farDistance + track.radius) continue;
+      } else if (index >= count) continue;
       if (track) setTrackPose(track, time, actor.progress, pose);
       else {
         [pose.x, pose.z] = site;
@@ -350,7 +368,8 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       bound.center.set(pose.x, pose.y + .86, pose.z);
       const distance = bound.center.distanceTo(camera.position);
       if (distance > farDistance || !frustum.intersectsSphere(bound)) continue;
-      visibleCount += 1;
+      if (regional) visibleRegional += 1;
+      else visibleCount += 1;
       actor.root.visible = true;
       actor.root.position.set(pose.x, pose.y, pose.z);
       actor.root.rotation.y = pose.heading;
@@ -383,7 +402,8 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       if (subjects.pedestrian && subjects.vendor && subjects.porter) break;
     }
     return { density, technique, count: counts[density], visibleCount, perUpdateMs, geometryBytes, instanceBytes,
-      batchCount: batches.size, subjects };
+      batchCount: batches.size, subjects, visibleRegional,
+      configuredRegional: regionalTracks.reduce((total, track) => total + Math.ceil(track.count * counts[density] / counts.medium), 0) };
   }
 
   return { group, setDensity, setTechnique, update, state };
