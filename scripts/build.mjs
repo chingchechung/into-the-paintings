@@ -75,7 +75,12 @@ const authoredFiles = [
   'src/world/terrain.js',
   'src/world/village.js',
   'src/world/walking.js',
-  'src/worlds/qingming-riverside/placeholder-world.js',
+  'src/worlds/qingming-riverside/architecture-prototype.js',
+  'src/worlds/qingming-riverside/bridge-prototype.js',
+  'src/worlds/qingming-riverside/landscape-prototype.js',
+  'src/worlds/qingming-riverside/population-prototype.js',
+  'src/worlds/qingming-riverside/river-prototype.js',
+  'src/worlds/qingming-riverside/visual-prototype.js',
 ];
 const threeModules = ['three.module.js', 'three.core.js', 'three.webgpu.js', 'three.tsl.js'];
 const threeAddons = [

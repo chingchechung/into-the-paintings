@@ -52,10 +52,15 @@ export function createGpuTimer(gl) {
       pending.push(active);
       active = null;
     },
-    finalize() {
+    finalize({ tails = false } = {}) {
       poll();
       for (const query of pending) gl.deleteQuery(query);
-      return { gpuMedianMs: disjoint ? null : percentile(times, 0.5), gpuSamples: disjoint ? 0 : times.length, gpuDisjoint: disjoint };
+      const summary = { gpuMedianMs: disjoint ? null : percentile(times, 0.5), gpuSamples: disjoint ? 0 : times.length, gpuDisjoint: disjoint };
+      if (tails) {
+        summary.gpuP95Ms = disjoint ? null : percentile(times, .95);
+        summary.gpuP99Ms = disjoint ? null : percentile(times, .99);
+      }
+      return summary;
     },
   };
 }

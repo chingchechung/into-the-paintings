@@ -83,6 +83,9 @@ details[open] summary::after { content: "▴"; }
 }
 .settings-panel select { width: 100%; }
 #art-review-controls:not([hidden]) { display: grid; gap: .35rem; }
+#qingming-review { min-inline-size: 0; margin: 0; border: 1px solid var(--line); border-radius: .45rem; padding: .55rem; }
+#qingming-review:not([hidden]) { display: grid; gap: .32rem; }
+#qingming-review legend { color: var(--highlight); padding-inline: .28rem; }
 #sound-status { margin: 0; color: var(--muted); }
 .stack { display: grid; gap: .18rem; }
 .stack span { display: flex; justify-content: space-between; }

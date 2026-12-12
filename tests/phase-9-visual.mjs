@@ -13,14 +13,20 @@ import { demoAssignments } from '../src/education/demo.js';
 import { PLAYER } from '../src/world/config.js';
 import { groundY } from '../src/world/terrain.js';
 
-const { values: options } = parseArgs({ options: { browser: { type: 'string' }, headed: { type: 'boolean' } } });
+const { values: options } = parseArgs({ options: {
+  browser: { type: 'string' }, headed: { type: 'boolean' },
+  'baseline-archive': { type: 'string' }, 'baseline-sha256': { type: 'string' }, 'baseline-label': { type: 'string' },
+  'candidate-label': { type: 'string', default: 'Phase 9' }, 'work-dir': { type: 'string' },
+} });
 const channels = options.browser ? [options.browser] : ['chrome', 'msedge'];
 assert(channels.every((channel) => ['chrome', 'msedge'].includes(channel)));
-const archive = fileURLToPath(new URL('../.release-artifacts/into-the-paintings-v1.0.0-web.zip', import.meta.url));
-const archiveSHA256 = '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499';
+assert.equal(Boolean(options['baseline-archive']), Boolean(options['baseline-sha256']), 'Provide the archive and its expected SHA-256 together.');
+const archive = options['baseline-archive'] ?? fileURLToPath(new URL('../.release-artifacts/into-the-paintings-v1.0.0-web.zip', import.meta.url));
+const archiveSHA256 = options['baseline-sha256'] ?? '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499';
+const baselineLabel = options['baseline-label'] ?? 'v1.0.0';
 const archiveBytes = await readFile(archive);
 assert.equal(createHash('sha256').update(archiveBytes).digest('hex'), archiveSHA256);
-const work = fileURLToPath(new URL('../.review-output/phase-9/visual-runs/', import.meta.url));
+const work = options['work-dir'] ?? fileURLToPath(new URL('../.review-output/phase-9/visual-runs/', import.meta.url));
 await mkdir(work, { recursive: true });
 const output = await mkdtemp(join(work, 'run-'));
 const referenceRoot = join(output, 'release');
@@ -269,10 +275,10 @@ try {
       await writeFile(join(directory, 'comparison.json'), `${JSON.stringify({
         capturedAt: new Date().toISOString(), channel, browser: browser.version(), node: process.version, headed: Boolean(options.headed),
         os: version(), osRelease: release(), cpu: cpus()[0]?.model, renderer: gpu.auxAttributes.glRenderer, gpuDevices: gpu.devices,
-        baseline: { release: 'v1.0.0', archiveSHA256, ...before.performance, errors: before.errors },
+        baseline: { release: baselineLabel, archiveSHA256, ...before.performance, errors: before.errors },
         candidate: { inventoryFiles: inventory.length, ...after.performance, errors: after.errors },
         conditions: { dpr: 1, skySeconds: 8, environmentSeconds: 0, desktop, fixed, reducedMotion: 'reduce', measurementMs,
-          imagePairOrder: 'v1.0.0 left, Phase 9 right' },
+          imagePairOrder: baselineLabel + ' left, ' + options['candidate-label'] + ' right' },
         cases,
       }, null, 2)}\n`);
       console.log(`${channel} compared ${Object.keys(cases).length} rendered canvas pairs`);

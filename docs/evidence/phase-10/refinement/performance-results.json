@@ -1,0 +1,495 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "dpr": 1,
+  "backend": "WebGL 2",
+  "matchedPrototype": {
+    "camera": "c2",
+    "fov": 50,
+    "style": "l2",
+    "water": "b",
+    "population": "medium",
+    "technique": "batched",
+    "time": 6,
+    "motion": false
+  },
+  "quantiles": [
+    "p50",
+    "p95",
+    "p99"
+  ],
+  "groups": [
+    {
+      "channel": "chrome",
+      "version": "159.0.8154.58",
+      "headed": true,
+      "secondsPerTrial": 12,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "driver": "30.0.101.1002",
+      "os": "10.0.26300",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+      "pageAndConsoleErrors": [],
+      "contextLost": false,
+      "summary": {
+        "l2-review-b": {
+          "frameIntervalMs": [
+            31.2,
+            31.8,
+            32
+          ],
+          "gpuMs": [
+            16.479,
+            20.544,
+            20.63
+          ],
+          "cpuSubmitMedianMs": 2.3,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970
+        },
+        "l2-low-a": {
+          "frameIntervalMs": [
+            31.3,
+            62.1,
+            62.9
+          ],
+          "gpuMs": [
+            11.541,
+            11.653,
+            12.519
+          ],
+          "cpuSubmitMedianMs": 1.6,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218
+        }
+      },
+      "trials": [
+        {
+          "id": "l2-review-b",
+          "repeat": 1,
+          "quality": "review",
+          "res": [
+            1919,
+            1079
+          ],
+          "samples": 384,
+          "durationMs": 12000.2,
+          "gpuSamples": 384,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 385,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.2,
+            31.7,
+            31.9
+          ],
+          "gpuMs": [
+            17.198,
+            20.553,
+            20.64
+          ],
+          "cpuSubmitMedianMs": 1.1,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 1,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 360,
+          "durationMs": 12000.099999999999,
+          "gpuSamples": 360,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62.4,
+            63
+          ],
+          "gpuMs": [
+            11.558,
+            11.653,
+            11.812
+          ],
+          "cpuSubmitMedianMs": 1.6,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 2,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 358,
+          "durationMs": 12000.199999999997,
+          "gpuSamples": 358,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62.1,
+            62.7
+          ],
+          "gpuMs": [
+            11.541,
+            11.663,
+            12.519
+          ],
+          "cpuSubmitMedianMs": 1.6,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        },
+        {
+          "id": "l2-review-b",
+          "repeat": 2,
+          "quality": "review",
+          "res": [
+            1919,
+            1079
+          ],
+          "samples": 385,
+          "durationMs": 12030.900000000001,
+          "gpuSamples": 385,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 386,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.2,
+            31.8,
+            32.1
+          ],
+          "gpuMs": [
+            16.479,
+            20.544,
+            20.61
+          ],
+          "cpuSubmitMedianMs": 2.3,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-review-b",
+          "repeat": 3,
+          "quality": "review",
+          "res": [
+            1919,
+            1079
+          ],
+          "samples": 385,
+          "durationMs": 12030.800000000003,
+          "gpuSamples": 385,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 386,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.2,
+            31.8,
+            32
+          ],
+          "gpuMs": [
+            15.252,
+            20.527,
+            20.63
+          ],
+          "cpuSubmitMedianMs": 2.3,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 3,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 360,
+          "durationMs": 12031.400000000009,
+          "gpuSamples": 360,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62.1,
+            62.9
+          ],
+          "gpuMs": [
+            11.426,
+            11.626,
+            12.699
+          ],
+          "cpuSubmitMedianMs": 1.5,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        }
+      ]
+    },
+    {
+      "channel": "msedge",
+      "version": "159.0.4402.55",
+      "headed": false,
+      "secondsPerTrial": 6,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "driver": "30.0.101.1002",
+      "os": "10.0.26300",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+      "pageAndConsoleErrors": [],
+      "contextLost": false,
+      "summary": {
+        "l2-review-b": {
+          "frameIntervalMs": [
+            31.2,
+            31.8,
+            32
+          ],
+          "gpuMs": [
+            14.712,
+            16.48,
+            19.279
+          ],
+          "cpuSubmitMedianMs": 3.2,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970
+        },
+        "l2-low-a": {
+          "frameIntervalMs": [
+            31.3,
+            62.2,
+            62.9
+          ],
+          "gpuMs": [
+            11.534,
+            11.782,
+            12.252
+          ],
+          "cpuSubmitMedianMs": 3.6,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218
+        }
+      },
+      "trials": [
+        {
+          "id": "l2-review-b",
+          "repeat": 1,
+          "quality": "review",
+          "res": [
+            1920,
+            1080
+          ],
+          "samples": 192,
+          "durationMs": 6000.3,
+          "gpuSamples": 192,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 193,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.2,
+            31.8,
+            31.9
+          ],
+          "gpuMs": [
+            14.712,
+            17.2,
+            20.028
+          ],
+          "cpuSubmitMedianMs": 3.5,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 1,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 180,
+          "durationMs": 6031.700000000001,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62.2,
+            62.9
+          ],
+          "gpuMs": [
+            11.534,
+            11.784,
+            11.858
+          ],
+          "cpuSubmitMedianMs": 3.6,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 2,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 180,
+          "durationMs": 6000.300000000001,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62,
+            62.8
+          ],
+          "gpuMs": [
+            11.55,
+            11.782,
+            12.252
+          ],
+          "cpuSubmitMedianMs": 4,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        },
+        {
+          "id": "l2-review-b",
+          "repeat": 2,
+          "quality": "review",
+          "res": [
+            1920,
+            1080
+          ],
+          "samples": 192,
+          "durationMs": 6000,
+          "gpuSamples": 192,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 193,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.2,
+            31.9,
+            32.2
+          ],
+          "gpuMs": [
+            13.451,
+            16.48,
+            19.279
+          ],
+          "cpuSubmitMedianMs": 3.2,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-review-b",
+          "repeat": 3,
+          "quality": "review",
+          "res": [
+            1920,
+            1080
+          ],
+          "samples": 192,
+          "durationMs": 6000,
+          "gpuSamples": 192,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 193,
+          "drawCallMedian": 151,
+          "triangleMedian": 262970,
+          "frameIntervalMs": [
+            31.3,
+            31.7,
+            32
+          ],
+          "gpuMs": [
+            14.726,
+            16.245,
+            16.548
+          ],
+          "cpuSubmitMedianMs": 2.2,
+          "actualWater": "b",
+          "reflectionPassesPerRender": 1,
+          "reflectionTarget": [
+            640,
+            360
+          ]
+        },
+        {
+          "id": "l2-low-a",
+          "repeat": 3,
+          "quality": "low",
+          "res": [
+            1382,
+            777
+          ],
+          "samples": 180,
+          "durationMs": 6000.5,
+          "gpuSamples": 180,
+          "gpuDisjoint": false,
+          "reflectionPassesTotal": 0,
+          "drawCallMedian": 87,
+          "triangleMedian": 166218,
+          "frameIntervalMs": [
+            31.3,
+            62.3,
+            62.9
+          ],
+          "gpuMs": [
+            11.512,
+            11.625,
+            12.555
+          ],
+          "cpuSubmitMedianMs": 1.6,
+          "actualWater": "a",
+          "reflectionPassesPerRender": 0,
+          "reflectionTarget": null
+        }
+      ]
+    }
+  ]
+}

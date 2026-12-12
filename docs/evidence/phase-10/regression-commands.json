@@ -1,0 +1,77 @@
+[
+  {
+    "command": "tests/phase-9-multiworld.mjs",
+    "exit": 0,
+    "log": ".review-output\\phase-10\\regression\\multiworld.log",
+    "arguments": [
+      "--root",
+      ".review-output/phase-10/extracted-verification",
+      "--output",
+      ".review-output/phase-10/regression/multiworld"
+    ],
+    "name": "multiworld"
+  },
+  {
+    "command": "tests/phase-9-visual.mjs",
+    "exit": 0,
+    "log": ".review-output\\phase-10\\regression\\starry-visual.log",
+    "arguments": [
+      "--work-dir",
+      ".review-output/phase-10/regression/starry-reference",
+      "--baseline-archive",
+      ".review-output/phase-9-package/into-the-paintings-phase-9-verification-web.zip",
+      "--baseline-sha256",
+      "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+      "--baseline-label",
+      "Accepted Phase 9",
+      "--candidate-label",
+      "Phase 10"
+    ],
+    "name": "starry-visual"
+  },
+  {
+    "command": "tests/browser-review.mjs",
+    "exit": 0,
+    "log": ".review-output\\phase-10\\regression\\starry-browser.log",
+    "arguments": [
+      "--root",
+      ".review-output/phase-10/extracted-verification",
+      "--output",
+      ".review-output/phase-10/regression/starry-browser"
+    ],
+    "name": "starry-browser"
+  },
+  {
+    "command": "tests/phase-7-static.mjs",
+    "exit": 0,
+    "log": ".review-output\\phase-10\\regression\\static.log",
+    "arguments": [
+      "--root",
+      ".review-output/phase-10/extracted-verification",
+      "--output",
+      ".review-output/phase-10/regression/static.json"
+    ],
+    "name": "static"
+  },
+  {
+    "command": "tests/phase-10-visual.mjs",
+    "exit": 0,
+    "log": ".review-output\\phase-10\\regression\\edge-performance.log",
+    "arguments": [
+      "--root",
+      ".review-output/phase-10/extracted-verification",
+      "--output",
+      ".review-output/phase-10/regression/edge-performance",
+      "--browser",
+      "msedge",
+      "--measure",
+      "--repetitions",
+      "1",
+      "--seconds",
+      "3",
+      "--long-seconds",
+      "3"
+    ],
+    "name": "edge-performance"
+  }
+]

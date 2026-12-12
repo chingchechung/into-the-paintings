@@ -1,0 +1,543 @@
+{
+  "reviewDateAsiaTaipei": "2026-12-12",
+  "node": "24.14.0",
+  "python": "3.14.3",
+  "browsers": {
+    "chrome": "159.0.8154.58",
+    "msedge": "159.0.4402.55"
+  },
+  "commands": [
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-10/refinement/site",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0
+    },
+    {
+      "command": "$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-10/refinement/site'; npm.cmd run test:geography",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-functional.mjs --root .review-output/phase-10/refinement/extracted --output .review-output/phase-10/refinement/functional-final",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-visual.mjs --root .review-output/phase-10/refinement/extracted --output .review-output/phase-10/refinement/captures-final --browser chrome --refinement",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-visual.mjs --root .review-output/phase-10/refinement/site --output .review-output/phase-10/refinement/performance-chrome --browser chrome --refinement --measure --headed --seconds 12",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-visual.mjs --root .review-output/phase-10/refinement/site --output .review-output/phase-10/refinement/performance-edge --browser msedge --refinement --measure --seconds 6",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-10/refinement/extracted --output .review-output/phase-10/refinement/multiworld",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-10/refinement/starry --baseline-archive .review-output/phase-10-package/into-the-paintings-phase-10-verification-web.zip --baseline-sha256 e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61 --baseline-label \"Reviewed Phase 10\" --candidate-label \"Gate 10 refinement\"",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-7-static.mjs --root .review-output/phase-10/refinement/extracted --output .review-output/phase-10/refinement/static.json",
+      "exitCode": 0
+    },
+    {
+      "command": "node --input-type=module - (calls buildSite twice and pipes its file allowlist to python -B scripts/package_zip.py for each fresh staging directory)",
+      "exitCode": 0
+    },
+    {
+      "command": "python -B - (independently verifies archive entries, SHA-256 values, bootstrap manifest and original museum reference inventory)",
+      "exitCode": 0
+    }
+  ],
+  "unit": {
+    "total": 89,
+    "passed": 89
+  },
+  "geography": {
+    "total": 4,
+    "passed": 4
+  },
+  "phase10Functional": {
+    "receipt": "default-configuration.json",
+    "passed": [
+      "chrome",
+      "msedge"
+    ]
+  },
+  "phase9Multiworld": {
+    "chrome": {
+      "urlNetworkCases": 11,
+      "historyScenarios": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "actualBFCacheRestorations": 16,
+      "completedStressSwitches": 20,
+      "controls": {
+        "starry-night": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        },
+        "qingming-riverside": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        }
+      },
+      "notRestored": [],
+      "errors": []
+    },
+    "msedge": {
+      "urlNetworkCases": 11,
+      "historyScenarios": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "actualBFCacheRestorations": 16,
+      "completedStressSwitches": 20,
+      "controls": {
+        "starry-night": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        },
+        "qingming-riverside": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        }
+      },
+      "notRestored": [],
+      "errors": []
+    }
+  },
+  "starryVisual": {
+    "baselineSha256": "e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61",
+    "allowedFractionAbove8": 0.001,
+    "results": {
+      "chrome": {
+        "capturedAtUtc": "2026-12-12T02:53:00.590Z",
+        "count": 14,
+        "pixelIdentical": 13,
+        "worstFractionAbove8": 1.9290123456790124e-06,
+        "baselineErrors": [],
+        "candidateErrors": [],
+        "cases": {
+          "painting-1250": {
+            "width": 1250,
+            "height": 1000,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "painting-1920": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "downhill": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "village-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "left-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "right-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "first-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 4,
+            "above8": 4,
+            "maximum": 16,
+            "meanChannelDifference": 2.025462962962963e-05
+          },
+          "second-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "zenith": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance-low": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-pending": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-completed": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "clean-view": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          }
+        }
+      },
+      "msedge": {
+        "capturedAtUtc": "2026-12-12T02:53:37.991Z",
+        "count": 14,
+        "pixelIdentical": 13,
+        "worstFractionAbove8": 1.9290123456790124e-06,
+        "baselineErrors": [],
+        "candidateErrors": [],
+        "cases": {
+          "painting-1250": {
+            "width": 1250,
+            "height": 1000,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "painting-1920": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "downhill": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "village-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "left-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "right-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "first-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 4,
+            "above8": 4,
+            "maximum": 16,
+            "meanChannelDifference": 2.025462962962963e-05
+          },
+          "second-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "zenith": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance-low": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-pending": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-completed": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "clean-view": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          }
+        }
+      }
+    }
+  },
+  "static": {
+    "checkedAt": "2026-12-12T02:53:38.617Z",
+    "mime": {
+      "/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      },
+      "/review/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      },
+      "/course/digital-electronics/into-the-paintings/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      }
+    },
+    "browsers": {
+      "chrome": {
+        "version": "159.0.8154.58",
+        "root": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "nested": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "deep": {
+          "routeDeviationMetres": 9.52663998605316e-13,
+          "demos": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "https": null,
+        "physicalFiles": null
+      },
+      "msedge": {
+        "version": "159.0.4402.55",
+        "root": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "nested": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "deep": {
+          "routeDeviationMetres": 9.52663998605316e-13,
+          "demos": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "https": null,
+        "physicalFiles": null
+      }
+    }
+  },
+  "archive": {
+    "path": ".review-output/phase-10/refinement/zip/into-the-paintings-phase-10-refinement-verification-web.zip",
+    "zipBytes": 4901156,
+    "zipSha256": "c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7",
+    "runtimeBytes": 10877112,
+    "runtimeFileCount": 99,
+    "independentBuilds": 2,
+    "byteIdenticalBuilds": true,
+    "browserSiteMatchesAllowlistedPayload": true,
+    "changedRuntimePathsVersusReviewedPhase10": [
+      "src/worlds/qingming-riverside/visual-prototype.js"
+    ],
+    "bootstrapManifest": {
+      "schemaVersion": 1,
+      "units": []
+    },
+    "protectedArchiveSha256": {
+      "reviewedPhase10": "e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61",
+      "acceptedPhase9": "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+      "releasedV1.0.0": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499"
+    },
+    "originalMuseumReferenceHashesVerifiedLocally": 22
+  },
+  "earlyFunctionalRun": "The first Edge run exposed a test timing race between setting the water mode and sampling the last render pass. The test now waits for the expected mode and actual reflection pass count. Chrome and Edge reruns passed.",
+  "limitations": [
+    "Synthetic published assignments and demo practice only.",
+    "Local HTTP. Actual Google Form submissions and university TLS were not part of the run."
+  ]
+}

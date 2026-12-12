@@ -1,0 +1,1973 @@
+[
+  {
+    "id": "sparse-a",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "sparse",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 157382,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "sparse",
+      "technique": "batched",
+      "count": 20,
+      "visibleCount": 15,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 96,
+    "medianMs": 31.200000000000273,
+    "p95Ms": 31.699999999999818,
+    "p99Ms": 32.5,
+    "lowOnePercentFps": 30.76923076923077,
+    "over33msPercent": 0,
+    "durationMs": 3000,
+    "cpuSubmitMedianMs": 1.9000000059604645,
+    "actorMedianMs": 0.09999999403953552,
+    "drawCallMedian": 87,
+    "triangleMedian": 157382,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 25.96776,
+    "gpuSamples": 95,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 33.596457,
+    "gpuP99Ms": 36.800467
+  },
+  {
+    "id": "sparse-b",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "b",
+      "population": "sparse",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 151,
+    "triangles": 248070,
+    "allocations": {
+      "geometries": 87,
+      "textures": 1
+    },
+    "river": {
+      "mode": "b",
+      "actualMode": "b",
+      "reflectionPasses": 1,
+      "reflectionUpdated": true,
+      "reflectionReason": null,
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytes": 1843200,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "sparse",
+      "technique": "batched",
+      "count": 20,
+      "visibleCount": 15,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 97,
+    "medianMs": 31.200000000000728,
+    "p95Ms": 31.899999999999636,
+    "p99Ms": 32.30000000000109,
+    "lowOnePercentFps": 30.95975232198038,
+    "over33msPercent": 0,
+    "durationMs": 3031.6000000000004,
+    "cpuSubmitMedianMs": 3,
+    "actorMedianMs": 0,
+    "drawCallMedian": 151,
+    "triangleMedian": 248070,
+    "reflectionPassesTotal": 98,
+    "gpuMedianMs": 27.709322,
+    "gpuSamples": 97,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 33.625572,
+    "gpuP99Ms": 35.872551
+  },
+  {
+    "id": "medium-a",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 172282,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "batched",
+      "count": 40,
+      "visibleCount": 30,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 97,
+    "medianMs": 31.200000000000728,
+    "p95Ms": 31.799999999999272,
+    "p99Ms": 32,
+    "lowOnePercentFps": 31.25,
+    "over33msPercent": 0,
+    "durationMs": 3031.5,
+    "cpuSubmitMedianMs": 1.5999999940395355,
+    "actorMedianMs": 0,
+    "drawCallMedian": 87,
+    "triangleMedian": 172282,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 24.755884,
+    "gpuSamples": 96,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 34.721093,
+    "gpuP99Ms": 36.444113
+  },
+  {
+    "id": "medium-b",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "b",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 151,
+    "triangles": 262970,
+    "allocations": {
+      "geometries": 87,
+      "textures": 1
+    },
+    "river": {
+      "mode": "b",
+      "actualMode": "b",
+      "reflectionPasses": 1,
+      "reflectionUpdated": true,
+      "reflectionReason": null,
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytes": 1843200,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "batched",
+      "count": 40,
+      "visibleCount": 30,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 96,
+    "medianMs": 31.299999999999272,
+    "p95Ms": 32,
+    "p99Ms": 32.20000000000073,
+    "lowOnePercentFps": 31.05590062111731,
+    "over33msPercent": 0,
+    "durationMs": 3000.3999999999996,
+    "cpuSubmitMedianMs": 2.9000000059604645,
+    "actorMedianMs": 0,
+    "drawCallMedian": 151,
+    "triangleMedian": 262970,
+    "reflectionPassesTotal": 97,
+    "gpuMedianMs": 28.316613,
+    "gpuSamples": 95,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 32.87927,
+    "gpuP99Ms": 38.519687
+  },
+  {
+    "id": "dense-a",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "dense",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 205334,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "dense",
+      "technique": "batched",
+      "count": 80,
+      "visibleCount": 63,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 97,
+    "medianMs": 31.299999999999272,
+    "p95Ms": 31.700000000000728,
+    "p99Ms": 32,
+    "lowOnePercentFps": 31.25,
+    "over33msPercent": 0,
+    "durationMs": 3031.5,
+    "cpuSubmitMedianMs": 1.300000011920929,
+    "actorMedianMs": 0,
+    "drawCallMedian": 87,
+    "triangleMedian": 205334,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 25.753332,
+    "gpuSamples": 96,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 35.193385,
+    "gpuP99Ms": 36.791874
+  },
+  {
+    "id": "dense-b",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "b",
+      "population": "dense",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 151,
+    "triangles": 296022,
+    "allocations": {
+      "geometries": 87,
+      "textures": 1
+    },
+    "river": {
+      "mode": "b",
+      "actualMode": "b",
+      "reflectionPasses": 1,
+      "reflectionUpdated": true,
+      "reflectionReason": null,
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "reflectionBytes": 1843200,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "dense",
+      "technique": "batched",
+      "count": 80,
+      "visibleCount": 63,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 97,
+    "medianMs": 31.200000000000728,
+    "p95Ms": 31.900000000001455,
+    "p99Ms": 32.10000000000218,
+    "lowOnePercentFps": 31.152647975075762,
+    "over33msPercent": 0,
+    "durationMs": 3030.9000000000015,
+    "cpuSubmitMedianMs": 2.7999999821186066,
+    "actorMedianMs": 0,
+    "drawCallMedian": 151,
+    "triangleMedian": 296022,
+    "reflectionPassesTotal": 98,
+    "gpuMedianMs": 28.443072,
+    "gpuSamples": 96,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 39.813228,
+    "gpuP99Ms": 42.933072
+  },
+  {
+    "id": "integrated-low",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "low",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1382,
+      777
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 166218,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "batched",
+      "count": 40,
+      "visibleCount": 24,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 90,
+    "medianMs": 31.299999999999272,
+    "p95Ms": 62.20000000000073,
+    "p99Ms": 62.79999999999927,
+    "lowOnePercentFps": 15.923566878981076,
+    "over33msPercent": 6.666666666666667,
+    "durationMs": 3000.4000000000015,
+    "cpuSubmitMedianMs": 1.5999999940395355,
+    "actorMedianMs": 0,
+    "drawCallMedian": 87,
+    "triangleMedian": 166218,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 11.403229,
+    "gpuSamples": 90,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 11.628229,
+    "gpuP99Ms": 12.752135
+  },
+  {
+    "id": "integrated-in-motion",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "medium",
+      "technique": "batched",
+      "time": 9.874899999999997,
+      "motion": true
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 87,
+    "triangles": 172282,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -5.1200959999999895,
+          "y": -0.03650918419937014,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": 0.014454557204376458,
+          "pitch": 0.003700694961060373,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.031999982429111014,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.014727632144925392,
+          "pitch": 0.010228385390090113,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "batched",
+      "count": 40,
+      "visibleCount": 30,
+      "perUpdateMs": 0.5999999940395355,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -12.6835588420726,
+          "y": 1.3400145660599074,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 18.286455416728252,
+          "y": 1.2,
+          "z": 21.5,
+          "heading": -1.5707963267948966
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 96,
+    "medianMs": 31.200000000000728,
+    "p95Ms": 31.799999999999272,
+    "p99Ms": 62.5,
+    "lowOnePercentFps": 16,
+    "over33msPercent": 1.0416666666666667,
+    "durationMs": 3031,
+    "cpuSubmitMedianMs": 1,
+    "actorMedianMs": 0.9000000059604645,
+    "drawCallMedian": 87,
+    "triangleMedian": 172282,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 12.950989,
+    "gpuSamples": 96,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 14.96875,
+    "gpuP99Ms": 16.132916
+  },
+  {
+    "id": "individual-medium",
+    "repeat": 1,
+    "cameraMode": "PAINTING_VIEW",
+    "cameraProgress": 0,
+    "backend": "WebGL 2",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "quality": "review",
+    "composition": false,
+    "contextLost": false,
+    "pose": {
+      "position": [
+        -23,
+        4.81,
+        21.4
+      ],
+      "yaw": -0.8855188954238159,
+      "pitch": -0.03404070867319617
+    },
+    "walkSpeed": 3.8,
+    "fov": 50,
+    "res": [
+      1920,
+      1080
+    ],
+    "prototype": {
+      "camera": "c2",
+      "fov": 50,
+      "style": "l1",
+      "water": "a",
+      "population": "medium",
+      "technique": "individual",
+      "time": 6,
+      "motion": false
+    },
+    "learning": {
+      "mode": "practice",
+      "listStatus": "empty",
+      "availableUnits": 0,
+      "loadedAt": 670.5,
+      "busy": false,
+      "pendingPractice": false,
+      "unitId": null,
+      "demo": false,
+      "activeIds": [],
+      "passedIds": [],
+      "questionId": null,
+      "passedCount": 0,
+      "total": 0,
+      "formEligible": false,
+      "modalOpen": false
+    },
+    "markers": {
+      "visibleIds": [],
+      "completedIds": [],
+      "nearestId": null,
+      "anchors": [
+        {
+          "id": "Q01",
+          "x": -19.4,
+          "y": 2.369533215713389,
+          "z": 18.5
+        },
+        {
+          "id": "Q02",
+          "x": -12.9,
+          "y": 1.4834598587176477,
+          "z": 19.1
+        },
+        {
+          "id": "Q03",
+          "x": 8.6,
+          "y": 1.2,
+          "z": 18.7
+        },
+        {
+          "id": "Q04",
+          "x": 16.8,
+          "y": 1.2,
+          "z": 20.6
+        },
+        {
+          "id": "Q05",
+          "x": 23.2,
+          "y": 1.2,
+          "z": 18.6
+        }
+      ],
+      "range": 2.65,
+      "drawCalls": 0,
+      "triangles": 0,
+      "circles": {
+        "visibleIds": [],
+        "completedIds": [],
+        "triangles": 0,
+        "accents": 0,
+        "textureBytes": 0
+      }
+    },
+    "audio": {
+      "enabled": false,
+      "playing": false,
+      "status": "unsupported"
+    },
+    "drawCalls": 492,
+    "triangles": 172282,
+    "allocations": {
+      "geometries": 87,
+      "textures": 0
+    },
+    "river": {
+      "mode": "a",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "procedural",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "population": {
+      "density": "medium",
+      "technique": "individual",
+      "count": 40,
+      "visibleCount": 30,
+      "perUpdateMs": 0,
+      "geometryBytes": 31248,
+      "instanceBytes": 84360,
+      "batchCount": 13,
+      "subjects": {
+        "vendor": {
+          "x": -12,
+          "y": 1.347058272394365,
+          "z": 24.4,
+          "heading": 3.141592653589793
+        },
+        "pedestrian": {
+          "x": -16.5197098420726,
+          "y": 1.6845046103529424,
+          "z": 17.12,
+          "heading": 1.5707963267948966
+        },
+        "porter": {
+          "x": 21.72344273693365,
+          "y": 1.2,
+          "z": 20.73539518551213,
+          "heading": -0.640475054832661
+        }
+      }
+    },
+    "firstRenderMs": 563.2999999821186,
+    "firstSubmitMs": 94.40000000596046,
+    "assetReadyMs": 455.39999997615814,
+    "samples": 96,
+    "medianMs": 31.200000000004366,
+    "p95Ms": 31.700000000004366,
+    "p99Ms": 32,
+    "lowOnePercentFps": 31.25,
+    "over33msPercent": 0,
+    "durationMs": 3000.0999999999985,
+    "cpuSubmitMedianMs": 4.800000011920929,
+    "actorMedianMs": 0,
+    "drawCallMedian": 492,
+    "triangleMedian": 172282,
+    "reflectionPassesTotal": 0,
+    "gpuMedianMs": 15.471927,
+    "gpuSamples": 96,
+    "gpuDisjoint": false,
+    "gpuP95Ms": 17.107447,
+    "gpuP99Ms": 17.303645
+  }
+]
