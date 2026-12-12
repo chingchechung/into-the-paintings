@@ -2,13 +2,15 @@ import {
   BoxGeometry, Color, CylinderGeometry, Fog, Group, HemisphereLight, DirectionalLight, IcosahedronGeometry,
   InstancedMesh, Mesh, MeshLambertMaterial, Object3D, PlaneGeometry,
 } from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { bridgeDimensions } from './bridge-prototype.js';
 
-export const walkBounds = Object.freeze({ minX: -99, maxX: 99, minZ: 14.05, maxZ: 51 });
+export const walkBounds = Object.freeze({ minX: -99, maxX: 99, minZ: -51, maxZ: 51 });
 const crest = (value, center, halfWidth) => {
   const distance = Math.min(1, Math.abs(value - center) / halfWidth);
   return .5 + .5 * Math.cos(distance * Math.PI);
 };
-export const groundY = (x, z) => 1.2 + 1.95 * crest(x, -23, 14) * crest(z, 21.4, 8);
+export const groundY = (x, z) => bridgeDimensions.landingHeight + 1.95 * crest(x, -23, 14) * crest(z, 21.4, 8);
 
 const daylight = {
   l1: { air: 0xdad6c2, top: 0xfff3d9, bounce: 0xa0a58b, sky: 1.53, sun: 1.05,
@@ -35,6 +37,32 @@ function groundMesh(near, material) {
   return new Mesh(geometry, material);
 }
 
+function bankPath(sign, material) {
+  const { halfWidth, halfLength } = bridgeDimensions;
+  const width = 217;
+  const outer = (width / 2 - halfWidth) / 2;
+  function patch(pathWidth, start, end, x, landing = false) {
+    const path = new PlaneGeometry(pathWidth, end - start, Math.ceil(pathWidth / 1.5), Math.ceil((end - start) / .7));
+    path.rotateX(-Math.PI / 2);
+    path.translate(x, 0, sign * (start + end) / 2);
+    const vertices = path.attributes.position;
+    for (let i = 0; i < vertices.count; i += 1) {
+      const z = vertices.getZ(i);
+      const raised = landing ? .04 * (Math.abs(z) - start) / (end - start) : .04;
+      vertices.setY(i, groundY(vertices.getX(i), z) + raised);
+    }
+    path.computeVertexNormals();
+    return path;
+  }
+  // The approach replaces the paving inside the bridge footprint. Feather the
+  // remaining central paving down to the exact stone seam at both landings.
+  const parts = [-1, 1].map((side) => patch(2 * outer, 17.5, 23.5, side * (halfWidth + outer)));
+  parts.push(patch(2 * halfWidth, halfLength, 23.5, 0, true));
+  const path = mergeGeometries(parts);
+  for (const piece of parts) piece.dispose();
+  return new Mesh(path, material);
+}
+
 export function createRiversideLandscape(scene) {
   const group = new Group();
   group.name = 'Quay, earth terraces and riverbank vegetation';
@@ -54,13 +82,7 @@ export function createRiversideLandscape(scene) {
   group.add(groundMesh(true, soil), groundMesh(false, soil));
 
   for (const sign of [-1, 1]) {
-    const path = new PlaneGeometry(217, 6.0, 145, 9);
-    path.rotateX(-Math.PI / 2);
-    path.translate(0, 0, sign * 20.5);
-    const vertices = path.attributes.position;
-    for (let i = 0; i < vertices.count; i += 1) vertices.setY(i, groundY(vertices.getX(i), vertices.getZ(i)) + .04);
-    path.computeVertexNormals();
-    group.add(new Mesh(path, paving));
+    group.add(bankPath(sign, paving));
     const edge = new Mesh(new BoxGeometry(220, 1.85, 1.1), stone);
     edge.position.set(0, .275, sign * 13.53);
     group.add(edge);
@@ -111,7 +133,10 @@ export function createRiversideLandscape(scene) {
     group.add(hill);
   }
 
-  const footprints = trees.filter(([, z]) => z > 14).map(([x, z, h]) => ({ x, z, radius: h * .051 }));
+  const footprints = trees.map(([x, z, h]) => {
+    const y = groundY(x, z);
+    return { id: 'bank-tree', x, z, radius: h * .051, minY: y, maxY: y + h * .7 };
+  });
   return {
     group, footprints,
     reflectionObjects: [group.children[2], group.children[3], group.children[4], group.children[5]],

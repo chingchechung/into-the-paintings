@@ -5,45 +5,74 @@ import {
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 export const bridgeDimensions = Object.freeze({
-  halfWidth: 4.3, halfLength: 21, halfOpening: 10, waterHalfWidth: 13, aisleWidth: 3.6,
+  halfWidth: 4.3, halfLength: 21, halfOpening: 10, waterHalfWidth: 13,
+  rampInner: 13, landingHeight: 1.2, aisleWidth: 3.6,
 });
-
-export function deckHeight(z) {
-  const distance = Math.min(1, Math.abs(z) / bridgeDimensions.halfLength);
-  return 1.2 + 2.625 * (1 + Math.cos(Math.PI * distance));
-}
 
 export function archClearance(z) {
   return Math.abs(z) < bridgeDimensions.halfOpening
     ? -.5 + 5.8 * Math.sqrt(1 - (z / bridgeDimensions.halfOpening) ** 2) : -.5;
 }
 
-export const bridgeApproachObstacles = Object.freeze([
-  { x: 0, z: 17.05, halfWidth: 4.55, halfDepth: 4.15, yaw: 0 },
-]);
+const { halfLength, halfOpening, halfWidth, landingHeight, rampInner } = bridgeDimensions;
+const shellStops = [-halfLength, -17, -14, -12];
+// Keep the accepted angular subdivisions around the opening and its springing lines.
+for (let i = 0; i <= 36; i += 1) shellStops.push(halfOpening * Math.sin(-Math.PI / 2 + i * Math.PI / 36));
+shellStops.push(12, 14, 17, halfLength);
+const stations = [shellStops[0]];
+const courses = [0];
+for (let i = 1; i < shellStops.length; i += 1) {
+  const from = shellStops[i - 1];
+  const to = shellStops[i];
+  const breaks = [-rampInner, rampInner].filter((z) => z > from && z < to);
+  let start = from;
+  for (const stop of [...breaks, to]) {
+    const count = Math.abs(start) >= halfOpening && Math.abs(stop) >= halfOpening
+      ? Math.ceil((stop - start) / .5) : 1;
+    for (let j = 1; j <= count; j += 1) {
+      stations.push(j === count ? stop : start + (stop - start) * j / count);
+      courses.push(i);
+    }
+    start = stop;
+  }
+}
+const deckProfile = stations.map((z) => landingHeight + 2.625 * (1 + Math.cos(Math.PI * z / halfLength)));
+const soffitProfile = stations.map(archClearance);
+
+function profileHeight(z, heights) {
+  let first = 0;
+  let last = stations.length - 1;
+  if (z <= stations[first]) return heights[first];
+  if (z >= stations[last]) return heights[last];
+  while (last - first > 1) {
+    const middle = (first + last) >> 1;
+    if (z < stations[middle]) last = middle;
+    else first = middle;
+  }
+  const fraction = (z - stations[first]) / (stations[last] - stations[first]);
+  return heights[first] + (heights[last] - heights[first]) * fraction;
+}
+
+export const deckHeight = (z) => profileHeight(z, deckProfile);
+export const archMeshClearance = (z) => profileHeight(z, soffitProfile);
 
 function bridgeBody() {
-  const { halfLength, halfWidth, halfOpening } = bridgeDimensions;
   const positions = [];
   const colors = [];
   const indices = [];
   const tint = new Color();
-  const stations = [-halfLength, -17, -14, -12];
-  // Angular subdivisions preserve the steep springing lines at both ends of the opening.
-  for (let i = 0; i <= 36; i += 1) stations.push(halfOpening * Math.sin(-Math.PI / 2 + i * Math.PI / 36));
-  stations.push(12, 14, 17, halfLength);
   for (let i = 1; i < stations.length; i += 1) {
     const a = stations[i - 1];
     const b = stations[i];
     const rail = [
-      [-halfWidth, archClearance(a), a], [halfWidth, archClearance(a), a],
-      [halfWidth, deckHeight(a), a], [-halfWidth, deckHeight(a), a],
+      [-halfWidth, soffitProfile[i - 1], a], [halfWidth, soffitProfile[i - 1], a],
+      [halfWidth, deckProfile[i - 1], a], [-halfWidth, deckProfile[i - 1], a],
     ];
     const next = [
-      [-halfWidth, archClearance(b), b], [halfWidth, archClearance(b), b],
-      [halfWidth, deckHeight(b), b], [-halfWidth, deckHeight(b), b],
+      [-halfWidth, soffitProfile[i], b], [halfWidth, soffitProfile[i], b],
+      [halfWidth, deckProfile[i], b], [-halfWidth, deckProfile[i], b],
     ];
-    const courseTone = .88 + .11 * (.5 + .5 * Math.sin(i * 7.21));
+    const courseTone = .88 + .11 * (.5 + .5 * Math.sin(courses[i] * 7.21));
     for (let edge = 0; edge < 4; edge += 1) {
       const start = positions.length / 3;
       const other = (edge + 1) % 4;
@@ -121,7 +150,9 @@ export function createRainbowBridge(createMarketStalls) {
   const timber = new MeshLambertMaterial();
   const pole = new MeshLambertMaterial();
   const bannerMaterial = new MeshLambertMaterial({ side: DoubleSide });
-  group.add(new Mesh(bridgeBody(), stone));
+  const body = new Mesh(bridgeBody(), stone);
+  body.name = 'Rainbow Bridge deck and soffit';
+  group.add(body);
   const faces = [-1, 1].map(masonryJoints);
   group.add(new Mesh(mergeGeometries(faces), grooves));
   faces.forEach((geometry) => geometry.dispose());
@@ -129,6 +160,7 @@ export function createRainbowBridge(createMarketStalls) {
   const joints = [];
   const rails = [];
   const flags = [];
+  const footprints = [];
   const direction = new Vector3();
   const up = new Vector3(0, 1, 0);
   const rotation = new Quaternion();
@@ -146,22 +178,24 @@ export function createRainbowBridge(createMarketStalls) {
     for (const offset of [.05, .38, .74]) bands.push(archRibbon(side, offset, .16));
     for (const offset of [.24, .60]) joints.push(archRibbon(side, offset, .07));
     const x = side * 4.22;
-    for (let z = -20; z <= 20; z += 2) {
+    const railStations = [-halfLength, ...Array.from({ length: 21 }, (_, i) => -20 + 2 * i), halfLength];
+    for (const [index, z] of railStations.entries()) {
       const y = deckHeight(z);
       rails.push(beam([x, y - .02, z], [x, y + 1.04, z], .16, .16));
-      if (z === 20) continue;
+      const next = railStations[index + 1];
+      if (next === undefined) continue;
       for (const level of [.31, .90]) {
-        rails.push(beam([x, y + level, z], [x, deckHeight(z + 2) + level, z + 2], .095, .09));
+        rails.push(beam([x, y + level, z], [x, deckHeight(next) + level, next], .095, .09));
       }
-      if (z % 4 === 0) {
-        rails.push(beam([x, y + .32, z], [x, deckHeight(z + 2) + .89, z + 2], .065, .06));
+      if (next - z === 2 && z % 4 === 0) {
+        rails.push(beam([x, y + .32, z], [x, deckHeight(next) + .89, next], .065, .06));
       }
     }
+    footprints.push({
+      id: 'bridge-side-railing', x, z: 0, halfWidth: .08, halfDepth: halfLength + .08, yaw: 0,
+      minY: (_, z) => deckHeight(z) - .02, maxY: (_, z) => deckHeight(z) + 1.04,
+    });
   }
-  for (const x of [-3.9, -1.3, 1.3, 3.9]) {
-    rails.push(beam([x, 1.18, 21.18], [x, 2.2, 21.18], .14, .14));
-  }
-  for (const y of [1.55, 2.08]) rails.push(beam([-4.03, y, 21.18], [4.03, y, 21.18], .11, .12));
   for (const [pieces, material] of [[bands, trim], [joints, recess], [rails, timber]]) {
     group.add(new Mesh(mergeGeometries(pieces), material));
     pieces.forEach((item) => item.dispose());
@@ -175,9 +209,11 @@ export function createRainbowBridge(createMarketStalls) {
         variant: i + (side > 0 ? 2 : 0) });
     }
   }
-  group.add(createMarketStalls(stalls));
+  const market = createMarketStalls(stalls, deckHeight);
+  group.add(market.group);
+  footprints.push(...market.footprints);
   for (const [x, z] of [[-3.8, -7], [3.8, 11], [-5.4, 25]]) {
-    const base = Math.abs(x) < 4.3 ? deckHeight(z) : 1.2;
+    const base = Math.abs(x) < halfWidth ? deckHeight(z) : landingHeight;
     const staff = new Mesh(new BoxGeometry(.08, 3.55, .08), pole);
     staff.position.set(x, base + 1.76, z);
     const geometry = new PlaneGeometry(.78, 1.18, 6, 5);
@@ -187,10 +223,12 @@ export function createRainbowBridge(createMarketStalls) {
     flag.rotation.y = .72;
     group.add(staff, flag);
     flags.push(flag.geometry.attributes.position);
+    footprints.push({ id: 'bridge-banner-post', x, z, halfWidth: .04, halfDepth: .04, yaw: 0,
+      minY: base - .02, maxY: base + 3.535 });
   }
 
   return {
-    group,
+    group, footprints,
     setStyle(id) {
       const rich = id === 'l2';
       stone.color.set(rich ? 0xc8b697 : 0xbfb295);

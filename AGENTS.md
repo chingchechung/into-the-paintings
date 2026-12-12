@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 10 GATE 10 REFINEMENT.** On 2026-12-12 (Asia/Taipei), the instructor viewed L2 and Water B in the browser, selected both for Qingming Review quality, and reported normal operation of the other functions. Apply only those default selections on `prototype/phase-10-qingming-visual` and update existing draft PR #11. Preserve Water A in Low and on reflection target failure, the working camera and population defaults, and the shared static entry, assignment contract and painting/history isolation. Protect the accepted Starry Night runtime, art and [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0). Stop after the Gate 10 handoff for independent final review and instructor-controlled merge. Phase 11 is a planning proposal requiring specific instructor authorization. [Decisions D52–D56](docs/decision-log.md)
+**CURRENT SCOPE — GATE 11A ARTWORK LINK REFINEMENT.** The instructor tested `1fc605b1dea4e29a1483f9a56aa05d06c6882d13` on 2026-12-12 (Asia/Taipei) and reported no operational problems. Gate 11A acceptance is subject to the selected Qingming artwork link and its verification. On `feature/phase-11a-qingming-walking-surfaces`, update the public museum destination, verify both worlds' links and the isolated build, and update existing draft PR #12 for instructor-controlled merge. Preserve the accepted worlds, historical research citations, provenance, learning isolation and prior archives. Phase 11B, official release and deployment require separate authorization. [Acceptance and scope](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -105,7 +105,7 @@ For every phase report, record commands actually executed, exit status/results, 
 
 ## 8. Packaging and release guardrails
 
-For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 10 verification uses a separate ignored output from Phase 9 and v1.0.0.
+For an authorized static verification build or release, create a clean runtime distribution with necessary assets, dependencies, attribution and notices, root `index.html`, relative paths and an empty `assignments/manifest.json` with `schemaVersion: 1` and `units: []`. Exclude source/test fixtures, actual course JSON, development scripts, secrets, caches and unneeded large binaries. Verify file list, nested path loading, correct MIME, missing-file behavior and no critical hidden network dependency. Phase 11A verification uses a separate ignored output from the previous Phase 9, Phase 10 and v1.0.0 archives.
 
 Compute SHA-256 on the actual ZIP bytes. For an authorized release, verify `SHA256SUMS.txt`, release notes and uploaded asset metadata agree. The v1.0.0 release and local RC archives are rollback references. The instructor controls merges, tags, release publication, actual school deployment and real course publication.
 
@@ -120,10 +120,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 10 checklist
+## 10. Gate 11A closeout checklist
 
-- Verify the existing draft PR #11 and record the instructor's actual Gate 10 feedback. Preserve research data, instructor files, previous evidence and archives, and Starry Night.
-- Verify the selected L2 / Water B entry and reset behavior, Low and unavailable-target fallback, and the existing limits of near-bank walking.
-- Record L2 runtime captures, a focused repeated Review/Low comparison and relevant browser regressions. Keep separate evidence and use an empty manifest and synthetic fixtures in isolated outputs.
-- Push the refinement to the current branch and update draft PR #11 for independent review. [Instructor checklist](docs/phase-10-instructor-review.md)
+- Record the instructor's general operational acceptance of the reviewed commit. Retain the historical traversal, geometry and performance evidence.
+- Verify both museum destinations, labels, new-tab behavior, link security attributes and Painting Selection in Chrome and Edge. Use the isolated static build and existing registry tests.
+- Push only the existing Phase 11A branch and update draft PR #12 for teacher-controlled merge. Keep Phase 11B as a proposal. [Instructor acceptance and checks](docs/phase-11a-instructor-review.md)
 

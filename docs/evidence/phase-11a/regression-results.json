@@ -1,0 +1,932 @@
+{
+  "base": "9f5a78597288fb36180e424c4fa4aa974d98d488",
+  "acceptedPhase10Head": "3c24ab96807cd47512ab4e3a5addd1d81762ed6c",
+  "node": "24.14.0",
+  "three": "0.187.0",
+  "python": "3.14.3",
+  "browsers": {
+    "chrome": "159.0.8154.58",
+    "msedge": "159.0.4402.55"
+  },
+  "commands": [
+    {
+      "command": "git fetch origin main; git merge-base --is-ancestor 9f5a78597288fb36180e424c4fa4aa974d98d488 origin/main",
+      "exitCode": 0
+    },
+    {
+      "command": "git switch main; git merge --ff-only 9f5a78597288fb36180e424c4fa4aa974d98d488; git switch -c feature/phase-11a-qingming-walking-surfaces",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test (base)",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd ci --cache .npm-cache --no-audit --no-fund",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-11a/site",
+      "exitCode": 0
+    },
+    {
+      "command": "node --test tests/phase-11a-geometry.test.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node --test tests/phase-11a-surfaces.test.mjs tests/phase-11a-markers.test.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0
+    },
+    {
+      "command": "$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-11a/extracted'; npm.cmd run test:geography",
+      "exitCode": 0
+    },
+    {
+      "command": "python -B -X utf8 tools/validate_assignments.py .review-output/phase-11a/extracted/assignments/manifest.json",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/site --output .review-output/phase-11a/traversal",
+      "exitCode": 1
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/traversal-final --browser msedge",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/capture-final --browser chrome --traversals 4",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-functional.mjs --root .review-output/phase-11a/site --output .review-output/phase-11a/phase10",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-11a/site --output .review-output/phase-11a/multiworld",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/browser-review.mjs --root .review-output/phase-11a/site --output .review-output/phase-11a/starry-navigation",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-11a/starry-comparison --baseline-archive .review-output/phase-10/refinement/zip/into-the-paintings-phase-10-refinement-verification-web.zip --baseline-sha256 c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7 --baseline-label \"Accepted Phase 10\" --candidate-label \"Phase 11A\"",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-7-static.mjs --root .review-output/phase-11a/extracted --publication .review-output/phase-11a/synthetic-publication --output .review-output/phase-11a/static.json",
+      "exitCode": 0
+    },
+    {
+      "command": "buildSite plus scripts/package_zip.py twice in fresh staging directories, followed by independent hash and payload audit",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/timings --browser chrome --measure --headed --seconds 2",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/timings --browser msedge --measure --seconds 2",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/timing-far-bank --browser chrome --measure --headed --seconds 2 --case far-bank",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/timing-far-bank --browser msedge --measure --seconds 2 --case far-bank",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/phase-10-visual.mjs --root .review-output/phase-11a/extracted --output .review-output/phase-11a/phase10-legacy-captures --browser chrome",
+      "exitCode": 0
+    }
+  ],
+  "tests": {
+    "baselineUnit": 89,
+    "candidateUnit": 106,
+    "geography": 4,
+    "manifest": "empty v1 validated"
+  },
+  "phase10Functional": {
+    "chrome": {
+      "view": {
+        "candidates": [
+          {
+            "id": "c1",
+            "fov": 44,
+            "pose": {
+              "position": [
+                -19.2,
+                3.301309518916238,
+                16.2
+              ],
+              "yaw": -0.9423066007622575,
+              "pitch": 0.0145382247957148
+            }
+          },
+          {
+            "id": "c2",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            }
+          },
+          {
+            "id": "c3",
+            "fov": 56,
+            "pose": {
+              "position": [
+                22,
+                2.86,
+                22.6
+              ],
+              "yaw": 0.7831808721309163,
+              "pitch": 0.026333965787399632
+            }
+          }
+        ],
+        "fixedFrame": [
+          1250,
+          1000
+        ],
+        "renderedL1L2Different": true,
+        "beforeReset": {
+          "camera": "c3",
+          "fov": 56,
+          "style": "l1",
+          "water": "a",
+          "population": "sparse",
+          "technique": "individual",
+          "time": 18,
+          "motion": false
+        },
+        "reset": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "ordinary": [
+        {
+          "quality": "review",
+          "status": "River B · 1 reflection passes",
+          "differenceFromL2": 0,
+          "differenceFromL1": 10.392486328125,
+          "requested": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "target": [
+            640,
+            400
+          ]
+        },
+        {
+          "quality": "low",
+          "status": "River A · 0 reflection passes",
+          "differenceFromL2": 0,
+          "differenceFromL1": 10.493406575520833,
+          "requested": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "target": null
+        }
+      ],
+      "experiments": {
+        "target": [
+          640,
+          400
+        ],
+        "requestedPasses": 1,
+        "low": "low-quality",
+        "simulatedUnavailable": "target-unavailable",
+        "population": [
+          {
+            "density": "sparse",
+            "count": 20,
+            "visible": 12
+          },
+          {
+            "density": "medium",
+            "count": 40,
+            "visible": 25
+          },
+          {
+            "density": "dense",
+            "count": 80,
+            "visible": 54
+          }
+        ]
+      },
+      "walking": {
+        "ordinary": 3.8,
+        "accelerated": 5.7,
+        "walkingFov": 62,
+        "boundaries": {
+          "river": {
+            "limit": 13.32,
+            "stoppedAt": 13.369540000000008
+          },
+          "ramp": {
+            "supportId": "near-approach",
+            "footY": 1.3174668335373516,
+            "eyeY": 2.9774668335373518,
+            "eyeHeight": 1.66,
+            "bodyHeight": 1.8,
+            "grade": 0.12478835098848332,
+            "transitions": [],
+            "lastRejection": null,
+            "rejectedSteps": 0,
+            "transitionCount": 1
+          }
+        }
+      },
+      "errors": [],
+      "contextLost": false
+    },
+    "msedge": {
+      "view": {
+        "candidates": [
+          {
+            "id": "c1",
+            "fov": 44,
+            "pose": {
+              "position": [
+                -19.2,
+                3.301309518916238,
+                16.2
+              ],
+              "yaw": -0.9423066007622575,
+              "pitch": 0.0145382247957148
+            }
+          },
+          {
+            "id": "c2",
+            "fov": 50,
+            "pose": {
+              "position": [
+                -23,
+                4.81,
+                21.4
+              ],
+              "yaw": -0.8855188954238159,
+              "pitch": -0.03404070867319617
+            }
+          },
+          {
+            "id": "c3",
+            "fov": 56,
+            "pose": {
+              "position": [
+                22,
+                2.86,
+                22.6
+              ],
+              "yaw": 0.7831808721309163,
+              "pitch": 0.026333965787399632
+            }
+          }
+        ],
+        "fixedFrame": [
+          1250,
+          1000
+        ],
+        "renderedL1L2Different": true,
+        "beforeReset": {
+          "camera": "c3",
+          "fov": 56,
+          "style": "l1",
+          "water": "a",
+          "population": "sparse",
+          "technique": "individual",
+          "time": 18,
+          "motion": false
+        },
+        "reset": {
+          "camera": "c2",
+          "fov": 50,
+          "style": "l2",
+          "water": "b",
+          "population": "medium",
+          "technique": "batched",
+          "time": 6,
+          "motion": false
+        }
+      },
+      "ordinary": [
+        {
+          "quality": "review",
+          "status": "River B · 1 reflection passes",
+          "differenceFromL2": 0,
+          "differenceFromL1": 10.392486328125,
+          "requested": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "target": [
+            640,
+            400
+          ]
+        },
+        {
+          "quality": "low",
+          "status": "River A · 0 reflection passes",
+          "differenceFromL2": 0,
+          "differenceFromL1": 10.493406575520833,
+          "requested": {
+            "camera": "c2",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "target": null
+        }
+      ],
+      "experiments": {
+        "target": [
+          640,
+          400
+        ],
+        "requestedPasses": 1,
+        "low": "low-quality",
+        "simulatedUnavailable": "target-unavailable",
+        "population": [
+          {
+            "density": "sparse",
+            "count": 20,
+            "visible": 12
+          },
+          {
+            "density": "medium",
+            "count": 40,
+            "visible": 25
+          },
+          {
+            "density": "dense",
+            "count": 80,
+            "visible": 54
+          }
+        ]
+      },
+      "walking": {
+        "ordinary": 3.8,
+        "accelerated": 5.7,
+        "walkingFov": 62,
+        "boundaries": {
+          "river": {
+            "limit": 13.32,
+            "stoppedAt": 13.368779999999997
+          },
+          "ramp": {
+            "supportId": "near-approach",
+            "footY": 1.3173190096803609,
+            "eyeY": 2.977319009680361,
+            "eyeHeight": 1.66,
+            "bodyHeight": 1.8,
+            "grade": 0.12318917372770316,
+            "transitions": [],
+            "lastRejection": null,
+            "rejectedSteps": 0,
+            "transitionCount": 1
+          }
+        }
+      },
+      "errors": [],
+      "contextLost": false
+    }
+  },
+  "multiworld": {
+    "chrome": {
+      "urlNetworkCases": 11,
+      "historyScenarios": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "realBFCacheRestorations": 16,
+      "stressSwitches": 20,
+      "nonRestorationEvents": [],
+      "errors": []
+    },
+    "msedge": {
+      "urlNetworkCases": 11,
+      "historyScenarios": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "realBFCacheRestorations": 16,
+      "stressSwitches": 20,
+      "nonRestorationEvents": [],
+      "errors": []
+    }
+  },
+  "starry": {
+    "visualComparisonAgainst": "accepted Phase 10 refinement archive",
+    "unchangedToleranceFractionAbove8": 0.001,
+    "results": {
+      "chrome": {
+        "cases": {
+          "painting-1250": {
+            "width": 1250,
+            "height": 1000,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "painting-1920": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "downhill": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "village-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "left-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "right-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "first-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "second-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "zenith": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance-low": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-pending": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-completed": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "clean-view": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          }
+        },
+        "baselineErrors": [],
+        "candidateErrors": []
+      },
+      "msedge": {
+        "cases": {
+          "painting-1250": {
+            "width": 1250,
+            "height": 1000,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "painting-1920": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "downhill": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "village-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "left-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "right-road": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "first-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "second-cross-street": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "zenith": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "church-entrance-low": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-pending": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "q01-completed": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          },
+          "clean-view": {
+            "width": 1920,
+            "height": 1080,
+            "changed": 0,
+            "above8": 0,
+            "maximum": 0,
+            "meanChannelDifference": 0
+          }
+        },
+        "baselineErrors": [],
+        "candidateErrors": []
+      }
+    },
+    "fullNavigationAndSkySuite": [
+      "chrome",
+      "msedge"
+    ],
+    "rendererPaths": [
+      "WebGL 2",
+      "Native WebGPU",
+      "WebGL 2 (TSL)"
+    ]
+  },
+  "static": {
+    "checkedAt": "2026-12-12T07:13:05.568Z",
+    "mime": {
+      "/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      },
+      "/review/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      },
+      "/course/digital-electronics/into-the-paintings/": {
+        "index.html": "text/html; charset=utf-8",
+        "src/main.js": "application/javascript; charset=utf-8",
+        "src/style.css": "text/css; charset=utf-8",
+        "assignments/manifest.json": "application/json; charset=utf-8",
+        "assets/models/church.glb": "model/gltf-binary",
+        "assets/materials/ground/ground-cover.png": "image/png",
+        "assets/sky/night-panorama.webp": "image/webp",
+        "THIRD_PARTY_NOTICES.txt": "text/plain; charset=utf-8"
+      }
+    },
+    "browsers": {
+      "chrome": {
+        "version": "159.0.8154.58",
+        "root": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "nested": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "deep": {
+          "routeDeviationMetres": 9.52663998605316e-13,
+          "demos": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "https": null,
+        "physicalFiles": {
+          "published": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 82,
+          "backend": "WebGL 2"
+        }
+      },
+      "msedge": {
+        "version": "159.0.4402.55",
+        "root": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "nested": {
+          "walk": true,
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "deep": {
+          "routeDeviationMetres": 9.52663998605316e-13,
+          "demos": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 80,
+          "backend": "WebGL 2"
+        },
+        "https": null,
+        "physicalFiles": {
+          "published": [
+            {
+              "questions": 4,
+              "order": [
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            },
+            {
+              "questions": 5,
+              "order": [
+                "Q05",
+                "Q04",
+                "Q03",
+                "Q02",
+                "Q01"
+              ]
+            }
+          ],
+          "requests": 82,
+          "backend": "WebGL 2"
+        }
+      }
+    }
+  },
+  "archive": {
+    "archive": "into-the-paintings-phase-11a-verification-web.zip",
+    "zipBytes": 4910426,
+    "zipSha256": "e0b0f307828a683a7ee52c223b72918680c9590c0b951dfab05a473dec8597a1",
+    "runtimeBytes": 10908877,
+    "runtimeFiles": 102,
+    "unchangedAssetAndVendorFiles": 36,
+    "added": [
+      "src/worlds/qingming-riverside/walking-layout.js",
+      "src/worlds/qingming-riverside/walking-markers.js",
+      "src/worlds/qingming-riverside/walking-surfaces.js"
+    ],
+    "changed": [
+      "src/education/marker-display.js",
+      "src/worlds/qingming-riverside/architecture-prototype.js",
+      "src/worlds/qingming-riverside/bridge-prototype.js",
+      "src/worlds/qingming-riverside/landscape-prototype.js",
+      "src/worlds/qingming-riverside/population-prototype.js",
+      "src/worlds/qingming-riverside/river-prototype.js",
+      "src/worlds/qingming-riverside/visual-prototype.js"
+    ],
+    "originalsChecked": 22,
+    "protectedArchives": {
+      ".release-artifacts/into-the-paintings-v1.0.0-web.zip": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+      ".review-output/phase-9-package/into-the-paintings-phase-9-verification-web.zip": "206ef8edf8854d4ac8648258002b2bae759e0a6752f4295fe504b219db880e42",
+      ".review-output/phase-10-package/into-the-paintings-phase-10-verification-web.zip": "e9a97e91d4659f593f1282444835667b1da1ce4659b7e8a52595b4e9456f9d61",
+      ".review-output/phase-10/refinement/zip/into-the-paintings-phase-10-refinement-verification-web.zip": "c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7"
+    },
+    "lineEndingsOnlyVersusPhase10": [
+      "src/worlds/qingming-riverside/river-prototype.js"
+    ],
+    "payloadMatchesCurrentBuild": true
+  },
+  "traversalNotes": {
+    "firstChromeCrossingsPassed": 10,
+    "firstEdge": "The next key was sent before asynchronous dialog close restored keyboard input, and the wait for forward progress timed out.",
+    "correction": "Wait for learning.questionId to clear after the dialog close event before resuming keyboard input.",
+    "retestedEdgeCrossingsPassed": 10,
+    "chromeFollowupCrossingsPassed": 4
+  },
+  "dateAsiaTaipei": "2026-12-12"
+}

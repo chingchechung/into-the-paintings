@@ -1,0 +1,5070 @@
+{
+  "reports": [
+    {
+      "channel": "chrome",
+      "version": "159.0.8154.58",
+      "headed": true,
+      "os": "10.0.26300",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+      "gpu": {
+        "vendorId": 32902,
+        "deviceId": 18048,
+        "subSysId": 2257850435,
+        "revision": 12,
+        "vendorString": "",
+        "deviceString": "Intel(R) UHD Graphics 770",
+        "driverVendor": "Intel",
+        "driverVersion": "30.0.101.1002"
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "sampleMs": 2000,
+      "trials": [
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2025.4,
+          "medianMs": 33.09999999999991,
+          "p95Ms": 34,
+          "p99Ms": 34.700000000000045,
+          "gpuMedianMs": 11.88427,
+          "gpuP95Ms": 13.975937,
+          "gpuP99Ms": 14.218906,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.600000001490116,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 87,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2020.9,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.29999999999927,
+          "gpuMedianMs": 11.670312,
+          "gpuP95Ms": 13.645364,
+          "gpuP99Ms": 13.808645,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.30000000447034836,
+          "supportP50Ms": 0.09999999403953552,
+          "supportP95Ms": 0.20000000298023224,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.195560000000055,
+            3.4689623530578477,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2017.9000000000005,
+          "medianMs": 33,
+          "p95Ms": 33.69999999999982,
+          "p99Ms": 34.19999999999982,
+          "gpuMedianMs": 13.791875,
+          "gpuP95Ms": 17.369375,
+          "gpuP99Ms": 17.534947,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8999999985098839,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.29999999701976776,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.20000000298023224,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.523885488388987,
+            13.005820000000012
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2016.9000000000015,
+          "medianMs": 33.099999999998545,
+          "p95Ms": 33.80000000000109,
+          "p99Ms": 34,
+          "gpuMedianMs": 11.127291,
+          "gpuP95Ms": 12.549218,
+          "gpuP99Ms": 12.893958,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.8000000044703484,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2024.7000000000007,
+          "medianMs": 33.19999999999891,
+          "p95Ms": 34,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 10.359635,
+          "gpuP95Ms": 11.526562,
+          "gpuP99Ms": 11.707083,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.29999999701976776,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.02040000000003
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2000.0999999999985,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.10000000000218,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 11.540572,
+          "gpuP95Ms": 15.338697,
+          "gpuP99Ms": 15.967187,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.29999999701976776,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.29999999701976776,
+          "drawCallMedian": 72,
+          "triangleMedian": 219270,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.518893647120887,
+            -10.413610000000006
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2031.7000000000007,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.10000000000218,
+          "p99Ms": 36.79999999999927,
+          "gpuMedianMs": 9.107343,
+          "gpuP95Ms": 10.509687,
+          "gpuP99Ms": 10.624375,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2028.7000000000007,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.29999999999927,
+          "p99Ms": 35.19999999999709,
+          "gpuMedianMs": 8.125885,
+          "gpuP95Ms": 8.901093,
+          "gpuP99Ms": 9.012968,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1999999955296516,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.168579999999995,
+            3.4645442288926667,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2031,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.10000000000218,
+          "p99Ms": 34.79999999999927,
+          "gpuMedianMs": 10.079791,
+          "gpuP95Ms": 11.500156,
+          "gpuP99Ms": 11.6875,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.3999999985098839,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.542270319349446,
+            12.956039999999986
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2028.7000000000007,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34,
+          "p99Ms": 35.80000000000291,
+          "gpuMedianMs": 13.025729,
+          "gpuP95Ms": 13.172916,
+          "gpuP99Ms": 13.249687,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1999999955296516,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2024.2999999999993,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 33.79999999999927,
+          "p99Ms": 64.89999999999782,
+          "gpuMedianMs": 8.29875,
+          "gpuP95Ms": 10.163541,
+          "gpuP99Ms": 10.346145,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.020020000000002
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2026.4000000000015,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34,
+          "p99Ms": 35.19999999999709,
+          "gpuMedianMs": 8.608958,
+          "gpuP95Ms": 10.864375,
+          "gpuP99Ms": 11.106614,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.9000000059604645,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 42,
+          "triangleMedian": 135682,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.581733622342025,
+            -10.253439999999966
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2030.7000000000044,
+          "medianMs": 33.200000000004366,
+          "p95Ms": 34.10000000000582,
+          "p99Ms": 34.400000000001455,
+          "gpuMedianMs": 11.941354,
+          "gpuP95Ms": 12.000885,
+          "gpuP99Ms": 12.03302,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2024.5,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34,
+          "p99Ms": 34.80000000000291,
+          "gpuMedianMs": 8.007031,
+          "gpuP95Ms": 8.931927,
+          "gpuP99Ms": 9.059531,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.2000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.181879999999996,
+            3.4667215568235337,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 60,
+          "durationMs": 2015.3999999999942,
+          "medianMs": 33,
+          "p95Ms": 34.19999999999709,
+          "p99Ms": 64.5,
+          "gpuMedianMs": 9.699166,
+          "gpuP95Ms": 10.762031,
+          "gpuP99Ms": 11.138177,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.8999999985098839,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.5203301777748575,
+            13.015699999999974
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2024,
+          "medianMs": 33.099999999998545,
+          "p95Ms": 34.099999999998545,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 13.031093,
+          "gpuP95Ms": 13.157656,
+          "gpuP99Ms": 13.416406,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2030.300000000003,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34.19999999999709,
+          "p99Ms": 35.299999999995634,
+          "gpuMedianMs": 8.266718,
+          "gpuP95Ms": 10.338125,
+          "gpuP99Ms": 10.553281,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.038259999999987
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 60,
+          "durationMs": 2031.199999999997,
+          "medianMs": 33.299999999995634,
+          "p95Ms": 34,
+          "p99Ms": 66.10000000000582,
+          "gpuMedianMs": 8.658333,
+          "gpuP95Ms": 9.896406,
+          "gpuP99Ms": 10.538697,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 42,
+          "triangleMedian": 135682,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.591349703959476,
+            -10.228930000000005
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 64,
+          "durationMs": 2025.9000000000015,
+          "medianMs": 33,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 34,
+          "gpuMedianMs": 13.232708,
+          "gpuP95Ms": 21.6,
+          "gpuP99Ms": 21.838281,
+          "gpuSamples": 64,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.1999999955296516,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 65,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 63,
+          "durationMs": 2020.5999999999985,
+          "medianMs": 33,
+          "p95Ms": 33.69999999999709,
+          "p99Ms": 34.30000000000291,
+          "gpuMedianMs": 11.440052,
+          "gpuP95Ms": 14.166093,
+          "gpuP99Ms": 14.548906,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8000000044703484,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.196699999999964,
+            3.4691491430516046,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 62,
+          "durationMs": 2020.5,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.400000000001455,
+          "gpuMedianMs": 13.099427,
+          "gpuP95Ms": 16.610572,
+          "gpuP99Ms": 17.360364,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.9000000059604645,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.528470079824635,
+            12.99328000000002
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 65,
+          "durationMs": 2027.300000000003,
+          "medianMs": 33.099999999998545,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 35,
+          "gpuMedianMs": 12.121458,
+          "gpuP95Ms": 15.76875,
+          "gpuP99Ms": 18.702916,
+          "gpuSamples": 65,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 66,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 63,
+          "durationMs": 2020.9000000000015,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.599999999998545,
+          "gpuMedianMs": 9.98,
+          "gpuP95Ms": 11.54151,
+          "gpuP99Ms": 12.017916,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.00406
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2019.9000000000087,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 33.79999999998836,
+          "p99Ms": 34.10000000000582,
+          "gpuMedianMs": 13.044947,
+          "gpuP95Ms": 15.236718,
+          "gpuP99Ms": 15.75302,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 71,
+          "triangleMedian": 218718,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.564290497547528,
+            -10.29790000000002
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2023.7999999999884,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 34.09999999999127,
+          "p99Ms": 34.60000000000582,
+          "gpuMedianMs": 15.167239,
+          "gpuP95Ms": 16.373072,
+          "gpuP99Ms": 16.791197,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.1999999955296516,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2024.6000000000058,
+          "medianMs": 33,
+          "p95Ms": 33.70000000001164,
+          "p99Ms": 34.59999999999127,
+          "gpuMedianMs": 11.74302,
+          "gpuP95Ms": 14.863854,
+          "gpuP99Ms": 15.048645,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.100000001490116,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.182259999999955,
+            3.466783784019464,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2015,
+          "medianMs": 32.89999999999418,
+          "p95Ms": 33.90000000000873,
+          "p99Ms": 34.30000000000291,
+          "gpuMedianMs": 12.843802,
+          "gpuP95Ms": 14.482708,
+          "gpuP99Ms": 15.095677,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.100000001490116,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.519236236047428,
+            13.018739999999976
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2016.300000000003,
+          "medianMs": 33,
+          "p95Ms": 33.89999999999418,
+          "p99Ms": 34.30000000000291,
+          "gpuMedianMs": 18.323541,
+          "gpuP95Ms": 19.56625,
+          "gpuP99Ms": 20.664062,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8999999985098839,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2019,
+          "medianMs": 33,
+          "p95Ms": 33.89999999999418,
+          "p99Ms": 34,
+          "gpuMedianMs": 11.526093,
+          "gpuP95Ms": 15.05552,
+          "gpuP99Ms": 17.74151,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.8600129184570227,
+            -20.999120000000033
+          ],
+          "endSupport": "far-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2026.6000000000058,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 38.80000000000291,
+          "gpuMedianMs": 12.186666,
+          "gpuP95Ms": 15.902812,
+          "gpuP99Ms": 16.26,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 72,
+          "triangleMedian": 219270,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.579497324291435,
+            -10.259140000000006
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2023.5999999999913,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 33.90000000000873,
+          "p99Ms": 35.30000000000291,
+          "gpuMedianMs": 11.997708,
+          "gpuP95Ms": 12.080781,
+          "gpuP99Ms": 12.207812,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2019,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 33.69999999999709,
+          "p99Ms": 34.30000000000291,
+          "gpuMedianMs": 8.177604,
+          "gpuP95Ms": 8.918437,
+          "gpuP99Ms": 8.97927,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.20202,
+            3.470020944633824,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 60,
+          "durationMs": 2014.4000000000087,
+          "medianMs": 33,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 66,
+          "gpuMedianMs": 10.090937,
+          "gpuP95Ms": 11.317343,
+          "gpuP99Ms": 11.770416,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.09999999403953552,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.519509721479298,
+            13.017979999999941
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2032.1000000000058,
+          "medianMs": 33.09999999999127,
+          "p95Ms": 34.09999999999127,
+          "p99Ms": 42.59999999999127,
+          "gpuMedianMs": 13.085208,
+          "gpuP95Ms": 13.218489,
+          "gpuP99Ms": 13.255833,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2021.699999999997,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 37.29999999998836,
+          "gpuMedianMs": 8.228281,
+          "gpuP95Ms": 10.115989,
+          "gpuP99Ms": 10.409843,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.7000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.008239999999965
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2026.1000000000058,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 34.10000000000582,
+          "p99Ms": 36.19999999999709,
+          "gpuMedianMs": 8.701145,
+          "gpuP95Ms": 10.821041,
+          "gpuP99Ms": 11.037916,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 42,
+          "triangleMedian": 135682,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.5774846560459395,
+            -10.264269999999954
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2030.5000000000002,
+          "medianMs": 33.200000000000045,
+          "p95Ms": 34,
+          "p99Ms": 34.200000000000045,
+          "gpuMedianMs": 4.98901,
+          "gpuP95Ms": 6.89526,
+          "gpuP99Ms": 7.15375,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8000000044703484,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.30000000447034836,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.20000000298023224,
+          "drawCallMedian": 55,
+          "triangleMedian": 199766,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.846619999999945
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2000.6999999999998,
+          "medianMs": 33.19999999999982,
+          "p95Ms": 34.5,
+          "p99Ms": 35.30000000000018,
+          "gpuMedianMs": 2.51276,
+          "gpuP95Ms": 4.033281,
+          "gpuP99Ms": 4.10651,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.72881999999997
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2023.199999999999,
+          "medianMs": 33.100000000000364,
+          "p95Ms": 34,
+          "p99Ms": 34.600000000000364,
+          "gpuMedianMs": 2.402968,
+          "gpuP95Ms": 3.688177,
+          "gpuP99Ms": 4.024166,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.7999999970197678,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.81545999999998
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 62,
+          "durationMs": 2025.5,
+          "medianMs": 33.100000000000364,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.20000000000073,
+          "gpuMedianMs": 5.147864,
+          "gpuP95Ms": 7.326978,
+          "gpuP99Ms": 7.474947,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 56,
+          "triangleMedian": 201286,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.82457999999999
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 63,
+          "durationMs": 2025.9000000000015,
+          "medianMs": 33.19999999999891,
+          "p95Ms": 34,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 5.253229,
+          "gpuP95Ms": 7.152812,
+          "gpuP99Ms": 7.563125,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7999999970197678,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 55,
+          "triangleMedian": 199766,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.822300000000034
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2031.8999999999996,
+          "medianMs": 33.29999999999927,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.20000000000073,
+          "gpuMedianMs": 2.556614,
+          "gpuP95Ms": 3.649375,
+          "gpuP99Ms": 4.038958,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.846619999999994
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        }
+      ],
+      "errors": [],
+      "contextLost": false,
+      "initialFarBankLateralTrials": [
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2002.199999999999,
+          "medianMs": 33.29999999999927,
+          "p95Ms": 34.100000000000364,
+          "p99Ms": 34.20000000000073,
+          "gpuMedianMs": 7.718854,
+          "gpuP95Ms": 7.865052,
+          "gpuP99Ms": 7.898802,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.558319999999999,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2002.5000000000036,
+          "medianMs": 33.29999999999927,
+          "p95Ms": 34.29999999999927,
+          "p99Ms": 40,
+          "gpuMedianMs": 3.980312,
+          "gpuP95Ms": 4.126927,
+          "gpuP99Ms": 4.284375,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.8999999985098839,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.529060000000002,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2030.699999999997,
+          "medianMs": 33.299999999995634,
+          "p95Ms": 34.099999999998545,
+          "p99Ms": 34.599999999998545,
+          "gpuMedianMs": 4.044375,
+          "gpuP95Ms": 4.092968,
+          "gpuP99Ms": 4.155,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.5358999999999994,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 62,
+          "durationMs": 2028.199999999997,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 7.308802,
+          "gpuP95Ms": 7.728385,
+          "gpuP99Ms": 7.744895,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.5336199999999773,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2023.699999999997,
+          "medianMs": 33,
+          "p95Ms": 33.89999999999418,
+          "p99Ms": 35.19999999999709,
+          "gpuMedianMs": 7.574895,
+          "gpuP95Ms": 7.766302,
+          "gpuP99Ms": 7.797864,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5999999940395355,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1919,
+            1079
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.549960000000043,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 59,
+          "durationMs": 2001.6000000000058,
+          "medianMs": 33.20000000001164,
+          "p95Ms": 36.59999999999127,
+          "p99Ms": 66.30000000000291,
+          "gpuMedianMs": 4.037135,
+          "gpuP95Ms": 4.223333,
+          "gpuP99Ms": 4.227083,
+          "gpuSamples": 59,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 60,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.549199999999999,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        }
+      ],
+      "summary": {
+        "review": {
+          "canonical": {
+            "medianMs": 33.1,
+            "p95Ms": 34,
+            "p99Ms": 34.6,
+            "gpuMedianMs": 13.23,
+            "gpuP95Ms": 16.37,
+            "gpuP99Ms": 16.79,
+            "cpuSubmitMedianMs": 2.2,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 151,
+            "triangleMedian": 263522
+          },
+          "near-bank": {
+            "medianMs": 33,
+            "p95Ms": 33.7,
+            "p99Ms": 34.3,
+            "gpuMedianMs": 11.67,
+            "gpuP95Ms": 14.17,
+            "gpuP99Ms": 14.55,
+            "cpuSubmitMedianMs": 1.8,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 126,
+            "triangleMedian": 251082
+          },
+          "ascent": {
+            "medianMs": 33,
+            "p95Ms": 33.9,
+            "p99Ms": 34.3,
+            "gpuMedianMs": 13.1,
+            "gpuP95Ms": 16.61,
+            "gpuP99Ms": 17.36,
+            "cpuSubmitMedianMs": 1.9,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 150,
+            "triangleMedian": 254274
+          },
+          "crown": {
+            "medianMs": 33.1,
+            "p95Ms": 33.9,
+            "p99Ms": 34.3,
+            "gpuMedianMs": 12.12,
+            "gpuP95Ms": 15.77,
+            "gpuP99Ms": 18.7,
+            "cpuSubmitMedianMs": 1.5,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 88,
+            "triangleMedian": 231786
+          },
+          "descent": {
+            "medianMs": 33,
+            "p95Ms": 34,
+            "p99Ms": 34.5,
+            "gpuMedianMs": 10.36,
+            "gpuP95Ms": 11.54,
+            "gpuP99Ms": 12.02,
+            "cpuSubmitMedianMs": 1.6,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 67,
+            "triangleMedian": 213894
+          },
+          "far-bank": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 34.2,
+            "gpuMedianMs": 5.15,
+            "gpuP95Ms": 7.15,
+            "gpuP99Ms": 7.47,
+            "cpuSubmitMedianMs": 1.8,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 55,
+            "triangleMedian": 199766
+          },
+          "return": {
+            "medianMs": 33.1,
+            "p95Ms": 34,
+            "p99Ms": 34.5,
+            "gpuMedianMs": 12.19,
+            "gpuP95Ms": 15.34,
+            "gpuP99Ms": 15.97,
+            "cpuSubmitMedianMs": 1.6,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 72,
+            "triangleMedian": 219270
+          }
+        },
+        "low": {
+          "canonical": {
+            "medianMs": 33.2,
+            "p95Ms": 34.1,
+            "p99Ms": 35.3,
+            "gpuMedianMs": 11.94,
+            "gpuP95Ms": 12.0,
+            "gpuP99Ms": 12.03,
+            "cpuSubmitMedianMs": 1.5,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 87,
+            "triangleMedian": 166494
+          },
+          "near-bank": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 34.8,
+            "gpuMedianMs": 8.13,
+            "gpuP95Ms": 8.92,
+            "gpuP99Ms": 9.01,
+            "cpuSubmitMedianMs": 1.2,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 75,
+            "triangleMedian": 155946
+          },
+          "ascent": {
+            "medianMs": 33,
+            "p95Ms": 34.1,
+            "p99Ms": 64.5,
+            "gpuMedianMs": 10.08,
+            "gpuP95Ms": 11.32,
+            "gpuP99Ms": 11.69,
+            "cpuSubmitMedianMs": 1.1,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 88,
+            "triangleMedian": 163342
+          },
+          "crown": {
+            "medianMs": 33.1,
+            "p95Ms": 34.1,
+            "p99Ms": 35.8,
+            "gpuMedianMs": 13.03,
+            "gpuP95Ms": 13.17,
+            "gpuP99Ms": 13.26,
+            "cpuSubmitMedianMs": 1.1,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 55,
+            "triangleMedian": 146998
+          },
+          "descent": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 37.3,
+            "gpuMedianMs": 8.27,
+            "gpuP95Ms": 10.16,
+            "gpuP99Ms": 10.41,
+            "cpuSubmitMedianMs": 1,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 39,
+            "triangleMedian": 130978
+          },
+          "far-bank": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 34.6,
+            "gpuMedianMs": 2.51,
+            "gpuP95Ms": 3.69,
+            "gpuP99Ms": 4.04,
+            "cpuSubmitMedianMs": 1,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 31,
+            "triangleMedian": 124562
+          },
+          "return": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 36.2,
+            "gpuMedianMs": 8.66,
+            "gpuP95Ms": 10.82,
+            "gpuP99Ms": 11.04,
+            "cpuSubmitMedianMs": 1.1,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 42,
+            "triangleMedian": 135682
+          }
+        }
+      }
+    },
+    {
+      "channel": "msedge",
+      "version": "159.0.4402.55",
+      "headed": false,
+      "os": "10.0.26300",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+      "gpu": {
+        "vendorId": 32902,
+        "deviceId": 18048,
+        "subSysId": 2257850435,
+        "revision": 12,
+        "vendorString": "",
+        "deviceString": "Intel(R) UHD Graphics 770",
+        "driverVendor": "Intel",
+        "driverVersion": "30.0.101.1002"
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dpr": 1,
+      "sampleMs": 2000,
+      "trials": [
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2008.6999999999998,
+          "medianMs": 32.899999999999636,
+          "p95Ms": 33.69999999999982,
+          "p99Ms": 33.899999999999636,
+          "gpuMedianMs": 12.380156,
+          "gpuP95Ms": 14.659947,
+          "gpuP99Ms": 16.180885,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.3000000044703484,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 87,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2022,
+          "medianMs": 33,
+          "p95Ms": 33.79999999999927,
+          "p99Ms": 39.5,
+          "gpuMedianMs": 9.560156,
+          "gpuP95Ms": 12.285885,
+          "gpuP99Ms": 13.167187,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8999999985098839,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0.09999999403953552,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.191760000000023,
+            3.468339782794997,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2016.6999999999998,
+          "medianMs": 33.099999999999454,
+          "p95Ms": 33.70000000000073,
+          "p99Ms": 34.099999999999454,
+          "gpuMedianMs": 11.582916,
+          "gpuP95Ms": 15.028437,
+          "gpuP99Ms": 16.301093,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.521560862218196,
+            13.012280000000025
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 62,
+          "durationMs": 2013.8999999999996,
+          "medianMs": 32.900000000001455,
+          "p95Ms": 34,
+          "p99Ms": 34.100000000000364,
+          "gpuMedianMs": 17.28875,
+          "gpuP95Ms": 19.26802,
+          "gpuP99Ms": 22.925052,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 63,
+          "durationMs": 2029.3999999999996,
+          "medianMs": 32.899999999999636,
+          "p95Ms": 34,
+          "p99Ms": 43.19999999999891,
+          "gpuMedianMs": 9.437135,
+          "gpuP95Ms": 11.970364,
+          "gpuP99Ms": 12.197656,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.039019999999997
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2014.7000000000007,
+          "medianMs": 32.900000000001455,
+          "p95Ms": 33.70000000000073,
+          "p99Ms": 37.099999999998545,
+          "gpuMedianMs": 14.743177,
+          "gpuP95Ms": 15.846927,
+          "gpuP99Ms": 17.095885,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 71,
+          "triangleMedian": 218718,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.553556266904791,
+            -10.325259999999977
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2016.5999999999985,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.39999999999782,
+          "gpuMedianMs": 12.003177,
+          "gpuP95Ms": 13.149895,
+          "gpuP99Ms": 13.356145,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.3000000044703484,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2026.0999999999985,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.400000000001455,
+          "gpuMedianMs": 8.033697,
+          "gpuP95Ms": 8.672187,
+          "gpuP99Ms": 9.23677,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.172379999999979,
+            3.4651661983021143,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2031.7999999999993,
+          "medianMs": 33.400000000001455,
+          "p95Ms": 34,
+          "p99Ms": 35.599999999998545,
+          "gpuMedianMs": 9.638593,
+          "gpuP95Ms": 10.873697,
+          "gpuP99Ms": 11.442604,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.7000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.542551956890769,
+            12.955279999999984
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2016.2000000000007,
+          "medianMs": 33,
+          "p95Ms": 34.099999999998545,
+          "p99Ms": 65.5,
+          "gpuMedianMs": 13.0675,
+          "gpuP95Ms": 14.071979,
+          "gpuP99Ms": 14.368281,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2026.0999999999985,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.10000000000218,
+          "p99Ms": 34.20000000000073,
+          "gpuMedianMs": 8.156354,
+          "gpuP95Ms": 10.411562,
+          "gpuP99Ms": 10.987656,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.8999999985098839,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.02648000000002
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2009.0999999999985,
+          "medianMs": 33.5,
+          "p95Ms": 34.30000000000291,
+          "p99Ms": 35.900000000001455,
+          "gpuMedianMs": 8.549427,
+          "gpuP95Ms": 11.023177,
+          "gpuP99Ms": 11.680208,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 51,
+          "triangleMedian": 136606,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.611476386414641,
+            -10.17763
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 60,
+          "durationMs": 2004.4000000000015,
+          "medianMs": 33.30000000000291,
+          "p95Ms": 34.30000000000291,
+          "p99Ms": 36.69999999999709,
+          "gpuMedianMs": 11.982031,
+          "gpuP95Ms": 12.964322,
+          "gpuP99Ms": 13.255312,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2025.800000000003,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.099999999998545,
+          "gpuMedianMs": 8.207864,
+          "gpuP95Ms": 9.24026,
+          "gpuP99Ms": 9.747552,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.2999999970197678,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.178839999999994,
+            3.4662237747624305,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2019.9000000000015,
+          "medianMs": 32.900000000001455,
+          "p95Ms": 34,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 10.138125,
+          "gpuP95Ms": 11.508229,
+          "gpuP99Ms": 12.470312,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.2999999970197678,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.526076160723414,
+            12.999739999999967
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 60,
+          "durationMs": 2024.7000000000044,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34.10000000000582,
+          "p99Ms": 65,
+          "gpuMedianMs": 13.087604,
+          "gpuP95Ms": 13.981614,
+          "gpuP99Ms": 14.199322,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2023,
+          "medianMs": 33.099999999998545,
+          "p95Ms": 34,
+          "p99Ms": 35.89999999999418,
+          "gpuMedianMs": 8.286562,
+          "gpuP95Ms": 10.384166,
+          "gpuP99Ms": 11.14,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 0.8999999985098839,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.013179999999995
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 60,
+          "durationMs": 2028.3999999999942,
+          "medianMs": 33,
+          "p95Ms": 34.400000000001455,
+          "p99Ms": 66.40000000000146,
+          "gpuMedianMs": 8.642812,
+          "gpuP95Ms": 11.168385,
+          "gpuP99Ms": 11.989062,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.0999999940395355,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 42,
+          "triangleMedian": 135682,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.582404511757174,
+            -10.251730000000023
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2012.9000000000015,
+          "medianMs": 33,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.200000000004366,
+          "gpuMedianMs": 15.378697,
+          "gpuP95Ms": 16.625625,
+          "gpuP99Ms": 16.997135,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8000000044703484,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 62,
+          "durationMs": 2004.8999999999942,
+          "medianMs": 32.80000000000291,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 34.400000000001455,
+          "gpuMedianMs": 13.159114,
+          "gpuP95Ms": 15.583072,
+          "gpuP99Ms": 17.421145,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.25598000000003,
+            3.478873936137787,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 63,
+          "durationMs": 2012.7999999999956,
+          "medianMs": 32.900000000001455,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 34.200000000004366,
+          "gpuMedianMs": 11.518229,
+          "gpuP95Ms": 15.458177,
+          "gpuP99Ms": 15.62625,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7999999970197678,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.515407440001425,
+            13.029379999999986
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2016.0999999999985,
+          "medianMs": 33,
+          "p95Ms": 33.900000000001455,
+          "p99Ms": 34.10000000000582,
+          "gpuMedianMs": 14.960416,
+          "gpuP95Ms": 17.227968,
+          "gpuP99Ms": 18.283802,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8999999985098839,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 64,
+          "durationMs": 2020.0000000000073,
+          "medianMs": 33.09999999999127,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 34,
+          "gpuMedianMs": 11.071927,
+          "gpuP95Ms": 13.253802,
+          "gpuP99Ms": 13.787343,
+          "gpuSamples": 64,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 65,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 65,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.00026000000003
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2018.300000000003,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.10000000000582,
+          "gpuMedianMs": 15.04,
+          "gpuP95Ms": 18.621614,
+          "gpuP99Ms": 19.316979,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 71,
+          "triangleMedian": 218718,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.56183056969189,
+            -10.304170000000038
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2021,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 12.924895,
+          "gpuP95Ms": 14.64026,
+          "gpuP99Ms": 14.925364,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 2.399999998509884,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 151,
+          "triangleMedian": 263522,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "near-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2013.8999999999942,
+          "medianMs": 32.90000000000873,
+          "p95Ms": 34.09999999999127,
+          "p99Ms": 34.80000000000291,
+          "gpuMedianMs": 10.184687,
+          "gpuP95Ms": 13.255416,
+          "gpuP99Ms": 13.321302,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.8999999985098839,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 126,
+          "triangleMedian": 251082,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.224439999999989,
+            3.473697020990932,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "ascent",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2016.199999999997,
+          "medianMs": 32.90000000000873,
+          "p95Ms": 33.69999999999709,
+          "p99Ms": 40.5,
+          "gpuMedianMs": 13.845885,
+          "gpuP95Ms": 15.060989,
+          "gpuP99Ms": 16.649843,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6999999955296516,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 150,
+          "triangleMedian": 254274,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.5215608622182035,
+            13.012280000000006
+          ],
+          "endSupport": "near-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "crown",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2019.800000000003,
+          "medianMs": 33,
+          "p95Ms": 33.89999999999418,
+          "p99Ms": 34.19999999999709,
+          "gpuMedianMs": 11.671041,
+          "gpuP95Ms": 12.592656,
+          "gpuP99Ms": 14.270885,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 88,
+          "triangleMedian": 231786,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "descent",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2019.800000000003,
+          "medianMs": 33,
+          "p95Ms": 34.10000000000582,
+          "p99Ms": 34.60000000000582,
+          "gpuMedianMs": 10.371614,
+          "gpuP95Ms": 11.683541,
+          "gpuP99Ms": 12.892135,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 67,
+          "triangleMedian": 213894,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.86,
+            -21.000640000000047
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "return",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2016.1000000000058,
+          "medianMs": 32.90000000000873,
+          "p95Ms": 33.80000000000291,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 13.58026,
+          "gpuP95Ms": 16.238385,
+          "gpuP99Ms": 17.284791,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7999999970197678,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 72,
+          "triangleMedian": 219270,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.555345305345239,
+            -10.320700000000006
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "canonical",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2028,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34,
+          "p99Ms": 36.40000000000873,
+          "gpuMedianMs": 11.993854,
+          "gpuP95Ms": 12.248333,
+          "gpuP99Ms": 12.889739,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.3999999985098839,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 87,
+          "triangleMedian": 166494,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "end": [
+            -23,
+            4.81,
+            21.4
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "near-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2018.7000000000116,
+          "medianMs": 33,
+          "p95Ms": 34,
+          "p99Ms": 35,
+          "gpuMedianMs": 8.124791,
+          "gpuP95Ms": 8.95026,
+          "gpuP99Ms": 9.329166,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.2000000029802322,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 75,
+          "triangleMedian": 155946,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            -23,
+            4.34443610059805,
+            24
+          ],
+          "end": [
+            -15.204299999999987,
+            3.470394631630322,
+            24
+          ],
+          "endSupport": "near-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "ascent",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 60,
+          "durationMs": 2022.800000000003,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34.09999999999127,
+          "p99Ms": 65.39999999999418,
+          "gpuMedianMs": 9.981927,
+          "gpuP95Ms": 11.503125,
+          "gpuP99Ms": 12.520416,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.2999999970197678,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 88,
+          "triangleMedian": 163342,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.8629360129597607,
+            20.8
+          ],
+          "end": [
+            0,
+            4.5297374487606055,
+            12.989859999999968
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "crown",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2030,
+          "medianMs": 33.10000000000582,
+          "p95Ms": 34.20000000001164,
+          "p99Ms": 39.40000000000873,
+          "gpuMedianMs": 12.634375,
+          "gpuP95Ms": 13.744375,
+          "gpuP99Ms": 14.041562,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.0999999940395355,
+          "walkingSamples": 0,
+          "walkingP50Ms": null,
+          "walkingP95Ms": null,
+          "supportP50Ms": null,
+          "supportP95Ms": null,
+          "drawCallMedian": 55,
+          "triangleMedian": 146998,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            8.11,
+            0
+          ],
+          "end": [
+            0,
+            8.11,
+            0
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "descent",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2019.4000000000087,
+          "medianMs": 33.09999999999127,
+          "p95Ms": 34.10000000000582,
+          "p99Ms": 34.5,
+          "gpuMedianMs": 8.227656,
+          "gpuP95Ms": 10.443125,
+          "gpuP99Ms": 11.499114,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 39,
+          "triangleMedian": 130978,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            4.454009960549492,
+            -13.2
+          ],
+          "end": [
+            0,
+            2.8600296537308934,
+            -20.997980000000027
+          ],
+          "endSupport": "far-approach",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "return",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2024.300000000003,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 33.90000000000873,
+          "p99Ms": 35.30000000000291,
+          "gpuMedianMs": 8.931666,
+          "gpuP95Ms": 11.108125,
+          "gpuP99Ms": 11.79776,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 42,
+          "triangleMedian": 135682,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -22
+          ],
+          "end": [
+            0,
+            5.575024728190302,
+            -10.270539999999968
+          ],
+          "endSupport": "bridge-deck",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2017.6000000000001,
+          "medianMs": 33,
+          "p95Ms": 33.899999999999864,
+          "p99Ms": 34.40000000000009,
+          "gpuMedianMs": 4.766562,
+          "gpuP95Ms": 6.086302,
+          "gpuP99Ms": 6.382552,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 55,
+          "triangleMedian": 199766,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.79227999999997
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2023.2999999999997,
+          "medianMs": 33.099999999999454,
+          "p95Ms": 34.30000000000018,
+          "p99Ms": 34.600000000000364,
+          "gpuMedianMs": 2.83375,
+          "gpuP95Ms": 3.981614,
+          "gpuP99Ms": 4.150781,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.81432
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 48,
+          "durationMs": 2000.0999999999995,
+          "medianMs": 33.29999999999927,
+          "p95Ms": 35,
+          "p99Ms": 436.10000000000036,
+          "gpuMedianMs": 3.027708,
+          "gpuP95Ms": 4.048958,
+          "gpuP99Ms": 4.141509,
+          "gpuSamples": 48,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 49,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -31.44897999999998
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 63,
+          "durationMs": 2026.2999999999993,
+          "medianMs": 33.19999999999891,
+          "p95Ms": 33.80000000000109,
+          "p99Ms": 34.100000000000364,
+          "gpuMedianMs": 4.924791,
+          "gpuP95Ms": 8.008854,
+          "gpuP99Ms": 8.361145,
+          "gpuSamples": 63,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.3999999985098839,
+          "walkingSamples": 64,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 55,
+          "triangleMedian": 199766,
+          "reflectionPassesTotal": 64,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.824200000000026
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2020.6000000000004,
+          "medianMs": 33.100000000000364,
+          "p95Ms": 33.79999999999927,
+          "p99Ms": 35.100000000000364,
+          "gpuMedianMs": 5.296458,
+          "gpuP95Ms": 7.372656,
+          "gpuP99Ms": 7.825781,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.5,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 55,
+          "triangleMedian": 199766,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.805579999999985
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 61,
+          "durationMs": 2028.2999999999993,
+          "medianMs": 33.20000000000073,
+          "p95Ms": 34.399999999999636,
+          "p99Ms": 35.599999999998545,
+          "gpuMedianMs": 2.527135,
+          "gpuP95Ms": 3.79651,
+          "gpuP99Ms": 4.048437,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 31,
+          "triangleMedian": 124562,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            0,
+            2.86,
+            -32.83028000000001
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        }
+      ],
+      "errors": [],
+      "contextLost": false,
+      "initialFarBankLateralTrials": [
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 1,
+          "samples": 61,
+          "durationMs": 2020.300000000001,
+          "medianMs": 33.100000000000364,
+          "p95Ms": 33.79999999999927,
+          "p99Ms": 35.30000000000109,
+          "gpuMedianMs": 7.717083,
+          "gpuP95Ms": 7.894218,
+          "gpuP99Ms": 9.0975,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.6000000014901161,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0.10000000149011612,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 62,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.537039999999998,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 1,
+          "samples": 60,
+          "durationMs": 2005.199999999997,
+          "medianMs": 33.29999999999927,
+          "p95Ms": 34.5,
+          "p99Ms": 35.400000000001455,
+          "gpuMedianMs": 4.068802,
+          "gpuP95Ms": 4.394375,
+          "gpuP99Ms": 4.95125,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.1000000014901161,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.19999999552965164,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.5499600000000058,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 2,
+          "samples": 61,
+          "durationMs": 2032.800000000003,
+          "medianMs": 33.200000000004366,
+          "p95Ms": 34.099999999998545,
+          "p99Ms": 36.900000000001455,
+          "gpuMedianMs": 4.007708,
+          "gpuP95Ms": 4.145416,
+          "gpuP99Ms": 4.892187,
+          "gpuSamples": 61,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 62,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.548439999999983,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 2,
+          "samples": 62,
+          "durationMs": 2000.199999999997,
+          "medianMs": 33.20000000001164,
+          "p95Ms": 34,
+          "p99Ms": 34.89999999999418,
+          "gpuMedianMs": 6.538177,
+          "gpuP95Ms": 7.877031,
+          "gpuP99Ms": 8.010312,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1.7000000029802322,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0.09999999403953552,
+          "walkingP95Ms": 0.20000000298023224,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.5892900000000103,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "review",
+          "repeat": 3,
+          "samples": 62,
+          "durationMs": 2011,
+          "medianMs": 32.80000000000291,
+          "p95Ms": 33.60000000000582,
+          "p99Ms": 33.80000000000291,
+          "gpuMedianMs": 7.517604,
+          "gpuP95Ms": 8.392656,
+          "gpuP99Ms": 8.85677,
+          "gpuSamples": 62,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 63,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 58,
+          "triangleMedian": 201414,
+          "reflectionPassesTotal": 63,
+          "res": [
+            1920,
+            1080
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 1
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.5727600000000157,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": [
+            640,
+            360
+          ],
+          "passes": 1
+        },
+        {
+          "id": "far-bank",
+          "quality": "low",
+          "repeat": 3,
+          "samples": 60,
+          "durationMs": 2025.6000000000058,
+          "medianMs": 33.19999999999709,
+          "p95Ms": 34.09999999999127,
+          "p99Ms": 65.60000000000582,
+          "gpuMedianMs": 4.040833,
+          "gpuP95Ms": 4.215937,
+          "gpuP99Ms": 4.282447,
+          "gpuSamples": 60,
+          "gpuDisjoint": false,
+          "cpuSubmitMedianMs": 1,
+          "walkingSamples": 61,
+          "walkingP50Ms": 0,
+          "walkingP95Ms": 0.10000000149011612,
+          "supportP50Ms": 0,
+          "supportP95Ms": 0.10000000149011612,
+          "drawCallMedian": 33,
+          "triangleMedian": 124690,
+          "reflectionPassesTotal": 0,
+          "res": [
+            1382,
+            777
+          ],
+          "allocations": {
+            "geometries": 88,
+            "textures": 0
+          },
+          "start": [
+            0,
+            2.86,
+            -25
+          ],
+          "end": [
+            3.542360000000044,
+            2.86,
+            -25
+          ],
+          "endSupport": "far-bank",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "target": null,
+          "passes": 0
+        }
+      ],
+      "summary": {
+        "review": {
+          "canonical": {
+            "medianMs": 33,
+            "p95Ms": 33.9,
+            "p99Ms": 34.2,
+            "gpuMedianMs": 12.92,
+            "gpuP95Ms": 14.66,
+            "gpuP99Ms": 16.18,
+            "cpuSubmitMedianMs": 2.3,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 151,
+            "triangleMedian": 263522
+          },
+          "near-bank": {
+            "medianMs": 32.9,
+            "p95Ms": 33.8,
+            "p99Ms": 34.8,
+            "gpuMedianMs": 10.18,
+            "gpuP95Ms": 13.26,
+            "gpuP99Ms": 13.32,
+            "cpuSubmitMedianMs": 1.9,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 126,
+            "triangleMedian": 251082
+          },
+          "ascent": {
+            "medianMs": 32.9,
+            "p95Ms": 33.7,
+            "p99Ms": 34.2,
+            "gpuMedianMs": 11.58,
+            "gpuP95Ms": 15.06,
+            "gpuP99Ms": 16.3,
+            "cpuSubmitMedianMs": 1.7,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 150,
+            "triangleMedian": 254274
+          },
+          "crown": {
+            "medianMs": 33,
+            "p95Ms": 33.9,
+            "p99Ms": 34.1,
+            "gpuMedianMs": 14.96,
+            "gpuP95Ms": 17.23,
+            "gpuP99Ms": 18.28,
+            "cpuSubmitMedianMs": 1.7,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 88,
+            "triangleMedian": 231786
+          },
+          "descent": {
+            "medianMs": 33,
+            "p95Ms": 34,
+            "p99Ms": 34.6,
+            "gpuMedianMs": 10.37,
+            "gpuP95Ms": 11.97,
+            "gpuP99Ms": 12.89,
+            "cpuSubmitMedianMs": 1.7,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 67,
+            "triangleMedian": 213894
+          },
+          "far-bank": {
+            "medianMs": 33.1,
+            "p95Ms": 33.8,
+            "p99Ms": 34.4,
+            "gpuMedianMs": 4.92,
+            "gpuP95Ms": 7.37,
+            "gpuP99Ms": 7.83,
+            "cpuSubmitMedianMs": 1.5,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 55,
+            "triangleMedian": 199766
+          },
+          "return": {
+            "medianMs": 32.9,
+            "p95Ms": 33.8,
+            "p99Ms": 34.5,
+            "gpuMedianMs": 14.74,
+            "gpuP95Ms": 16.24,
+            "gpuP99Ms": 17.28,
+            "cpuSubmitMedianMs": 1.7,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 71,
+            "triangleMedian": 218718
+          }
+        },
+        "low": {
+          "canonical": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 36.4,
+            "gpuMedianMs": 11.99,
+            "gpuP95Ms": 12.96,
+            "gpuP99Ms": 13.26,
+            "cpuSubmitMedianMs": 1.4,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 87,
+            "triangleMedian": 166494
+          },
+          "near-bank": {
+            "medianMs": 33.1,
+            "p95Ms": 33.9,
+            "p99Ms": 34.4,
+            "gpuMedianMs": 8.12,
+            "gpuP95Ms": 8.95,
+            "gpuP99Ms": 9.33,
+            "cpuSubmitMedianMs": 1.2,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 75,
+            "triangleMedian": 155946
+          },
+          "ascent": {
+            "medianMs": 33.2,
+            "p95Ms": 34,
+            "p99Ms": 35.6,
+            "gpuMedianMs": 9.98,
+            "gpuP95Ms": 11.5,
+            "gpuP99Ms": 12.47,
+            "cpuSubmitMedianMs": 1.3,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 88,
+            "triangleMedian": 163342
+          },
+          "crown": {
+            "medianMs": 33.1,
+            "p95Ms": 34.1,
+            "p99Ms": 65,
+            "gpuMedianMs": 13.07,
+            "gpuP95Ms": 13.98,
+            "gpuP99Ms": 14.2,
+            "cpuSubmitMedianMs": 1.1,
+            "walkingP50Ms": null,
+            "walkingP95Ms": null,
+            "supportP50Ms": null,
+            "supportP95Ms": null,
+            "drawCallMedian": 55,
+            "triangleMedian": 146998
+          },
+          "descent": {
+            "medianMs": 33.1,
+            "p95Ms": 34.1,
+            "p99Ms": 34.5,
+            "gpuMedianMs": 8.23,
+            "gpuP95Ms": 10.41,
+            "gpuP99Ms": 11.14,
+            "cpuSubmitMedianMs": 0.9,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 39,
+            "triangleMedian": 130978
+          },
+          "far-bank": {
+            "medianMs": 33.2,
+            "p95Ms": 34.4,
+            "p99Ms": 35.6,
+            "gpuMedianMs": 2.83,
+            "gpuP95Ms": 3.98,
+            "gpuP99Ms": 4.14,
+            "cpuSubmitMedianMs": 1,
+            "walkingP50Ms": 0.1,
+            "walkingP95Ms": 0.2,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 31,
+            "triangleMedian": 124562
+          },
+          "return": {
+            "medianMs": 33.2,
+            "p95Ms": 34.3,
+            "p99Ms": 35.9,
+            "gpuMedianMs": 8.64,
+            "gpuP95Ms": 11.11,
+            "gpuP99Ms": 11.8,
+            "cpuSubmitMedianMs": 1.1,
+            "walkingP50Ms": 0,
+            "walkingP95Ms": 0.1,
+            "supportP50Ms": 0,
+            "supportP95Ms": 0.1,
+            "drawCallMedian": 42,
+            "triangleMedian": 135682
+          }
+        }
+      }
+    }
+  ],
+  "settings": {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "dpr": 1,
+    "backend": "WebGL 2",
+    "style": "l2",
+    "reviewWater": "b",
+    "lowWater": "a",
+    "population": "medium",
+    "technique": "batched",
+    "time": 6,
+    "repetitionsPerScenarioQualityBrowser": 3,
+    "farBankNote": "Initial lateral trial met the expected building collision. Final far-bank samples use continuous southbound movement along the street."
+  }
+}

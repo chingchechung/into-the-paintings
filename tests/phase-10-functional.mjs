@@ -5,8 +5,8 @@ import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
 import { serveSite } from '../scripts/serve.mjs';
 import { PLAYER } from '../src/player-config.js';
-import { bridgeApproachObstacles } from '../src/worlds/qingming-riverside/bridge-prototype.js';
-import { groundY, walkBounds } from '../src/worlds/qingming-riverside/landscape-prototype.js';
+import { bridgeDimensions } from '../src/worlds/qingming-riverside/bridge-prototype.js';
+import { groundY } from '../src/worlds/qingming-riverside/landscape-prototype.js';
 import { cameraCandidates, recommendedPrototype } from '../src/worlds/qingming-riverside/visual-prototype.js';
 
 const { values: options } = parseArgs({ options: {
@@ -334,30 +334,40 @@ async function walkAndBoundaries(page) {
   assert.equal(restored.fov, original.fov);
   assert.equal(restored.cameraMode, 'PAINTING_VIEW');
 
-  const riverLimit = walkBounds.minZ + PLAYER.radius;
-  const ramp = bridgeApproachObstacles[0];
-  const rampLimit = ramp.z + ramp.halfDepth + PLAYER.radius;
-  const results = {};
-  for (const [name, x, limit] of [['river', -8.8, riverLimit], ['ramp', 0, rampLimit]]) {
-    const z = limit + 1.12;
-    const pose = { yaw: 0, pitch: 0, position: [x, groundY(x, z) + PLAYER.eyeHeight, z] };
-    assert(await page.evaluate(({ x, z }) => window.__skyReview.canStand(x, z), { x, z }));
-    assert(!await page.evaluate(({ x, limit }) => window.__skyReview.canStand(x, limit - .16), { x, limit }));
-    await page.evaluate((pose) => window.__skyReview.setPose(pose), pose);
-    await canvas.focus();
-    try {
-      await page.keyboard.down('ArrowUp');
-      await page.waitForFunction((limit) => window.__skyReview.state().pose.position[2] < limit + .13, limit);
-      await afterFrames(page, 8);
-      const current = (await state(page)).pose.position;
-      assert(current[2] >= limit - 1e-6 && current[2] < limit + .13);
-      results[name] = { limit, stoppedAt: current[2] };
-    } finally {
-      await page.keyboard.up('ArrowUp');
-    }
+  const riverLimit = bridgeDimensions.waterHalfWidth + PLAYER.radius;
+  const riverPose = { yaw: 0, pitch: 0, position: [-8.8, 0, riverLimit + 1.12], supportId: 'near-west-quay' };
+  assert(!await page.evaluate(({ x, limit }) => window.__skyReview.canStand(x, limit - .16, 'near-west-quay'),
+    { x: riverPose.position[0], limit: riverLimit }));
+  await page.evaluate((pose) => window.__skyReview.setGroundedPose(pose), riverPose);
+  await canvas.focus();
+  try {
+    await page.keyboard.down('ArrowUp');
+    await page.waitForFunction((limit) => window.__skyReview.state().pose.position[2] < limit + .13, riverLimit);
+    await afterFrames(page, 8);
+  } finally {
+    await page.keyboard.up('ArrowUp');
   }
+  const riverStopped = (await state(page)).pose.position[2];
+  assert(riverStopped >= riverLimit - 1e-6 && riverStopped < riverLimit + .13);
+
+  const rampStart = { yaw: 0, pitch: 0, position: [0, 0, 22.32], supportId: 'near-bank' };
+  await page.evaluate((pose) => window.__skyReview.setGroundedPose(pose), rampStart);
+  await canvas.focus();
+  try {
+    await page.keyboard.down('ArrowUp');
+    await page.waitForFunction(() => {
+      const { pose, support } = window.__skyReview.state();
+      return support.supportId === 'near-approach' && pose.position[2] < 19;
+    });
+  } finally {
+    await page.keyboard.up('ArrowUp');
+  }
+  const rampReached = (await state(page)).support;
+  assert(rampReached.footY > groundY(0, 19));
   await restore.click();
-  return { ordinary: 3.8, accelerated: 5.7, walkingFov: 62, boundaries: results };
+  return { ordinary: 3.8, accelerated: 5.7, walkingFov: 62, boundaries: {
+    river: { limit: riverLimit, stoppedAt: riverStopped }, ramp: rampReached,
+  } };
 }
 
 async function reducedMotion(browser) {

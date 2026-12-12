@@ -16,7 +16,7 @@ export const paintings = Object.freeze({
     artist: 'Chen Mei, Sun Hu, Jin Kun, Dai Hong, and Cheng Zhidao',
     year: 1736,
     museum: 'National Palace Museum, Taipei',
-    museumUrl: 'https://digitalarchive.npm.gov.tw/Collection/Detail/3782?dep=P',
+    museumUrl: 'https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988',
     backends: ['webgl2'],
     developmentLabel: 'Development visual prototype',
     load: () => import('./worlds/qingming-riverside/visual-prototype.js'),

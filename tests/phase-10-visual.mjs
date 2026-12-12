@@ -168,8 +168,10 @@ async function captureSuite(page) {
   await page.locator('[data-demo="five"]').click();
   await page.evaluate(() => {
     const review = window.__skyReview;
-    const { x, y, z } = review.state().markers.anchors[0];
-    review.setPose({ position: [x, y + 1.66, z + 2], yaw: 0, pitch: -.08 });
+    const { x, y, z, supportId } = review.state().markers.anchors[0];
+    const pose = { position: [x, y + 1.66, z + 2], yaw: 0, pitch: -.08 };
+    if (supportId) review.setGroundedPose({ ...pose, supportId });
+    else review.setPose(pose);
     review.stepCamera(.05, 1);
     review.stepCamera(2);
     review.resumeCamera();

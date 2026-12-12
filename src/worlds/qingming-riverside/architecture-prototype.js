@@ -3,8 +3,16 @@ import {
   Group, IcosahedronGeometry, LatheGeometry, Matrix3, Matrix4, Mesh, MeshLambertMaterial,
   Quaternion, Vector2, Vector3,
 } from 'three';
+import { bridgeDimensions } from './bridge-prototype.js';
 
-const bankHeight = 1.2;
+const bankHeight = bridgeDimensions.landingHeight;
+const dockWidth = 2.45;
+const dockStart = 9.32;
+const dockDeckThickness = .15;
+const dockSites = [
+  { id: 'near-dock', bankId: 'near-east-quay', x: 17.4, side: 1 },
+  { id: 'far-dock', bankId: 'far-west-quay', x: -18.9, side: -1 },
+];
 const palette = {
   roof: [0x686d64, 0x56666a],
   tile: [0x828578, 0x738285],
@@ -50,7 +58,7 @@ function createBatches(materials) {
     return batches.get(material);
   }
 
-  function append(geometry, material, transform) {
+  function append(geometry, material, transform, deckHeight) {
     const { points, normals } = batch(material);
     const sourcePositions = geometry.getAttribute('position');
     const sourceNormals = geometry.getAttribute('normal');
@@ -58,6 +66,12 @@ function createBatches(materials) {
     for (let index = 0; index < sourcePositions.count; index += 1) {
       position.fromBufferAttribute(sourcePositions, index).applyMatrix4(transform);
       normal.fromBufferAttribute(sourceNormals, index).applyNormalMatrix(normalMatrix);
+      if (deckHeight) {
+        const z = position.z;
+        position.y += deckHeight(z);
+        normal.z -= normal.y * (deckHeight(z + .01) - deckHeight(z - .01)) / .02;
+        normal.normalize();
+      }
       points.push(position.x, position.y, position.z);
       normals.push(normal.x, normal.y, normal.z);
     }
@@ -257,43 +271,85 @@ function shop(batch, x, z, width, depth, front, { upper = false, rural = false, 
   }
 }
 
+const stallPostWidth = .075;
+const stallPostX = [-.68, .68];
+const stallPostZ = [-.96, .96];
+const stallCover = [[-.86, 1.84], [-.50, 2.00], [0, 2.09], [.51, 2.16], [.90, 2.15]];
+// Dimensions are shared by the rendered template and its collision boxes.
+const stallSolids = [
+  ['counter-body', 'timber', -.25, .45, 0, .60, .83, 1.66],
+  ['counter-top', 'lattice', -.22, .92, 0, .82, .105, 1.85],
+  ['cargo-crate', 'lattice', -.54, .23, -1.03, .48, .34, .32],
+  ['cargo-lid', 'timber', -.58, .38, -1.03, .52, .055, .37],
+];
+const postHeight = (x) => x > 0 ? 2.16 : 1.83;
+
 function stall(batch, variant) {
   const fabrics = ['cloth', 'ochre', 'jade'];
   const fabric = fabrics[variant % fabrics.length];
-  for (const x of [-.68, .68]) {
-    for (const z of [-.96, .96]) {
-      batch.beam('timber', [x, 0, z], [x, x > 0 ? 2.16 : 1.83, z], .075);
+  for (const x of stallPostX) {
+    for (const z of stallPostZ) {
+      batch.beam('timber', [x, 0, z], [x, postHeight(x), z], stallPostWidth);
     }
   }
-  const covers = [[-.86, 1.84], [-.50, 2.00], [0, 2.09], [.51, 2.16], [.90, 2.15]];
-  for (let index = 1; index < covers.length; index += 1) {
-    const [x0, y0] = covers[index - 1];
-    const [x1, y1] = covers[index];
+  for (let index = 1; index < stallCover.length; index += 1) {
+    const [x0, y0] = stallCover[index - 1];
+    const [x1, y1] = stallCover[index];
     batch.face(fabric, [x0, y0, -1.16], [x0, y0, 1.16], [x1, y1, 1.16], [x1, y1, -1.16]);
   }
   batch.block(fabric, .86, 2.10, 0, .065, .17, 2.32);
   batch.beam('lattice', [-.82, 1.84, -1.14], [-.82, 1.84, 1.14], .055);
   batch.beam('lattice', [.70, 2.16, -1.14], [.70, 2.16, 1.14], .045);
-  batch.block('timber', -.25, .45, 0, .60, .83, 1.66);
-  batch.block('lattice', -.22, .92, 0, .82, .105, 1.85);
+  for (const [, material, ...dimensions] of stallSolids) batch.block(material, ...dimensions);
   for (const z of [-.54, -.12, .37]) {
     batch.solid(z < 0 ? jar : pole, z < 0 ? 'rust' : 'ochre', -.04, z < 0 ? .97 : 1.04, z,
       z < 0 ? .88 : .24, z < 0 ? .76 : .12, z < 0 ? .88 : .24);
   }
-  batch.block('lattice', -.54, .23, -1.03, .48, .34, .32);
-  batch.block('timber', -.58, .38, -1.03, .52, .055, .37);
 }
 
-function dock(batch, x, near) {
-  const side = near ? 1 : -1;
+function stallFootprints(placements, deckHeight) {
+  const footprints = [];
+  for (const { x, y, z, yaw = 0 } of placements) {
+    const cosine = Math.cos(yaw);
+    const sine = Math.sin(yaw);
+    function solid(id, localX, localY, localZ, width, height, depth) {
+      const bottom = localY - height / 2;
+      const top = localY + height / 2;
+      footprints.push({
+        id, x: x + localX * cosine + localZ * sine, z: z - localX * sine + localZ * cosine,
+        yaw, halfWidth: width / 2, halfDepth: depth / 2,
+        minY: deckHeight ? (_, sampleZ) => deckHeight(sampleZ) + bottom : y + bottom,
+        maxY: deckHeight ? (_, sampleZ) => deckHeight(sampleZ) + top : y + top,
+      });
+    }
+    for (const [id, , ...dimensions] of stallSolids) solid(id, ...dimensions);
+    for (const postX of stallPostX) {
+      for (const postZ of stallPostZ) {
+        const height = postHeight(postX);
+        solid('stall-post', postX, height / 2, postZ, stallPostWidth, height, stallPostWidth);
+      }
+    }
+    for (let index = 1; index < stallCover.length; index += 1) {
+      const [x0, y0] = stallCover[index - 1];
+      const [x1, y1] = stallCover[index];
+      solid('stall-canopy', (x0 + x1) / 2, (y0 + y1) / 2, 0, x1 - x0, Math.abs(y1 - y0) + .07, 2.32);
+    }
+    solid('stall-canopy-eave', .86, 2.10, 0, .065, .17, 2.32);
+  }
+  return footprints;
+}
+
+function dock(batch, { x, side }, footprints) {
   for (let index = 0; index < 14; index += 1) {
     const z = side * (9.46 + index * .29);
-    batch.block(index % 4 === 0 ? 'lattice' : 'timber', x, 1.09, z, 2.45, .15, .28);
+    batch.block(index % 4 === 0 ? 'lattice' : 'timber', x, bankHeight - dockDeckThickness / 2, z,
+      dockWidth, dockDeckThickness, .28);
   }
   for (const offset of [-1.085, 1.085]) {
     batch.block('timber', x + offset, .93, side * 11.33, .19, .22, 4.23);
     for (const z of [9.45, 11.21, 13.29]) {
       batch.beam('eave', [x + offset, -.1, side * z], [x + offset, 1.38, side * z], .17, pole);
+      footprints.push({ id: 'dock-post', x: x + offset, z: side * z, radius: .085, minY: -.1, maxY: 1.38 });
     }
   }
 }
@@ -325,13 +381,14 @@ function trees(batch, x, z, size) {
   }
 }
 
-function createFlags(materials, batch) {
+function createFlags(materials, batch, footprints) {
   const locations = [[-12.9, 25.3], [11.03, 29.5], [8.4, -22.2], [21.2, -20.5]];
   const span = 7;
   const positions = new Float32Array(locations.length * span * 2 * 3);
   const triangles = [];
   for (const [index, [x, z]] of locations.entries()) {
     batch.beam('timber', [x, bankHeight, z], [x, bankHeight + 3.22, z], .071, pole);
+    footprints.push({ id: 'market-banner-post', x, z, radius: .0355, minY: bankHeight, maxY: bankHeight + 3.22 });
     const offset = index * span * 2;
     for (let i = 0; i < span - 1; i += 1) {
       const first = offset + i * 2;
@@ -393,40 +450,51 @@ export function createRiversideArchitecture() {
   const closeTrees = [[-40, 24, 1.62], [-32, 19.5, 1.41], [32, 19.9, 1.59], [40, 23.4, 1.8]];
   const farTrees = [[-54, -20, 1.95], [-45, -27, 1.67], [-16, -40, 1.97], [2, -38, 2.12],
     [17, -44, 1.9], [21, -31, 1.79], [46, -22, 1.92], [56, -31, 2.03]];
-  const footprints = nearShops.map(([x, z, width, depth]) =>
-    ({ x, z: z - .2, halfWidth: width / 2 + .19, halfDepth: depth / 2 + .32, yaw: 0 }));
-  footprints.push(...nearStalls.map(([x, z]) =>
-    ({ x, z, halfWidth: 1.12, halfDepth: .72, yaw: 0 })));
-  footprints.push(...closeTrees.map(([x, z, size]) => ({ x, z, radius: .15 * size })));
+  const footprints = [];
+  const dockSupports = dockSites.map(({ id, bankId, x, side }) => ({
+    id, bankId, minX: x - dockWidth / 2, maxX: x + dockWidth / 2,
+    minZ: side === 1 ? dockStart : -bridgeDimensions.waterHalfWidth,
+    maxZ: side === 1 ? bridgeDimensions.waterHalfWidth : -dockStart, heightAt: () => bankHeight,
+  }));
 
-  function addStalls(batch, placements) {
+  function addStalls(batch, placements, deckHeight) {
     const transform = new Matrix4();
     for (const { x, y, z, yaw = 0, variant = 0 } of placements) {
-      transform.makeRotationY(yaw).setPosition(x, y, z);
+      transform.makeRotationY(yaw).setPosition(x, deckHeight ? 0 : y, z);
       for (const mesh of templates[variant % templates.length].children) {
-        batch.append(mesh.geometry, mesh.name, transform);
+        batch.append(mesh.geometry, mesh.name, transform, deckHeight);
       }
     }
   }
 
   const batch = createBatches(materials);
-  for (const [x, z, w, d, options] of nearShops) shop(batch, x, z, w, d, -1, options);
-  for (const [x, z, w, d, options] of farShops) shop(batch, x, z, w, d, 1, options);
-  for (const side of [1, -1]) {
-    quay(batch, side);
-    dock(batch, side === 1 ? 17.4 : -18.9, side === 1);
+  for (const [shops, front] of [[nearShops, -1], [farShops, 1]]) {
+    for (const [x, z, w, d, options] of shops) {
+      shop(batch, x, z, w, d, front, options);
+      footprints.push({ id: 'shop-wall', x, z: z + front * .2, halfWidth: w / 2 + .19, halfDepth: d / 2 + .32,
+        yaw: 0, minY: bankHeight, maxY: bankHeight + (options.upper ? 5.45 : 3.05) });
+    }
   }
-  for (const [x, z, size] of [...closeTrees, ...farTrees]) trees(batch, x, z, size);
+  for (const site of dockSites) {
+    quay(batch, site.side);
+    dock(batch, site, footprints);
+  }
+  for (const [x, z, size] of [...closeTrees, ...farTrees]) {
+    trees(batch, x, z, size);
+    footprints.push({ id: 'shopfront-tree', x, z, radius: .33 * size, minY: bankHeight, maxY: bankHeight + size * 2.17 });
+  }
   for (const [stalls, yaw] of [[nearStalls, Math.PI / 2], [farStalls, -Math.PI / 2]]) {
-    addStalls(batch, stalls.map(([x, z], variant) => ({ x, y: bankHeight, z, yaw, variant })));
+    const placements = stalls.map(([x, z], variant) => ({ x, y: bankHeight, z, yaw, variant }));
+    addStalls(batch, placements);
+    footprints.push(...stallFootprints(placements));
   }
-  const flags = createFlags(materials, batch);
+  const flags = createFlags(materials, batch, footprints);
   const group = batch.finish('Riverside shopfronts, stalls, trees and working quays');
   group.add(flags.mesh);
 
   return {
     group,
-    footprints,
+    footprints, dockSupports,
     setStyle(style) {
       if (style !== 'L1' && style !== 'L2') return false;
       const slot = style === 'L1' ? 0 : 1;
@@ -434,10 +502,10 @@ export function createRiversideArchitecture() {
       return true;
     },
     update: flags.update,
-    createMarketStalls(placements) {
+    createMarketStalls(placements, deckHeight) {
       const market = createBatches(materials);
-      addStalls(market, placements);
-      return market.finish('Bridge market stalls');
+      addStalls(market, placements, deckHeight);
+      return { group: market.finish('Bridge market stalls'), footprints: stallFootprints(placements, deckHeight) };
     },
   };
 }
