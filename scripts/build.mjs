@@ -81,6 +81,9 @@ const authoredFiles = [
   'src/worlds/qingming-riverside/population-prototype.js',
   'src/worlds/qingming-riverside/river-prototype.js',
   'src/worlds/qingming-riverside/visual-prototype.js',
+  'src/worlds/qingming-riverside/walking-layout.js',
+  'src/worlds/qingming-riverside/walking-markers.js',
+  'src/worlds/qingming-riverside/walking-surfaces.js',
 ];
 const threeModules = ['three.module.js', 'three.core.js', 'three.webgpu.js', 'three.tsl.js'];
 const threeAddons = [

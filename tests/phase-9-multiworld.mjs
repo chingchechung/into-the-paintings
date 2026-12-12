@@ -231,8 +231,10 @@ async function openQuestion(page, id, viaPrompt = false) {
   const current = await state(page);
   if (current.cameraMode !== 'WALKING_VIEW') await move(page);
   const anchor = current.markers.anchors.find((marker) => marker.id === id);
-  await page.evaluate(({ x, y, z }) => {
-    window.__skyReview.setPose({ position: [x, y + 1.7, z + 2], yaw: 0, pitch: 0 });
+  await page.evaluate(({ x, y, z, supportId }) => {
+    const pose = { position: [x, y + 1.7, z + 2], yaw: 0, pitch: 0 };
+    if (supportId) window.__skyReview.setGroundedPose({ ...pose, supportId });
+    else window.__skyReview.setPose(pose);
   }, anchor);
   await page.waitForFunction((id) => window.__skyReview.state().markers.nearestId === id, id);
   if (viaPrompt) {

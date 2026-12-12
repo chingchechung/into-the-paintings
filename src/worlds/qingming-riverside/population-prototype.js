@@ -11,6 +11,9 @@ const trouserColors = ['#aaa393', '#747a74', '#818788', '#b5a88c'];
 const skinColors = ['#c49773', '#bd8a68', '#d1a885', '#ad7e60'];
 const cap = '#3d4440';
 const reed = '#a98755';
+const hipHeight = .719;
+const shoeSize = [.112, .075, .199];
+const shoeOffset = [0, -.678, .043];
 
 // Each lap follows the two shoulders of a lane and rounds both ends at a fixed radius.
 const tracks = [
@@ -115,7 +118,7 @@ function createParts() {
     sleeve: lathe([[0, -.319], [.078, -.319], [.102, -.285], [.097, -.12], [.09, -.024], [.058, .008], [0, .009]], 7),
     hand: new SphereGeometry(.045, 7, 5),
     trousers: lathe([[0, -.65], [.058, -.65], [.062, -.44], [.092, -.28], [.1, -.075], [.098, .008], [0, .008]], 7),
-    shoe: new BoxGeometry(.112, .075, .199),
+    shoe: new BoxGeometry(...shoeSize),
     basket: lathe([[0, -.13], [.108, -.13], [.13, -.097], [.153, .10], [.153, .13], [.137, .13], [.122, -.102], [0, -.102]], 10),
     basketRim,
     rod: new CylinderGeometry(.012, .012, 1, 5),
@@ -157,10 +160,10 @@ function createActor(person, geometry, materialFor) {
     arms.push(arm);
 
     const leg = new Group();
-    leg.position.set(side * .087, .719, .006);
+    leg.position.set(side * .087, hipHeight, .006);
     root.add(leg);
     part(leg, 'trousers', person.trousers, 0, 0, 0).scale.z = .85;
-    part(leg, 'shoe', '#433f37', 0, -.678, .043);
+    part(leg, 'shoe', '#433f37', ...shoeOffset);
     legs.push(leg);
   }
 
@@ -207,6 +210,34 @@ function animate(actor, time) {
   actor.legs[0].rotation.x = -.34 * signal;
   actor.legs[1].rotation.x = .34 * signal;
   if (porter) actor.loads.rotation.set(.08 * signal, 0, .045 * signal);
+}
+
+function settleDeckFeet(actor, deckHeight) {
+  const { pose, legs, scale } = actor;
+  const yawSine = Math.sin(pose.heading);
+  const yawCosine = Math.cos(pose.heading);
+  const sole = shoeOffset[1] - shoeSize[1] / 2;
+  let lowest = Infinity;
+  let planted = legs[0];
+  for (const leg of legs) {
+    const sine = Math.sin(leg.rotation.x);
+    const cosine = Math.cos(leg.rotation.x);
+    let clearance = Infinity;
+    for (let end = -1; end <= 1; end += 2) {
+      const localZ = shoeOffset[2] + end * shoeSize[2] / 2;
+      const worldY = pose.y + (hipHeight + sole * cosine - localZ * sine) * scale;
+      const worldZ = pose.z + (-leg.position.x * yawSine + (leg.position.z + sole * sine + localZ * cosine) * yawCosine) * scale;
+      const acrossZ = Math.abs(shoeSize[0] * .5 * yawSine * scale);
+      clearance = Math.min(clearance, worldY - Math.max(deckHeight(worldZ - acrossZ), deckHeight(worldZ + acrossZ)));
+    }
+    // Move the leg inside the coat while leaving the body anchor and gait intact.
+    leg.position.y = hipHeight + Math.max(0, .003 - clearance) / scale;
+    if (clearance < lowest) {
+      lowest = clearance;
+      planted = leg;
+    }
+  }
+  if (lowest > .003) planted.position.y -= (lowest - .003) / scale;
 }
 
 function geometrySize(geometry) {
@@ -324,6 +355,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       actor.root.position.set(pose.x, pose.y, pose.z);
       actor.root.rotation.y = pose.heading;
       animate(actor, distance < nearDistance ? time : Math.floor(time * poseRate) / poseRate);
+      if (track?.deck) settleDeckFeet(actor, deckHeight);
       if (technique !== 'batched') continue;
       actor.root.updateMatrixWorld(true);
       for (const part of actor.parts) {

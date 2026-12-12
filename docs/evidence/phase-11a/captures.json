@@ -1,0 +1,839 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "captures": {
+    "canonical": {
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "support": "near-bank",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [],
+      "question": null,
+      "file": "canonical.jpg",
+      "sha256": "17f14ad6b906da512d025146f6655c46e32f8940987c9d6460b713afe3da09b1"
+    },
+    "near-bank-approach": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          2.86,
+          21.4
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "near-bank",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [],
+      "question": null,
+      "file": "near-bank-approach.jpg",
+      "sha256": "26c194fd93ba72e8f2b03fd6bc7ecd3de131f3e9d32d4a0e561acb08b8f1b876"
+    },
+    "ascending": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          3.398164578927336,
+          16.648099999999985
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "near-approach",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q02",
+      "passed": [],
+      "question": null,
+      "file": "ascending.jpg",
+      "sha256": "53e3c4c51e97fc1ebe3662825b77287f60c1d1830392ee1cf6374c162eea1a28"
+    },
+    "market-aisle": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          8.043774556980662,
+          1.4492399999999561
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "bridge-deck",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q03",
+      "passed": [],
+      "question": null,
+      "file": "market-aisle.jpg",
+      "sha256": "a244abf9bf75511007fe49ea077c6a5a8c7e46864925a327d2be5b873113b8b7"
+    },
+    "completed-deck-question": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          8.043774556980662,
+          1.4492399999999561
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "bridge-deck",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q03",
+      "passed": [
+        "Q03"
+      ],
+      "question": "Q03",
+      "file": "completed-deck-question.jpg",
+      "sha256": "97dd7a2f05ae1a29467f7ae62117d59a45ebc84a0ae65d76f84bc2308c26b3ef"
+    },
+    "bridge-marker": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          8.043774556980662,
+          1.4492399999999561
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "bridge-deck",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q03",
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "bridge-marker.jpg",
+      "sha256": "28b9565440c1b4d344ecc904dd7fd406b90427e2b3fc184e8feb542d38e4a4de"
+    },
+    "crown": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          8.107520732928243,
+          -0.09698000000004187
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "bridge-deck",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q03",
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "crown.jpg",
+      "sha256": "a112c7d8914f3b37da8c3cf4470c37aa26100a5a094b82ae58af7dd3cea0f790"
+    },
+    "far-bank-descent": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          3.380585952449306,
+          -16.72350000000004
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "far-approach",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "far-bank-descent.jpg",
+      "sha256": "b78d3ac18fa9fd698a662b28329540837d102c24944fdf16032a6f1f09603c1a"
+    },
+    "far-bank-street": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          2.86,
+          -25.748500000000025
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "far-bank",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q04",
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "far-bank-street.jpg",
+      "sha256": "2c7a7b9b4e93ff37dddbe57311810b9d79ed01d851233fbf121e43e15cdd2294"
+    },
+    "looking-back": {
+      "pose": {
+        "position": [
+          0.03902000000011942,
+          2.86,
+          -25.748500000000025
+        ],
+        "yaw": 3.141592653589793,
+        "pitch": 0
+      },
+      "support": "far-bank",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "WALKING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": "Q04",
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "looking-back.jpg",
+      "sha256": "d9dbc1cc4074fb3ebb607ce3e0ab82a8251fe04de2d2d42f0af8af289ebb86d2"
+    },
+    "canonical-after-far-bank": {
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "support": "near-bank",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "canonical-after-far-bank.jpg",
+      "sha256": "318b3549502b7808af71a1384b8a98d8cf9780d0a0b0bd9415f24c3b5d31b735"
+    },
+    "cargo-approaching": {
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "support": "near-west-quay",
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -8.839999999999975,
+        "y": 0.017635226421769252,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016226705807394385,
+        "pitch": 0.011973858948636892,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "cargo-approaching.jpg",
+      "sha256": "816739221976c2d0d470682fd5f4f5475135b78eef6176fbab3e7438e4994a3c"
+    },
+    "cargo-entering": {
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "support": "near-west-quay",
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 11,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -4.0400000000000205,
+        "y": -0.005030088126958171,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.0006338656257369733,
+        "pitch": 0.011799990526540982,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "cargo-entering.jpg",
+      "sha256": "d20c55e7ab7b72ad6fdd1cc3ce97d0c50defae6aaae18fb34bfab8278e487430"
+    },
+    "cargo-under-arch": {
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "support": "near-west-quay",
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 15.2,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -0.007999999999981355,
+        "y": -0.036804820456371644,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": 0.008718447000790745,
+        "pitch": 0.008987145743947232,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "cargo-under-arch.jpg",
+      "sha256": "d4ed1933b27b72d2058579ab02ec02e3b809ce9bdc7ab7284b8f0e0ea9d065cc"
+    },
+    "cargo-leaving": {
+      "pose": {
+        "position": [
+          19.2,
+          3.3,
+          16.2
+        ],
+        "yaw": 0.9423066,
+        "pitch": 0.014538
+      },
+      "support": null,
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 27.8,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": 12.088000000000022,
+        "y": -7.128178412935033e-05,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": -0.016932925767446566,
+        "pitch": -0.011448627298720123,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "cargo-leaving.jpg",
+      "sha256": "490e32a38b623eb0f030b6ea709f5b9ff5f340d9c63336f72afd507b5b38470e"
+    },
+    "bridge-over-cargo": {
+      "pose": {
+        "position": [
+          -3.75,
+          8.095939401016034,
+          0.55
+        ],
+        "yaw": 1.8007963267948965,
+        "pitch": -0.68
+      },
+      "support": "bridge-deck",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 9.5,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -5.480000000000018,
+        "y": -0.03575096068286443,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": 0.0171086468288272,
+        "pitch": -0.001987250105379713,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "bridge-over-cargo.jpg",
+      "sha256": "f2d9be813e2b4ef2bd753900df76f21a6aeab2d1dd2e51cb5b13aa603a0db254"
+    },
+    "looking-down-to-river": {
+      "pose": {
+        "position": [
+          3.75,
+          8.001526188028846,
+          1.9
+        ],
+        "yaw": -2.0707963267948966,
+        "pitch": -0.36
+      },
+      "support": "bridge-deck",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 9.5,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -5.480000000000018,
+        "y": -0.03575096068286443,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": 0.0171086468288272,
+        "pitch": -0.001987250105379713,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "looking-down-to-river.jpg",
+      "sha256": "5c87c867464ccae93849ad64698979b5a430ebe12d659766a3ca79bf5871e1da"
+    },
+    "support-at-transition": {
+      "pose": {
+        "position": [
+          0,
+          4.241922073926564,
+          13.8
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "support": "near-approach",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 9.5,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -5.480000000000018,
+        "y": -0.03575096068286443,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": 0.0171086468288272,
+        "pitch": -0.001987250105379713,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "support-at-transition.jpg",
+      "sha256": "d10e42d2df4484b8e873271e16f0e3c934d2a84447d28876937455526df06a85"
+    },
+    "support-overlay": {
+      "pose": {
+        "position": [
+          -24,
+          22,
+          27
+        ],
+        "yaw": -0.78,
+        "pitch": -0.56
+      },
+      "support": null,
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 9.5,
+        "motion": false
+      },
+      "cameraMode": "PAINTING_VIEW",
+      "water": "b",
+      "cargo": {
+        "id": "cargo",
+        "x": -5.480000000000018,
+        "y": -0.03575096068286443,
+        "z": 3.15,
+        "yaw": 0,
+        "roll": 0.0171086468288272,
+        "pitch": -0.001987250105379713,
+        "headingX": 1,
+        "headingZ": 0,
+        "speed": 0.96
+      },
+      "nearest": null,
+      "passed": [
+        "Q03"
+      ],
+      "question": null,
+      "file": "support-overlay.jpg",
+      "sha256": "d8dfb965d9879b5c827e234105972cbc32331f2a0eec9260c6aa3b04a29b316f"
+    }
+  }
+}

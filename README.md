@@ -8,17 +8,17 @@ Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these com
 ```powershell
 npm.cmd ci
 New-Item -ItemType Directory -Path .review-output -Force | Out-Null
-npm.cmd run build -- --output .review-output/phase-10-web
-npm.cmd run serve -- 8080 / .review-output/phase-10-web
+npm.cmd run build -- --output .review-output/phase-11a-web
+npm.cmd run serve -- 8080 / .review-output/phase-11a-web
 ```
 
 The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8080](http://localhost:8080/).
 
-The bottom toolbar contains **Painting Selection**, **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. The default entry selects Starry Night. Qingming Riverside (清明上河圖（清院本）) is a walkable daylight visual prototype of Rainbow Bridge and its immediate riverbanks. Both paintings use the same assignment directory. Switching paintings starts a fresh attempt. Original Painting View, Clean View and Settings preserve the attempt in the current document. [Explicit Starry Night](http://localhost:8080/?painting=starry-night) · [Qingming Riverside](http://localhost:8080/?painting=qingming-riverside) · [Gate 10 checklist](docs/phase-10-instructor-review.md)
+The bottom toolbar contains **Painting Selection**, **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. The default entry selects Starry Night. In Qingming Riverside (清明上河圖（清院本）), walk through the Rainbow Bridge market aisle to the opposite bank and back. Temporary practice arrows include the ramp, bridge crown and far bank. Both paintings use the same assignment directory. Switching paintings starts a fresh attempt. Original Painting View, Clean View and Settings preserve the attempt in the current document. [Explicit Starry Night](http://localhost:8080/?painting=starry-night) · [Qingming Riverside](http://localhost:8080/?painting=qingming-riverside) · [Gate 11A checklist](docs/phase-11a-instructor-review.md)
 
 Starry Night Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode.
 
-Qingming opens in Review quality with the instructor-selected **L2 Natural Daylight** and **Water B Selective Scene Reflection**. Low and an unavailable reflection target use Water A. The working prototype opens at C2 with a 50° vertical lens, 40 configured Batched actors and an initial environment time of 6 seconds. Ordinary Settings offers the fixed frame, quality, diagnostics and environment motion. The comparison panel is available via `review=1`. **Reset comparison** restores the working configuration and pauses the environment at 6 seconds. [Qingming review mode](http://localhost:8080/?painting=qingming-riverside&review=1) · [Qingming Low entry](http://localhost:8080/?painting=qingming-riverside&quality=low) · [Gate 10 evidence](docs/evidence/phase-10/refinement/README.md)
+Qingming opens in Review quality with the instructor-selected **L2 Natural Daylight** and **Water B Selective Scene Reflection**. Low and an unavailable reflection target use Water A. The working prototype opens at C2 with a 50° vertical lens, 40 configured Batched actors and an initial environment time of 6 seconds. Ordinary Settings offers the fixed frame, quality, diagnostics and environment motion. With `review=1`, Settings also offers a walking-support overlay and diagnostics for the current support and nearby transitions. **Reset comparison** restores the working configuration and pauses the environment at 6 seconds. [Qingming review mode](http://localhost:8080/?painting=qingming-riverside&review=1) · [Qingming Low entry](http://localhost:8080/?painting=qingming-riverside&quality=low) · [Gate 11A results](docs/phase-11a-results.md)
 
 The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8080/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8080/?frame=painting&motion=off) for direct visual comparison.
 
@@ -26,13 +26,15 @@ The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bound
 
 ```powershell
 New-Item -ItemType Directory -Path .review-output -Force | Out-Null
-npm.cmd run build -- --output .review-output/phase-10-web
-npm.cmd run serve -- 8080 /review/phase-10/ .review-output/phase-10-web
+npm.cmd run build -- --output .review-output/phase-11a-web
+npm.cmd run serve -- 8080 /review/phase-11a/ .review-output/phase-11a-web
 ```
 
-The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The museum link for the selected painting opens in a separate tab. [Nested test entry](http://localhost:8080/review/phase-10/)
+The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The museum link for the selected painting opens in a separate tab. [Nested test entry](http://localhost:8080/review/phase-11a/)
 
-## Phase 10 verification archive
+## Local verification archives
+
+The Phase 11A ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-11a/zip/` directory. The instructor can also build Phase 11A directly using the commands above. [Phase 11A archive audit](docs/phase-11a-regression-results.md#verification-archive)
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
@@ -48,7 +50,7 @@ With the local server running, open the [architecture inspector](http://localhos
 
 The world starts with the accepted Warm Village lighting and Hybrid C panorama. Compare the three lighting candidates, the Phase 5.4 baseline and the sky study from Settings in the [art review](http://localhost:8080/?review=1&motion=off&environment-motion=off). The [environment inspector](http://localhost:8080/environment-review.html) shows the village lantern, accepted cypress and other landscape assets in neutral or night lighting. Low reduces small-plant density and wind amplitude while retaining the same ground cover, trees, lanterns and obstacles. [Final audio retest](docs/phase-5-instructor-review.md) · [Phase 5 final results](docs/phase-5-final-results.md) · [Accepted Phase 5.4 surfaces](docs/phase-5.4-results.md)
 
-Run `npm.cmd test` for unit tests. For the isolated site above, set `$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-10-web'` before `npm.cmd run test:geography`, and run `npm.cmd run test:browser -- --root .review-output/phase-10-web` for Starry Night. The Phase 10 regression guide records the Qingming-specific browser commands and the matched performance and visual runs. [Phase 10 regression guide](docs/phase-10-regression-results.md) · [Lighting and lanterns](docs/phase-5.5-lighting-atmosphere.md) · [Environment motion](docs/phase-5.6-environment-animation.md) · [Audio](docs/phase-5.6-audio.md)
+Run `npm.cmd test` for unit tests. For the isolated site above, set `$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-11a-web'` before `npm.cmd run test:geography`, and run `npm.cmd run test:browser -- --root .review-output/phase-11a-web` for Starry Night. The Phase 11A regression guide records the bridge traversal and performance commands. [Phase 11A regression guide](docs/phase-11a-regression-results.md) · [Lighting and lanterns](docs/phase-5.5-lighting-atmosphere.md) · [Environment motion](docs/phase-5.6-environment-animation.md) · [Audio](docs/phase-5.6-audio.md)
 
 ## Digital Electronics practice
 

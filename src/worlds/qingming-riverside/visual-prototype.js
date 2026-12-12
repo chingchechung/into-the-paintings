@@ -1,4 +1,4 @@
-import { PerspectiveCamera, Scene, Vector2 } from 'three';
+import { BufferGeometry, Color, Float32BufferAttribute, LineBasicMaterial, LineSegments, PerspectiveCamera, Scene, Vector2 } from 'three';
 import { CAMERA_MODE, createCameraView } from '../../camera-view.js';
 import { createLearning } from '../../education/learning.js';
 import { createMarkerDisplay } from '../../education/marker-display.js';
@@ -7,12 +7,13 @@ import { createNavigation } from '../../navigation.js';
 import { PLAYER } from '../../player-config.js';
 import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewport.js';
 import { createWorldControls } from '../../world-controls.js';
-import { createWalkingSurface } from '../../world/walking.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
-import { bridgeApproachObstacles, createRainbowBridge, deckHeight } from './bridge-prototype.js';
-import { createRiversideLandscape, groundY, walkBounds } from './landscape-prototype.js';
+import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
+import { createRiversideLandscape, groundY } from './landscape-prototype.js';
 import { createPopulationPrototype } from './population-prototype.js';
 import { createRiverPrototype } from './river-prototype.js';
+import { createRiversideWalkingSurface } from './walking-layout.js';
+import { createQingmingMarkerOptions } from './walking-markers.js';
 
 export function bankPose(x, z, [targetX, targetY, targetZ]) {
   const y = groundY(x, z) + PLAYER.eyeHeight;
@@ -24,16 +25,14 @@ export function bankPose(x, z, [targetX, targetY, targetZ]) {
 }
 
 export const cameraCandidates = Object.freeze({
-  c1: bankPose(-19.2, 16.2, [.2, 3.65, 2.1]),
-  c2: bankPose(-23.0, 21.4, [1.1, 3.75, 1.7]),
-  c3: bankPose(22.0, 22.6, [-.5, 3.7, .0]),
+  c1: { ...bankPose(-19.2, 16.2, [.2, 3.65, 2.1]), supportId: 'near-west-quay' },
+  c2: { ...bankPose(-23.0, 21.4, [1.1, 3.75, 1.7]), supportId: 'near-bank' },
+  c3: { ...bankPose(22.0, 22.6, [-.5, 3.7, .0]), supportId: 'near-bank' },
 });
 
 export const recommendedPrototype = Object.freeze({
   camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
 });
-const markerAnchors = [[-19.4, 18.5], [-12.9, 19.1], [8.6, 18.7], [16.8, 20.6], [23.2, 18.6]]
-  .map(([x, z], index) => ({ id: 'Q0' + (index + 1), x, y: groundY(x, z), z }));
 const reviewOptions = {
   camera: ['c1', 'c2', 'c3'], fov: [44, 50, 56], style: ['l1', 'l2'],
   water: ['a', 'b'], population: ['sparse', 'medium', 'dense'], technique: ['batched', 'individual'],
@@ -55,6 +54,38 @@ function rendererAdapter(context) {
   return debug ? context.getParameter(debug.UNMASKED_RENDERER_WEBGL) : context.getParameter(context.RENDERER);
 }
 
+function createSupportOverlay(walkingSurface) {
+  const positions = [];
+  const colors = [];
+  const color = new Color();
+  function line(id, x0, z0, x1, z1, tint, lift) {
+    const count = Math.max(1, Math.ceil(Math.hypot(x1 - x0, z1 - z0) / 1.5));
+    color.set(tint);
+    for (let i = 0; i < count; i += 1) {
+      for (const t of [i / count, (i + 1) / count]) {
+        const x = t === 1 ? x1 : x0 + (x1 - x0) * t;
+        const z = t === 1 ? z1 : z0 + (z1 - z0) * t;
+        positions.push(x, walkingSurface.sampleHeight(id, x, z) + lift, z);
+        colors.push(color.r, color.g, color.b);
+      }
+    }
+  }
+  for (const { id, minX, maxX, minZ, maxZ } of walkingSurface.supports) {
+    const tint = id.startsWith('near-') ? 0x43c9ff : id.startsWith('far-') ? 0xf3a763 : 0xee83fc;
+    line(id, minX, minZ, maxX, minZ, tint, .09);
+    line(id, maxX, minZ, maxX, maxZ, tint, .09);
+    line(id, maxX, maxZ, minX, maxZ, tint, .09);
+    line(id, minX, maxZ, minX, minZ, tint, .09);
+  }
+  for (const { from, at, min, max } of walkingSurface.transitions) {
+    line(from, min, at, max, at, 0x9cfc8f, .13);
+  }
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new Float32BufferAttribute(positions, 3));
+  geometry.setAttribute('color', new Float32BufferAttribute(colors, 3));
+  return new LineSegments(geometry, new LineBasicMaterial({ vertexColors: true }));
+}
+
 export function mountWorld({ lifecycle, params, setStatus }) {
   const started = performance.now();
   const $ = (id) => document.getElementById(id);
@@ -74,14 +105,25 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   for (const object of [...landscape.reflectionObjects, architecture.group, bridge.group]) {
     object.traverse((child) => { if (child.isMesh) child.layers.enable(2); });
   }
-  const walkingSurface = createWalkingSurface(groundY, walkBounds, [
-    ...landscape.footprints, ...architecture.footprints, ...bridgeApproachObstacles,
-  ]);
+  const walkingSurface = createRiversideWalkingSurface({ bridge, landscape, architecture });
   const requested = { ...recommendedPrototype };
   const camera = new PerspectiveCamera(requested.fov, 1, .08, 180);
-  const navigation = createNavigation(camera, canvas, walkingSurface, groundY);
+  let grounded = false;
+  let measurement;
+  let walkingTrace;
+  let supportOverlay;
+  const navigation = createNavigation(camera, canvas, {
+    move(x, z, dx, dz) {
+      if (!grounded) return camera.position.toArray();
+      if (!measurement) return walkingSurface.move(x, z, dx, dz);
+      const started = performance.now();
+      const next = walkingSurface.move(x, z, dx, dz);
+      measurement.supportTimes.push(performance.now() - started);
+      return next;
+    },
+  });
   const cameraView = createCameraView(camera, requested, { fov: 62, transitionSeconds: 1.5 });
-  const markers = createMarkerDisplay(scene, { walkingSurface, groundY, markerAnchors });
+  const markers = createMarkerDisplay(scene, createQingmingMarkerOptions(walkingSurface));
   const learning = createLearning({ canvas, setInputEnabled: navigation.setEnabled, onMarkers: markers.setAttempt });
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const resize = createFrameSizer(renderer, camera, stage, $('viewport'));
@@ -99,11 +141,24 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   let animationFrame;
   let firstRender;
   let manualCamera = false;
-  let measurement;
   const reviewFields = new Map();
 
+  function setPlayerPose(pose, requireGround) {
+    const [x, y, z] = pose.position;
+    const foot = walkingSurface.place(x, z, pose.supportId);
+    if (foot === null && (requireGround || pose.supportId)) {
+      throw new RangeError('The viewpoint must have a valid walking support and clearance.');
+    }
+    grounded = foot !== null && (requireGround || Math.abs(y - foot - PLAYER.eyeHeight) <= .15);
+    if (!grounded) walkingSurface.clear();
+    navigation.setPose({
+      ...pose,
+      position: [x, requireGround ? foot + PLAYER.eyeHeight : y, z],
+    }, { grounded: false });
+  }
+
   function restore() {
-    navigation.setPose(cameraCandidates[requested.camera]);
+    setPlayerPose(cameraCandidates[requested.camera], true);
     cameraView.reset();
     manualCamera = false;
   }
@@ -154,6 +209,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     return {
       ...cameraView.state(), backend, gpu, quality, composition, contextLost,
       pose: navigation.pose(), walkSpeed: navigation.speed(), fov: camera.fov, res: bufferSize.toArray(),
+      support: walkingSurface.state(camera.position.x, camera.position.z),
+      supportOverlay: supportOverlay?.visible ?? false,
       prototype: { ...requested, time, motion: motionActive() },
       learning: learning.state(), markers: markers.state(), audio: { enabled: false, playing: false, status: 'unsupported' },
       drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
@@ -168,7 +225,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     if (!Number.isFinite(durationMs) || durationMs < 500) throw new RangeError('Supply a measurement duration in milliseconds.');
     return new Promise((resolve) => {
       measurement = { durationMs, timer: createGpuTimer(context), first: null, previous: null,
-        intervals: [], submit: [], actors: [], draws: [], triangles: [], reflection: [], resolve };
+        intervals: [], submit: [], actors: [], draws: [], triangles: [], reflection: [],
+        walkingTimes: [], supportTimes: [], resolve };
     });
   }
 
@@ -188,7 +246,15 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     lastFrame = now;
     const delta = Math.min(PLAYER.maxDelta, elapsed);
     if (motionActive()) time += delta;
+    const probe = measurement;
+    const walkingStarted = probe ? performance.now() : 0;
     const moving = navigation.update(delta);
+    if (probe && moving) probe.walkingTimes.push(performance.now() - walkingStarted);
+    if (walkingTrace && moving) {
+      const { x, y, z } = camera.position;
+      const { supportId, footY, lastRejection, rejectedSteps } = walkingSurface.state(x, z);
+      walkingTrace.push({ time: now, delta, x, y, z, footY, supportId, lastRejection, rejectedSteps });
+    }
     if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
     const { cameraMode } = cameraView.state();
     const walking = !controls.clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
@@ -200,7 +266,6 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     river.update(time);
     architecture.update(time);
     bridge.update(time);
-    const probe = measurement;
     renderer.info.reset();
     probe?.timer?.begin();
     const submit = performance.now();
@@ -229,6 +294,9 @@ export function mountWorld({ lifecycle, params, setStatus }) {
           ...readState(), ...summarizeIntervals(probe.intervals), durationMs: now - probe.first,
           cpuSubmitMedianMs: percentile(probe.submit, .5), actorMedianMs: percentile(probe.actors, .5),
           drawCallMedian: percentile(probe.draws, .5), triangleMedian: percentile(probe.triangles, .5),
+          walkingSamples: probe.walkingTimes.length,
+          walkingP50Ms: percentile(probe.walkingTimes, .5), walkingP95Ms: percentile(probe.walkingTimes, .95),
+          supportP50Ms: percentile(probe.supportTimes, .5), supportP95Ms: percentile(probe.supportTimes, .95),
           reflectionPassesTotal: probe.reflection.reduce((sum, value) => sum + value, 0),
           ...(probe.timer?.finalize({ tails: true }) ?? { gpuMedianMs: null, gpuP95Ms: null, gpuP99Ms: null, gpuSamples: 0 }),
         });
@@ -236,11 +304,22 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       }
     }
     if (controls.showDiagnostics && now - lastDiagnostics > 330) {
-      const { res, drawCalls, triangles } = readState();
+      const { res, drawCalls, triangles, support } = readState();
       const water = river.state();
-      $('diagnostics').textContent = [backend + ' · ' + res.join(' × '),
+      const rows = [backend + ' · ' + res.join(' × '),
         drawCalls + ' draws · ' + triangles.toLocaleString() + ' tris',
-        'River ' + water.actualMode.toUpperCase() + ' · ' + water.reflectionPasses + ' reflection passes'].join('\n');
+        'River ' + water.actualMode.toUpperCase() + ' · ' + water.reflectionPasses + ' reflection passes'];
+      if (review) {
+        const { x, y, z } = camera.position;
+        const nearest = markers.state();
+        const anchor = nearest.anchors.find(({ id }) => id === nearest.nearestId);
+        rows.push('Support ' + (support.supportId ?? '–') + ' · ' + [x, y, z].map((value) => value.toFixed(2)).join(', '),
+          'Foot ' + (support.footY?.toFixed(2) ?? '–') + ' · eye ' + y.toFixed(2) + ' · grade ' + (support.grade?.toFixed(3) ?? '–'),
+          'Nearby transitions ' + (support.transitions.join(', ') || '–'),
+          'Eligible marker ' + (anchor ? anchor.id + ' · ' + anchor.supportId : '–'),
+          'Last rejection ' + (support.lastRejection ?? '–'));
+      }
+      $('diagnostics').textContent = rows.join('\n');
       lastDiagnostics = now;
     }
   }
@@ -297,12 +376,27 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       setPrototype(recommendedPrototype);
       setTime(recommendedPrototype.time);
     });
-    panel.append(timeLabel, input, reset);
+    const supportLabel = document.createElement('label');
+    const supportToggle = document.createElement('input');
+    supportToggle.type = 'checkbox';
+    supportToggle.id = 'qingming-support-overlay';
+    supportToggle.addEventListener('change', () => {
+      if (!supportOverlay) {
+        supportOverlay = createSupportOverlay(walkingSurface);
+        scene.add(supportOverlay);
+      }
+      supportOverlay.visible = supportToggle.checked;
+    });
+    supportLabel.append(supportToggle, ' Walking support boundaries');
+    panel.append(timeLabel, input, reset, supportLabel);
     panel.hidden = false;
     window.__skyReview = {
       state: readState, setPrototype, setTime, setEnvironmentMotion, measure, canStand: walkingSurface.canStand,
-      setPose: (pose) => navigation.setPose(pose, { grounded: false }), setReflectionAvailable: river.setReflectionAvailable,
+      setPose: (pose) => setPlayerPose(pose, false), setGroundedPose: (pose) => setPlayerPose(pose, true),
+      setReflectionAvailable: river.setReflectionAvailable,
       walk: navigation.walk, orient: navigation.orient, stepCamera,
+      startWalkingTrace: () => { walkingTrace = []; },
+      stopWalkingTrace: () => { const trace = walkingTrace; walkingTrace = undefined; return trace; },
       resumeCamera: () => { manualCamera = false; }, setCapture: controls.setCapture,
     };
   }

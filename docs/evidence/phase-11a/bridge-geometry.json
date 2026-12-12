@@ -1,0 +1,195 @@
+{
+  "capturedAtUtc": "2026-12-12T07:09:28.202Z",
+  "Chrome": "159.0.8154.58",
+  "baselineArchiveSha256": "c148412138991423e0781b90440198f7a0d22eb39cbbe80902d98c85c9da5ee7",
+  "baselineCommit": "9f5a78597288fb36180e424c4fa4aa974d98d488",
+  "runtimeCaptureMethod": "Phase 10 and Phase 11A static sites, Playwright Chrome, review settings and real browser screenshots, no image edits.",
+  "captures": [
+    {
+      "file": "bridge-before-approach.jpg",
+      "source": "Accepted Phase 10 refinement ZIP",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -7.4,
+          2.86,
+          24.3
+        ],
+        "yaw": -0.486242633087505,
+        "pitch": 0.07814608785256759
+      },
+      "prototype": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "quality": "review",
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "sha256": "110c4ab6cae7963de35b93ecfaad22afa5ceb064893eb37df0fcaf03a744edb9"
+    },
+    {
+      "file": "bridge-before-canonical.jpg",
+      "source": "Accepted Phase 10 refinement ZIP",
+      "viewport": [
+        1250,
+        1000
+      ],
+      "target": [
+        1250,
+        1000
+      ],
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "quality": "review",
+      "reflectionTarget": [
+        640,
+        512
+      ],
+      "sha256": "0874b204b96afad61d6e5678028d23e587d9d843c4a8b31171a81bfaaf3dfcd3"
+    },
+    {
+      "file": "bridge-after-approach.jpg",
+      "source": "Phase 11A isolated build",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "target": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -7.4,
+          2.86,
+          24.3
+        ],
+        "yaw": -0.486242633087505,
+        "pitch": 0.07814608785256759
+      },
+      "prototype": {
+        "camera": "c2",
+        "fov": 56,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "quality": "review",
+      "reflectionTarget": [
+        640,
+        360
+      ],
+      "sha256": "22db5e30256a5b5a57c7dfe7ba201530581f41226f9694673ee0dc90f3a5b969"
+    },
+    {
+      "file": "bridge-after-canonical.jpg",
+      "source": "Phase 11A isolated build",
+      "viewport": [
+        1250,
+        1000
+      ],
+      "target": [
+        1250,
+        1000
+      ],
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "backend": "WebGL 2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "quality": "review",
+      "reflectionTarget": [
+        640,
+        512
+      ],
+      "sha256": "3ecae7fcb64fc31121363abc82410f0f234347019bf5a46bdd2a62a95975998e"
+    }
+  ],
+  "geometryChecks": {
+    "command": "node --test tests/phase-11a-geometry.test.mjs",
+    "exitCode": 0,
+    "testsPassed": 4,
+    "sampledCenterlinePoints": 4201,
+    "maxMeshAgreementErrorMetres": 2.9681801638759e-07,
+    "maximumGrade": 0.39233299132876986,
+    "maximumTopShapeChangeMetres": 0.11144022389887542,
+    "landingY": 1.2,
+    "rampToDeckY": 2.865979811038213,
+    "crownY": 6.45,
+    "coveredActorPoses": 2400,
+    "coveredShoeSoles": 4800,
+    "minimumPlantedSoleClearanceMetres": 0.0029999977145722667,
+    "maximumPlantedSoleClearanceMetres": 0.002999998600114573,
+    "boatTimestamps": 2881,
+    "boatTimeSeconds": [
+      0,
+      288
+    ],
+    "clearanceMetres": {
+      "archConservativeAnalytic": 0.6112279547961998,
+      "archConservativeMesh": 0.6045242518338343,
+      "archSampled": 1.3164454676713815,
+      "cargoDockSampled": 3.497222664293103,
+      "skiffDockSampled": 16.503933165170963,
+      "vesselPairSampled": 1.5825654098608144,
+      "eitherBoatToShoreSampled": 2.0207102291630292
+    }
+  }
+}

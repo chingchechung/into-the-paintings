@@ -11,7 +11,22 @@ const labelBottom = .52;
 const tileWidth = 128;
 const tileHeight = 52;
 
-export function findNearestMarker(position, activeAnchors, walkingSurface, groundY) {
+function hasGroundClearance(position, anchor, walkingSurface, groundY, distance) {
+  const dx = anchor.x - position.x;
+  const dz = anchor.z - position.z;
+  const samples = Math.max(1, Math.ceil(distance / .10));
+  let clear = walkingSurface.canStand(position.x, position.z);
+  for (let i = 1; clear && i <= samples; i += 1) {
+    const fraction = i / samples;
+    const x = position.x + dx * fraction;
+    const z = position.z + dz * fraction;
+    const height = position.y + (anchor.y + arrowHeight - position.y) * fraction;
+    clear = walkingSurface.canStand(x, z) && height > groundY(x, z);
+  }
+  return clear;
+}
+
+export function findNearestMarker(position, activeAnchors, walkingSurface, groundY, canReachMarker) {
   let nearest = null;
   let best = markerRange;
   for (const anchor of activeAnchors) {
@@ -19,15 +34,8 @@ export function findNearestMarker(position, activeAnchors, walkingSurface, groun
     const dz = anchor.z - position.z;
     const distance = Math.hypot(dx, dz);
     if (distance > best || (distance === best && nearest && anchor.id >= nearest)) continue;
-    const samples = Math.max(1, Math.ceil(distance / .10));
-    let clear = walkingSurface.canStand(position.x, position.z);
-    for (let i = 1; clear && i <= samples; i += 1) {
-      const fraction = i / samples;
-      const x = position.x + dx * fraction;
-      const z = position.z + dz * fraction;
-      const height = position.y + (anchor.y + arrowHeight - position.y) * fraction;
-      clear = walkingSurface.canStand(x, z) && height > groundY(x, z);
-    }
+    const clear = canReachMarker ? canReachMarker(position, anchor)
+      : hasGroundClearance(position, anchor, walkingSurface, groundY, distance);
     if (clear) {
       nearest = anchor.id;
       best = distance;
@@ -120,7 +128,9 @@ function createBatches(group, markerAnchors) {
   return { arrows, quads, positions, coordinates, trianglesPerMarker: geometry.getAttribute('position').count / 3 + 2 };
 }
 
-export function createMarkerDisplay(scene, { walkingSurface, groundY, markerAnchors, createCircles, circleStyles = [], defaultCircleStyle }) {
+export function createMarkerDisplay(scene, {
+  walkingSurface, groundY, markerAnchors, canReachMarker, createCircles, circleStyles = [], defaultCircleStyle,
+}) {
   const group = new Group();
   group.name = 'Floating Digital Electronics markers';
   group.visible = false;
@@ -197,7 +207,7 @@ export function createMarkerDisplay(scene, { walkingSurface, groundY, markerAnch
       stylesDirty = false;
     }
     circles?.update(reducedMotion ? 0 : environmentTime, quality);
-    nearestId = findNearestMarker(camera.position, active, walkingSurface, groundY);
+    nearestId = findNearestMarker(camera.position, active, walkingSurface, groundY, canReachMarker);
     return nearestId;
   }
 

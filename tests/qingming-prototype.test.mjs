@@ -2,34 +2,34 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createGpuTimer } from '../src/measure.js';
 import { PLAYER } from '../src/player-config.js';
-import { createWalkingSurface } from '../src/world/walking.js';
 import { createRiversideArchitecture } from '../src/worlds/qingming-riverside/architecture-prototype.js';
 import {
-  archClearance, bridgeApproachObstacles, bridgeDimensions, deckHeight,
+  archClearance, bridgeDimensions, createRainbowBridge, deckHeight,
 } from '../src/worlds/qingming-riverside/bridge-prototype.js';
 import {
-  createRiversideLandscape, groundY, walkBounds,
+  createRiversideLandscape, groundY,
 } from '../src/worlds/qingming-riverside/landscape-prototype.js';
 import { prototypeBoatClearance, prototypeBoatPoses } from '../src/worlds/qingming-riverside/river-prototype.js';
 import { cameraCandidates, recommendedPrototype } from '../src/worlds/qingming-riverside/visual-prototype.js';
+import { createRiversideWalkingSurface } from '../src/worlds/qingming-riverside/walking-layout.js';
 import { Scene } from 'three';
 
 test('Qingming camera candidates are inside the supported bank and have ordinary eye height', () => {
   const architecture = createRiversideArchitecture();
   const landscape = createRiversideLandscape(new Scene());
-  const walking = createWalkingSurface(groundY, walkBounds,
-    [...architecture.footprints, ...landscape.footprints, ...bridgeApproachObstacles]);
+  const bridge = createRainbowBridge(architecture.createMarketStalls);
+  const walking = createRiversideWalkingSurface({ bridge, landscape, architecture });
   for (const camera of Object.values(cameraCandidates)) {
     const [x, y, z] = camera.position;
-    assert(walking.canStand(x, z));
+    assert.equal(walking.place(x, z, camera.supportId), groundY(x, z));
     assert.equal(y, groundY(x, z) + PLAYER.eyeHeight);
     const moved = walking.move(x, z, -.1 * Math.sin(camera.yaw), -.1 * Math.cos(camera.yaw));
     assert(Math.hypot(moved[0] - x, moved[2] - z) > .09);
   }
   assert(Object.hasOwn(cameraCandidates, recommendedPrototype.camera));
-  assert(!walking.canStand(-20, 13), 'River edge');
-  assert(!walking.canStand(0, 20), 'Blocked bridge approach');
-  assert(!walking.canStand(-101, 28), 'World extent');
+  assert(!walking.canStand(-20, 13, 'near-west-quay'), 'River edge');
+  assert(walking.canStand(0, 20, 'near-approach'), 'Connected bridge approach');
+  assert(!walking.canStand(-101, 28, 'near-bank'), 'World extent');
 });
 
 test('bridge crown and cargo envelope fit the one-opening prototype within the bank and dock allowances', () => {
