@@ -1,18 +1,31 @@
 # Gate 10 教師驗收清單
 
+## 教師回饋 · 2026-12-12（Asia/Taipei）
+
+教師已在瀏覽器親自查看 **L2 自然日光風格化 3D**與 **Water B 選擇性場景倒影**，選定兩者為後續清院本的日光及 Review 水面方向，並回報其餘操作功能整體正常。教師已授權本次預設值修整。C2、垂直視角 50°、Medium 40 人、Batched 及起始時間 6 秒為原型工作值。以下保留先前的比較清單供重現，獨立審查可優先執行新版預設值檢查。 [Gate 10 量測與畫面](evidence/phase-10/refinement/README.md)
+
 在 Windows PowerShell 從專案根目錄執行。下列建置使用獨立目錄與空白課程清單。
 
 ~~~powershell
 npm.cmd ci
-New-Item -ItemType Directory -Force -Path '.review-output/phase-10' | Out-Null
-$gateSite = '.review-output/phase-10/gate10-web'
+New-Item -ItemType Directory -Force -Path '.review-output/phase-10/refinement' | Out-Null
+$gateSite = '.review-output/phase-10/refinement/gate10-web'
 npm.cmd run build -- --output $gateSite
 npm.cmd run serve -- 8080 /review/phase-10/ $gateSite
 ~~~
 
-[一般入口（星夜）](http://localhost:8080/review/phase-10/) · [清院本推薦原型](http://localhost:8080/review/phase-10/?painting=qingming-riverside) · [清院本比較模式](http://localhost:8080/review/phase-10/?painting=qingming-riverside&review=1&environment-motion=off) · [固定原畫畫幅比較](http://localhost:8080/review/phase-10/?painting=qingming-riverside&review=1&environment-motion=off&frame=painting)
+[一般入口（星夜）](http://localhost:8080/review/phase-10/) · [清院本一般入口](http://localhost:8080/review/phase-10/?painting=qingming-riverside) · [清院本 Low 一般入口](http://localhost:8080/review/phase-10/?painting=qingming-riverside&quality=low) · [清院本比較模式](http://localhost:8080/review/phase-10/?painting=qingming-riverside&review=1&environment-motion=off) · [固定原畫畫幅比較](http://localhost:8080/review/phase-10/?painting=qingming-riverside&review=1&environment-motion=off&frame=painting)
 
-在 Chrome 與 Edge 各跑一次。從比較模式進入 **Settings → Qingming prototype comparison**，按 **Reset comparison** 回到本階段推薦組合與固定時間。可勾選 **1250 × 1000 frame** 比較固定畫幅，取消後使用瀏覽器視窗大小。
+### 新版設定複核
+
+- [ ] 從一般入口確認日光為 L2，**Settings** 的診斷顯示 `River B · 1 reflection passes`，且比較面板只在 `review=1` 出現。
+- [ ] 切至 Low，確認保留 L2，診斷切為 `River A · 0 reflection passes`。切回 Review 應恢復 B。
+- [ ] 在比較模式任選其他視角或日光、水面，按 **Reset comparison** 確認恢復 C2／50°／L2／B／Medium／Batched，環境時間暫停在 6 秒。
+- [ ] 使用合成練習完成一題，再以 **Original Painting View** 返回，確認進度保留。切換畫作後再回來，確認新工作階段與《星夜》原畫視角正常。
+
+## 原比較項目
+
+可在 Chrome 與 Edge 重現。從比較模式進入 **Settings → Qingming prototype comparison**。勾選 **1250 × 1000 frame** 可比較固定畫幅，取消後使用瀏覽器視窗大小。
 
 ## 虹橋與構圖
 
@@ -49,7 +62,7 @@ npm.cmd run serve -- 8080 /review/phase-10/ $gateSite
 如需重跑自動功能檢查，可在同一份隔離靜態輸出上執行下列指令。
 
 ~~~powershell
-node tests/phase-10-functional.mjs --root .review-output/phase-10/gate10-web
+node tests/phase-10-functional.mjs --root .review-output/phase-10/refinement/gate10-web --output .review-output/phase-10/refinement/gate-review-functional
 ~~~
 
-請回報偏好的構圖與視角、日光、水面和人數組合，以及想調整的內容。Gate 10 待講師選定或提出修整方向。 [Phase 10 交付摘要](phase-10-results.md)
+日光與 Review 水面方向已選定。PR #11 保留供獨立最終審查，合併由教師決定。 [Phase 10 交付摘要](phase-10-results.md)

@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 10 QINGMING CORE VISUAL PROTOTYPES.** The instructor passed all 12 Gate 9 checks at `187ff440e285f53a9fad12c84023ac68bc8401bc`. Work on `prototype/phase-10-qingming-visual` from verified PR #10 merge `ee373b98c88232b1967aefdc3ee33ba984dcf7e7`. Compare the bounded walkable Rainbow Bridge composition, daylight, water and population in browsers. Protect the accepted Starry Night runtime, art and [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0). Preserve the shared static entry, assignment contract and painting/history isolation. Submit a draft PR and stop at Gate 10. The instructor selects the artistic direction and separately authorizes Phase 11. [Decisions D52–D54](docs/decision-log.md)
+**CURRENT SCOPE — PHASE 10 GATE 10 REFINEMENT.** On 2026-12-12 (Asia/Taipei), the instructor viewed L2 and Water B in the browser, selected both for Qingming Review quality, and reported normal operation of the other functions. Apply only those default selections on `prototype/phase-10-qingming-visual` and update existing draft PR #11. Preserve Water A in Low and on reflection target failure, the working camera and population defaults, and the shared static entry, assignment contract and painting/history isolation. Protect the accepted Starry Night runtime, art and [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0). Stop after the Gate 10 handoff for independent final review and instructor-controlled merge. Phase 11 is a planning proposal requiring specific instructor authorization. [Decisions D52–D56](docs/decision-log.md)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -122,8 +122,8 @@ At the end of each authorized work package, report:
 
 ## 10. Phase 10 checklist
 
-- Verify PR #10 merge on `main` and record actual Gate 9 acceptance. Preserve research data, instructor files, previous artifacts and Starry Night.
-- Inspect the relevant local reference crops before building original bridge, bank, architecture, water and population samples. Limit walking to supported near-bank surfaces.
-- Compare camera, daylight, water, actor techniques and density in the review-only view. Record matched screenshots, rendering and resource measurements, browser results and limitations. Use only the empty manifest and synthetic fixtures in isolated outputs.
-- Push the Phase 10 branch and open a draft PR for Gate 10. [Instructor checklist](docs/phase-10-instructor-review.md)
+- Verify the existing draft PR #11 and record the instructor's actual Gate 10 feedback. Preserve research data, instructor files, previous evidence and archives, and Starry Night.
+- Verify the selected L2 / Water B entry and reset behavior, Low and unavailable-target fallback, and the existing limits of near-bank walking.
+- Record L2 runtime captures, a focused repeated Review/Low comparison and relevant browser regressions. Keep separate evidence and use an empty manifest and synthetic fixtures in isolated outputs.
+- Push the refinement to the current branch and update draft PR #11 for independent review. [Instructor checklist](docs/phase-10-instructor-review.md)
 

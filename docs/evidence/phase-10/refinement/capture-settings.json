@@ -1,0 +1,436 @@
+{
+  "browser": "159.0.8154.58",
+  "backend": "WebGL 2",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "driver": "30.0.101.1002",
+  "pageAndConsoleErrors": [],
+  "contextLost": false,
+  "captures": [
+    {
+      "path": "canonical-l2-water-b-1250.jpg",
+      "viewport": {
+        "width": 1250,
+        "height": 1000
+      },
+      "res": [
+        1250,
+        1000
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "0874b204b96afad61d6e5678028d23e587d9d843c4a8b31171a81bfaaf3dfcd3",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          512
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 20,
+      "cargoX": -8.84
+    },
+    {
+      "path": "canonical-l2-water-b-1920.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "741c5f9b24d371fa84b5bd236f032e7603f8a8ae8e2926bb8e989837b1624b9d",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 30,
+      "cargoX": -8.84
+    },
+    {
+      "path": "near-bank-l2-water-b.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "WALKING_VIEW",
+      "pose": {
+        "position": [
+          -30,
+          3.8111400516938874,
+          22.2
+        ],
+        "yaw": -0.933725997519213,
+        "pitch": -0.016373869206425966
+      },
+      "fov": 62,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "9ced2e6f1a90aa2d894384f91ab3de7f1c8b408250107074bcd916bfe7fd3601",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 38,
+      "cargoX": -8.84
+    },
+    {
+      "path": "market-l2-water-b.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -15.4,
+          3.688276374758714,
+          22.1
+        ],
+        "yaw": -2.856263233407658,
+        "pitch": -0.10051419903106733
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "896091ffc01a894467555663b6b74d2569a62bea2b70392b6ff9570f1b7d031b",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 2,
+      "cargoX": -8.84
+    },
+    {
+      "path": "cargo-approaching-l2-water-b.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "dcc0093d150ab87212090c57e2ae0339d0c3f9d8b22015cfa629f322484bba85",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 22,
+      "cargoX": -8.84
+    },
+    {
+      "path": "cargo-at-arch-l2-water-b.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -19.2,
+          3.301309518916238,
+          16.2
+        ],
+        "yaw": -0.9423066007622575,
+        "pitch": 0.0145382247957148
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c1",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 15.2,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "bdfe611499997ffc207baf22916f2e96d965853518743eb778fd4988e1cc8fb3",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 21,
+      "cargoX": -0.008
+    },
+    {
+      "path": "review-l2-water-b.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "4bcb647545b9efe25dc32587bd1cc794045e31ca3b5baf33f7f76626f414f953",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 30,
+      "cargoX": -8.84
+    },
+    {
+      "path": "low-l2-water-a.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1382,
+        777
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "low",
+      "sha256": "a292caaaf1a91fe954d4b552a32ee2e28ee578b17154557b69f0bbe7edc96a7d",
+      "water": {
+        "mode": "b",
+        "actualMode": "a",
+        "reflectionReason": "low-quality",
+        "reflectionPasses": 0,
+        "reflectionTarget": null
+      },
+      "configuredActors": 40,
+      "visibleActors": 24,
+      "cargoX": -8.84
+    },
+    {
+      "path": "clean-view.jpg",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "res": [
+        1920,
+        1080
+      ],
+      "cameraMode": "PAINTING_VIEW",
+      "pose": {
+        "position": [
+          -23,
+          4.81,
+          21.4
+        ],
+        "yaw": -0.8855188954238159,
+        "pitch": -0.03404070867319617
+      },
+      "fov": 50,
+      "prototype": {
+        "camera": "c2",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "sha256": "6151797234e684ababb65488626c4b967967304e2ff523a7b6f54f1efa0493c1",
+      "water": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionReason": null,
+        "reflectionPasses": 1,
+        "reflectionTarget": [
+          640,
+          360
+        ]
+      },
+      "configuredActors": 40,
+      "visibleActors": 30,
+      "cargoX": -8.84
+    }
+  ],
+  "qualityPair": {
+    "path": "review-low-comparison.jpg",
+    "left": "review-l2-water-b.jpg",
+    "right": "low-l2-water-a.jpg",
+    "sha256": "964b2d8f6b436e2ce6370e0489daa24fdef49a92e038f6c3babc92d6a8787497"
+  }
+}

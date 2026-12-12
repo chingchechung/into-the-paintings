@@ -1,6 +1,8 @@
 # Phase 10 daylight art comparison
 
-**Recommend L1 · Qing Court for the review configuration.** L1 keeps the river, bridge masonry and distant foliage close in saturation, with warmer foreground timber and canopy accents. That distribution suits the image study, where large low-saturation areas of earth and water frame concentrated activity. L2 gives a clearer read of roof and wall planes at walking height and remains a useful comparison during Gate 10 review. [Phase 8.1 direct artwork analysis](research/qingming-riverside/12-direct-artwork-image-analysis.md)
+**Initial comparison recommendation.** L1 · Qing Court kept the river, bridge masonry and distant foliage close in saturation, with warmer foreground timber and canopy accents. That distribution suits the image study, where large low-saturation areas of earth and water frame concentrated activity. L2 gives a clearer read of roof and wall planes at walking height. [Phase 8.1 direct artwork analysis](research/qingming-riverside/12-direct-artwork-image-analysis.md)
+
+On 2026-12-12 (Asia/Taipei) the instructor selected **L2 Natural Daylight Stylized 3D** after viewing it in the browser. Keep the natural daylight, clear spatial depth, readable architecture, moderate color richness, traditional architectural colors and blue-green river while developing the Qing Court visual identity. The current L2 values provide the prototype baseline for later instructor-approved material, light, sky or atmosphere studies. [Gate 10 L2 / Water B captures](evidence/phase-10/refinement/README.md)
 
 ## Matched browser comparisons
 

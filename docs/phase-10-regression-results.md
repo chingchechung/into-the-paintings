@@ -1,5 +1,7 @@
 # Phase 10 regression results
 
+For the subsequent L2 / Water B refinement, see the separate browser receipts, test results and archive audit. The original regression results remain below. [Gate 10 refinement regression](evidence/phase-10/refinement/README.md#regression)
+
 ## Accepted baseline and local checks
 
 On 2026-12-11 (Asia/Taipei) the GitHub connector confirmed PR #10 merged at `ee373b98c88232b1967aefdc3ee33ba984dcf7e7`. `git fetch origin main`, the remote and local ancestry checks, `git switch main`, `git merge --ff-only origin/main`, and `git switch -c prototype/phase-10-qingming-visual` established that exact base. The existing ignored research and release directories and independent coursework backup were preserved. [Gate 9 acceptance record](decision-log.md)

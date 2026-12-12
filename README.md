@@ -16,7 +16,9 @@ The world opens at **Original Painting View**, with the original Hybrid C sky. U
 
 The bottom toolbar contains **Painting Selection**, **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. The default entry selects Starry Night. Qingming Riverside (清明上河圖（清院本）) is a walkable daylight visual prototype of Rainbow Bridge and its immediate riverbanks. Both paintings use the same assignment directory. Switching paintings starts a fresh attempt. Original Painting View, Clean View and Settings preserve the attempt in the current document. [Explicit Starry Night](http://localhost:8080/?painting=starry-night) · [Qingming Riverside](http://localhost:8080/?painting=qingming-riverside) · [Gate 10 checklist](docs/phase-10-instructor-review.md)
 
-Starry Night Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode. Qingming Settings offers the fixed frame, quality, diagnostics and environment motion. In review mode, its comparison panel selects C1–C3, 44°/50°/56°, L1/L2, Water A/B, population, actor rendering method and fixed animation time. [Open Qingming review mode](http://localhost:8080/?painting=qingming-riverside&review=1)
+Starry Night Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode.
+
+Qingming opens in Review quality with the instructor-selected **L2 Natural Daylight** and **Water B Selective Scene Reflection**. Low and an unavailable reflection target use Water A. The working prototype opens at C2 with a 50° vertical lens, 40 configured Batched actors and an initial environment time of 6 seconds. Ordinary Settings offers the fixed frame, quality, diagnostics and environment motion. The comparison panel is available via `review=1`. **Reset comparison** restores the working configuration and pauses the environment at 6 seconds. [Qingming review mode](http://localhost:8080/?painting=qingming-riverside&review=1) · [Qingming Low entry](http://localhost:8080/?painting=qingming-riverside&quality=low) · [Gate 10 evidence](docs/evidence/phase-10/refinement/README.md)
 
 The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8080/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8080/?frame=painting&motion=off) for direct visual comparison.
 
@@ -32,11 +34,7 @@ The isolated static root includes exact Three.js modules and their license under
 
 ## Phase 10 verification archive
 
-```powershell
-npm.cmd run package
-```
-
-With Python 3.10 or later, this command writes `into-the-paintings-phase-10-verification-web.zip`, its checksum and runtime inventory under ignored `.review-output/phase-10-package/`. It builds from a fresh staging directory with an empty assignment manifest. The official website archive is available from the released v1.0.0 tag. [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
+The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
 ## Local geographic research data
 

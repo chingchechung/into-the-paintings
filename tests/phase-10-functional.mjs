@@ -25,6 +25,10 @@ const state = (page) => page.evaluate(() => window.__skyReview.state());
 const settings = (page) => page.locator('#settings > summary');
 const ready = (page) => page.locator('#stage[data-ready="true"]:not([inert])').waitFor();
 const close = (actual, expected, message) => assert(Math.abs(actual - expected) < 1e-6, message);
+const selectedDefaults = {
+  camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
+};
+assert.deepEqual(recommendedPrototype, selectedDefaults);
 
 function assertPose(actual, expected) {
   actual.position.forEach((coordinate, index) => close(coordinate, expected.position[index], 'camera position'));
@@ -68,6 +72,89 @@ async function afterFrames(page, count = 3) {
   }), count);
 }
 
+function assertSelectedDefaults(frame, quality, actualWater) {
+  for (const [name, value] of Object.entries(selectedDefaults)) {
+    assert.equal(frame.prototype[name], value, name);
+  }
+  assertPose(frame.pose, cameraCandidates.c2);
+  assert.equal(frame.fov, 50);
+  assert.equal(frame.quality, quality);
+  assert.equal(frame.population.count, 40);
+  assert.equal(frame.river.mode, 'b');
+  assert.equal(frame.river.actualMode, actualWater);
+  assert.equal(frame.river.reflectionPasses, actualWater === 'b' ? 1 : 0);
+}
+
+async function captureCanvas(page) {
+  await afterFrames(page);
+  const png = await byId(page, 'world').screenshot({
+    type: 'png', style: '#stage > :not(#viewport) { visibility: hidden !important; }',
+  });
+  return png.toString('base64');
+}
+
+async function meanCanvasDifference(page, before, after) {
+  return page.evaluate(async ([before, after]) => {
+    async function pixels(encoded) {
+      const img = new Image();
+      img.src = 'data:image/png;base64,' + encoded;
+      await img.decode();
+      const canvas = new OffscreenCanvas(img.width, img.height);
+      const context = canvas.getContext('2d');
+      context.drawImage(img, 0, 0);
+      return context.getImageData(0, 0, img.width, img.height).data;
+    }
+    const [a, b] = await Promise.all([pixels(before), pixels(after)]);
+    let diff = 0;
+    for (let i = 0; i < a.length; i += 4) {
+      for (let channel = 0; channel < 3; channel += 1) diff += Math.abs(a[i + channel] - b[i + channel]);
+    }
+    return diff / (a.length * .75);
+  }, [before, after]);
+}
+
+async function ordinaryDefaults(browser) {
+  const context = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' });
+  try {
+    const page = await context.newPage();
+    const observed = watch(page);
+    const entry = site.url + '?painting=qingming-riverside';
+    const rows = [];
+    for (const [quality, water, suffix] of [['review', 'b', ''], ['low', 'a', '&quality=low']]) {
+      assert((await page.goto(entry + suffix)).ok());
+      await ready(page);
+      assert.equal(await page.evaluate(() => typeof window.__skyReview), 'undefined');
+      await settings(page).click();
+      assert.equal(await byId(page, 'qingming-review').isVisible(), false);
+      assert.equal(await byId(page, 'quality').inputValue(), quality);
+      await byId(page, 'diagnostics-toggle').check();
+      const status = 'River ' + water.toUpperCase() + ' · ' + (water === 'b' ? 1 : 0) + ' reflection passes';
+      await page.waitForFunction((status) => document.getElementById('diagnostics').textContent.includes(status), status);
+      await settings(page).click();
+      const ordinary = await captureCanvas(page);
+
+      assert((await page.goto(entry + suffix + '&review=1')).ok());
+      await ready(page);
+      await afterFrames(page);
+      const reference = await state(page);
+      assertSelectedDefaults(reference, quality, water);
+      assert.equal(reference.river.reflectionTarget === null, quality === 'low');
+      const selected = await captureCanvas(page);
+      await page.evaluate(() => window.__skyReview.setPrototype({ style: 'l1' }));
+      const alternative = await captureCanvas(page);
+      const differenceFromL2 = await meanCanvasDifference(page, ordinary, selected);
+      const differenceFromL1 = await meanCanvasDifference(page, ordinary, alternative);
+      assert(differenceFromL2 < .1 && differenceFromL1 > 1, 'Ordinary canvas matches L2 with the expected effective water mode');
+      rows.push({ quality, status, differenceFromL2, differenceFromL1, requested: reference.prototype,
+        target: reference.river.reflectionTarget });
+    }
+    assert.deepEqual(observed.errors, []);
+    return rows;
+  } finally {
+    await context.close();
+  }
+}
+
 async function cameraAndStyle(page) {
   assert.equal(await byId(page, 'qingming-review').isVisible(), false, 'Closed Settings contains the comparison panel');
   await settings(page).click();
@@ -98,22 +185,30 @@ async function cameraAndStyle(page) {
     await settings(page).click();
   }
   assert(!samples[0].equals(samples[1]), 'Matched L1 and L2 rendered canvases differ');
+  await byId(page, 'qingming-style').selectOption('l1');
+  await byId(page, 'qingming-water').selectOption('a');
+  await byId(page, 'qingming-population').selectOption('sparse');
+  await byId(page, 'qingming-technique').selectOption('individual');
+  await byId(page, 'qingming-time').fill('18');
+  await byId(page, 'qingming-time').blur();
+  const changed = (await state(page)).prototype;
+  assert.deepEqual(changed, { camera: 'c3', fov: 56, style: 'l1', water: 'a', population: 'sparse',
+    technique: 'individual', time: 18, motion: false });
   await page.getByRole('button', { name: 'Reset comparison' }).click();
+  await afterFrames(page);
   const reset = await state(page);
-  assert.equal(reset.prototype.time, recommendedPrototype.time);
+  assertSelectedDefaults(reset, 'review', 'b');
   assert.equal(reset.prototype.motion, false);
-  assertPose(reset.pose, cameraCandidates[recommendedPrototype.camera]);
-  assert.equal(reset.fov, recommendedPrototype.fov);
-  for (const key of ['camera', 'style', 'water', 'population', 'technique']) {
-    assert.equal(reset.prototype[key], recommendedPrototype[key]);
-  }
-  return { candidates, fixedFrame: [1250, 1000], renderedL1L2Different: true };
+  return { candidates, fixedFrame: [1250, 1000], renderedL1L2Different: true, beforeReset: changed, reset: reset.prototype };
 }
 
 async function waterAndCrowd(page) {
   await byId(page, 'qingming-camera').selectOption(recommendedPrototype.camera);
   await byId(page, 'qingming-water').selectOption('a');
-  await page.waitForFunction(() => window.__skyReview.state().river.actualMode === 'a');
+  await page.waitForFunction(() => {
+    const river = window.__skyReview.state().river;
+    return river.actualMode === 'a' && river.reflectionPasses === 0;
+  });
   const baseline = (await state(page)).river;
   assert.equal(baseline.reflectionPasses, 0);
   assert.equal(baseline.reflectionTarget, null);
@@ -124,15 +219,26 @@ async function waterAndCrowd(page) {
   })).jsonValue();
   assert(reflection.reflectionTarget[0] >= 512 && reflection.reflectionTarget[0] <= 768);
   await byId(page, 'quality').selectOption('low');
-  await page.waitForFunction(() => window.__skyReview.state().river.reflectionReason === 'low-quality');
+  await page.waitForFunction(() => {
+    const river = window.__skyReview.state().river;
+    return river.reflectionReason === 'low-quality' && river.reflectionPasses === 0;
+  });
   const low = await state(page);
+  assertSelectedDefaults(low, 'low', 'a');
   assert.equal(low.river.actualMode, 'a');
   assert.equal(low.river.reflectionTarget, null);
   assert(low.res[0] < viewport.width);
   await byId(page, 'quality').selectOption('review');
-  await page.waitForFunction(() => window.__skyReview.state().river.actualMode === 'b');
+  await page.waitForFunction(() => {
+    const river = window.__skyReview.state().river;
+    return river.actualMode === 'b' && river.reflectionPasses === 1;
+  });
+  assertSelectedDefaults(await state(page), 'review', 'b');
   await page.evaluate(() => window.__skyReview.setReflectionAvailable(false));
-  await page.waitForFunction(() => window.__skyReview.state().river.reflectionReason === 'target-unavailable');
+  await page.waitForFunction(() => {
+    const river = window.__skyReview.state().river;
+    return river.reflectionReason === 'target-unavailable' && river.reflectionPasses === 0;
+  });
   const unavailable = (await state(page)).river;
   assert.equal(unavailable.actualMode, 'a');
   assert.equal(unavailable.reflectionTarget, null);
@@ -285,6 +391,7 @@ async function reducedMotion(browser) {
 async function run(channel) {
   const browser = await chromium.launch({ channel, headless: !options.headed });
   try {
+    const ordinary = await ordinaryDefaults(browser);
     const context = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'no-preference' });
     const page = await context.newPage();
     const observed = watch(page);
@@ -298,6 +405,8 @@ async function run(channel) {
     assert(await byId(page, 'environment-motion').isVisible());
     assert((await page.goto(site.url + '?painting=qingming-riverside&review=1&environment-motion=off')).ok());
     await ready(page);
+    await afterFrames(page);
+    assertSelectedDefaults(await state(page), 'review', 'b');
     const view = await cameraAndStyle(page);
     const experiments = await waterAndCrowd(page);
     const motion = await pausedTimeAndClearance(page);
@@ -309,7 +418,7 @@ async function run(channel) {
     assert.deepEqual(observed.errors, []);
     await context.close();
     return { channel, version: browser.version(), viewport, dpr: 1, backend: latest.backend, gpu: latest.gpu,
-      normalControlsHidden: true, view, experiments, motion, walking, reducedMotion: await reducedMotion(browser),
+      normalControlsHidden: true, ordinary, view, experiments, motion, walking, reducedMotion: await reducedMotion(browser),
       contextLost: false, errors: observed.errors, requests: [...observed.requests].sort() };
   } finally {
     await browser.close();

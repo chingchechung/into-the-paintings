@@ -30,7 +30,7 @@ export const cameraCandidates = Object.freeze({
 });
 
 export const recommendedPrototype = Object.freeze({
-  camera: 'c2', fov: 50, style: 'l1', water: 'a', population: 'medium', technique: 'batched', time: 6,
+  camera: 'c2', fov: 50, style: 'l2', water: 'b', population: 'medium', technique: 'batched', time: 6,
 });
 const markerAnchors = [[-19.4, 18.5], [-12.9, 19.1], [8.6, 18.7], [16.8, 20.6], [23.2, 18.6]]
   .map(([x, z], index) => ({ id: 'Q0' + (index + 1), x, y: groundY(x, z), z }));
