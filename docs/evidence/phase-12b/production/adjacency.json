@@ -1,0 +1,412 @@
+{
+  "productionPairs": 27,
+  "withProxy": 21,
+  "splitWorldY": 3.3,
+  "elevations": 1125,
+  "maxSignedLowFootprintExcessM": {
+    "south": {
+      "proxy": 0.020002,
+      "lod0": -0.01,
+      "lod1": -0.01,
+      "lod2": -0.01
+    },
+    "palace": {
+      "proxy": 0.02,
+      "lod0": -0.005,
+      "lod1": -0.005,
+      "lod2": -0.005
+    },
+    "wing": {
+      "proxy": 0.020012,
+      "lod0": -0.01,
+      "lod1": -0.01,
+      "lod2": -0.01
+    }
+  },
+  "pairs": [
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "proxy",
+      "second": "proxy",
+      "lowGapM": 0.065,
+      "highGapM": 0.135002
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "proxy",
+      "second": "lod0",
+      "lowGapM": 0.065001,
+      "highGapM": 0.074908
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "proxy",
+      "second": "lod1",
+      "lowGapM": 0.065001,
+      "highGapM": 0.146902
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "proxy",
+      "second": "lod2",
+      "lowGapM": 0.065002,
+      "highGapM": 0.185002
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod0",
+      "second": "proxy",
+      "lowGapM": 0.109998,
+      "highGapM": 1.085
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod0",
+      "second": "lod0",
+      "lowGapM": 0.11,
+      "highGapM": 1.3778
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod0",
+      "second": "lod1",
+      "lowGapM": 0.11,
+      "highGapM": 1.0969
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod0",
+      "second": "lod2",
+      "lowGapM": 0.11,
+      "highGapM": 1.135
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod1",
+      "second": "proxy",
+      "lowGapM": 0.109998,
+      "highGapM": 1.085
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod1",
+      "second": "lod0",
+      "lowGapM": 0.11,
+      "highGapM": 1.399
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod1",
+      "second": "lod1",
+      "lowGapM": 0.11,
+      "highGapM": 1.0969
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod1",
+      "second": "lod2",
+      "lowGapM": 0.11,
+      "highGapM": 1.149564
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod2",
+      "second": "proxy",
+      "lowGapM": 0.109998,
+      "highGapM": 1.085
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod2",
+      "second": "lod0",
+      "lowGapM": 0.11,
+      "highGapM": 1.221074
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod2",
+      "second": "lod1",
+      "lowGapM": 0.11,
+      "highGapM": 1.0969
+    },
+    {
+      "a": "south",
+      "b": "palace",
+      "first": "lod2",
+      "second": "lod2",
+      "lowGapM": 0.11,
+      "highGapM": 1.144399
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "proxy",
+      "second": "proxy",
+      "lowGapM": 1.13,
+      "highGapM": 1.235
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod0",
+      "lowGapM": 1.164999,
+      "highGapM": 1.235
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod1",
+      "lowGapM": 1.164999,
+      "highGapM": 1.235
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod2",
+      "lowGapM": 1.164999,
+      "highGapM": 1.235
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod0",
+      "second": "proxy",
+      "lowGapM": 1.155,
+      "highGapM": 0.77
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod0",
+      "lowGapM": 1.19,
+      "highGapM": 1.7556
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod1",
+      "lowGapM": 1.19,
+      "highGapM": 1.7556
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod2",
+      "lowGapM": 1.19,
+      "highGapM": 1.7556
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod1",
+      "second": "proxy",
+      "lowGapM": 1.155,
+      "highGapM": 0.77
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod0",
+      "lowGapM": 1.19,
+      "highGapM": 1.6969
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod1",
+      "lowGapM": 1.19,
+      "highGapM": 1.6969
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod2",
+      "lowGapM": 1.19,
+      "highGapM": 1.6969
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod2",
+      "second": "proxy",
+      "lowGapM": 1.155,
+      "highGapM": 0.77
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod0",
+      "lowGapM": 1.19,
+      "highGapM": 1.735
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod1",
+      "lowGapM": 1.19,
+      "highGapM": 1.735
+    },
+    {
+      "a": "palace",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod2",
+      "lowGapM": 1.19,
+      "highGapM": 1.735
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "proxy",
+      "second": "proxy",
+      "lowGapM": 11.580002,
+      "highGapM": 11.685001
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod0",
+      "lowGapM": 11.615001,
+      "highGapM": 11.220002
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod1",
+      "lowGapM": 11.615001,
+      "highGapM": 11.220002
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "proxy",
+      "second": "lod2",
+      "lowGapM": 11.615001,
+      "highGapM": 11.220002
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod0",
+      "second": "proxy",
+      "lowGapM": 11.625,
+      "highGapM": 12.634999
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod0",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod1",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod0",
+      "second": "lod2",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod1",
+      "second": "proxy",
+      "lowGapM": 11.625,
+      "highGapM": 12.634999
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod0",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod1",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod1",
+      "second": "lod2",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod2",
+      "second": "proxy",
+      "lowGapM": 11.625,
+      "highGapM": 12.634999
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod0",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod1",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    },
+    {
+      "a": "south",
+      "b": "wing",
+      "first": "lod2",
+      "second": "lod2",
+      "lowGapM": 11.66,
+      "highGapM": 12.08
+    }
+  ]
+}

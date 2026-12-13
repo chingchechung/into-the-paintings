@@ -330,9 +330,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 1,
-      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/large-wooden-bridge.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/large-wooden-bridge.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/large-wooden-bridge.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/timber-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/timber-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -409,7 +409,58 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/timber-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/timber-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "timber",
+            "pivot": [
+              320,
+              1.2,
+              0
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/timber-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/timber-lod0.blend",
+                "triangles": 8640,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 1254636,
+                "sha256": "40a25d10b65f69834d7b998f4b6ccea357ad4675a0ed5ffeaf8964e9361069b3"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/timber-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/timber-lod1.blend",
+                "triangles": 4668,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 778200,
+                "sha256": "2138cbe7ef093c260978c8a2f78b07497c3c16f965b181d6f32572e9f2077781"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/timber-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/timber-lod2.blend",
+                "triangles": 1944,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 456276,
+                "sha256": "076818aec867d6c06eef5b34bba457683bb3b74b57fca432c0c7bde93bbbd79d"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "city-gate-and-tower",
@@ -503,9 +554,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 1,
-      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/city-gate-and-tower.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/city-gate-and-tower.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/city-gate-and-tower.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/gate-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/gate-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -547,7 +598,58 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/gate-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/gate-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "gate",
+            "pivot": [
+              111,
+              1.2,
+              -24
+            ],
+            "yaw": 1.5707963267948966,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gate-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gate-lod0.blend",
+                "triangles": 17508,
+                "meshes": 6,
+                "images": 6,
+                "bytes": 2419572,
+                "sha256": "766307d25d509417ef042e4adc1e4dea85a825452da2b240c754c8069c7b90ac"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gate-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gate-lod1.blend",
+                "triangles": 7452,
+                "meshes": 6,
+                "images": 6,
+                "bytes": 1130876,
+                "sha256": "3170eb74bd2050167f167590ef67047ce8aaed68a6a8316a8b340b777b3cbae9"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gate-lod2.blend",
+                "triangles": 2548,
+                "meshes": 6,
+                "images": 6,
+                "bytes": 544656,
+                "sha256": "2a80116d4636921a5c32ef6ae8a713578ffb6035ff9e46822e92b0b094b6fe84"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "city-wall-modules",
@@ -635,9 +737,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 2,
-      "authoringSource": "blender/worlds/qingming-riverside/architecture/city-wall-modules.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/city-wall-modules.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/city-wall-modules.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/wall-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/wall-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -651,7 +753,99 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/wall-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/wall-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "wall",
+            "pivot": [
+              111,
+              1.2,
+              -14.875
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wall-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wall-lod0.blend",
+                "triangles": 844,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 227984,
+                "sha256": "bbef891fe0c0e1396861005911afad457f80e89f27c0cd0a8d5d1a0c692f90da"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wall-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wall-lod1.blend",
+                "triangles": 484,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 185492,
+                "sha256": "9c1404ecc9e18722164b216a7519e669fb47f9b45ecb884a2205b2b34585c439"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wall-lod2.blend",
+                "triangles": 110,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 137948,
+                "sha256": "5825c20071f2996eec803f7546ac64b378f21373d84f6099a563373925b035f3"
+              }
+            ]
+          },
+          {
+            "id": "north",
+            "pivot": [
+              111,
+              1.2,
+              -41.125
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/north-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/north-lod0.blend",
+                "triangles": 2972,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 478432,
+                "sha256": "081359c793455ee8b328f165c3683b2683a76b940348690aaf4942a355f0bfce"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/north-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/north-lod1.blend",
+                "triangles": 868,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 230148,
+                "sha256": "72e672625539ea3a59887873aca34b66a7e8255de9b6538b13bf31efa5ef85f1"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/north-lod2.blend",
+                "triangles": 302,
+                "meshes": 3,
+                "images": 3,
+                "bytes": 160612,
+                "sha256": "a5cf4015b734b25b923f62da1b3cd8800a0fbffce9836c4ff88000fd9adc781d"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "small-wooden-crossings",
@@ -2271,9 +2465,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 1,
-      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/songzhu-hall-candidate.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/songzhu-hall-candidate.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/songzhu-hall-candidate.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/songzhu-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/songzhu-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -2287,7 +2481,58 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/songzhu-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/songzhu-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "songzhu",
+            "pivot": [
+              288,
+              1.2,
+              -37
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/songzhu-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/songzhu-lod0.blend",
+                "triangles": 7892,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 1178804,
+                "sha256": "86c904ec8c2a4a06b335d86584e291fd4f627c207d88c315040be653854766c7"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/songzhu-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/songzhu-lod1.blend",
+                "triangles": 1820,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 440312,
+                "sha256": "66ed52e72ca39312688fd5167162bb822a8b4cd974a21ac1b4e002da17149694"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/songzhu-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/songzhu-lod2.blend",
+                "triangles": 924,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 334348,
+                "sha256": "451eeea23c7aa144e04e4ed2b214fa9f3472334f2e0d160dd80cbd7b63dd8181"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "garden-ceremonial-gateway",
@@ -2385,9 +2630,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 1,
-      "authoringSource": "blender/worlds/qingming-riverside/hero-assets/garden-ceremonial-gateway.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/garden-ceremonial-gateway.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/garden-ceremonial-gateway.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/gateway-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/gateway-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -2416,7 +2661,58 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/gateway-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/gateway-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "gateway",
+            "pivot": [
+              386,
+              1.2,
+              24
+            ],
+            "yaw": 1.5707963267948966,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gateway-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gateway-lod0.blend",
+                "triangles": 7684,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 1212388,
+                "sha256": "81fed29a0e4197282533aa25c5b0922f27eb4f90580fd52aa2ed2362bc109f2e"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gateway-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gateway-lod1.blend",
+                "triangles": 2516,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 536784,
+                "sha256": "ea4b32d1eadd14b41d29fa49bc6a4432f0e39daa09e429e94e4a3af19bbbc523"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/gateway-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/gateway-lod2.blend",
+                "triangles": 1148,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 367052,
+                "sha256": "b16c6584a82ccf164a020495e91dce0e2ab332622686b8a12f3875c4c470b647"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "garden-pavilions",
@@ -2531,9 +2827,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 2,
-      "authoringSource": "blender/worlds/qingming-riverside/architecture/garden-pavilions.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/garden-pavilions.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/garden-pavilions.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/island-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/island-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -2547,7 +2843,99 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/island-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/island-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "island",
+            "pivot": [
+              439,
+              1.2,
+              47.1
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/island-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/island-lod0.blend",
+                "triangles": 3200,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 617652,
+                "sha256": "9646d35883bb87e1d81d99357a9c6a65e9a172b14c8639cd3c87b04bc144e190"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/island-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/island-lod1.blend",
+                "triangles": 1264,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 374292,
+                "sha256": "2b7522eeb5dbf58fffbd5362baa04fedfa1304ca6e0e61c2158a7a2e84438e8e"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/island-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/island-lod2.blend",
+                "triangles": 396,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 273400,
+                "sha256": "1704d5af18340feac38544f7ae45a786b0669c820a32b86d8d824e1ef0a0d9e7"
+              }
+            ]
+          },
+          {
+            "id": "outlook",
+            "pivot": [
+              480,
+              2.8,
+              24.7
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/outlook-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/outlook-lod0.blend",
+                "triangles": 6060,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 977856,
+                "sha256": "85c61ac9383e366065ff0a4c42d43805a7011a8eef616050065f0e83e334cd5c"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/outlook-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/outlook-lod1.blend",
+                "triangles": 1964,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 459556,
+                "sha256": "c03d1d205b4bc21b349b25a0bb587942843ef974691629f2c6eacfdc357c0e43"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/outlook-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/outlook-lod2.blend",
+                "triangles": 540,
+                "meshes": 4,
+                "images": 6,
+                "bytes": 291496,
+                "sha256": "9c70911d0bae863a85deff3a7dc362aebfff702b084605216b7f608058f1fb85"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "palace-buildings",
@@ -2677,9 +3065,9 @@
         "note": "Atlas size is a provisional cap per set. Share packed roughness maps, reuse materials and measure resident mip costs with actual instances."
       },
       "expectedInitialInstanceCount": 3,
-      "authoringSource": "blender/worlds/qingming-riverside/architecture/palace-buildings.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/palace-buildings.py",
-      "runtimeGlb": "assets/worlds/qingming-riverside/architecture/palace-buildings.glb",
+      "authoringSource": "blender/worlds/qingming-riverside/landmarks/palace-lod0.blend",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/landmark_production.py",
+      "runtimeGlb": "assets/worlds/qingming-riverside/landmarks/palace-lod0.glb",
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",
@@ -2693,7 +3081,140 @@
         ]
       },
       "approvalStatus": "working-specification",
-      "proposedPhase": "12B"
+      "proposedPhase": "12B",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/landmarks/palace-lod1.glb",
+        "assets/worlds/qingming-riverside/landmarks/palace-lod2.glb"
+      ],
+      "production": {
+        "status": "engineering-validated-instructor-review-pending",
+        "receipt": "docs/evidence/phase-12b/production/validation.json",
+        "placements": [
+          {
+            "id": "palace",
+            "pivot": [
+              476,
+              1.2,
+              49
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/palace-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/palace-lod0.blend",
+                "triangles": 12268,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 1693932,
+                "sha256": "1058217a701c46d755de97f27f5e4f7849375a7951663788072078ab772ef34b"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/palace-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/palace-lod1.blend",
+                "triangles": 2156,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 483604,
+                "sha256": "21cafd6b2e01ce49b37f9f45494c8bb8f2ce68e0fcc2369c909a88bc07d68fd2"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/palace-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/palace-lod2.blend",
+                "triangles": 804,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 322700,
+                "sha256": "c828644648ad35f4e1c10d73e4a741c52b81b6512c63c374601d25b7e19d96bf"
+              }
+            ]
+          },
+          {
+            "id": "wing",
+            "pivot": [
+              466.8,
+              1.2,
+              59.5
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wing-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wing-lod0.blend",
+                "triangles": 7160,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 1101464,
+                "sha256": "56bbf86378407a877e2a90e833126b84449667c769c414fb9652d1403a4ef8d9"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wing-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wing-lod1.blend",
+                "triangles": 1392,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 397024,
+                "sha256": "24ad31d6b8224cadacd5649269d5e655c5436ffe5f9b4a42470c76ef11cc2e3b"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/wing-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/wing-lod2.blend",
+                "triangles": 700,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 311316,
+                "sha256": "ecfa744463c6570aaff6baf05a86d9213b9f31c20102fd8b126178d2dd5164f6"
+              }
+            ]
+          },
+          {
+            "id": "south",
+            "pivot": [
+              475,
+              1.2,
+              41.1
+            ],
+            "yaw": 0,
+            "levels": [
+              {
+                "lod": 0,
+                "glb": "assets/worlds/qingming-riverside/landmarks/south-lod0.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/south-lod0.blend",
+                "triangles": 5686,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 900856,
+                "sha256": "eb416d7842f8085b6f2c57762905c98f60450184e909d0ae4a98b2d1e14494f2"
+              },
+              {
+                "lod": 1,
+                "glb": "assets/worlds/qingming-riverside/landmarks/south-lod1.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/south-lod1.blend",
+                "triangles": 1096,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 358076,
+                "sha256": "8986db19a910de0fb8c5bc4dc04796c1c83eebd2642c2bd68ece578de0d9096e"
+              },
+              {
+                "lod": 2,
+                "glb": "assets/worlds/qingming-riverside/landmarks/south-lod2.glb",
+                "source": "blender/worlds/qingming-riverside/landmarks/south-lod2.blend",
+                "triangles": 604,
+                "meshes": 5,
+                "images": 6,
+                "bytes": 298104,
+                "sha256": "f2b3b0f26ed8e6b66ebf790ae3f035a55b85c9199e6f9b1953c383c5081568bf"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "quays-and-docks",

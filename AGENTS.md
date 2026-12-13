@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12B.1 LANDMARK SAMPLES.** The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. Phase 12B.1 authorizes isolated landmark samples and one local gallery. [Acceptance](docs/phase-12a-production-instructor-review.md) Stop at Gate 12B.1.
+**CURRENT SCOPE — PHASE 12B.2 LANDMARK PRODUCTION.** The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. The instructor accepted all nine Gate 12B.1 checks on `8f586aef301b2391a4b0da9d40e4ac92fc4c2886` on 2026-12-13 (Asia/Taipei) without additional comments and authorized Phase 12B.2 production, three LODs, runtime integration and verification on the same [draft PR #16](https://github.com/chingchechung/into-the-paintings/pull/16). [Gate 12B.1](docs/phase-12b-sample-instructor-review.md) · [12B.2 results](docs/phase-12b-results.md) · [Instructor review pending](docs/phase-12b-production-instructor-review.md) [Acceptance](docs/phase-12a-production-instructor-review.md) Stop at Gate 12B.2.
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -120,8 +120,8 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12B.1 checklist
+## 10. Gate 12B.2 checklist
 
-- Keep original images, backups, previous archives and all ordinary runtime files intact. Use isolated local Blender and gallery outputs under `.review-output/phase-12b/`.
-- Check the four groups against current colliders, architecture conventions, budgets, r187 and Khronos. Record actual views, timings and both-world regressions.
-- Submit a draft on `feature/phase-12b-major-landmarks`. Production replacement, Phase 12B.2 and Phase 12C need separate authorization.
+- Preserve sample files, references, backups and archives. Use separate production outputs.
+- Keep the eleven placements with three LODs, per-placement fallback, texture sharing and bounded loading. Preserve the bridge loader, support geometry, Starry Night and education.
+- Test full traversal, stability, isolation, performance and deterministic packaging. Update only draft PR #16 on `feature/phase-12b-major-landmarks`. Stop for instructor review. No merge, release, deployment or Phase 12C.

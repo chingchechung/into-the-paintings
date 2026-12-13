@@ -4,6 +4,7 @@ import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { buildingMaterialIds } from '../src/world/building-materials.js';
+import { landmarks } from '../src/worlds/qingming-riverside/landmark-registry.js';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const three = resolve(root, 'node_modules/three');
@@ -21,6 +22,7 @@ const authoredFiles = [
   'assets/models/first-cross-house.glb',
   'assets/models/second-cross-house.glb',
   'assets/models/west-branch-house.glb',
+  ...landmarks.flatMap(({ files }) => files),
   'assets/sky/night-panorama.webp',
   'assets/vegetation/foreground-cypress.glb',
   'assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb',
@@ -88,6 +90,9 @@ const authoredFiles = [
   'src/worlds/qingming-riverside/handscroll-layout.js',
   'src/worlds/qingming-riverside/handscroll-terrain.js',
   'src/worlds/qingming-riverside/handscroll-west.js',
+  'src/worlds/qingming-riverside/landmark-assets.js',
+  'src/worlds/qingming-riverside/landmark-registry.js',
+  'src/worlds/qingming-riverside/landmark-textures.js',
   'src/worlds/qingming-riverside/landscape-prototype.js',
   'src/worlds/qingming-riverside/population-prototype.js',
   'src/worlds/qingming-riverside/river-prototype.js',

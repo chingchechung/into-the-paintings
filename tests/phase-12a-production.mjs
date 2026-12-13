@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { isLandmarkFile } from './landmark-paths.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -65,7 +66,11 @@ async function isolated(browser, painting) {
       await frames(page);
       const paths = urls.slice(firstRequest).filter((item) => item.endsWith('.glb'));
       assert(!paths.some((item) => /\/samples\/|rainbow-bridge-(m[12]|p[12]|r[12]|approach)\.glb$/.test(item)));
-      if (painting === qingming) assert(paths.length === 1 && asset0.test(paths[0]), paths.join(','));
+      if (painting === qingming) {
+        const bridgePaths = paths.filter(path => !isLandmarkFile(path));
+        assert(bridgePaths.length === 1 && asset0.test(bridgePaths[0]), paths.join(','));
+        assert(paths.filter(isLandmarkFile).every(p => /\/(gate|wall|north)-lod2\.glb$/.test(p)));
+      }
       else assert(paths.length > 0 && paths.every((item) => /\/assets\/(?:models\/|vegetation\/foreground-cypress\.glb$)/.test(item)), paths.join(','));
       assert.equal(await page.locator('#qingming-bridge').count(), 0);
       assert.equal(await page.evaluate(() => typeof window.__skyReview), 'undefined');

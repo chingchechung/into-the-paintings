@@ -6,13 +6,18 @@ import { join, resolve } from 'node:path';
 import { DoubleSide, Raycaster, Texture, Vector3 } from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { verifyQingmingAsset } from './verify-qingming-asset.mjs';
-import { specs } from './landmark-profile.mjs';
+import { specs as samples } from './landmark-profile.mjs';
+import { specs as variants } from './production-profile.mjs';
+import { landmarks } from '../../src/worlds/qingming-riverside/landmark-registry.js';
 import { cityGate, createCityReach } from '../../src/worlds/qingming-riverside/handscroll-city.js';
 import { createEastReach } from '../../src/worlds/qingming-riverside/handscroll-east.js';
 import { groundY } from '../../src/worlds/qingming-riverside/landscape-prototype.js';
 import { timberHeight, flatBank } from '../../src/worlds/qingming-riverside/handscroll-layout.js';
 
-const [folder, validator] = process.argv.slice(2);
+const [folder, validator, mode] = process.argv.slice(2);
+assert(!mode || mode === '--production');
+const production = mode === '--production';
+const specs = production ? variants : samples;
 const khronos = createRequire(import.meta.url)(resolve(validator));
 const baseline = JSON.parse(await readFile('docs/asset-specifications/qingming-riverside/asset-inventory.json'));
 const footprints = [createCityReach({ groundY }), createEastReach({ groundY })].flatMap(r => r.footprints);
@@ -47,9 +52,15 @@ function checkGeometry(id, scene) {
   if (id==='timber') {
     const surfaces = meshes.filter(m=>['deck_planks','frame_timber'].includes(m.material.name));
     let maxDeviationM=0, deckRays=0, minRailX=Infinity;
-    for (const z of series(-21,21,840)) for (const x of [-4.1,-3.9,-2,0,2,3.9,4.1]) {
+    const lanes = production ? series(-4.5,4.5,36) : [-4.1,-3.9,-2,0,2,3.9,4.1];
+    const stations = series(-21,21,840);
+    if (production) {
+      for (let i=1;i<126;i++) stations.push(-21+i/3-.004);
+      for (const z of [-13,13]) stations.push(z-.001,z+.001);
+    }
+    for (const z of stations) for (const x of lanes) {
       const residual = 5-hit([x,5,z],[0,-1,0],surfaces)-(timberHeight(z)-flatBank);
-      assert(residual>=-.01201 && residual<.00001, `Deck residual ${residual} at ${x}/${z}`);
+      assert(residual>=(production ? -.00001 : -.01201) && residual<.00001, `Deck residual ${residual} at ${x}/${z}`);
       maxDeviationM = Math.max(maxDeviationM,Math.abs(residual));
       deckRays++;
     }
@@ -57,12 +68,28 @@ function checkGeometry(id, scene) {
     const rail = footprints.find(p=>p.id==='timber-side-railing' && p.x>320);
     near(minRailX,rail.x-rail.halfWidth-320);
     let minSoffitM=Infinity;
-    for (const z of series(-7,7,28)) for (const x of [-4.45,-3,0,3,4.45]) {
+    const bayLanes = production ? lanes : [-4.45,-3,0,3,4.45];
+    const bay = series(-7,7,production ? 140 : 28);
+    for (const z of bay) for (const x of bayLanes) {
       const soffit=hit([x,-flatBank,z],[0,1,0]);
       near(soffit,3.64);
       minSoffitM=Math.min(minSoffitM,soffit);
     }
-    return {deckRays,maxDeviationM,minRailX,minSoffitM,soffitRays:145};
+    const railLimits = [Infinity,Infinity];
+    if (production) eachPoint(({x,z},role)=>{
+      assert(Math.abs(x)<=4.50001 && Math.abs(z)<=21.00001);
+      if (role !== 'rail_timber') return;
+      const side = x>0 ? 1 : 0;
+      railLimits[side]=Math.min(railLimits[side],Math.abs(x));
+      assert(Math.abs(x)<=4.46501);
+    });
+    if (production) for (const v of railLimits) near(v,minRailX);
+    // Conservative separation from the working dock and both moored hulls on X alone.
+    const left = specs.timber[1][0]-4.5;
+    const gaps = [302,287.2+7.5/2,295+5.4/2].map(x => left-x);
+    assert(Math.min(...gaps)>13);
+    return {deckRays,maxDeviationM,minRailX,minSoffitM,soffitRays:bayLanes.length*bay.length,
+      ...(production ? {railLimits, dockAndVesselGapsM:gaps} : {})};
   }
   if (id==='gate') {
     const width=cityGate.openingWidth/2, half=cityGate.depth/2;
@@ -72,7 +99,7 @@ function checkGeometry(id, scene) {
     assert.equal(leaves.length,2);
     let vaultRays=0, sideRays=0, maxVaultErrorM=0, narrowestM=Infinity;
     // Start just above the spring outside the two leaf strips to inspect the entire vault.
-    for (const z of series(-half+.0001,half-.0001,32)) {
+    for (const z of series(-half+.0001,half-.0001,production ? 120 : 32)) {
       for (let i=1;i<stations.length;i++) {
         const [a,h]=stations[i-1], [b,k]=stations[i];
         for (const t of [.01,.25,.5,.75,.99]) {
@@ -84,7 +111,7 @@ function checkGeometry(id, scene) {
         }
       }
       near(up(0,z),4.9);
-      for (const y of [.11,.54,1.1,1.66,2.33,2.76]) {
+      for (const y of production ? series(.01,2.79,40) : [.11,.54,1.1,1.66,2.33,2.76]) {
         let opening=0;
         for (const s of [-1,1]) {
           const distance=hit([0,y,z],[s,0,0]);
@@ -96,6 +123,11 @@ function checkGeometry(id, scene) {
         }
         narrowestM=Math.min(narrowestM,opening);
       }
+    }
+    let studRays=0;
+    if (production) for (let j=0;j<6;j++) for (const dz of [.35,.90,1.47,2.02]) for (const sign of [-1,1]) {
+      near(hit([0,.32+j*.45,dz-half],[sign,0,0]),2.61);
+      studRays++;
     }
     // Only door components can enter the spring-width opening. The other door
     // timber belongs to the balcony and lattice above the vault.
@@ -140,21 +172,37 @@ function checkGeometry(id, scene) {
         }
       }
     }
-    return {vaultRays,sideRays,maxVaultErrorM,narrowestSampleM:narrowestM,studGapM:2*closestStudX,
+    return {vaultRays,sideRays,studRays,maxVaultErrorM,narrowestSampleM:narrowestM,studGapM:2*closestStudX,
       checkedEdges,minArchResidualM,leaves:found.size,crownM:up(0,0),tunnelM:2*half};
   }
-  if (id==='wall') {
-    const [,pivot]=specs.wall;
-    const flank=footprints.find(p=>p.id==='city-wall' && p.z>-24);
-    eachPoint(({x,z})=>assert(Math.abs(x+pivot[0]-flank.x)<=flank.halfWidth+.00001 &&
-      Math.abs(z+pivot[2]-flank.z)<=flank.halfDepth+.00001));
-    return {retainedFlankM:[-16.75,-13],jointAtGateZ:-16.75};
+  if (id==='wall' || id==='north') {
+    const [,pivot]=specs[id];
+    const flank=footprints.find(p=>p.id==='city-wall' && (p.z>-24)===(id==='wall'));
+    let min=Infinity,max=-Infinity;
+    eachPoint(({x,z})=>{
+      assert(Math.abs(x+pivot[0]-flank.x)<=flank.halfWidth+.00001 &&
+        Math.abs(z+pivot[2]-flank.z)<=flank.halfDepth+.00001);
+      min=Math.min(min,z+pivot[2]); max=Math.max(max,z+pivot[2]);
+    });
+    const joint=cityGate.z+(id==='north'?-1:1)*specs.gate[3][0]/2;
+    near(min,id==='north'?-51:joint);
+    near(max,id==='north'?joint:-13);
+    return {retainedFlankM:[min,max],jointAtGateZ:joint};
   }
   if (id==='gateway') {
     const gap=hit([0,.05,0],[1,0,0])+hit([0,.05,0],[-1,0,0]);
     near(gap,5.26);
     near(up(0,0),4.44);
-    return {clearWidthM:gap,clearHeightM:up(0,0)};
+    const bases = footprints.filter(f=>['ceremonial-gate-column','ceremonial-gate-brace'].includes(f.id));
+    assert.equal(bases.length,12);
+    for (const base of bases) {
+      const x=24-base.z,z=base.x-386;
+      for (const s of [-1,1]) {
+        near(hit([x,.05,z],[s,0,0]),base.halfDepth);
+        near(hit([x,.05,z],[0,0,s]),base.halfWidth);
+      }
+    }
+    return {clearWidthM:gap,clearHeightM:up(0,0),verifiedPlinths:bases.length};
   }
   if (['island','outlook'].includes(id)) {
     const [,pivot] = specs[id];
@@ -178,7 +226,8 @@ function checkGeometry(id, scene) {
     return {postCount:posts.length,clearXZ,canopyM:canopy};
   }
   const [asset,pivot]=specs[id];
-  const body=footprints.find(p=>p.id===(id==='palace'?'garden-palace-central':asset));
+  const ref={palace:'garden-palace-central',wing:'garden-palace-wing',south:'garden-palace-south-gate'};
+  const body=footprints.find(p=>p.id===(ref[id]??asset));
   near(body.x,pivot[0]); near(body.z,pivot[2]);
   let lowVertices=0;
   eachPoint(({x,y,z})=>{
@@ -192,46 +241,60 @@ function checkGeometry(id, scene) {
 
 const receipts=[];
 for (const [id,[assetId,pivot,yaw,size]] of Object.entries(specs)) {
-  const source=JSON.parse(await readFile(join(folder,id,'authoring.json')));
-  const bytes=await readFile(join(folder,source.glb));
-  assert.equal(hash(bytes),source.glbSha256);
-  assert.equal(hash(await readFile(join(folder,source.editable))),source.blendSha256);
-  for (const [map,digest] of Object.entries(source.maps)) assert.equal(hash(await readFile(join(folder,id,'textures',map))),digest);
-  const spec=structuredClone(baseline.assetClasses.find(a=>a.id===assetId));
-  const checks=spec.machineClearanceChecks;
-  checks.maxLocalSizeM=size;
-  const protect=(label,min,max)=>(checks.protectedBoxesM??=[]).push({label,min,max});
-  if (id==='gateway') protect('entire central passage',[-2.63,0,-2],[2.63,4.44,2]);
-  if (id==='timber') protect('unoccupied centre of river',[-4.5,-1.6,-7],[4.5,2.44,7]);
-  if (id==='gate') protect('full spring including door studs',[-2.61,0,-3.6],[2.61,2.8,3.6]);
-  if (id==='island'||id==='outlook') {
-    const [a,b,h]=id==='island'?[2.178,1.684,2.855]:[3.894,2.868,3.655];
-    protect('approach',[-a,0,-6],[a,h,6]);
-    protect('side passage',[-7,0,-b],[7,h,b]);
+  for (const level of production ? [0,1,2] : [0]) {
+    const label = production ? id+'-lod'+level : id;
+    const source=JSON.parse(await readFile(join(folder,label,'authoring.json')));
+    const bytes=await readFile(join(folder,source.glb));
+    assert.equal(hash(bytes),source.glbSha256);
+    assert.equal(hash(await readFile(join(folder,source.editable))),source.blendSha256);
+    for (const [map,digest] of Object.entries(source.maps)) assert.equal(hash(await readFile(join(folder,label,'textures',map))),digest);
+    const spec=structuredClone(baseline.assetClasses.find(a=>a.id===assetId));
+    const checks=spec.machineClearanceChecks;
+    checks.maxLocalSizeM=size;
+    const protect=(label,min,max)=>(checks.protectedBoxesM??=[]).push({label,min,max});
+    if (id==='gateway') protect('entire central passage',[-2.63,0,-2],[2.63,4.44,2]);
+    if (id==='timber') protect('unoccupied centre of river',[-4.5,-1.6,-7],[4.5,2.44,7]);
+    if (id==='gate') protect('full spring including door studs',[-2.61,0,-3.6],[2.61,2.8,3.6]);
+    if (id==='island'||id==='outlook') {
+      const [a,b,h]=id==='island'?[2.178,1.684,2.855]:[3.894,2.868,3.655];
+      protect('approach',[-a,0,-6],[a,h,6]);
+      protect('side passage',[-7,0,-b],[7,h,b]);
+    }
+    const report=await verifyQingmingAsset(bytes,{assetId,inventory:{assetClasses:[spec]},boundsToleranceM:.002});
+    assert.equal(report.meshCount,spec.requiredMaterialSlots.length);
+    const loader=new GLTFLoader();
+    loader.register(()=>({name:'OfflineSampleMaps',loadTexture:()=>Promise.resolve(new Texture())}));
+    const {scene,parser}=await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.length),'');
+    const root=scene.children[0].userData;
+    if (production) {
+      assert.equal(root.variantId,id);
+      assert.equal(root.lod,level);
+      assert.equal(source.variantId,id);
+      assert.equal(source.lod,level);
+      const def = landmarks.find(e=>e.id===id);
+      assert.deepEqual(report.materials.toSorted(),def.roles.toSorted());
+      assert(report.triangles <= spec.proposedTriangleBudget['lod'+level]);
+      assert.equal(hash(await readFile(def.files[level])),report.sha256);
+      assert.equal(hash(await readFile('blender/worlds/qingming-riverside/landmarks/'+label+'.blend')),source.blendSha256);
+      if (id==='gate') for (const sign of [-1,1]) near(report.boundsM[sign<0?'min':'max'][0],sign*7.25);
+    } else assert.equal(root.sampleId,id);
+    root.worldPivotMetres.forEach((n,i)=>near(n,pivot[i]));
+    near(root.worldYaw,yaw);
+    const roles=parser.json.materials.map(m=>{
+      const p=m.pbrMetallicRoughness;
+      assert.equal(p.metallicFactor,0);
+      const images=[p.baseColorTexture,m.normalTexture,p.metallicRoughnessTexture].map(t=>parser.json.textures[t.index].source);
+      return {role:m.name,images,normalScale:m.normalTexture.scale};
+    });
+    const geometry=checkGeometry(id,scene);
+    const result=await khronos.validateBytes(new Uint8Array(bytes),{uri:id+'.glb'});
+    const issues=result.issues;
+    console.log(label,report.triangles,report.bytes,issues.numErrors,issues.numWarnings);
+    assert(!issues.numErrors && !issues.numWarnings,JSON.stringify(issues.messages.slice(0,3)));
+    const decoded=report.images.reduce((s,i)=>s+4*i.width*i.height,0);
+    receipts.push({source,...report,roles,geometry,decodedRGBA8Bytes:decoded,mipEstimateBytes:Math.ceil(decoded*4/3),
+      ...(production ? {limits:checks} : {sampleLimits:checks}),budget:spec.proposedTriangleBudget,instances:spec.expectedInitialInstanceCount,
+      khronos:{version:result.validatorVersion,...issues}});
   }
-  const report=await verifyQingmingAsset(bytes,{assetId,inventory:{assetClasses:[spec]},boundsToleranceM:.002});
-  assert.equal(report.meshCount,spec.requiredMaterialSlots.length);
-  const loader=new GLTFLoader();
-  loader.register(()=>({name:'OfflineSampleMaps',loadTexture:()=>Promise.resolve(new Texture())}));
-  const {scene,parser}=await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.length),'');
-  const root=scene.children[0].userData;
-  assert.equal(root.sampleId,id);
-  root.worldPivotMetres.forEach((n,i)=>near(n,pivot[i]));
-  near(root.worldYaw,yaw);
-  const roles=parser.json.materials.map(m=>{
-    const p=m.pbrMetallicRoughness;
-    assert.equal(p.metallicFactor,0);
-    const images=[p.baseColorTexture,m.normalTexture,p.metallicRoughnessTexture].map(t=>parser.json.textures[t.index].source);
-    return {role:m.name,images,normalScale:m.normalTexture.scale};
-  });
-  const geometry=checkGeometry(id,scene);
-  const result=await khronos.validateBytes(new Uint8Array(bytes),{uri:id+'.glb'});
-  const issues=result.issues;
-  console.log(id,report.triangles,report.bytes,report.sizeM,geometry,issues.numErrors,issues.numWarnings);
-  assert(!issues.numErrors && !issues.numWarnings,JSON.stringify(issues.messages.slice(0,3)));
-  const decoded=report.images.reduce((s,i)=>s+4*i.width*i.height,0);
-  receipts.push({source,...report,roles,geometry,decodedRGBA8Bytes:decoded,mipEstimateBytes:Math.ceil(decoded*4/3),
-    sampleLimits:checks,budget:spec.proposedTriangleBudget,instances:spec.expectedInitialInstanceCount,
-    khronos:{version:result.validatorVersion,...issues}});
 }
 await writeFile(join(folder,'validation.json'),JSON.stringify(receipts,null,2)+'\n');

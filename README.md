@@ -40,11 +40,23 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## Phase 12B.2 production landmarks
+
+Eleven Qingming placements now load automatically in the ordinary site. The 33 production GLBs share the original mineral and timber maps. A delayed or failed file leaves walking available. The verification build is separate from the released website.
+
+[Results](docs/phase-12b-results.md) · [教師驗收與啟動指令](docs/phase-12b-production-instructor-review.md) · [Matched screenshots](docs/evidence/phase-12b/production/README.md) · [Performance](docs/phase-12b-production-performance.md)
+
+```powershell
+npm.cmd run serve -- 8080 /review/phase-12b2/ .review-output/phase-12b/production/verification/static
+```
+
+[Ordinary world](http://localhost:8080/review/phase-12b2/?painting=qingming-riverside) · [Engineering review](http://localhost:8080/review/phase-12b2/?painting=qingming-riverside&review=1&environment-motion=off)
+
 ## Phase 12B.1 landmark samples
 
-The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. Phase 12B.1 authorizes isolated landmark samples and one local gallery. [Acceptance](docs/phase-12a-production-instructor-review.md)
+The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. The instructor accepted all nine Gate 12B.1 checks on `8f586aef301b2391a4b0da9d40e4ac92fc4c2886` on 2026-12-13 (Asia/Taipei) without additional comments and authorized Phase 12B.2 production, three LODs, runtime integration and verification on the same [draft PR #16](https://github.com/chingchechung/into-the-paintings/pull/16). [Gate 12B.1](docs/phase-12b-sample-instructor-review.md) [Acceptance](docs/phase-12a-production-instructor-review.md)
 
-After generating the separate [review gallery](docs/phase-12b-sample-validation.md), run the following command from the repository root.
+The separate [historical gallery](docs/phase-12b-sample-validation.md) uses the preserved 12B.1 inputs. Run the following command from the repository root to revisit that copy.
 
 ```powershell
 npm.cmd run serve -- 8080 /review/phase-12b/ .review-output/phase-12b/gallery

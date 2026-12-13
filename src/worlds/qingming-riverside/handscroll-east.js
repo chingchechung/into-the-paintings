@@ -1,5 +1,5 @@
 import {
-  BoxGeometry, BufferGeometry, Color, DoubleSide, Float32BufferAttribute,
+  BoxGeometry, BufferGeometry, Color, DoubleSide, Float32BufferAttribute, Group,
   InstancedMesh, Mesh, MeshLambertMaterial, Object3D, Vector3,
 } from 'three';
 import { createProxyBatch } from './greybox-parts.js';
@@ -167,7 +167,7 @@ function shoreDock(batch, footprints) {
   footprint(footprints, 'waterfront-dock-end', center, minZ + .13, 4, .18, 1.2, 1.67);
 }
 
-function workingBuildings(batch, footprints, landmark, groundY) {
+function workingBuildings(batch, footprints, landmark, groundY, hall) {
   const buildings = [
     ['songzhu-hall-candidate', 288, -37, 14.0, 4.6, 8.8, 'Songzhu Hall candidate envelope'],
     ['working-bank-storehouse', 280, -15.9, 10.4, 3.15, 4.4, 'Riverside timber storehouse'],
@@ -180,7 +180,8 @@ function workingBuildings(batch, footprints, landmark, groundY) {
   ];
   for (const [id, x, z, w, h, d, role] of buildings) {
     const y = groundY(x, z);
-    batch.building(x, y, z, w, h, d, { wall: 0xe0caa5, tile: 0x657470, timber: oldWood });
+    const owner = id === 'songzhu-hall-candidate' ? hall : batch;
+    owner.building(x, y, z, w, h, d, { wall: 0xe0caa5, tile: 0x657470, timber: oldWood });
     footprint(footprints, id, x, z, w + .36, d + .36, y, y + h);
     landmark(id, 'R4', x, y, z, w + 1, h * 1.19 + 1, d + 1.14, role);
   }
@@ -289,7 +290,7 @@ function pavilion(batch, footprints, x, y, z, w, d, id, grand = false) {
   footprint(footprints, id + '-canopy', x, z, w, d, eave - .115, eave + 1);
 }
 
-function gardenCauseway(batch, footprints, landmark) {
+function gardenCauseway(batch, footprints, landmark, shelter) {
   const center = 439;
   batch.box(center, .48, 38.5, 4, 1.44, 9, stone);
   batch.box(center, 1.07, 47, 12, .26, 8, 0xbcb38f);
@@ -309,7 +310,7 @@ function gardenCauseway(batch, footprints, landmark) {
     batch.box(x, 1.53, z, w, .66, .30, stone);
     footprint(footprints, 'pool-island-rail', x, z, w, .30, 1.2, 1.86);
   }
-  pavilion(batch, footprints, center, 1.2, 47.1, 6.2, 5.2, 'island-pavilion', false);
+  pavilion(shelter, footprints, center, 1.2, 47.1, 6.2, 5.2, 'island-pavilion', false);
   landmark('jinming-garden-crossing', 'R5', center, 1.2, 38.5, 4, .76, 9, 'Walkable stone pool causeway', 0, {
     entries: [[center, 1.2, 34], [center, 1.2, 43]], protectedWidth: 3.49, adjacent: ['garden-bank', 'pool-island'],
   });
@@ -317,9 +318,9 @@ function gardenCauseway(batch, footprints, landmark) {
     'Open island pavilion accessible from the garden causeway');
 }
 
-function outlook(batch, footprints, landmark) {
+function outlook(batch, footprints, landmark, shelter) {
   const y = 2.8;
-  pavilion(batch, footprints, 480, y, 24.7, 10.6, 8.4, 'outlook-pavilion', true);
+  pavilion(shelter, footprints, 480, y, 24.7, 10.6, 8.4, 'outlook-pavilion', true);
   for (const z of [20.24, 30.76]) {
     batch.box(481.5, y + .42, z, 17, .84, .30, stone);
     batch.box(481.5, y + .79, z, 17, .13, .40, 0xc4b99b);
@@ -333,17 +334,27 @@ function outlook(batch, footprints, landmark) {
   landmark('garden-outlook-pavilion', 'R5', 480, y, 24.7, 11.24, 7.10, 9.25, 'Open two-tier pavilion');
 }
 
-function palaceBackdrop(batch, footprints, landmark) {
+function palaceBackdrop(proxies, footprints, landmark) {
   for (const [id, x, z, w, d, h] of [
     ['garden-palace-central', 476, 49, 17, 10, 6.0],
     ['garden-palace-wing', 466.8, 59.5, 10.0, 7.0, 4.5],
     ['garden-palace-south-gate', 475, 41.1, 9.5, 4.9, 3.4],
   ]) {
     const y = 1.2;
-    batch.box(x, y + .38, z, w + .82, .76, d + .83, stoneDark);
-    batch.box(x, y + .60, z, w + .86, .12, d + .87, 0xbcb094);
-    batch.building(x, y + .76, z, w, h, d, { wall: 0xddbd90, tile: 0x5a7564, timber: vermilion });
+    const batch = createProxyBatch();
+    // Match the accepted rear podium setback even in mixed fallback states.
+    // The original collision footprints deliberately remain continuous here.
+    for (const [dy, width, height, depth, color] of [
+      [.38, w + .82, .76, d + .83, stoneDark], [.60, w + .86, .12, d + .87, 0xbcb094],
+    ]) {
+      const inset = id === 'garden-palace-central' ? 44.05 - (z - depth / 2) : 0;
+      batch.box(x, y + dy, z + inset / 2, width, height, depth - inset, color);
+    }
+    const setback = id === 'garden-palace-central' ? .45 : 0;
+    batch.building(x, y + .76, z + setback / 2, w, h, d - setback, { wall: 0xddbd90, tile: 0x5a7564, timber: vermilion });
     batch.roof(x, y + h + 1.17, z, w + 1.3, 1.3, d + 1.32, 0xc3a36a);
+    const key = { 'garden-palace-central': 'palace', 'garden-palace-wing': 'wing', 'garden-palace-south-gate': 'south' }[id];
+    proxies[key] = batch.finish(id + ' proxy');
     footprint(footprints, id, x, z, w + .82, d + .83, y, y + h + 1.35);
     landmark(id, 'R5', x, y, z, w + 1.3, h * 1.19 + 1.76, d + 1.32, 'Palace silhouette and stone podium');
   }
@@ -376,7 +387,10 @@ export function createEastReach({ groundY }) {
   const landmark = (...args) => landmarks.push(formatLandmark(...args));
 
   const waterfront = createProxyBatch();
-  workingBuildings(waterfront, footprints, landmark, groundY);
+  const hall = createProxyBatch(), gate = createProxyBatch();
+  const island = createProxyBatch(), terrace = createProxyBatch();
+  workingBuildings(waterfront, footprints, landmark, groundY, hall);
+  const proxies = { songzhu: hall.finish('Waterfront hall proxy') };
   shoreDock(waterfront, footprints);
   mooredCraft(waterfront, 287.2, -9.1, 7.5, 2.25, 0xb59464, 0x719189);
   mooredCraft(waterfront, 295.0, 7.6, 5.4, 1.5, 0xbe9969, 0xc2a46c);
@@ -389,20 +403,24 @@ export function createEastReach({ groundY }) {
   landmark('working-waterfront-dock', 'R4', 300, 1.2, 11.2, 4, .88, 3.6, 'Walkable timber quay deck');
   landmark('working-waterfront-moored-junk', 'R4', 287.2, 0, -9.1, 7.5, 1.82, 2.25, 'Stationary boat envelope clear of main crossing');
   const reach = waterfront.finish('R4 waterfront');
-  reach.add(...createTimberBridge(footprints));
+  proxies.timber = new Group();
+  proxies.timber.add(...createTimberBridge(footprints));
+  reach.add(proxies.timber, proxies.songzhu);
 
   const threshold = createProxyBatch();
   const lowArch = createMinorCrossing(threshold, footprints);
-  const gateBraces = ceremonialGateway(threshold, footprints, landmark);
+  const gateBraces = ceremonialGateway(gate, footprints, landmark);
+  proxies.gateway = gate.finish('Garden gateway proxy');
+  proxies.gateway.add(gateBraces);
   gardenWall(threshold, footprints, landmark);
   landmark('waterfront-low-arch', 'R4', 346, 1.2, 24.5, 4, .88, 7, 'Short masonry crossing over the drainage cut', 0, {
     entries: [[344, 1.2, 24], [348, 1.2, 24]], adjacent: ['near-bank', 'garden-bank'],
   });
   const gardens = createProxyBatch();
-  gardenCauseway(gardens, footprints, landmark);
-  palaceBackdrop(gardens, footprints, landmark);
+  gardenCauseway(gardens, footprints, landmark, island);
+  palaceBackdrop(proxies, footprints, landmark);
   gardenPlanting((x) => x < 400 ? threshold : gardens, footprints);
-  outlook(gardens, footprints, landmark);
+  outlook(gardens, footprints, landmark, terrace);
   for (const z of [33.77, 33.91]) {
     gardens.box(415, 1.09, z, 10, .22, .14, stone);
   }
@@ -410,10 +428,15 @@ export function createEastReach({ groundY }) {
   landmark('jinming-pool-quay', 'R5', 415, 1.2, 33.52, 10, .55, 1.02, 'Low revetment at the independent garden pool');
   landmark('jinming-pool-boat', 'R5', 449, 0, 55.1, 6.8, 1.82, 2.0, 'Stationary ornamental craft');
   const entrance = threshold.finish('R4 low crossing and R5 entrance');
-  entrance.add(lowArch, gateBraces);
+  entrance.add(lowArch, proxies.gateway);
   const poolReach = gardens.finish('R5 pool, island and gardens');
 
+  proxies.island = island.finish('Island pavilion proxy');
+  proxies.outlook = terrace.finish('Outlook pavilion proxy');
+  poolReach.add(proxies.island, proxies.outlook, proxies.palace, proxies.wing, proxies.south);
+
   return {
+    proxies,
     cells: [
       { id: 'working-waterfront', centerX: 319, halfSpan: 47, group: reach },
       { id: 'jinming-entrance', centerX: 389, halfSpan: 46, group: entrance },

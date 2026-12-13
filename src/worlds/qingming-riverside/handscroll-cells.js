@@ -31,5 +31,20 @@ export function createHandscrollCells(cells, rainbow) {
       totalCells: entries.length,
     };
   }
-  return { group, update, state };
+  function attach(id, model) {
+    const entry = entries.find(cell => cell.id === id);
+    entry.contents.add(model);
+    const added = new Set();
+    model.traverse(mesh => {
+      if (!mesh.isMesh) return;
+      mesh.layers[entry.reflective ? 'enable' : 'disable'](2);
+      added.add(mesh);
+      entry.meshes.push(mesh);
+    });
+    return () => {
+      entry.contents.remove(model);
+      entry.meshes = entry.meshes.filter(mesh => !added.has(mesh));
+    };
+  }
+  return { group, update, state, attach };
 }

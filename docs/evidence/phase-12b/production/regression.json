@@ -1,0 +1,3530 @@
+{
+  "date": "2026-12-13 Asia/Taipei",
+  "sampleHead": "8f586aef301b2391a4b0da9d40e4ac92fc4c2886",
+  "control": "d8a009f625f16be1b25f558013b48f99854cadf3c90cced5ed2c9c8ead6ff2d8",
+  "units": 131,
+  "geographic": 4,
+  "experimentalThresholdMs": 12000,
+  "controlRerun": {
+    "channel": "chrome",
+    "browser": "159.0.8154.58",
+    "recordedAt": "2026-12-13T05:49:29.949Z",
+    "visibility": "intercepted tab with controlled visibility",
+    "form": "intercepted tab with controlled visibility",
+    "renderers": {
+      "webgpu": "Native WebGPU",
+      "tsl-webgl": "WebGL 2 (TSL)"
+    },
+    "matches": []
+  },
+  "sampleGallery": {
+    "orbit": true,
+    "zoom": true,
+    "reset": true,
+    "matchedProxyPairs": 8,
+    "solo": 8,
+    "low": "a",
+    "restored": "b",
+    "errors": []
+  },
+  "edgeSmoke": {
+    "crossings": [
+      {
+        "from": [
+          -221,
+          24,
+          "rural-bank"
+        ],
+        "to": [
+          -209.24431999999985,
+          2.86,
+          24
+        ],
+        "endSupport": "near-bank"
+      },
+      {
+        "from": [
+          0,
+          24,
+          "near-bank"
+        ],
+        "to": [
+          0,
+          2.86,
+          -23.74034999999994
+        ],
+        "endSupport": "far-bank"
+      },
+      {
+        "from": [
+          103,
+          -24,
+          "city-bank"
+        ],
+        "to": [
+          118.85226999999995,
+          2.86,
+          -24
+        ],
+        "endSupport": "city-bank"
+      },
+      {
+        "from": [
+          320,
+          -24,
+          "city-bank"
+        ],
+        "to": [
+          320,
+          2.86,
+          23.73920999999993
+        ],
+        "endSupport": "near-bank"
+      },
+      {
+        "from": [
+          320,
+          24,
+          "near-bank"
+        ],
+        "to": [
+          320,
+          2.86,
+          -23.73863999999994
+        ],
+        "endSupport": "city-bank"
+      },
+      {
+        "from": [
+          462,
+          24,
+          "garden-bank"
+        ],
+        "to": [
+          486.7596599999995,
+          4.46,
+          24
+        ],
+        "endSupport": "garden-terrace"
+      }
+    ],
+    "restores": [
+      {
+        "region": "R1",
+        "support": "rural-bank",
+        "pose": {
+          "position": [
+            -239,
+            2.86,
+            24
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      },
+      {
+        "region": "R2a",
+        "support": "near-bank",
+        "pose": {
+          "position": [
+            -112,
+            2.86,
+            24
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      },
+      {
+        "region": "R2b",
+        "support": "bridge-deck",
+        "pose": {
+          "position": [
+            0,
+            8.11,
+            0
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      },
+      {
+        "region": "R3",
+        "support": "city-bank",
+        "pose": {
+          "position": [
+            177,
+            2.86,
+            -24
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      },
+      {
+        "region": "R4",
+        "support": "timber-deck",
+        "pose": {
+          "position": [
+            320,
+            5.5600000000000005,
+            0
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      },
+      {
+        "region": "R5",
+        "support": "garden-terrace",
+        "pose": {
+          "position": [
+            487,
+            4.46,
+            24
+          ],
+          "yaw": 0,
+          "pitch": 0
+        },
+        "retained": []
+      }
+    ]
+  },
+  "chrome": {
+    "multiworld": {
+      "version": "159.0.8154.58",
+      "controls": {
+        "starry-night": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        },
+        "qingming-riverside": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        }
+      },
+      "paintingRestorations": 16,
+      "artworkTabs": [
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        },
+        {
+          "painting": "qingming-riverside",
+          "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+          "detachedOpener": true
+        },
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        }
+      ],
+      "errors": [],
+      "history": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "switches": 20,
+      "cases": [
+        {
+          "url": "/",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/index.html",
+          "painting": "starry-night",
+          "paths": [
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/index.html",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=starry-night",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/index.html?painting=qingming-riverside",
+          "painting": "qingming-riverside",
+          "paths": [
+            "/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+            "/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+            "/assignments/manifest.json",
+            "/index.html",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/marker-display.js",
+            "/src/education/session.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/style.css",
+            "/src/world-controls.js",
+            "/src/world/walking.js",
+            "/src/worlds/qingming-riverside/architecture-prototype.js",
+            "/src/worlds/qingming-riverside/bridge-asset.js",
+            "/src/worlds/qingming-riverside/bridge-prototype.js",
+            "/src/worlds/qingming-riverside/greybox-parts.js",
+            "/src/worlds/qingming-riverside/handscroll-cells.js",
+            "/src/worlds/qingming-riverside/handscroll-city.js",
+            "/src/worlds/qingming-riverside/handscroll-east.js",
+            "/src/worlds/qingming-riverside/handscroll-layout.js",
+            "/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "/src/worlds/qingming-riverside/handscroll-west.js",
+            "/src/worlds/qingming-riverside/landmark-assets.js",
+            "/src/worlds/qingming-riverside/landmark-registry.js",
+            "/src/worlds/qingming-riverside/landmark-textures.js",
+            "/src/worlds/qingming-riverside/landscape-prototype.js",
+            "/src/worlds/qingming-riverside/population-prototype.js",
+            "/src/worlds/qingming-riverside/river-prototype.js",
+            "/src/worlds/qingming-riverside/visual-prototype.js",
+            "/src/worlds/qingming-riverside/walking-markers.js",
+            "/src/worlds/qingming-riverside/walking-surfaces.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 18
+        },
+        {
+          "url": "/?painting=",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=typo",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=qingming-riverside&painting=qingming-riverside",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=%E0%A4%A",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=..%2Fqingming-riverside",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/course/digital-electronics/into-the-paintings/?painting=starry-night",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/course/digital-electronics/into-the-paintings/?painting=qingming-riverside",
+          "painting": "qingming-riverside",
+          "paths": [
+            "/",
+            "/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+            "/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+            "/assignments/manifest.json",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/marker-display.js",
+            "/src/education/session.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/style.css",
+            "/src/world-controls.js",
+            "/src/world/walking.js",
+            "/src/worlds/qingming-riverside/architecture-prototype.js",
+            "/src/worlds/qingming-riverside/bridge-asset.js",
+            "/src/worlds/qingming-riverside/bridge-prototype.js",
+            "/src/worlds/qingming-riverside/greybox-parts.js",
+            "/src/worlds/qingming-riverside/handscroll-cells.js",
+            "/src/worlds/qingming-riverside/handscroll-city.js",
+            "/src/worlds/qingming-riverside/handscroll-east.js",
+            "/src/worlds/qingming-riverside/handscroll-layout.js",
+            "/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "/src/worlds/qingming-riverside/handscroll-west.js",
+            "/src/worlds/qingming-riverside/landmark-assets.js",
+            "/src/worlds/qingming-riverside/landmark-registry.js",
+            "/src/worlds/qingming-riverside/landmark-textures.js",
+            "/src/worlds/qingming-riverside/landscape-prototype.js",
+            "/src/worlds/qingming-riverside/population-prototype.js",
+            "/src/worlds/qingming-riverside/river-prototype.js",
+            "/src/worlds/qingming-riverside/visual-prototype.js",
+            "/src/worlds/qingming-riverside/walking-markers.js",
+            "/src/worlds/qingming-riverside/walking-surfaces.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 18
+        }
+      ]
+    },
+    "starryMatched": {
+      "painting-1250": {
+        "width": 1250,
+        "height": 1000,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "painting-1920": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "downhill": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "village-entrance": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "left-road": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "right-road": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "first-cross-street": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "second-cross-street": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "zenith": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "church-entrance": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "church-entrance-low": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "q01-pending": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "q01-completed": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "clean-view": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      }
+    },
+    "canonical": {
+      "matches": [
+        {
+          "width": 1250,
+          "height": 1000,
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "support": "near-bank",
+          "settings": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "ordinaryToExplicit": {
+            "identicalPng": true,
+            "changedPixels": 0,
+            "meanRgb": 0
+          },
+          "ordinaryToReviewed": {
+            "identicalPng": false,
+            "changedPixels": 19795,
+            "meanRgb": 0.031784
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "support": "near-bank",
+          "settings": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "ordinaryToExplicit": {
+            "identicalPng": true,
+            "changedPixels": 0,
+            "meanRgb": 0
+          },
+          "ordinaryToReviewed": {
+            "identicalPng": false,
+            "changedPixels": 22987,
+            "meanRgb": 0.022314171810699588
+          }
+        }
+      ],
+      "reset": {
+        "identicalPng": true,
+        "changedPixels": 0,
+        "meanRgb": 0
+      },
+      "repeatedReturns": 6,
+      "afterReturns": {
+        "allocations": {
+          "geometries": 126,
+          "textures": 14
+        },
+        "drawCalls": 217,
+        "triangles": 309798
+      },
+      "reviewSubmitted": {
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "durationMs": 5031,
+        "samples": 161,
+        "p50Ms": 31.200000000000728,
+        "p95Ms": 31.800000000000182,
+        "p99Ms": 32,
+        "maxMs": 32.399999999999636,
+        "gpuMedianMs": 16.41375,
+        "reflectionPasses": 162
+      },
+      "errors": []
+    },
+    "rainbowWalk": {
+      "boundaries": [
+        {
+          "id": "near-west-quay",
+          "position": [
+            -10.311843795651516,
+            2.86,
+            13.371919766494786
+          ],
+          "boundary": 13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-east-quay",
+          "position": [
+            10.562944484718674,
+            2.86,
+            -13.3636134869781
+          ],
+          "boundary": -13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "near-approach",
+          "position": [
+            3.7999999999999985,
+            2.8695379372753655,
+            20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "bridge-deck",
+          "position": [
+            2.3228361963479007,
+            8.09361285259439,
+            -0.6410061963478931
+          ],
+          "rejection": "counter-top"
+        },
+        {
+          "id": "far-approach",
+          "position": [
+            -3.801140000000009,
+            2.8695379372753655,
+            -20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "near-dock",
+          "entered": [
+            17.4,
+            2.86,
+            10.142419999999998
+          ],
+          "stopped": [
+            17.4,
+            2.86,
+            9.698389999999987
+          ],
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-dock",
+          "entered": [
+            -18.9,
+            2.86,
+            -10.14241999999998
+          ],
+          "stopped": [
+            -18.9,
+            2.86,
+            -9.697535000000006
+          ],
+          "rejection": "edge-clearance"
+        }
+      ],
+      "contextLost": false,
+      "errors": [],
+      "underArchMarkerRejected": true,
+      "crossings": [
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 3.8,
+          "distanceMetres": 71.82038000000014,
+          "activeSeconds": 18.900099999999988,
+          "wallSeconds": 21.281599999999997,
+          "maxRisePerFrameMetres": 0.13999225796591608,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              -25.73894000000006
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 3.8,
+          "distanceMetres": 49.279920000000125,
+          "activeSeconds": 12.968400000000006,
+          "wallSeconds": 12.937199999999997,
+          "maxRisePerFrameMetres": 0.04755860520887012,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              -25.73894000000006
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              23.54098000000008
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.34261999999999,
+          "activeSeconds": 8.656600000000005,
+          "wallSeconds": 8.625300000000003,
+          "maxRisePerFrameMetres": 0.0715323624226274,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              23.54098000000008
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              -25.80163999999995
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.51988999999991,
+          "activeSeconds": 8.687700000000005,
+          "wallSeconds": 8.656199999999997,
+          "maxRisePerFrameMetres": 0.13765704588852756,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              -25.80163999999995
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.08144000000010822,
+              2.86,
+              23.71824999999999
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        }
+      ]
+    },
+    "rainbowProduction": {
+      "isolation": [
+        {
+          "painting": "starry-night",
+          "runs": [
+            {
+              "pass": "cold",
+              "paths": [
+                "/course/paintings/assets/models/church.glb",
+                "/course/paintings/assets/models/west-branch-house.glb",
+                "/course/paintings/assets/models/east-branch-house.glb",
+                "/course/paintings/assets/models/first-cross-house.glb",
+                "/course/paintings/assets/models/second-cross-house.glb",
+                "/course/paintings/assets/vegetation/foreground-cypress.glb"
+              ]
+            },
+            {
+              "pass": "repeat",
+              "paths": [
+                "/course/paintings/assets/models/church.glb",
+                "/course/paintings/assets/models/west-branch-house.glb",
+                "/course/paintings/assets/models/east-branch-house.glb",
+                "/course/paintings/assets/models/first-cross-house.glb",
+                "/course/paintings/assets/models/second-cross-house.glb",
+                "/course/paintings/assets/vegetation/foreground-cypress.glb"
+              ]
+            }
+          ]
+        },
+        {
+          "painting": "qingming-riverside",
+          "runs": [
+            {
+              "pass": "cold",
+              "paths": [
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+              ]
+            },
+            {
+              "pass": "repeat",
+              "paths": [
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+              ]
+            }
+          ]
+        }
+      ],
+      "stability": {
+        "repeats": [
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "near-bank",
+              "endBank": "far-bank",
+              "accelerated": false
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "far-bank",
+              "endBank": "near-bank",
+              "accelerated": false
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "near-bank",
+              "endBank": "far-bank",
+              "accelerated": true
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "far-bank",
+              "endBank": "near-bank",
+              "accelerated": true
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          }
+        ],
+        "paintingSwitches": 4,
+        "reviewModesChecked": 5,
+        "maxima": {
+          "geometries": 145,
+          "textures": 14
+        },
+        "durationMs": 46427.355599999995
+      },
+      "fallback": [
+        "delayed",
+        "missing",
+        "invalid",
+        "navigation"
+      ]
+    },
+    "student": {
+      "channel": "chrome",
+      "browser": "159.0.8154.58",
+      "recordedAt": "2026-12-13T06:16:28.497Z",
+      "visibility": "intercepted tab with controlled visibility",
+      "form": "intercepted tab with controlled visibility",
+      "renderers": {
+        "webgpu": "Native WebGPU",
+        "tsl-webgl": "WebGL 2 (TSL)"
+      },
+      "matches": [
+        {
+          "width": 1250,
+          "height": 1000,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        }
+      ]
+    }
+  },
+  "msedge": {
+    "multiworld": {
+      "version": "159.0.4402.55",
+      "controls": {
+        "starry-night": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        },
+        "qingming-riverside": {
+          "backend": "WebGL 2",
+          "normalSpeed": 3.8,
+          "shiftSpeed": 5.7,
+          "mouseDrag": true,
+          "cameraReturn": true,
+          "promptClickableWithLearningPanelOpen": true
+        }
+      },
+      "paintingRestorations": 16,
+      "artworkTabs": [
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        },
+        {
+          "painting": "qingming-riverside",
+          "url": "https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988",
+          "detachedOpener": true
+        },
+        {
+          "painting": "starry-night",
+          "url": "https://www.moma.org/collection/works/79802",
+          "detachedOpener": true
+        }
+      ],
+      "errors": [],
+      "history": [
+        "starry-night 4/Form",
+        "starry-night 5/Form",
+        "qingming-riverside 4/Form",
+        "qingming-riverside 5/Form",
+        "partial assignment and open question",
+        "synthetic demo and open replacement",
+        "assignments/manifest.json canceled",
+        "assignments/S01.json canceled"
+      ],
+      "switches": 20,
+      "cases": [
+        {
+          "url": "/",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/index.html",
+          "painting": "starry-night",
+          "paths": [
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/index.html",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=starry-night",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/index.html?painting=qingming-riverside",
+          "painting": "qingming-riverside",
+          "paths": [
+            "/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+            "/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+            "/assignments/manifest.json",
+            "/index.html",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/marker-display.js",
+            "/src/education/session.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/style.css",
+            "/src/world-controls.js",
+            "/src/world/walking.js",
+            "/src/worlds/qingming-riverside/architecture-prototype.js",
+            "/src/worlds/qingming-riverside/bridge-asset.js",
+            "/src/worlds/qingming-riverside/bridge-prototype.js",
+            "/src/worlds/qingming-riverside/greybox-parts.js",
+            "/src/worlds/qingming-riverside/handscroll-cells.js",
+            "/src/worlds/qingming-riverside/handscroll-city.js",
+            "/src/worlds/qingming-riverside/handscroll-east.js",
+            "/src/worlds/qingming-riverside/handscroll-layout.js",
+            "/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "/src/worlds/qingming-riverside/handscroll-west.js",
+            "/src/worlds/qingming-riverside/landmark-assets.js",
+            "/src/worlds/qingming-riverside/landmark-registry.js",
+            "/src/worlds/qingming-riverside/landmark-textures.js",
+            "/src/worlds/qingming-riverside/landscape-prototype.js",
+            "/src/worlds/qingming-riverside/population-prototype.js",
+            "/src/worlds/qingming-riverside/river-prototype.js",
+            "/src/worlds/qingming-riverside/visual-prototype.js",
+            "/src/worlds/qingming-riverside/walking-markers.js",
+            "/src/worlds/qingming-riverside/walking-surfaces.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 18
+        },
+        {
+          "url": "/?painting=",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=typo",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=qingming-riverside&painting=qingming-riverside",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=%E0%A4%A",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/?painting=..%2Fqingming-riverside",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/course/digital-electronics/into-the-paintings/?painting=starry-night",
+          "painting": "starry-night",
+          "paths": [
+            "/",
+            "/assets/materials/buildings/catalog.json",
+            "/assets/materials/buildings/limestone-albedo.png",
+            "/assets/materials/buildings/limestone-normal.png",
+            "/assets/materials/buildings/plaster-albedo.png",
+            "/assets/materials/buildings/plaster-normal.png",
+            "/assets/materials/buildings/plaster_ochre-albedo.png",
+            "/assets/materials/buildings/plaster_weathered-albedo.png",
+            "/assets/materials/buildings/roof_tile-albedo.png",
+            "/assets/materials/buildings/roof_tile-normal.png",
+            "/assets/materials/buildings/shutter-albedo.png",
+            "/assets/materials/buildings/shutter_blue-albedo.png",
+            "/assets/materials/buildings/shutter_charcoal-albedo.png",
+            "/assets/materials/buildings/shutter_oxblood-albedo.png",
+            "/assets/materials/buildings/stone_trim-albedo.png",
+            "/assets/materials/buildings/timber-albedo.png",
+            "/assets/materials/buildings/timber-normal.png",
+            "/assets/materials/ground/ground-cover.png",
+            "/assets/materials/ground/limestone-paving.png",
+            "/assets/materials/ground/packed-earth.png",
+            "/assets/materials/ground/surface-detail.png",
+            "/assets/models/church.glb",
+            "/assets/models/east-branch-house.glb",
+            "/assets/models/first-cross-house.glb",
+            "/assets/models/second-cross-house.glb",
+            "/assets/models/west-branch-house.glb",
+            "/assets/sky/night-panorama.webp",
+            "/assets/vegetation/foreground-cypress.glb",
+            "/assignments/manifest.json",
+            "/src/architecture.js",
+            "/src/audio-synthesis.js",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/magic-circles.js",
+            "/src/education/marker-display.js",
+            "/src/education/markers.js",
+            "/src/education/session.js",
+            "/src/environment-audio.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/scene.js",
+            "/src/sky/directions.js",
+            "/src/sky/index.js",
+            "/src/sky/panorama.js",
+            "/src/sky/procedural.js",
+            "/src/starry-night.js",
+            "/src/style.css",
+            "/src/viewpoints.js",
+            "/src/world-controls.js",
+            "/src/world/alpilles-profile.js",
+            "/src/world/building-materials.js",
+            "/src/world/config.js",
+            "/src/world/environment-motion.js",
+            "/src/world/foreground-tree.js",
+            "/src/world/ground-cover.js",
+            "/src/world/ground-materials.js",
+            "/src/world/landscape-layout.js",
+            "/src/world/landscape.js",
+            "/src/world/lanterns.js",
+            "/src/world/lighting.js",
+            "/src/world/plant-geometry.js",
+            "/src/world/ridges.js",
+            "/src/world/roads.js",
+            "/src/world/terrain.js",
+            "/src/world/village.js",
+            "/src/world/walking.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 58
+        },
+        {
+          "url": "/course/digital-electronics/into-the-paintings/?painting=qingming-riverside",
+          "painting": "qingming-riverside",
+          "paths": [
+            "/",
+            "/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+            "/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+            "/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+            "/assignments/manifest.json",
+            "/src/camera-view.js",
+            "/src/document-lifecycle.js",
+            "/src/education/contract.js",
+            "/src/education/demo.js",
+            "/src/education/learning.css",
+            "/src/education/learning.js",
+            "/src/education/loader.js",
+            "/src/education/marker-display.js",
+            "/src/education/session.js",
+            "/src/main.js",
+            "/src/measure.js",
+            "/src/navigation.js",
+            "/src/painting-registry.js",
+            "/src/player-config.js",
+            "/src/render-viewport.js",
+            "/src/style.css",
+            "/src/world-controls.js",
+            "/src/world/walking.js",
+            "/src/worlds/qingming-riverside/architecture-prototype.js",
+            "/src/worlds/qingming-riverside/bridge-asset.js",
+            "/src/worlds/qingming-riverside/bridge-prototype.js",
+            "/src/worlds/qingming-riverside/greybox-parts.js",
+            "/src/worlds/qingming-riverside/handscroll-cells.js",
+            "/src/worlds/qingming-riverside/handscroll-city.js",
+            "/src/worlds/qingming-riverside/handscroll-east.js",
+            "/src/worlds/qingming-riverside/handscroll-layout.js",
+            "/src/worlds/qingming-riverside/handscroll-terrain.js",
+            "/src/worlds/qingming-riverside/handscroll-west.js",
+            "/src/worlds/qingming-riverside/landmark-assets.js",
+            "/src/worlds/qingming-riverside/landmark-registry.js",
+            "/src/worlds/qingming-riverside/landmark-textures.js",
+            "/src/worlds/qingming-riverside/landscape-prototype.js",
+            "/src/worlds/qingming-riverside/population-prototype.js",
+            "/src/worlds/qingming-riverside/river-prototype.js",
+            "/src/worlds/qingming-riverside/visual-prototype.js",
+            "/src/worlds/qingming-riverside/walking-markers.js",
+            "/src/worlds/qingming-riverside/walking-surfaces.js",
+            "/vendor/three/addons/loaders/GLTFLoader.js",
+            "/vendor/three/addons/utils/BufferGeometryUtils.js",
+            "/vendor/three/addons/utils/SkeletonUtils.js",
+            "/vendor/three/three.core.js",
+            "/vendor/three/three.module.js"
+          ],
+          "blobRequests": 18
+        }
+      ]
+    },
+    "starryMatched": {
+      "painting-1250": {
+        "width": 1250,
+        "height": 1000,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "painting-1920": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "downhill": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "village-entrance": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "left-road": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "right-road": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "first-cross-street": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "second-cross-street": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "zenith": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "church-entrance": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "church-entrance-low": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "q01-pending": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "q01-completed": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      },
+      "clean-view": {
+        "width": 1920,
+        "height": 1080,
+        "changed": 0,
+        "above8": 0,
+        "maximum": 0,
+        "meanChannelDifference": 0
+      }
+    },
+    "canonical": {
+      "matches": [
+        {
+          "width": 1250,
+          "height": 1000,
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "support": "near-bank",
+          "settings": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "ordinaryToExplicit": {
+            "identicalPng": true,
+            "changedPixels": 0,
+            "meanRgb": 0
+          },
+          "ordinaryToReviewed": {
+            "identicalPng": false,
+            "changedPixels": 19788,
+            "meanRgb": 0.03170373333333333
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "support": "near-bank",
+          "settings": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          },
+          "ordinaryToExplicit": {
+            "identicalPng": false,
+            "changedPixels": 4,
+            "meanRgb": 2.588091563786008e-05
+          },
+          "ordinaryToReviewed": {
+            "identicalPng": false,
+            "changedPixels": 22987,
+            "meanRgb": 0.022314171810699588
+          }
+        }
+      ],
+      "reset": {
+        "identicalPng": true,
+        "changedPixels": 0,
+        "meanRgb": 0
+      },
+      "repeatedReturns": 6,
+      "afterReturns": {
+        "allocations": {
+          "geometries": 126,
+          "textures": 14
+        },
+        "drawCalls": 217,
+        "triangles": 309798
+      },
+      "reviewSubmitted": {
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "durationMs": 5000.4,
+        "samples": 160,
+        "p50Ms": 31.200000000000728,
+        "p95Ms": 31.700000000000728,
+        "p99Ms": 32,
+        "maxMs": 32,
+        "gpuMedianMs": 13.378281,
+        "reflectionPasses": 161
+      },
+      "errors": []
+    },
+    "rainbowWalk": {
+      "boundaries": [
+        {
+          "id": "near-west-quay",
+          "position": [
+            -10.563347535583958,
+            2.86,
+            13.360389080055896
+          ],
+          "boundary": 13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-east-quay",
+          "position": [
+            10.568587196832532,
+            2.86,
+            -13.359986029190594
+          ],
+          "boundary": -13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "near-approach",
+          "position": [
+            3.800379999999992,
+            2.8695379372753655,
+            20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "bridge-deck",
+          "position": [
+            2.2671611171793677,
+            8.093571637055579,
+            -0.642618399808975
+          ],
+          "rejection": "stall-post"
+        },
+        {
+          "id": "far-approach",
+          "position": [
+            -3.801899999999998,
+            2.8695379372753655,
+            -20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "near-dock",
+          "entered": [
+            17.4,
+            2.86,
+            10.02537999999998
+          ],
+          "stopped": [
+            17.4,
+            2.86,
+            9.671409999999987
+          ],
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-dock",
+          "entered": [
+            -18.9,
+            2.86,
+            -10.143940000000008
+          ],
+          "stopped": [
+            -18.9,
+            2.86,
+            -9.697059999999999
+          ],
+          "rejection": "edge-clearance"
+        }
+      ],
+      "contextLost": false,
+      "errors": [],
+      "underArchMarkerRejected": true,
+      "crossings": [
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 3.8,
+          "distanceMetres": 71.97048000000014,
+          "activeSeconds": 18.939600000000034,
+          "wallSeconds": 19.3753,
+          "maxRisePerFrameMetres": 0.10489151958100296,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              -25.768580000000064
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 3.8,
+          "distanceMetres": 49.40228000000014,
+          "activeSeconds": 13.000599999999997,
+          "wallSeconds": 12.968800000000003,
+          "maxRisePerFrameMetres": 0.047707691745573655,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              -25.768580000000064
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              23.63370000000004
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.34147999999999,
+          "activeSeconds": 8.656399999999994,
+          "wallSeconds": 8.625199999999998,
+          "maxRisePerFrameMetres": 0.0708906482031968,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              23.63370000000004
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              -25.707779999999957
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.34660999999995,
+          "activeSeconds": 8.657299999999998,
+          "wallSeconds": 8.625799999999996,
+          "maxRisePerFrameMetres": 0.0708906482031817,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              -25.707779999999957
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              0.20190000000009883,
+              2.86,
+              23.638830000000016
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        }
+      ]
+    },
+    "rainbowProduction": {
+      "isolation": [
+        {
+          "painting": "starry-night",
+          "runs": [
+            {
+              "pass": "cold",
+              "paths": [
+                "/course/paintings/assets/models/church.glb",
+                "/course/paintings/assets/models/west-branch-house.glb",
+                "/course/paintings/assets/models/east-branch-house.glb",
+                "/course/paintings/assets/models/first-cross-house.glb",
+                "/course/paintings/assets/models/second-cross-house.glb",
+                "/course/paintings/assets/vegetation/foreground-cypress.glb"
+              ]
+            },
+            {
+              "pass": "repeat",
+              "paths": [
+                "/course/paintings/assets/vegetation/foreground-cypress.glb",
+                "/course/paintings/assets/models/church.glb",
+                "/course/paintings/assets/models/west-branch-house.glb",
+                "/course/paintings/assets/models/east-branch-house.glb",
+                "/course/paintings/assets/models/first-cross-house.glb",
+                "/course/paintings/assets/models/second-cross-house.glb"
+              ]
+            }
+          ]
+        },
+        {
+          "painting": "qingming-riverside",
+          "runs": [
+            {
+              "pass": "cold",
+              "paths": [
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+              ]
+            },
+            {
+              "pass": "repeat",
+              "paths": [
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+                "/course/paintings/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+              ]
+            }
+          ]
+        }
+      ],
+      "stability": {
+        "repeats": [
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "near-bank",
+              "endBank": "far-bank",
+              "accelerated": false
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "far-bank",
+              "endBank": "near-bank",
+              "accelerated": false
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "near-bank",
+              "endBank": "far-bank",
+              "accelerated": true
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          },
+          {
+            "transitions": [
+              {
+                "distance": 25,
+                "lod": 0
+              },
+              {
+                "distance": 42,
+                "lod": 0
+              },
+              {
+                "distance": 49,
+                "lod": 1
+              },
+              {
+                "distance": 83,
+                "lod": 1
+              },
+              {
+                "distance": 97,
+                "lod": 2
+              },
+              {
+                "distance": 85,
+                "lod": 2
+              },
+              {
+                "distance": 75,
+                "lod": 1
+              },
+              {
+                "distance": 36,
+                "lod": 0
+              }
+            ],
+            "crossing": {
+              "startBank": "far-bank",
+              "endBank": "near-bank",
+              "accelerated": true
+            },
+            "allocations": {
+              "geometries": 145,
+              "textures": 14
+            }
+          }
+        ],
+        "paintingSwitches": 4,
+        "reviewModesChecked": 5,
+        "maxima": {
+          "geometries": 145,
+          "textures": 14
+        },
+        "durationMs": 47597.18299999999
+      },
+      "fallback": [
+        "delayed",
+        "missing",
+        "invalid",
+        "navigation"
+      ]
+    },
+    "student": {
+      "channel": "msedge",
+      "browser": "159.0.4402.55",
+      "recordedAt": "2026-12-13T06:17:04.673Z",
+      "visibility": "intercepted tab with controlled visibility",
+      "form": "intercepted tab with controlled visibility",
+      "renderers": {
+        "webgpu": "Native WebGPU",
+        "tsl-webgl": "WebGL 2 (TSL)"
+      },
+      "matches": [
+        {
+          "width": 1250,
+          "height": 1000,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "any": 0,
+          "aboveTwo": 0,
+          "maximum": 0
+        }
+      ]
+    }
+  }
+}

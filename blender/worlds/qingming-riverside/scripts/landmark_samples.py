@@ -26,8 +26,9 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def build(sample, profile, dest, renders):
-    folder = dest/sample
+def build(sample, profile, dest, renders, *, production=None):
+    label = sample if production is None else f'{sample}-lod{production.lod}'
+    folder = dest/label
     folder.mkdir(parents=True)
     textures = folder/'textures'
     textures.mkdir()
@@ -42,6 +43,10 @@ def build(sample, profile, dest, renders):
     scene.collection.objects.link(root)
     root['assetId'], root['sampleId'], root['frontAxis'] = asset, sample, '+Z'
     root['worldPivotMetres'], root['worldYaw'] = pivot, yaw
+    if production is not None:
+        scene['Source'] = 'Qing Court 1736 interpretation. Original metric construction and procedural materials.'
+        del root['sampleId']
+        root['variantId'], root['lod'] = sample, production.lod
     facing = bpy.data.objects.new('Facade +Z', None)
     facing.parent, facing.location, facing['entranceFacing'] = root, (0,-2,0), '+Z'
     scene.collection.objects.link(facing)
@@ -81,9 +86,14 @@ def build(sample, profile, dest, renders):
                 p = data.vertices[data.loops[loop].vertex_index].co
                 uvs.data[loop].uv = (p.dot(u)/(1.68 if role in WOOD else .85), p.dot(v)/.85)
 
-    source = 'landmark_'+GROUPS[sample]
-    getattr(import_module(source),sample)(Kit(emit,profile['stations']))
-    FRAMES['l'] = EYES[sample], (0,1.33 if sample=='timber' else size[1]*.47,0)
+    if production is None:
+        source = 'landmark_'+GROUPS[sample]
+        kit = Kit(emit, profile['stations'])
+    else:
+        source = production.module
+        kit = production(emit, profile['stations'])
+    getattr(import_module(source), sample)(kit)
+    FRAMES['l'] = EYES.get(sample, (19,11,19) if sample=='north' else (-9,7,15)), (0,1.33 if sample=='timber' else size[1]*.47,0)
     camera_and_lights(scene,'landmark',0)
     scene.camera.data.lens = {'timber':22,'wall':26,'gate':30}.get(sample,30)
     scene.render.resolution_x, scene.render.resolution_y = 1080,720
@@ -92,7 +102,7 @@ def build(sample, profile, dest, renders):
         lamp.location *= 1.75
         lamp.data.energy *= 2.8
         lamp.rotation_euler = (Vector(blender_coordinates(FRAMES['l'][1],0))-lamp.location).to_track_quat('-Z','Y').to_euler()
-    blend, glb = folder/(sample+'.blend'), folder/(sample+'.glb')
+    blend, glb = folder/(label+'.blend'), folder/(label+'.glb')
     assert all(im.packed_file for family in images.values() for im in family.values())
     bpy.ops.wm.save_as_mainfile(filepath=str(blend), relative_remap=True, compress=True)
     if renders:
@@ -119,12 +129,15 @@ def build(sample, profile, dest, renders):
         export_cameras=False, export_lights=False, export_animations=False)
     assert 'FINISHED' in result
     receipt = dict(sampleId=sample, assetId=asset, worldPivotM=pivot, yawRadians=yaw,
-                   blender=bpy.app.version_string, editable=sample+'/'+blend.name, blendBytes=blend.stat().st_size,
-                   blendSha256=digest(blend), glb=sample+'/'+glb.name, glbSha256=digest(glb),
+                   blender=bpy.app.version_string, editable=label+'/'+blend.name, blendBytes=blend.stat().st_size,
+                   blendSha256=digest(blend), glb=label+'/'+glb.name, glbSha256=digest(glb),
                    components={r:len(v) for r,v in batches.items()},
                    maps={p.name:digest(p) for p in sorted(textures.glob('*.png'))},
                    swatches={r:SWATCHES[r] for r in batches}, generator=source+'.py',
                    camera=FRAMES['l'], lens=scene.camera.data.lens)
+    if production is not None:
+        receipt.pop('sampleId')
+        receipt.update(variantId=sample, lod=production.lod)
     (folder/'authoring.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf8')
 
 

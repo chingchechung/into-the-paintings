@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { isLandmarkFile } from './landmark-paths.mjs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -441,7 +442,7 @@ try {
       assert(!observed.requests.has('src/starry-night.js'));
       if (options['current-anchors']) {
         assert(assets.includes('assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb'));
-        assert(assets.every((path) => /^assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/.test(path)));
+        assert(assets.every((path) => isLandmarkFile(path) || /^assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/.test(path)));
       } else assert.deepEqual(assets, []);
       assert.deepEqual(observed.errors, []);
       report.errors = observed.errors;

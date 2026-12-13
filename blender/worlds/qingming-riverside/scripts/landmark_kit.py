@@ -9,6 +9,9 @@ def shade(tone, amount):
 
 
 class Kit:
+    # The historical samples keep four steps, eight edge intervals and all rolls.
+    roof_profile = (4, 8, True)
+
     def __init__(self, emit, stations):
         self.emit = emit
         self.stations = stations
@@ -86,13 +89,13 @@ class Kit:
                 faces.append(tuple(range(len(verts),len(verts)+len(unique))))
                 verts.extend(unique)
 
-        steps = 4
+        steps, intervals, rolls = self.roof_profile
         for side in (-1,1):
             for end in (False, True):
                 def corner(u,t):
                     return point(side,-side*u,t) if end else point(side*u,side,t)
-                for i in range(8):
-                    a,b = i/4-1,(i+1)/4-1
+                for i in range(intervals):
+                    a,b = 2*i/intervals-1,2*(i+1)/intervals-1
                     p,q = corner(a,0),corner(b,0)
                     r,s = p-Vector((0,.13*rise,0)), q-Vector((0,.13*rise,0))
                     face(r,s,q,p)
@@ -101,6 +104,8 @@ class Kit:
                         t,nt = j/steps,(j+1)/steps
                         # Roof top normal points upward on all four sides.
                         face(corner(a,t),corner(b,t),corner(b,nt),corner(a,nt))
+            if not rolls:
+                continue
             for hand in (-1,1):
                 for j in range(steps):
                     a,b = point(hand,side,j/steps),point(hand,side,(j+1)/steps)

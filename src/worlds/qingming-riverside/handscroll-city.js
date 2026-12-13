@@ -89,7 +89,7 @@ function conservativeSoffit(_x, z) {
   return cityGate.springY;
 }
 
-function addGate(batch, footprints) {
+function addGate(batch, footprints, north, south) {
   const { x, z, floorY, depth, openingWidth, springY, wallTop } = cityGate;
   const left = x - depth / 2;
   const right = x + depth / 2;
@@ -99,16 +99,25 @@ function addGate(batch, footprints) {
   for (const [start, end] of [[-51, lower], [upper, -13]]) {
     const length = end - start;
     const middle = (start + end) / 2;
-    batch.box(x, (wallTop + floorY) / 2, middle, depth, wallTop - floorY, length, colors.stone);
-    batch.box(x, floorY + .55, middle, depth + .14, 1.1, length, colors.base);
-    for (const y of [2.8, 4.3, 5.8, 7.3, 8.72]) {
-      batch.box(x, y, middle, depth + .05, .09, length, colors.cap);
+    // Only the visual flank is split. The two continuous solid volumes stay authoritative.
+    const joint = z + (middle < z ? -7.25 : 7.25);
+    const runs = middle < z ? [[north, start, joint], [batch, joint, end]]
+      : [[batch, start, joint], [south, joint, end]];
+    for (const [owner, from, to] of runs) {
+      const cz = (from + to) / 2;
+      owner.box(x, (wallTop + floorY) / 2, cz, depth, wallTop - floorY, to - from, colors.stone);
+      owner.box(x, floorY + .55, cz, depth + .14, 1.1, to - from, colors.base);
+      for (const y of [2.8, 4.3, 5.8, 7.3, 8.72]) {
+        owner.box(x, y, cz, depth + .05, .09, to - from, colors.cap);
+      }
     }
     addFootprint(footprints, 'city-wall', x, floorY, middle, depth, wallTop - floorY, length);
   }
   for (const faceX of [left, right]) {
     for (let i = 0; i <= 17; i += 1) {
-      batch.box(faceX + (faceX === left ? .20 : -.20), wallTop + .31, -50.2 + 2.13 * i, .56, .62, 1.28, colors.cap);
+      const center = -50.2 + 2.13 * i;
+      const owner = center < z - 7.25 ? north : center > z + 7.25 ? south : batch;
+      owner.box(faceX + (faceX === left ? .20 : -.20), wallTop + .31, center, .56, .62, 1.28, colors.cap);
     }
   }
   for (let i = 1; i < archStations.length; i += 1) {
@@ -277,6 +286,7 @@ const shopRows = [
 export function createCityReach({ groundY }) {
   const footprints = [];
   const cells = [];
+  const proxies = {};
   const landmarks = [
     { id: 'city-short-crossing', region: 'R3', position: [96, 1.2, -24.5], size: [6, 1.02, 7], yaw: 0,
       role: 'Walkable stone crossing before the city wall', entrance: '+/-X', groundContact: 'Ditch banks and level deck' },
@@ -302,7 +312,13 @@ export function createCityReach({ groundY }) {
     const extra = [];
     if (id === 'city-gate-approach') {
       addCrossing(batch, footprints);
-      extra.push(addGate(batch, footprints));
+      const gate = createProxyBatch(), north = createProxyBatch(), wall = createProxyBatch();
+      const vault = addGate(gate, footprints, north, wall);
+      proxies.gate = gate.finish('City gate proxy');
+      proxies.gate.add(vault);
+      proxies.north = north.finish('Long city wall proxy');
+      proxies.wall = wall.finish('Short city wall proxy');
+      extra.push(...Object.values(proxies));
       for (const [x, z, height] of [[79, -34.5, 5.1], [88, -17, 4.1], [101, -31.5, 5.4]]) {
         batch.tree(x, groundY(x, z), z, height, 0x788759);
         footprints.push({ id: 'city-approach-tree', x, z, radius: height * .038, minY: 1.2, maxY: 4.8 });
@@ -322,5 +338,5 @@ export function createCityReach({ groundY }) {
     if (extra.length) group.add(...extra);
     cells.push({ id, centerX: (minX + maxX) / 2, group });
   }
-  return { cells, footprints, landmarks, roads: citySideRoads };
+  return { cells, proxies, footprints, landmarks, roads: citySideRoads };
 }
