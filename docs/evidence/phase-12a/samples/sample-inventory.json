@@ -1,0 +1,728 @@
+{
+  "profileSource": "Accepted runtime",
+  "note": "Component envelopes and clearance samples. Full bridge swept clearance and integration are separate.",
+  "acceptedRuntimeClearance": {
+    "arch": 0.6045242518338343,
+    "cargoBank": 1.534121287407265,
+    "skiffBank": 1.4762242313481355,
+    "vessels": 0.32262423134813556,
+    "endBank": 34.53412128740727,
+    "turnOuterX": 75.46587871259274,
+    "bridgeCrossingOuterZ": 6.1536,
+    "bridgeCrossingTopY": 3.4605999999999995,
+    "cargoEnvelope": {
+      "halfLength": 7.48,
+      "halfWidth": 2.61,
+      "top": 3.03,
+      "bottom": -0.53
+    },
+    "skiffEnvelope": {
+      "halfLength": 3.55,
+      "halfWidth": 1.58,
+      "top": 2.23,
+      "bottom": -0.42
+    }
+  },
+  "samples": [
+    {
+      "assetId": "rainbow-bridge-m1",
+      "variant": "m1",
+      "sourceObjects": 165,
+      "editable": "blender/rainbow-bridge-m1.blend",
+      "blendSha256": "de9f59602695e997323113acfba07da3063b6ca56a2621552fef851f60784b23",
+      "glb": "glb/rainbow-bridge-m1.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-m1.jpg",
+      "bytes": 954564,
+      "sha256": "b440b7351e00775a2ee216901c2f4e3ba02f2d865e8053590c2bd31485cc2820",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        8.736000061035156,
+        2.316516160964966,
+        12
+      ],
+      "boundsM": {
+        "min": [
+          -4.368000030517578,
+          2.933483839035034,
+          -6
+        ],
+        "max": [
+          4.368000030517578,
+          5.25,
+          6
+        ]
+      },
+      "meshCount": 2,
+      "triangles": 4316,
+      "materials": [
+        "stone_arch_trim",
+        "stone_body"
+      ],
+      "images": [
+        {
+          "name": "m1-stone_arch_trim-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 143467,
+          "sha256": "ed475e71d4f05c36004087c1a260d217584e72d65d2f85c6697a47af834ccca2"
+        },
+        {
+          "name": "m1-stone_arch_trim-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 45885,
+          "sha256": "18e9e13da36da1bb863a93194cbfb0719a540930422790da1c77f06fd9a9c5e5"
+        },
+        {
+          "name": "m1-stone_arch_trim-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44158,
+          "sha256": "c8f9fbaf707c9397a9315226492366752da8881ba6be1d4e580ea636db6e398f"
+        },
+        {
+          "name": "m1-stone_body-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 150537,
+          "sha256": "d106711a2161f2bf8887851395923bf19646d4bd4fa3bd99a949f2dc05431ac0"
+        },
+        {
+          "name": "m1-stone_body-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 45832,
+          "sha256": "1835833827e9f9e5939869825734a773a26dd1420df499c09a4df9a1387ac894"
+        },
+        {
+          "name": "m1-stone_body-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44149,
+          "sha256": "73d84b44f9d5e0d53e019355eb2aca1cee94efe3681b067f2b91d68cec475fcc"
+        }
+      ],
+      "textureCount": 6,
+      "verifiedOpeningCount": 48,
+      "deck": null,
+      "soffit": {
+        "samples": 141,
+        "minimumDifferenceM": -1.254243509052344e-7,
+        "maximumDifferenceM": 0.021000148245146733
+      },
+      "embeddedImageBytes": 474028,
+      "decodedRgbaBytesEstimate": 1572864,
+      "mipmappedRgbaBytesEstimate": 2097152
+    },
+    {
+      "assetId": "rainbow-bridge-m2",
+      "variant": "m2",
+      "sourceObjects": 168,
+      "editable": "blender/rainbow-bridge-m2.blend",
+      "blendSha256": "8453ae1870d7eb2dec6934757c193c252a97e74be4b715ad1986beb0dd401456",
+      "glb": "glb/rainbow-bridge-m2.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-m2.jpg",
+      "bytes": 1095124,
+      "sha256": "bdbc2560a600f1d3d12fac28b389e7ff2886490184708b1bb80f8cfd6ea8116b",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        8.758000373840332,
+        2.316516160964966,
+        12
+      ],
+      "boundsM": {
+        "min": [
+          -4.379000186920166,
+          2.933483839035034,
+          -6
+        ],
+        "max": [
+          4.379000186920166,
+          5.25,
+          6
+        ]
+      },
+      "meshCount": 2,
+      "triangles": 4644,
+      "materials": [
+        "stone_arch_trim",
+        "stone_body"
+      ],
+      "images": [
+        {
+          "name": "m2-stone_arch_trim-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 172091,
+          "sha256": "af51ab0def37f8e0e41e382dc4ec1c617e35890a5eeb2aba14bc78fa7633f63f"
+        },
+        {
+          "name": "m2-stone_arch_trim-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 60494,
+          "sha256": "f99db68651f8c2e40df116618841a1b96d19f9dc9a13724e3159239fe3cd0813"
+        },
+        {
+          "name": "m2-stone_arch_trim-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 53358,
+          "sha256": "bf9f46be72f0da11ebbba4c2fb90d1ff84c393c7f05e8a5ef26e12705773bb4f"
+        },
+        {
+          "name": "m2-stone_body-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 178087,
+          "sha256": "90f3e92e1a00ea838b5cfe4a6ed5e4d4fcc385b6c82540a88417921fceb8f8db"
+        },
+        {
+          "name": "m2-stone_body-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 60347,
+          "sha256": "c02ae293a3896d07d69ad208234e19ee76709bbc337600683cf9b3b381f9eb80"
+        },
+        {
+          "name": "m2-stone_body-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 53415,
+          "sha256": "43face3a0b72fa98c63690cce0eef96ffce06cbe3fefd33882d3db0ba7edb116"
+        }
+      ],
+      "textureCount": 6,
+      "verifiedOpeningCount": 48,
+      "deck": null,
+      "soffit": {
+        "samples": 141,
+        "minimumDifferenceM": -1.7929164553009969e-7,
+        "maximumDifferenceM": 0.021000120813893908
+      },
+      "embeddedImageBytes": 577792,
+      "decodedRgbaBytesEstimate": 1572864,
+      "mipmappedRgbaBytesEstimate": 2097152
+    },
+    {
+      "assetId": "rainbow-bridge-p1",
+      "variant": "p1",
+      "sourceObjects": 33,
+      "editable": "blender/rainbow-bridge-p1.blend",
+      "blendSha256": "89b0fa9050de1e22294a4108565902c4c5ec3bc0ab275de37dc655602670d616",
+      "glb": "glb/rainbow-bridge-p1.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-p1.jpg",
+      "bytes": 359236,
+      "sha256": "2b32603937f9dd1ded7e168f7451035e397d69fe132fc55b40342539233065db",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        3.5999999046325684,
+        2.3648713044822216,
+        8
+      ],
+      "boundsM": {
+        "min": [
+          -1.7999999523162842,
+          0.06162138655781746,
+          11
+        ],
+        "max": [
+          1.7999999523162842,
+          2.426492691040039,
+          19
+        ]
+      },
+      "meshCount": 1,
+      "triangles": 1156,
+      "materials": [
+        "stone_paving"
+      ],
+      "images": [
+        {
+          "name": "p1-stone_paving-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 139875,
+          "sha256": "fda5f28b07fe69519c9c7c05a75226b47a83bfcce6f4e8313135f86ac0c87051"
+        },
+        {
+          "name": "p1-stone_paving-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 46736,
+          "sha256": "d6904e52befc864290aa499b5fa1630ed7464a307f2cf6bfdb4cba68df2654c4"
+        },
+        {
+          "name": "p1-stone_paving-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44233,
+          "sha256": "8fd9e2169d21e2144b2e8ffd6f442168fdb49028a4cde05e5dda49ad09a8bb34"
+        }
+      ],
+      "textureCount": 3,
+      "verifiedOpeningCount": 0,
+      "deck": {
+        "samples": 15,
+        "maxDifferenceM": 0.009000040628849959
+      },
+      "maximumRaisedY": 1.5972357525484426e-7,
+      "minimumRelativeY": -0.05500008644318033,
+      "embeddedImageBytes": 230844,
+      "decodedRgbaBytesEstimate": 786432,
+      "mipmappedRgbaBytesEstimate": 1048576
+    },
+    {
+      "assetId": "rainbow-bridge-p2",
+      "variant": "p2",
+      "sourceObjects": 33,
+      "editable": "blender/rainbow-bridge-p2.blend",
+      "blendSha256": "84eec447cfb2024189cd504fe5fdd43e6377354cad87131983bb1d5094fea5be",
+      "glb": "glb/rainbow-bridge-p2.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-p2.jpg",
+      "bytes": 524156,
+      "sha256": "64375fdde5da1cdf25ed45c05b553996959b9a7e61095d3e9daa6618c8c56848",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        3.5999999046325684,
+        2.3633106164634228,
+        8
+      ],
+      "boundsM": {
+        "min": [
+          -1.7999999523162842,
+          0.06162138655781746,
+          11
+        ],
+        "max": [
+          1.7999999523162842,
+          2.4249320030212402,
+          19
+        ]
+      },
+      "meshCount": 1,
+      "triangles": 2220,
+      "materials": [
+        "stone_paving"
+      ],
+      "images": [
+        {
+          "name": "p2-stone_paving-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 168726,
+          "sha256": "d629096a7c8f5238a81752c48022fbc288b618f1ee6e62cf3b78529c928652e9"
+        },
+        {
+          "name": "p2-stone_paving-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 61932,
+          "sha256": "2a79c036b9367ebcabb971b96dc9e9f144a8ae48c84ca49b5438c263627c23d9"
+        },
+        {
+          "name": "p2-stone_paving-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 53386,
+          "sha256": "463f9b826861419a514554be1bb5d4b0e8ae88498965d898b83c79e833f33c3c"
+        }
+      ],
+      "textureCount": 3,
+      "verifiedOpeningCount": 0,
+      "deck": {
+        "samples": 15,
+        "maxDifferenceM": 0.012000041916160997
+      },
+      "maximumRaisedY": 2.0254173183076318e-7,
+      "minimumRelativeY": -0.05500008644318033,
+      "embeddedImageBytes": 284044,
+      "decodedRgbaBytesEstimate": 786432,
+      "mipmappedRgbaBytesEstimate": 1048576
+    },
+    {
+      "assetId": "rainbow-bridge-r1",
+      "variant": "r1",
+      "sourceObjects": 11,
+      "editable": "blender/rainbow-bridge-r1.blend",
+      "blendSha256": "302f35f07fd266307d1daeac853e5461bd1d08df30d0eab1df586b3021078743",
+      "glb": "glb/rainbow-bridge-r1.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-r1.jpg",
+      "bytes": 164236,
+      "sha256": "cbb7da8322f17ab4114a91c56228c22e92c429dc04fafae9c8b4e750a4040076",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        0.1419997215270996,
+        3.2166574597358704,
+        6.141999244689941
+      ],
+      "boundsM": {
+        "min": [
+          -4.290999889373779,
+          0.6675562262535095,
+          9.928999900817871
+        ],
+        "max": [
+          -4.14900016784668,
+          3.88421368598938,
+          16.070999145507812
+        ]
+      },
+      "meshCount": 1,
+      "triangles": 708,
+      "materials": [
+        "timber_rail"
+      ],
+      "images": [
+        {
+          "name": "r1-timber_rail-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 48827,
+          "sha256": "89bb58d0dd04ab4b4bde4a347c4293bd68403cb4f4192b3e19b7aed4938677c5"
+        },
+        {
+          "name": "r1-timber_rail-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 16567,
+          "sha256": "01cc968ce660864377f685c34d83d5c24bb62aed962b6008489c7ab276bed571"
+        },
+        {
+          "name": "r1-timber_rail-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 18392,
+          "sha256": "e2a6c11c14ce7c92159d5ed53aa1359275c921a499d21fdabcbbe17776d96d02"
+        }
+      ],
+      "textureCount": 3,
+      "verifiedOpeningCount": 0,
+      "deck": null,
+      "maximumRaisedY": 1.0380002506176864,
+      "minimumRelativeY": -0.015000229157235978,
+      "embeddedImageBytes": 83786,
+      "decodedRgbaBytesEstimate": 786432,
+      "mipmappedRgbaBytesEstimate": 1048576
+    },
+    {
+      "assetId": "rainbow-bridge-r2",
+      "variant": "r2",
+      "sourceObjects": 27,
+      "editable": "blender/rainbow-bridge-r2.blend",
+      "blendSha256": "9728f74f2a1ef0bffb0dd4d22092b833a39998f2ed0df61a5f4a2d4bc2749557",
+      "glb": "glb/rainbow-bridge-r2.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-r2.jpg",
+      "bytes": 284144,
+      "sha256": "e46bc68294da1aaa218354db7180ef9219ecf9ab34f732f8e2688893980dae79",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        0.15599966049194336,
+        3.218450129032135,
+        6.155999183654785
+      ],
+      "boundsM": {
+        "min": [
+          -4.297999858856201,
+          0.6657635569572449,
+          9.92199993133545
+        ],
+        "max": [
+          -4.142000198364258,
+          3.88421368598938,
+          16.077999114990234
+        ]
+      },
+      "meshCount": 1,
+      "triangles": 1412,
+      "materials": [
+        "timber_rail"
+      ],
+      "images": [
+        {
+          "name": "r2-timber_rail-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 77921,
+          "sha256": "616116a13316aaaa3342fbb6626d1e9ad9f2408128d01ae75284d6831fe81513"
+        },
+        {
+          "name": "r2-timber_rail-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 23613,
+          "sha256": "61b1a1bfff82ad1813514c1c204acda86f49ffca8d349de795ee16fac99c4120"
+        },
+        {
+          "name": "r2-timber_rail-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 22046,
+          "sha256": "d74cdb257a497473aa5967b360f867347487a2a1b5b2fbe51a92c9dbd06e8517"
+        }
+      ],
+      "textureCount": 3,
+      "verifiedOpeningCount": 0,
+      "deck": null,
+      "maximumRaisedY": 1.0380001947779114,
+      "minimumRelativeY": -0.015000255577883426,
+      "embeddedImageBytes": 123580,
+      "decodedRgbaBytesEstimate": 786432,
+      "mipmappedRgbaBytesEstimate": 1048576
+    },
+    {
+      "assetId": "rainbow-bridge-approach",
+      "variant": "approach",
+      "sourceObjects": 80,
+      "editable": "blender/rainbow-bridge-approach.blend",
+      "blendSha256": "63bcd21b11eb2e01b6a1fb342e8cab11b11deb78adc3f240c5144571dd407ca2",
+      "glb": "glb/rainbow-bridge-approach.glb",
+      "blender": "4.5.17 LTS",
+      "render": "captures/blender-approach.jpg",
+      "bytes": 1050044,
+      "sha256": "7649bb33b9a7d94c27415fb2084f61b3684d216da6437fee5d09b91332313637",
+      "generator": "Khronos glTF Blender I/O v4.5.51",
+      "localFront": "+Z",
+      "localPivotM": [
+        0,
+        0,
+        0
+      ],
+      "localFrontMarkerM": [
+        0,
+        0,
+        2
+      ],
+      "sizeM": [
+        8.600000381469727,
+        3.014633059501648,
+        6
+      ],
+      "boundsM": {
+        "min": [
+          -4.300000190734863,
+          -1.7000000476837158,
+          17
+        ],
+        "max": [
+          4.300000190734863,
+          1.3146330118179321,
+          23
+        ]
+      },
+      "meshCount": 4,
+      "triangles": 2500,
+      "materials": [
+        "stone_arch_trim",
+        "stone_body",
+        "stone_paving",
+        "timber_rail"
+      ],
+      "images": [
+        {
+          "name": "approach-stone_arch_trim-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 143467,
+          "sha256": "ed475e71d4f05c36004087c1a260d217584e72d65d2f85c6697a47af834ccca2"
+        },
+        {
+          "name": "approach-stone_arch_trim-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 45885,
+          "sha256": "18e9e13da36da1bb863a93194cbfb0719a540930422790da1c77f06fd9a9c5e5"
+        },
+        {
+          "name": "approach-stone_arch_trim-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44158,
+          "sha256": "c8f9fbaf707c9397a9315226492366752da8881ba6be1d4e580ea636db6e398f"
+        },
+        {
+          "name": "approach-stone_body-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 150537,
+          "sha256": "d106711a2161f2bf8887851395923bf19646d4bd4fa3bd99a949f2dc05431ac0"
+        },
+        {
+          "name": "approach-stone_body-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 45832,
+          "sha256": "1835833827e9f9e5939869825734a773a26dd1420df499c09a4df9a1387ac894"
+        },
+        {
+          "name": "approach-stone_body-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44149,
+          "sha256": "73d84b44f9d5e0d53e019355eb2aca1cee94efe3681b067f2b91d68cec475fcc"
+        },
+        {
+          "name": "approach-stone_paving-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 139875,
+          "sha256": "fda5f28b07fe69519c9c7c05a75226b47a83bfcce6f4e8313135f86ac0c87051"
+        },
+        {
+          "name": "approach-stone_paving-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 46736,
+          "sha256": "d6904e52befc864290aa499b5fa1630ed7464a307f2cf6bfdb4cba68df2654c4"
+        },
+        {
+          "name": "approach-stone_paving-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 44233,
+          "sha256": "8fd9e2169d21e2144b2e8ffd6f442168fdb49028a4cde05e5dda49ad09a8bb34"
+        },
+        {
+          "name": "approach-timber_rail-normal",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 48827,
+          "sha256": "89bb58d0dd04ab4b4bde4a347c4293bd68403cb4f4192b3e19b7aed4938677c5"
+        },
+        {
+          "name": "approach-timber_rail-albedo",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 16567,
+          "sha256": "01cc968ce660864377f685c34d83d5c24bb62aed962b6008489c7ab276bed571"
+        },
+        {
+          "name": "approach-timber_rail-roughness",
+          "mimeType": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 18392,
+          "sha256": "e2a6c11c14ce7c92159d5ed53aa1359275c921a499d21fdabcbbe17776d96d02"
+        }
+      ],
+      "textureCount": 12,
+      "verifiedOpeningCount": 0,
+      "deck": {
+        "samples": 7,
+        "maxDifferenceM": 0.008999999612569809
+      },
+      "maximumRaisedY": 9.575014026097506e-8,
+      "minimumRelativeY": -0.05500000360344659,
+      "embeddedImageBytes": 788658,
+      "decodedRgbaBytesEstimate": 3145728,
+      "mipmappedRgbaBytesEstimate": 4194304
+    }
+  ]
+}

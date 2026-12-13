@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — GATE 11C CLOSEOUT.** On 2026-12-12 (Asia/Taipei), the instructor passed all 12 Gate 11C checks on `0cd1cb6c5fa76212d82a32174eea4c319421106b` and selected C2 Refined. Activate the full selected composition in `feature/phase-11c-qingming-spatial-refinement`, verify both entry modes, update existing PR #14 and stop for independent final review. Protect the 840.344 m world, support graph, L2, Water B, frame scheduling, Starry Night and shared coursework. Phase 12A requires the PR #14 merge and separate implementation instructions. [Gate 11C record](docs/phase-11c-instructor-review.md#教師驗收紀錄)
+**CURRENT SCOPE — PHASE 12A.2 RAINBOW BRIDGE PRODUCTION.** On 2026-12-13 (Asia/Taipei) the instructor passed all seven Gate 12A.1 checks on `d2867d99f5e07375fedde4f991516e18ca9ef236`, selected M2 / P1 / R1 / A1 and explicitly authorized the complete asset and runtime integration in existing draft PR #15 on `feature/phase-12a-rainbow-bridge-hero-asset`. Preserve C2 Refined, the 840.344 m world, bridge supports and cargo passage, L2, Water B / Low Water A, Starry Night and shared coursework. Stop at Gate 12A.2. [Instructor acceptance](docs/phase-12a-sample-instructor-review.md#教師驗收紀錄)
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -120,9 +120,9 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 11C checklist
+## 10. Gate 12A.2 checklist
 
-- Verify C2 Refined in ordinary and review modes, including backdrop, porter, comparison reset and grounded departures. Preserve Original C2 in the engineering comparison.
-- Verify the shared workflows and Starry Night. Save refinement captures and timing receipts separately from the accepted Phase 11C evidence and archive.
-- Update the accepted asset specifications and Rainbow Bridge brief. Push to the existing Phase 11C branch and update PR #14 for independent final review. [Instructor checks](docs/phase-11c-instructor-review.md)
+- Build the editable full bridge with refined original stone and timber and export three LODs. Retain the earlier samples and protected archives.
+- Verify the full deck and swept clearance, runtime fallback and LOD, matched C2 frames, selected-world requests, both worlds' shared workflows and the new isolated static ZIP.
+- Update existing draft PR #15 and stop for instructor review. Phase 12B requires separate authorization.
 

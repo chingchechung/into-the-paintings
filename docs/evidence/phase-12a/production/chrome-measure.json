@@ -1,0 +1,781 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "mode": "measure",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "headless": true,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "osRelease": "10.0.26300",
+  "measurements": [
+    {
+      "mode": "proxy",
+      "repeat": 1,
+      "durationMs": 30001,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": []
+      },
+      "firstRenderMs": 766.4000000059605,
+      "allocations": {
+        "geometries": 110,
+        "textures": 1
+      },
+      "medianMs": 19.100000000002183,
+      "p95Ms": 20.599999999998545,
+      "p99Ms": 21.799999999999272,
+      "gpuMedianMs": 12.16677,
+      "gpuP95Ms": 13.264322,
+      "gpuP99Ms": 13.590052,
+      "gpuSamples": 1561,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7000000029802322,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 19.100000000002183,
+          "p95Ms": 20.599999999998545,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 54.5,
+          "samples": 1561
+        },
+        "submittedIntervals": {
+          "p50Ms": 19.100000000002183,
+          "p95Ms": 20.599999999998545,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 54.5,
+          "samples": 1561
+        },
+        "movementDeltas": {
+          "p50Ms": 19.100000000002183,
+          "p95Ms": 20.599999999998545,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 54.5,
+          "samples": 1562
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 1,
+          "50": 1,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7000000029802322,
+          "p95Ms": 2.6000000089406967,
+          "p99Ms": 3.7000000029802322,
+          "maxMs": 5.200000002980232,
+          "samples": 1562
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.10000000894069672,
+          "p99Ms": 0.10000000894069672,
+          "maxMs": 0.20000000298023224,
+          "samples": 1562
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 122,
+        "mainTrianglesMedian": 179898,
+        "reflectionDrawsMedian": 75,
+        "reflectionTrianglesMedian": 95912,
+        "longTasks": [],
+        "jsHeapStartBytes": 24770550,
+        "jsHeapEndBytes": 25703829
+      }
+    },
+    {
+      "mode": "auto",
+      "repeat": 1,
+      "durationMs": 30007.3,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "auto",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 95.3999999910593,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "firstRenderMs": 161.5,
+      "allocations": {
+        "geometries": 114,
+        "textures": 8
+      },
+      "medianMs": 19,
+      "p95Ms": 20.5,
+      "p99Ms": 21.200000000000728,
+      "gpuMedianMs": 12.628177,
+      "gpuP95Ms": 13.39953,
+      "gpuP99Ms": 13.713333,
+      "gpuSamples": 1573,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7000000029802322,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.200000000000728,
+          "maxMs": 22.5,
+          "samples": 1573
+        },
+        "submittedIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.200000000000728,
+          "maxMs": 22.5,
+          "samples": 1573
+        },
+        "movementDeltas": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.200000000000728,
+          "maxMs": 22.5,
+          "samples": 1574
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7000000029802322,
+          "p95Ms": 2.7999999970197678,
+          "p99Ms": 3.699999988079071,
+          "maxMs": 5,
+          "samples": 1574
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.10000000894069672,
+          "p99Ms": 0.10000000894069672,
+          "maxMs": 0.30000001192092896,
+          "samples": 1574
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 121,
+        "mainTrianglesMedian": 196776,
+        "reflectionDrawsMedian": 74,
+        "reflectionTrianglesMedian": 112790,
+        "longTasks": [],
+        "jsHeapStartBytes": 37468953,
+        "jsHeapEndBytes": 28086226
+      }
+    },
+    {
+      "mode": "lod1",
+      "repeat": 1,
+      "durationMs": 10017.5,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "lod1",
+        "status": "ready",
+        "activeLod": 1,
+        "desiredLod": 1,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          1
+        ],
+        "assets": [
+          {
+            "level": 1,
+            "status": "ready",
+            "elapsedMs": 91.20000000298023,
+            "transferBytes": 1168216,
+            "encodedBytes": 1167916
+          }
+        ]
+      },
+      "firstRenderMs": 166.8999999910593,
+      "allocations": {
+        "geometries": 114,
+        "textures": 8
+      },
+      "medianMs": 19,
+      "p95Ms": 20.399999999999636,
+      "p99Ms": 21.100000000000364,
+      "gpuMedianMs": 12.368177,
+      "gpuP95Ms": 13.310832,
+      "gpuP99Ms": 14.91276,
+      "gpuSamples": 525,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7999999970197678,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.399999999999636,
+          "p99Ms": 21.100000000000364,
+          "maxMs": 22.59999999999991,
+          "samples": 525
+        },
+        "submittedIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.399999999999636,
+          "p99Ms": 21.100000000000364,
+          "maxMs": 22.59999999999991,
+          "samples": 525
+        },
+        "movementDeltas": {
+          "p50Ms": 19,
+          "p95Ms": 20.399999999999636,
+          "p99Ms": 21.100000000000364,
+          "maxMs": 22.59999999999991,
+          "samples": 526
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7999999970197678,
+          "p95Ms": 2.7999999970197678,
+          "p99Ms": 3.7000000029802322,
+          "maxMs": 5,
+          "samples": 526
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.10000000894069672,
+          "p99Ms": 0.10000000894069672,
+          "maxMs": 0.20000000298023224,
+          "samples": 526
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 121,
+        "mainTrianglesMedian": 183551,
+        "reflectionDrawsMedian": 74,
+        "reflectionTrianglesMedian": 99565,
+        "longTasks": [],
+        "jsHeapStartBytes": 33097972,
+        "jsHeapEndBytes": 48026190
+      }
+    },
+    {
+      "mode": "lod2",
+      "repeat": 1,
+      "durationMs": 10017.5,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "lod2",
+        "status": "ready",
+        "activeLod": 2,
+        "desiredLod": 2,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          2
+        ],
+        "assets": [
+          {
+            "level": 2,
+            "status": "ready",
+            "elapsedMs": 90.20000000298023,
+            "transferBytes": 664764,
+            "encodedBytes": 664464
+          }
+        ]
+      },
+      "firstRenderMs": 161.19999998807907,
+      "allocations": {
+        "geometries": 114,
+        "textures": 8
+      },
+      "medianMs": 18.90000000000009,
+      "p95Ms": 20.400000000000546,
+      "p99Ms": 21.599999999999454,
+      "gpuMedianMs": 12.044843,
+      "gpuP95Ms": 12.972239,
+      "gpuP99Ms": 13.046562,
+      "gpuSamples": 527,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7000000029802322,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 18.90000000000009,
+          "p95Ms": 20.400000000000546,
+          "p99Ms": 21.599999999999454,
+          "maxMs": 23,
+          "samples": 527
+        },
+        "submittedIntervals": {
+          "p50Ms": 18.90000000000009,
+          "p95Ms": 20.400000000000546,
+          "p99Ms": 21.599999999999454,
+          "maxMs": 23,
+          "samples": 527
+        },
+        "movementDeltas": {
+          "p50Ms": 18.899999999999977,
+          "p95Ms": 20.400000000000546,
+          "p99Ms": 21.599999999999454,
+          "maxMs": 23,
+          "samples": 528
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7000000029802322,
+          "p95Ms": 2.9000000059604645,
+          "p99Ms": 3.7000000029802322,
+          "maxMs": 4.5,
+          "samples": 528
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.09999999403953552,
+          "p99Ms": 0.19999998807907104,
+          "maxMs": 0.20000000298023224,
+          "samples": 528
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 121,
+        "mainTrianglesMedian": 178817,
+        "reflectionDrawsMedian": 74,
+        "reflectionTrianglesMedian": 94831,
+        "longTasks": [],
+        "jsHeapStartBytes": 31628596,
+        "jsHeapEndBytes": 46706862
+      }
+    },
+    {
+      "mode": "auto",
+      "repeat": 2,
+      "durationMs": 30012,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "auto",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 96.6000000089407,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "firstRenderMs": 163.40000000596046,
+      "allocations": {
+        "geometries": 114,
+        "textures": 8
+      },
+      "medianMs": 19,
+      "p95Ms": 20.5,
+      "p99Ms": 21.400000000000546,
+      "gpuMedianMs": 12.63453,
+      "gpuP95Ms": 13.252552,
+      "gpuP99Ms": 13.370051,
+      "gpuSamples": 1571,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7999999970197678,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.400000000000546,
+          "maxMs": 22.699999999999818,
+          "samples": 1571
+        },
+        "submittedIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.400000000000546,
+          "maxMs": 22.699999999999818,
+          "samples": 1571
+        },
+        "movementDeltas": {
+          "p50Ms": 19,
+          "p95Ms": 20.5,
+          "p99Ms": 21.400000000000546,
+          "maxMs": 22.699999999999818,
+          "samples": 1572
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7999999970197678,
+          "p95Ms": 2.9000000059604645,
+          "p99Ms": 3.8999999910593033,
+          "maxMs": 5,
+          "samples": 1572
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.10000000894069672,
+          "p99Ms": 0.10000000894069672,
+          "maxMs": 0.30000001192092896,
+          "samples": 1572
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 121,
+        "mainTrianglesMedian": 196776,
+        "reflectionDrawsMedian": 74,
+        "reflectionTrianglesMedian": 112790,
+        "longTasks": [],
+        "jsHeapStartBytes": 37361113,
+        "jsHeapEndBytes": 29784242
+      }
+    },
+    {
+      "mode": "proxy",
+      "repeat": 2,
+      "durationMs": 30012.8,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "backend": "WebGL 2",
+      "res": [
+        1920,
+        1080
+      ],
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": []
+      },
+      "firstRenderMs": 160.29999999701977,
+      "allocations": {
+        "geometries": 110,
+        "textures": 1
+      },
+      "medianMs": 19.099999999999454,
+      "p95Ms": 20.69999999999709,
+      "p99Ms": 21.799999999999272,
+      "gpuMedianMs": 12.316302,
+      "gpuP95Ms": 13.373854,
+      "gpuP99Ms": 13.560155,
+      "gpuSamples": 1564,
+      "gpuDisjoint": false,
+      "cpuSubmitMedianMs": 1.7000000029802322,
+      "timing": {
+        "callbackIntervals": {
+          "p50Ms": 19.099999999999454,
+          "p95Ms": 20.69999999999709,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 23.100000000000023,
+          "samples": 1564
+        },
+        "submittedIntervals": {
+          "p50Ms": 19.099999999999454,
+          "p95Ms": 20.69999999999709,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 23.100000000000023,
+          "samples": 1564
+        },
+        "movementDeltas": {
+          "p50Ms": 19.099999999999454,
+          "p95Ms": 20.69999999999709,
+          "p99Ms": 21.799999999999272,
+          "maxMs": 23.100000000000023,
+          "samples": 1565
+        },
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "visibility": [],
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7000000029802322,
+          "p95Ms": 2.800000011920929,
+          "p99Ms": 3.800000011920929,
+          "maxMs": 4.799999997019768,
+          "samples": 1565
+        },
+        "actorUpdate": {
+          "p50Ms": 0,
+          "p95Ms": 0.10000000894069672,
+          "p99Ms": 0.10000000894069672,
+          "maxMs": 0.20000000298023224,
+          "samples": 1565
+        },
+        "movementUpdate": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "supportResolution": {
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "samples": 0
+        },
+        "mainDrawsMedian": 122,
+        "mainTrianglesMedian": 179898,
+        "reflectionDrawsMedian": 75,
+        "reflectionTrianglesMedian": 95912,
+        "longTasks": [],
+        "jsHeapStartBytes": 24643110,
+        "jsHeapEndBytes": 26531161
+      }
+    }
+  ]
+}

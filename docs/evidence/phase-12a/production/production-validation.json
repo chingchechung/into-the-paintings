@@ -1,0 +1,578 @@
+[
+  {
+    "assetId": "rainbow-bridge",
+    "bytes": 2594612,
+    "sha256": "05b64a1aab367c56c544075d9bdfc86de3893e279aeab5a92725795c6413ce9e",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      8.746000289916992,
+      7.986364126205444,
+      42
+    ],
+    "boundsM": {
+      "min": [
+        -4.373000144958496,
+        -1.7000000476837158,
+        -21
+      ],
+      "max": [
+        4.373000144958496,
+        6.2863640785217285,
+        21
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 21966,
+    "materials": [
+      "stone_arch_trim",
+      "stone_body",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "images": [
+      {
+        "name": "bridge-stone-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 79886,
+        "sha256": "00622c987c2c524ca922e33a0c4b4660110b3f33ab1f70153bdec0f550241996"
+      },
+      {
+        "name": "bridge-stone-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 26994,
+        "sha256": "5564788179fdc90a86b280cb49c8d6880c2100b00278f90865cf9ca3874fb6d6"
+      },
+      {
+        "name": "bridge-stone-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 24017,
+        "sha256": "d8ae942b238250a30a4549f9e49096e6566162b9baa11115fd389185e369d35b"
+      },
+      {
+        "name": "bridge-timber-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 54621,
+        "sha256": "f6a801d6366bac8bcdee5edca7bd38ed93d0c6c25d1249fe982ac1a5ca92c5f3"
+      },
+      {
+        "name": "bridge-timber-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19905,
+        "sha256": "938cc3f668d49dadd27e2a5b9bdd0e618b1384389ad7efa90d5271a3576b4000"
+      },
+      {
+        "name": "bridge-timber-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21019,
+        "sha256": "d8d968cf3b81fc9a44fad9ccd21bebfd8a673bf64ea51ee6eebeb84978a96263"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 1,
+    "deck": {
+      "samples": 11,
+      "maxDifferenceM": 0.009003547592163041
+    },
+    "lod": 0,
+    "rgbaMipBytes": 2097152,
+    "denseGeometry": {
+      "deck": {
+        "samples": 139689,
+        "minOffsetM": -0.009000153135940714,
+        "maxOffsetM": 2.76524009024115e-7,
+        "missing": 0
+      },
+      "soffit": {
+        "samples": 67089,
+        "checkedArchEdges": 49243,
+        "minOffsetM": -0.0000031282790589060028,
+        "maxRecessM": 0.01800009015244619,
+        "farthestSoffit": [
+          -1.881245625,
+          5.120369863510132,
+          -2.5881905555725098
+        ],
+        "missing": 0
+      },
+      "rail": {
+        "maxHeightM": 1.038000248601631,
+        "minDistanceFromAisleM": 2.34900016784668
+      }
+    },
+    "boats": {
+      "baseline": {
+        "arch": 0.6045242518338343,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "conservative": {
+        "arch": 0.6045211235547754,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "observedMovingMeshAABBs": {
+        "timestamps": 11521,
+        "timeStepS": 0.025,
+        "durationS": 288,
+        "cargoPassageTimestamps": 1889,
+        "cargoSoffitM": 1.3162275991850363,
+        "skiffLateralToBridgeM": 19.281738279219375,
+        "cargoDockM": 3.49697347663841,
+        "skiffDockM": 16.50393191018302,
+        "cargoBankM": 4.106668162119009,
+        "skiffBankM": 2.0207102291630292,
+        "interVesselM": 1.5823196419386623
+      }
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "assetId": "rainbow-bridge-lod1",
+    "bytes": 1167916,
+    "sha256": "a916ae704e77423d131694d6ff78910c26c5aee2faf2b34c68782bf1f9e5c9ed",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      8.746000289916992,
+      7.98618483543396,
+      42
+    ],
+    "boundsM": {
+      "min": [
+        -4.373000144958496,
+        -1.7000000476837158,
+        -21
+      ],
+      "max": [
+        4.373000144958496,
+        6.286184787750244,
+        21
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 8741,
+    "materials": [
+      "stone_arch_trim",
+      "stone_body",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "images": [
+      {
+        "name": "bridge-stone-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 79886,
+        "sha256": "00622c987c2c524ca922e33a0c4b4660110b3f33ab1f70153bdec0f550241996"
+      },
+      {
+        "name": "bridge-stone-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 26994,
+        "sha256": "5564788179fdc90a86b280cb49c8d6880c2100b00278f90865cf9ca3874fb6d6"
+      },
+      {
+        "name": "bridge-stone-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 24017,
+        "sha256": "d8ae942b238250a30a4549f9e49096e6566162b9baa11115fd389185e369d35b"
+      },
+      {
+        "name": "bridge-timber-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 54621,
+        "sha256": "f6a801d6366bac8bcdee5edca7bd38ed93d0c6c25d1249fe982ac1a5ca92c5f3"
+      },
+      {
+        "name": "bridge-timber-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19905,
+        "sha256": "938cc3f668d49dadd27e2a5b9bdd0e618b1384389ad7efa90d5271a3576b4000"
+      },
+      {
+        "name": "bridge-timber-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21019,
+        "sha256": "d8d968cf3b81fc9a44fad9ccd21bebfd8a673bf64ea51ee6eebeb84978a96263"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 1,
+    "deck": {
+      "samples": 11,
+      "maxDifferenceM": 0.009003547592163041
+    },
+    "lod": 1,
+    "rgbaMipBytes": 2097152,
+    "denseGeometry": {
+      "deck": {
+        "samples": 139689,
+        "minOffsetM": -0.009000153135940714,
+        "maxOffsetM": 2.76524009024115e-7,
+        "missing": 0
+      },
+      "soffit": {
+        "samples": 67089,
+        "checkedArchEdges": 26938,
+        "minOffsetM": -3.922184754756586e-7,
+        "maxRecessM": 0.018000050044980842,
+        "farthestSoffit": [
+          -1.0749975000000003,
+          3.3224045645919484,
+          7.539999999999999
+        ],
+        "missing": 0
+      },
+      "rail": {
+        "maxHeightM": 1.0380001284507585,
+        "minDistanceFromAisleM": 2.34900016784668
+      }
+    },
+    "boats": {
+      "baseline": {
+        "arch": 0.6045242518338343,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "conservative": {
+        "arch": 0.6045238596153588,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "observedMovingMeshAABBs": {
+        "timestamps": 11521,
+        "timeStepS": 0.025,
+        "durationS": 288,
+        "cargoPassageTimestamps": 1889,
+        "cargoSoffitM": 1.3162303352456197,
+        "skiffLateralToBridgeM": 19.281738279219375,
+        "cargoDockM": 3.49697347663841,
+        "skiffDockM": 16.50393191018302,
+        "cargoBankM": 4.106668162119009,
+        "skiffBankM": 2.0207102291630292,
+        "interVesselM": 1.5823196419386623
+      }
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "assetId": "rainbow-bridge-lod2",
+    "bytes": 664464,
+    "sha256": "4864818b382dc28eedab34db973a4a84f824beeb287cc8268670575b9b1cdb67",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      8.670000076293945,
+      7.98618483543396,
+      42
+    ],
+    "boundsM": {
+      "min": [
+        -4.335000038146973,
+        -1.7000000476837158,
+        -21
+      ],
+      "max": [
+        4.335000038146973,
+        6.286184787750244,
+        21
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 4007,
+    "materials": [
+      "stone_arch_trim",
+      "stone_body",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "images": [
+      {
+        "name": "bridge-stone-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 79886,
+        "sha256": "00622c987c2c524ca922e33a0c4b4660110b3f33ab1f70153bdec0f550241996"
+      },
+      {
+        "name": "bridge-stone-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 26994,
+        "sha256": "5564788179fdc90a86b280cb49c8d6880c2100b00278f90865cf9ca3874fb6d6"
+      },
+      {
+        "name": "bridge-stone-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 24017,
+        "sha256": "d8ae942b238250a30a4549f9e49096e6566162b9baa11115fd389185e369d35b"
+      },
+      {
+        "name": "bridge-timber-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 54621,
+        "sha256": "f6a801d6366bac8bcdee5edca7bd38ed93d0c6c25d1249fe982ac1a5ca92c5f3"
+      },
+      {
+        "name": "bridge-timber-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19905,
+        "sha256": "938cc3f668d49dadd27e2a5b9bdd0e618b1384389ad7efa90d5271a3576b4000"
+      },
+      {
+        "name": "bridge-timber-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21019,
+        "sha256": "d8d968cf3b81fc9a44fad9ccd21bebfd8a673bf64ea51ee6eebeb84978a96263"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 1,
+    "deck": {
+      "samples": 11,
+      "maxDifferenceM": 0.000003484649658158645
+    },
+    "lod": 2,
+    "rgbaMipBytes": 2097152,
+    "denseGeometry": {
+      "deck": {
+        "samples": 139689,
+        "minOffsetM": -1.868568082485922e-7,
+        "maxOffsetM": 1.903111295220583e-7,
+        "missing": 0
+      },
+      "soffit": {
+        "samples": 67089,
+        "checkedArchEdges": 12580,
+        "minOffsetM": -2.2933195253926897e-7,
+        "maxRecessM": 1.9986814514538764e-7,
+        "farthestSoffit": [
+          -4.29999,
+          5.211885166168213,
+          -1.736481785774231
+        ],
+        "missing": 0
+      },
+      "rail": {
+        "maxHeightM": 1.0380001284507585,
+        "minDistanceFromAisleM": 2.34900016784668
+      }
+    },
+    "boats": {
+      "baseline": {
+        "arch": 0.6045242518338343,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "conservative": {
+        "arch": 0.6045240225018818,
+        "cargoBank": 1.2641212874072654,
+        "skiffBank": 1.206224231348136,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      },
+      "observedMovingMeshAABBs": {
+        "timestamps": 11521,
+        "timeStepS": 0.025,
+        "durationS": 288,
+        "cargoPassageTimestamps": 1889,
+        "cargoSoffitM": 1.3162304981321427,
+        "skiffLateralToBridgeM": 19.281738279219375,
+        "cargoDockM": 3.49697347663841,
+        "skiffDockM": 16.50393191018302,
+        "cargoBankM": 4.106668162119009,
+        "skiffBankM": 2.0207102291630292,
+        "interVesselM": 1.5823196419386623
+      }
+    },
+    "validator": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  }
+]

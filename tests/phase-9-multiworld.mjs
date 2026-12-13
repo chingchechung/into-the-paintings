@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { createServer, get } from 'node:http';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -18,6 +18,12 @@ const switchCount = Number(options.switches);
 assert(Number.isInteger(switchCount) && switchCount >= 1);
 const night = 'starry-night';
 const day = 'qingming-riverside';
+const bridgeFile = 'assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb';
+const bridgeAsset = /^\/assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/;
+const hasProductionBridge = await stat(join(options.root, bridgeFile)).then((file) => file.isFile(), (error) => {
+  if (error.code !== 'ENOENT') throw error;
+  return false;
+});
 const artworkReferences = {
   [night]: { url: 'https://www.moma.org/collection/works/79802', label: 'Original at MoMA' },
   [day]: { url: 'https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988', label: 'Original at National Palace Museum, Taipei' },
@@ -390,6 +396,8 @@ async function requestsFor({ page, requests }, url, expected) {
   if (expected === night) {
     await page.waitForFunction(() => performance.getEntriesByType('resource').some(({ name }) =>
       new URL(name).pathname.endsWith('/assets/models/church.glb')));
+  } else if (hasProductionBridge) {
+    await page.locator('#stage[data-bridge-state="ready"][data-bridge-lod="0"]').waitFor();
   }
   await page.waitForLoadState('networkidle');
   const requestPaths = requests.slice(offset).map(({ url }) => new URL(url));
@@ -399,8 +407,10 @@ async function requestsFor({ page, requests }, url, expected) {
   const blobRequests = requestPaths.filter(({ protocol }) => protocol === 'blob:').length;
   assert(paths.includes('/assignments/manifest.json'));
   const starOnly = paths.filter((path) => path !== '/src/world/walking.js'
+    && !bridgeAsset.test(path)
     && /^\/(assets\/|src\/(?:world\/|sky\/|architecture\.js$|scene\.js$|environment-audio\.js$|viewpoints\.js$|starry-night\.js$))/.test(path));
   const qingmingOnly = paths.filter((path) => path.includes('/qingming-riverside/'));
+  assert(!paths.some((path) => path.includes('/samples/')), url);
   if (expected === night) {
     assert.deepEqual(qingmingOnly, [], url);
     assert(starOnly.includes('/assets/sky/night-panorama.webp'), url + ' missing panorama ' + JSON.stringify(paths));
@@ -408,6 +418,7 @@ async function requestsFor({ page, requests }, url, expected) {
   } else {
     assert.deepEqual(starOnly, [], url);
     assert(qingmingOnly.length > 0, url);
+    if (hasProductionBridge) assert(paths.includes('/' + bridgeFile), url);
   }
   return { url: new URL(url).pathname + new URL(url).search, painting: expected, paths, blobRequests };
 }
@@ -529,12 +540,19 @@ async function verify(channel, site) {
     assert(!args.includes(stripped));
     result.bfcacheDisabledFlagPresent = false;
     await browserSession.detach();
-    for (const [query, expected] of [
-      ['', night], ['index.html', night], ['?painting=' + night, night], ['index.html?painting=' + day, day],
-      ['?painting=', night], ['?painting=typo', night], ['?painting=' + day + '&painting=' + day, night],
-      ['?painting=%E0%A4%A', night], ['?painting=..%2F' + day, night],
-    ]) result.cases.push(await requestsFor(session, site.rootURL + query, expected));
-    for (const painting of [night, day]) result.cases.push(await requestsFor(session, selectionURL(site.nestedURL, painting), painting));
+    const networkSessions = { [night]: await setup(browser, site), [day]: await setup(browser, site) };
+    try {
+      for (const [query, expected] of [
+        ['', night], ['index.html', night], ['?painting=' + night, night], ['index.html?painting=' + day, day],
+        ['?painting=', night], ['?painting=typo', night], ['?painting=' + day + '&painting=' + day, night],
+        ['?painting=%E0%A4%A', night], ['?painting=..%2F' + day, night],
+      ]) result.cases.push(await requestsFor(networkSessions[expected], site.rootURL + query, expected));
+      for (const painting of [night, day]) {
+        result.cases.push(await requestsFor(networkSessions[painting], selectionURL(site.nestedURL, painting), painting));
+      }
+    } finally {
+      await Promise.all(Object.values(networkSessions).map(({ context }) => context.close()));
+    }
 
     await review(page, site.nestedURL, night);
     const before = await page.evaluate(() => globalThis.phase9DocumentId);

@@ -1,0 +1,25 @@
+{
+  "zip": ".review-output/phase-12a/production-final/zip/into-the-paintings-phase-12a2-verification-web.zip",
+  "sha256": "d8a009f625f16be1b25f558013b48f99854cadf3c90cced5ed2c9c8ead6ff2d8",
+  "bytes": 6165877,
+  "staticFiles": 113,
+  "unchangedVsAccepted11C": 107,
+  "added": [
+    "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod1.glb",
+    "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod2.glb",
+    "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+    "src/worlds/qingming-riverside/bridge-asset.js"
+  ],
+  "changed": [
+    "src/worlds/qingming-riverside/bridge-prototype.js",
+    "src/worlds/qingming-riverside/visual-prototype.js"
+  ],
+  "assignments": {
+    "schemaVersion": 1,
+    "units": []
+  },
+  "changedFromInitialProductionVerification": [
+    "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+  ],
+  "allExtractedFilesMatch": true
+}

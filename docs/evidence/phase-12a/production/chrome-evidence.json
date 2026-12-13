@@ -1,0 +1,1869 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "mode": "evidence",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "headless": true,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "osRelease": "10.0.26300",
+  "captures": [
+    {
+      "filename": "c2-proxy-1250x1000.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1250,
+        1000
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": []
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 195,
+      "triangles": 267374
+    },
+    {
+      "filename": "c2-production-1250x1000.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1250,
+        1000
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 34.599999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 193,
+      "triangles": 301130
+    },
+    {
+      "filename": "c2-proxy-1920x1080.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": []
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 197,
+      "triangles": 275810
+    },
+    {
+      "filename": "c2-production-1920x1080.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 195,
+      "triangles": 309566
+    },
+    {
+      "filename": "near-bank-proxy.jpg",
+      "pose": {
+        "position": [
+          -16,
+          5.8,
+          25.7
+        ],
+        "yaw": -0.5938221304787602,
+        "pitch": -0.07678451545171029
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 30.273585846410732,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 212,
+      "triangles": 274794
+    },
+    {
+      "filename": "near-bank-production.jpg",
+      "pose": {
+        "position": [
+          -16,
+          5.8,
+          25.7
+        ],
+        "yaw": -0.5938221304787602,
+        "pitch": -0.07678451545171029
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 30.273585846410732,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 210,
+      "triangles": 308550
+    },
+    {
+      "filename": "far-bank-proxy.jpg",
+      "pose": {
+        "position": [
+          16,
+          6,
+          -24.8
+        ],
+        "yaw": 2.5296902191551265,
+        "pitch": -0.08595157430461062
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 29.513386793114748,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 187,
+      "triangles": 277050
+    },
+    {
+      "filename": "far-bank-production.jpg",
+      "pose": {
+        "position": [
+          16,
+          6,
+          -24.8
+        ],
+        "yaw": 2.5296902191551265,
+        "pitch": -0.08595157430461062
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 29.513386793114748,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 185,
+      "triangles": 310806
+    },
+    {
+      "filename": "near-approach-proxy.jpg",
+      "pose": {
+        "position": [
+          0,
+          3.4,
+          22.5
+        ],
+        "yaw": 0,
+        "pitch": 0.07047134457879564
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 22.5,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 172,
+      "triangles": 258042
+    },
+    {
+      "filename": "near-approach-production.jpg",
+      "pose": {
+        "position": [
+          0,
+          3.4,
+          22.5
+        ],
+        "yaw": 0,
+        "pitch": 0.07047134457879564
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 22.5,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 170,
+      "triangles": 291798
+    },
+    {
+      "filename": "far-approach-proxy.jpg",
+      "pose": {
+        "position": [
+          0,
+          3.4,
+          -22.5
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.07047134457879564
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 22.5,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 155,
+      "triangles": 260978
+    },
+    {
+      "filename": "far-approach-production.jpg",
+      "pose": {
+        "position": [
+          0,
+          3.4,
+          -22.5
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.07047134457879564
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 22.5,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 153,
+      "triangles": 294734
+    },
+    {
+      "filename": "crown-proxy.jpg",
+      "pose": {
+        "position": [
+          0,
+          8.11,
+          0.2
+        ],
+        "yaw": 0,
+        "pitch": -0.2029064472194321
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 0.2,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 107,
+      "triangles": 231852
+    },
+    {
+      "filename": "crown-production.jpg",
+      "pose": {
+        "position": [
+          0,
+          8.11,
+          0.2
+        ],
+        "yaw": 0,
+        "pitch": -0.2029064472194321
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 0.2,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 105,
+      "triangles": 265608
+    },
+    {
+      "filename": "market-proxy.jpg",
+      "pose": {
+        "position": [
+          0,
+          6.9,
+          9.4
+        ],
+        "yaw": -0.05945365930865688,
+        "pitch": 0.03563609119816595
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 9.4,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 129,
+      "triangles": 248036
+    },
+    {
+      "filename": "market-production.jpg",
+      "pose": {
+        "position": [
+          0,
+          6.9,
+          9.4
+        ],
+        "yaw": -0.05945365930865688,
+        "pitch": 0.03563609119816595
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 9.4,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 127,
+      "triangles": 281792
+    },
+    {
+      "filename": "paving-proxy.jpg",
+      "pose": {
+        "position": [
+          0,
+          4.5,
+          17.9
+        ],
+        "yaw": 0,
+        "pitch": -0.8176450458327023
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 17.9,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 124,
+      "triangles": 233084
+    },
+    {
+      "filename": "paving-production.jpg",
+      "pose": {
+        "position": [
+          0,
+          4.5,
+          17.9
+        ],
+        "yaw": 0,
+        "pitch": -0.8176450458327023
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 17.9,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 122,
+      "triangles": 266840
+    },
+    {
+      "filename": "railing-proxy.jpg",
+      "pose": {
+        "position": [
+          -5.5,
+          6.05,
+          12.3
+        ],
+        "yaw": -0.6000502134017534,
+        "pitch": -0.3913668627093856
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 13.473678042761746,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 194,
+      "triangles": 263302
+    },
+    {
+      "filename": "railing-production.jpg",
+      "pose": {
+        "position": [
+          -5.5,
+          6.05,
+          12.3
+        ],
+        "yaw": -0.6000502134017534,
+        "pitch": -0.3913668627093856
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 13.473678042761746,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 192,
+      "triangles": 297058
+    },
+    {
+      "filename": "intrados-proxy.jpg",
+      "pose": {
+        "position": [
+          -10,
+          1.05,
+          1.5
+        ],
+        "yaw": -1.4219063791853994,
+        "pitch": 0.3199137429123118
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 10.111874208078342,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 200,
+      "triangles": 260486
+    },
+    {
+      "filename": "intrados-production.jpg",
+      "pose": {
+        "position": [
+          -10,
+          1.05,
+          1.5
+        ],
+        "yaw": -1.4219063791853994,
+        "pitch": 0.3199137429123118
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 10.111874208078342,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 198,
+      "triangles": 294242
+    },
+    {
+      "filename": "reflection-proxy.jpg",
+      "pose": {
+        "position": [
+          -20,
+          3.2,
+          14.1
+        ],
+        "yaw": -0.9909141944010833,
+        "pitch": -0.045976574904178516
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "proxy",
+        "status": "proxy",
+        "activeLod": null,
+        "desiredLod": null,
+        "distanceM": 24.47059459841546,
+        "proxyVisible": true,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 197,
+      "triangles": 264086
+    },
+    {
+      "filename": "reflection-production.jpg",
+      "pose": {
+        "position": [
+          -20,
+          3.2,
+          14.1
+        ],
+        "yaw": -0.9909141944010833,
+        "pitch": -0.045976574904178516
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 24.47059459841546,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 195,
+      "triangles": 297842
+    },
+    {
+      "filename": "cargo-approaching.jpg",
+      "pose": {
+        "position": [
+          -15.5,
+          3.6,
+          17.4
+        ],
+        "yaw": -0.7277114778367313,
+        "pitch": -0.04717006775720361
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 23.302574965011914,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 208,
+      "triangles": 301546
+    },
+    {
+      "filename": "cargo-entering.jpg",
+      "pose": {
+        "position": [
+          -15.5,
+          3.6,
+          17.4
+        ],
+        "yaw": -0.7277114778367313,
+        "pitch": -0.04717006775720361
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 23.302574965011914,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 11,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 208,
+      "triangles": 301546
+    },
+    {
+      "filename": "cargo-under-arch.jpg",
+      "pose": {
+        "position": [
+          -15.5,
+          3.6,
+          17.4
+        ],
+        "yaw": -0.7277114778367313,
+        "pitch": -0.04717006775720361
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 23.302574965011914,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 15.2,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 208,
+      "triangles": 300622
+    },
+    {
+      "filename": "cargo-leaving.jpg",
+      "pose": {
+        "position": [
+          19.2,
+          3.3,
+          16.2
+        ],
+        "yaw": 0.9253228339715661,
+        "pitch": 0.009861594060075581
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 25.121305698549985,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 27.8,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 181,
+      "triangles": 297898
+    },
+    {
+      "filename": "lod0-matched.jpg",
+      "pose": {
+        "position": [
+          -36,
+          7,
+          25
+        ],
+        "yaw": -0.9638086627484886,
+        "pitch": -0.0910112109801668
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 43.82921400162225,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 197,
+      "triangles": 313080
+    },
+    {
+      "filename": "lod1-matched.jpg",
+      "pose": {
+        "position": [
+          -36,
+          7,
+          25
+        ],
+        "yaw": -0.9638086627484886,
+        "pitch": -0.0910112109801668
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod1",
+        "status": "ready",
+        "activeLod": 1,
+        "desiredLod": 1,
+        "distanceM": 43.82921400162225,
+        "proxyVisible": false,
+        "loadedLods": [
+          0,
+          1
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          },
+          {
+            "level": 1,
+            "status": "ready",
+            "elapsedMs": 16.200000002980232,
+            "transferBytes": 1168216,
+            "encodedBytes": 1167916
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 197,
+      "triangles": 286630
+    },
+    {
+      "filename": "lod2-matched.jpg",
+      "pose": {
+        "position": [
+          -36,
+          7,
+          25
+        ],
+        "yaw": -0.9638086627484886,
+        "pitch": -0.0910112109801668
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod2",
+        "status": "ready",
+        "activeLod": 2,
+        "desiredLod": 2,
+        "distanceM": 43.82921400162225,
+        "proxyVisible": false,
+        "loadedLods": [
+          0,
+          1,
+          2
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 20.099999994039536,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          },
+          {
+            "level": 1,
+            "status": "ready",
+            "elapsedMs": 16.200000002980232,
+            "transferBytes": 1168216,
+            "encodedBytes": 1167916
+          },
+          {
+            "level": 2,
+            "status": "ready",
+            "elapsedMs": 16.5,
+            "transferBytes": 664764,
+            "encodedBytes": 664464
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 197,
+      "triangles": 277162
+    },
+    {
+      "filename": "low-water-a.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1382,
+        777
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 67.29999999701977,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "a",
+      "draws": 121,
+      "triangles": 189788
+    },
+    {
+      "filename": "clean-view.jpg",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 97.79999999701977,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 195,
+      "triangles": 309566
+    },
+    {
+      "filename": "question-q01.jpg",
+      "pose": {
+        "position": [
+          -21.073999999999998,
+          4.1796003841461085,
+          18.5
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0
+      },
+      "fov": 62,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 28.042173168283515,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 97.79999999701977,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 182,
+      "triangles": 306312
+    },
+    {
+      "filename": "paving-before-materials.jpg",
+      "pose": {
+        "position": [
+          0,
+          4.5,
+          17.9
+        ],
+        "yaw": 0,
+        "pitch": -0.8176450458327023
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 17.9,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 116.20000000298023,
+            "transferBytes": 3261672,
+            "encodedBytes": 3261372
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 122,
+      "triangles": 266840
+    },
+    {
+      "filename": "railing-before-materials.jpg",
+      "pose": {
+        "position": [
+          -5.5,
+          6.05,
+          12.3
+        ],
+        "yaw": -0.6000502134017534,
+        "pitch": -0.3913668627093856
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 13.473678042761746,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 116.20000000298023,
+            "transferBytes": 3261672,
+            "encodedBytes": 3261372
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 192,
+      "triangles": 297058
+    },
+    {
+      "filename": "intrados-before-materials.jpg",
+      "pose": {
+        "position": [
+          -10,
+          1.05,
+          1.5
+        ],
+        "yaw": -1.4219063791853994,
+        "pitch": 0.3199137429123118
+      },
+      "fov": 50,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "bridge": {
+        "mode": "lod0",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 10.111874208078342,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 116.20000000298023,
+            "transferBytes": 3261672,
+            "encodedBytes": 3261372
+          }
+        ]
+      },
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "draws": 198,
+      "triangles": 294242
+    }
+  ]
+}

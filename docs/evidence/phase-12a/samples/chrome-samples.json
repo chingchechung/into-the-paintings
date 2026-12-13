@@ -1,0 +1,3034 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "headless": true,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "os": "10.0.26300",
+  "device": {
+    "vendorId": 32902,
+    "deviceId": 18048,
+    "subSysId": 2257850435,
+    "revision": 12,
+    "vendorString": "",
+    "deviceString": "Intel(R) UHD Graphics 770",
+    "driverVendor": "Intel",
+    "driverVersion": "30.0.101.1002"
+  },
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "galleryFrames": [
+    {
+      "filename": "m1-overview.jpg",
+      "family": "masonry",
+      "sample": "m1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -15.800000000000002,
+        6.599999999999999,
+        11.500000000000002
+      ],
+      "target": [
+        0,
+        4.8,
+        0
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 87.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 8634,
+        "geometries": 3,
+        "textures": 8
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "m1-close.jpg",
+      "family": "masonry",
+      "sample": "m1",
+      "view": "close",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.3,
+        5.6,
+        5.5
+      ],
+      "target": [
+        -4.3,
+        5.31,
+        -0.10000000000000002
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 87.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 8634,
+        "geometries": 3,
+        "textures": 8
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "m1-intrados.jpg",
+      "family": "masonry",
+      "sample": "m1",
+      "view": "intrados",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -2.8999999999999995,
+        2.8999999999999995,
+        4.5
+      ],
+      "target": [
+        1.1,
+        4.85,
+        -0.5
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 87.79999999701977,
+      "frame": {
+        "draws": 4,
+        "triangles": 6250,
+        "geometries": 3,
+        "textures": 8
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "m2-overview.jpg",
+      "family": "masonry",
+      "sample": "m2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -15.800000000000002,
+        6.599999999999999,
+        11.500000000000002
+      ],
+      "target": [
+        0,
+        4.8,
+        0
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 38.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 9290,
+        "geometries": 5,
+        "textures": 14
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "m2-close.jpg",
+      "family": "masonry",
+      "sample": "m2",
+      "view": "close",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.3,
+        5.6,
+        5.5
+      ],
+      "target": [
+        -4.3,
+        5.31,
+        -0.10000000000000002
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 38.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 9290,
+        "geometries": 5,
+        "textures": 14
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "m2-intrados.jpg",
+      "family": "masonry",
+      "sample": "m2",
+      "view": "intrados",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -2.8999999999999995,
+        2.8999999999999995,
+        4.5
+      ],
+      "target": [
+        1.1,
+        4.85,
+        -0.5
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 38.79999999701977,
+      "frame": {
+        "draws": 4,
+        "triangles": 6638,
+        "geometries": 5,
+        "textures": 14
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "p1-overview.jpg",
+      "family": "paving",
+      "sample": "p1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -5.400000000000001,
+        9.2,
+        19.7
+      ],
+      "target": [
+        0,
+        2.9999999999999996,
+        14.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 58.70000000298023,
+      "frame": {
+        "draws": 7,
+        "triangles": 2442,
+        "geometries": 8,
+        "textures": 17
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "p1-walking.jpg",
+      "family": "paving",
+      "sample": "p1",
+      "view": "walking",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        0.15,
+        3.01552239980993,
+        18.7
+      ],
+      "target": [
+        0,
+        3.0512676671713757,
+        12.5
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 58.70000000298023,
+      "frame": {
+        "draws": 7,
+        "triangles": 2442,
+        "geometries": 8,
+        "textures": 17
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "p2-overview.jpg",
+      "family": "paving",
+      "sample": "p2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -5.400000000000001,
+        9.2,
+        19.7
+      ],
+      "target": [
+        0,
+        2.9999999999999996,
+        14.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 28.700000002980232,
+      "frame": {
+        "draws": 7,
+        "triangles": 4570,
+        "geometries": 9,
+        "textures": 20
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "p2-walking.jpg",
+      "family": "paving",
+      "sample": "p2",
+      "view": "walking",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        0.15,
+        3.01552239980993,
+        18.7
+      ],
+      "target": [
+        0,
+        3.0512676671713757,
+        12.5
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 28.700000002980232,
+      "frame": {
+        "draws": 7,
+        "triangles": 4570,
+        "geometries": 9,
+        "textures": 20
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r1-overview.jpg",
+      "family": "railing",
+      "sample": "r1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.8,
+        5.2,
+        14.5
+      ],
+      "target": [
+        -4.22,
+        3.6000000000000005,
+        13
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 20.700000002980232,
+      "frame": {
+        "draws": 5,
+        "triangles": 1470,
+        "geometries": 11,
+        "textures": 23
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r1-walking.jpg",
+      "family": "railing",
+      "sample": "r1",
+      "view": "walking",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -2.35,
+        3.699546563351337,
+        15.5
+      ],
+      "target": [
+        -4.22,
+        4,
+        11.4
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 20.700000002980232,
+      "frame": {
+        "draws": 8,
+        "triangles": 1124,
+        "geometries": 16,
+        "textures": 23
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r1-river.jpg",
+      "family": "railing",
+      "sample": "r1",
+      "view": "river",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -7.900000000000002,
+        3.6000000000000005,
+        9
+      ],
+      "target": [
+        -4.220000000000001,
+        3.8000000000000003,
+        13.2
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 20.700000002980232,
+      "frame": {
+        "draws": 4,
+        "triangles": 762,
+        "geometries": 16,
+        "textures": 23
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r1-market.jpg",
+      "family": "railing",
+      "sample": "r1",
+      "view": "market",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.899999999999999,
+        6.3,
+        16.3
+      ],
+      "target": [
+        -3.6999999999999997,
+        3.9,
+        12.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 20.700000002980232,
+      "frame": {
+        "draws": 10,
+        "triangles": 1858,
+        "geometries": 16,
+        "textures": 23
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r2-overview.jpg",
+      "family": "railing",
+      "sample": "r2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.8,
+        5.2,
+        14.5
+      ],
+      "target": [
+        -4.22,
+        3.6000000000000005,
+        13
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 19.400000005960464,
+      "frame": {
+        "draws": 5,
+        "triangles": 2878,
+        "geometries": 17,
+        "textures": 26
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r2-walking.jpg",
+      "family": "railing",
+      "sample": "r2",
+      "view": "walking",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -2.35,
+        3.699546563351337,
+        15.5
+      ],
+      "target": [
+        -4.22,
+        4,
+        11.4
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 19.400000005960464,
+      "frame": {
+        "draws": 8,
+        "triangles": 1828,
+        "geometries": 17,
+        "textures": 26
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r2-river.jpg",
+      "family": "railing",
+      "sample": "r2",
+      "view": "river",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -7.900000000000002,
+        3.6000000000000005,
+        9
+      ],
+      "target": [
+        -4.220000000000001,
+        3.8000000000000003,
+        13.2
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 19.400000005960464,
+      "frame": {
+        "draws": 4,
+        "triangles": 1466,
+        "geometries": 17,
+        "textures": 26
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "r2-market.jpg",
+      "family": "railing",
+      "sample": "r2",
+      "view": "market",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.899999999999999,
+        6.3,
+        16.3
+      ],
+      "target": [
+        -3.6999999999999997,
+        3.9,
+        12.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 19.400000005960464,
+      "frame": {
+        "draws": 10,
+        "triangles": 3266,
+        "geometries": 17,
+        "textures": 26
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "approach-overview.jpg",
+      "family": "approach",
+      "sample": "approach",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -10.2,
+        5.8999999999999995,
+        25.2
+      ],
+      "target": [
+        0,
+        1,
+        20.2
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 12,
+      "loadMs": 44.5,
+      "frame": {
+        "draws": 15,
+        "triangles": 5106,
+        "geometries": 24,
+        "textures": 38
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "approach-close.jpg",
+      "family": "approach",
+      "sample": "approach",
+      "view": "close",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -7.25,
+        2.4999999999999996,
+        24
+      ],
+      "target": [
+        -3.85,
+        1.4000000000000001,
+        19.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 12,
+      "loadMs": 44.5,
+      "frame": {
+        "draws": 15,
+        "triangles": 5106,
+        "geometries": 24,
+        "textures": 38
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    },
+    {
+      "filename": "approach-walking.jpg",
+      "family": "approach",
+      "sample": "approach",
+      "view": "walking",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        0,
+        2.8599999999999994,
+        23
+      ],
+      "target": [
+        0,
+        1.6,
+        17.4
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 12,
+      "loadMs": 44.5,
+      "frame": {
+        "draws": 10,
+        "triangles": 4902,
+        "geometries": 24,
+        "textures": 38
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false
+    }
+  ],
+  "canonicalFrames": [
+    {
+      "filename": "context-baseline-1250x1000.jpg",
+      "variant": "baseline",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1250,
+        1000
+      ],
+      "support": "near-bank",
+      "drawCalls": 195,
+      "triangles": 267374,
+      "allocations": {
+        "geometries": 108,
+        "textures": 1
+      }
+    },
+    {
+      "filename": "context-m1-1250x1000.jpg",
+      "variant": "m1",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1250,
+        1000
+      ],
+      "support": "near-bank",
+      "drawCalls": 207,
+      "triangles": 282486,
+      "allocations": {
+        "geometries": 110,
+        "textures": 8
+      }
+    },
+    {
+      "filename": "context-m2-1250x1000.jpg",
+      "variant": "m2",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1250,
+        1000
+      ],
+      "support": "near-bank",
+      "drawCalls": 207,
+      "triangles": 283142,
+      "allocations": {
+        "geometries": 110,
+        "textures": 8
+      }
+    },
+    {
+      "filename": "context-baseline-1920x1080.jpg",
+      "variant": "baseline",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "support": "near-bank",
+      "drawCalls": 197,
+      "triangles": 275810,
+      "allocations": {
+        "geometries": 110,
+        "textures": 1
+      }
+    },
+    {
+      "filename": "context-m1-1920x1080.jpg",
+      "variant": "m1",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "support": "near-bank",
+      "drawCalls": 209,
+      "triangles": 290922,
+      "allocations": {
+        "geometries": 112,
+        "textures": 8
+      }
+    },
+    {
+      "filename": "context-m2-1920x1080.jpg",
+      "variant": "m2",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "config": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "support": "near-bank",
+      "drawCalls": 209,
+      "triangles": 291578,
+      "allocations": {
+        "geometries": 112,
+        "textures": 8
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "family": "masonry",
+      "sample": "m1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -15.800000000000002,
+        6.599999999999999,
+        11.500000000000002
+      ],
+      "target": [
+        0,
+        4.8,
+        0
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 87.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 8634,
+        "geometries": 3,
+        "textures": 8
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2503.6000000000004,
+      "callbackSamples": 122,
+      "callbackP50Ms": 20.100000000000136,
+      "callbackP95Ms": 24.90000000000009,
+      "submitP50Ms": 0.9000000059604645,
+      "reflectedDrawsP50": 2,
+      "gpuMedianMs": 2.915312,
+      "gpuSamples": 122,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 2.936354,
+      "gpuP99Ms": 2.950989
+    },
+    {
+      "family": "masonry",
+      "sample": "m2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -15.800000000000002,
+        6.599999999999999,
+        11.500000000000002
+      ],
+      "target": [
+        0,
+        4.8,
+        0
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 6,
+      "loadMs": 38.79999999701977,
+      "frame": {
+        "draws": 5,
+        "triangles": 9290,
+        "geometries": 5,
+        "textures": 14
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2511,
+      "callbackSamples": 112,
+      "callbackP50Ms": 22.5,
+      "callbackP95Ms": 25.59999999999991,
+      "submitP50Ms": 1.2000000029802322,
+      "reflectedDrawsP50": 2,
+      "gpuMedianMs": 2.966457,
+      "gpuSamples": 112,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 2.984062,
+      "gpuP99Ms": 2.995468
+    },
+    {
+      "family": "paving",
+      "sample": "p1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -5.400000000000001,
+        9.2,
+        19.7
+      ],
+      "target": [
+        0,
+        2.9999999999999996,
+        14.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 58.70000000298023,
+      "frame": {
+        "draws": 7,
+        "triangles": 2442,
+        "geometries": 8,
+        "textures": 17
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2512.6000000000004,
+      "callbackSamples": 116,
+      "callbackP50Ms": 21.899999999999636,
+      "callbackP95Ms": 24.800000000000182,
+      "submitP50Ms": 0.9000000059604645,
+      "reflectedDrawsP50": 3,
+      "gpuMedianMs": 4.865364,
+      "gpuSamples": 116,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 4.883489,
+      "gpuP99Ms": 4.941562
+    },
+    {
+      "family": "paving",
+      "sample": "p2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -5.400000000000001,
+        9.2,
+        19.7
+      ],
+      "target": [
+        0,
+        2.9999999999999996,
+        14.8
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 28.700000002980232,
+      "frame": {
+        "draws": 7,
+        "triangles": 4570,
+        "geometries": 9,
+        "textures": 20
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2517.5,
+      "callbackSamples": 116,
+      "callbackP50Ms": 21.600000000000364,
+      "callbackP95Ms": 25.099999999998545,
+      "submitP50Ms": 0.9000000059604645,
+      "reflectedDrawsP50": 3,
+      "gpuMedianMs": 4.992083,
+      "gpuSamples": 116,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 5.022031,
+      "gpuP99Ms": 5.033125
+    },
+    {
+      "family": "railing",
+      "sample": "r1",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.8,
+        5.2,
+        14.5
+      ],
+      "target": [
+        -4.22,
+        3.6000000000000005,
+        13
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 20.700000002980232,
+      "frame": {
+        "draws": 5,
+        "triangles": 1470,
+        "geometries": 16,
+        "textures": 23
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2518,
+      "callbackSamples": 113,
+      "callbackP50Ms": 22.5,
+      "callbackP95Ms": 25.100000000000364,
+      "submitP50Ms": 0.9000000059604645,
+      "reflectedDrawsP50": 2,
+      "gpuMedianMs": 3.085104,
+      "gpuSamples": 113,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 3.102864,
+      "gpuP99Ms": 3.139322
+    },
+    {
+      "family": "railing",
+      "sample": "r2",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -9.8,
+        5.2,
+        14.5
+      ],
+      "target": [
+        -4.22,
+        3.6000000000000005,
+        13
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 3,
+      "loadMs": 19.400000005960464,
+      "frame": {
+        "draws": 5,
+        "triangles": 2878,
+        "geometries": 17,
+        "textures": 26
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2504.300000000001,
+      "callbackSamples": 116,
+      "callbackP50Ms": 21.700000000000728,
+      "callbackP95Ms": 25.30000000000291,
+      "submitP50Ms": 0.7000000029802322,
+      "reflectedDrawsP50": 2,
+      "gpuMedianMs": 3.143489,
+      "gpuSamples": 116,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 3.170885,
+      "gpuP99Ms": 3.180468
+    },
+    {
+      "family": "approach",
+      "sample": "approach",
+      "view": "overview",
+      "quality": "review",
+      "backend": "WebGL 2",
+      "lens": 45,
+      "position": [
+        -10.2,
+        5.8999999999999995,
+        25.2
+      ],
+      "target": [
+        0,
+        1,
+        20.2
+      ],
+      "buffer": [
+        1613,
+        807
+      ],
+      "imageMaps": 12,
+      "loadMs": 44.5,
+      "frame": {
+        "draws": 15,
+        "triangles": 5106,
+        "geometries": 24,
+        "textures": 38
+      },
+      "river": {
+        "mode": "b",
+        "actualMode": "b",
+        "reflectionPasses": 1,
+        "reflectionUpdated": true,
+        "reflectionReason": null,
+        "reflectionTarget": [
+          640,
+          320
+        ],
+        "reflectionBytes": 1638400,
+        "boats": [
+          {
+            "id": "cargo",
+            "x": -8.839999999999975,
+            "y": 0.017635226421769252,
+            "z": 3.15,
+            "yaw": 0,
+            "roll": -0.016226705807394385,
+            "pitch": 0.011973858948636892,
+            "headingX": 1,
+            "headingZ": 0,
+            "speed": 0.96
+          },
+          {
+            "id": "skiff",
+            "x": 27,
+            "y": 0.011415739953866515,
+            "z": -9,
+            "yaw": 0.19,
+            "roll": -0.0017680116229051327,
+            "pitch": 0.001617907505591825,
+            "headingX": 0.9820042351172703,
+            "headingZ": -0.18885889497650057,
+            "speed": 0
+          }
+        ],
+        "clearance": {
+          "arch": 0.6112279547961998,
+          "cargoBank": 1.534121287407265,
+          "skiffBank": 1.4762242313481355,
+          "vessels": 0.32262423134813556,
+          "endBank": 34.53412128740727,
+          "turnOuterX": 75.46587871259274,
+          "bridgeCrossingOuterZ": 6.1536,
+          "bridgeCrossingTopY": 3.4605999999999995,
+          "cargoEnvelope": {
+            "halfLength": 7.48,
+            "halfWidth": 2.61,
+            "top": 3.03,
+            "bottom": -0.53
+          },
+          "skiffEnvelope": {
+            "halfLength": 3.55,
+            "halfWidth": 1.58,
+            "top": 2.23,
+            "bottom": -0.42
+          }
+        }
+      },
+      "contextLost": false,
+      "durationMs": 2516,
+      "callbackSamples": 115,
+      "callbackP50Ms": 22.100000000002183,
+      "callbackP95Ms": 25.100000000002183,
+      "submitP50Ms": 1.0999999940395355,
+      "reflectedDrawsP50": 7,
+      "gpuMedianMs": 5.303072,
+      "gpuSamples": 115,
+      "gpuDisjoint": false,
+      "gpuP95Ms": 5.33651,
+      "gpuP99Ms": 5.34677
+    }
+  ],
+  "contextualTiming": [
+    {
+      "variant": "baseline",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "durationMs": 3009.2000000000003,
+      "p50Ms": 20.299999999999955,
+      "p95Ms": 24,
+      "cpuSubmitMedianMs": 2.7999999970197678,
+      "gpuMedianMs": 10.223333,
+      "gpuSamples": 144,
+      "gpuDisjoint": false,
+      "drawCalls": 197,
+      "triangles": 275810,
+      "reflectionPasses": 146,
+      "reflectionDraws": 75,
+      "reflectionTriangles": 95912
+    },
+    {
+      "variant": "m1",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "durationMs": 3017.2,
+      "p50Ms": 19.40000000000009,
+      "p95Ms": 23.799999999999955,
+      "cpuSubmitMedianMs": 2.6000000089406967,
+      "gpuMedianMs": 10.953645,
+      "gpuSamples": 149,
+      "gpuDisjoint": false,
+      "drawCalls": 209,
+      "triangles": 290922,
+      "reflectionPasses": 151,
+      "reflectionDraws": 81,
+      "reflectionTriangles": 103468
+    },
+    {
+      "variant": "m2",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "durationMs": 3008.8,
+      "p50Ms": 20,
+      "p95Ms": 24.799999999999727,
+      "cpuSubmitMedianMs": 3.699999988079071,
+      "gpuMedianMs": 10.552916,
+      "gpuSamples": 146,
+      "gpuDisjoint": false,
+      "drawCalls": 209,
+      "triangles": 291578,
+      "reflectionPasses": 148,
+      "reflectionDraws": 81,
+      "reflectionTriangles": 103796
+    }
+  ],
+  "ordinary": [
+    {
+      "painting": "starry-night",
+      "resources": [
+        "/review/phase-12a/assets/vegetation/foreground-cypress.glb",
+        "/review/phase-12a/assets/models/church.glb",
+        "/review/phase-12a/assets/models/west-branch-house.glb",
+        "/review/phase-12a/assets/models/east-branch-house.glb",
+        "/review/phase-12a/assets/models/first-cross-house.glb",
+        "/review/phase-12a/assets/models/second-cross-house.glb"
+      ]
+    },
+    {
+      "painting": "qingming-riverside",
+      "resources": []
+    }
+  ],
+  "galleryLow": {
+    "family": "approach",
+    "sample": "approach",
+    "view": "overview",
+    "quality": "low",
+    "backend": "WebGL 2",
+    "lens": 45,
+    "position": [
+      -10.2,
+      5.8999999999999995,
+      25.2
+    ],
+    "target": [
+      0,
+      1,
+      20.2
+    ],
+    "buffer": [
+      1161,
+      581
+    ],
+    "imageMaps": 12,
+    "loadMs": 44.5,
+    "frame": {
+      "draws": 8,
+      "triangles": 2554,
+      "geometries": 24,
+      "textures": 37
+    },
+    "river": {
+      "mode": "b",
+      "actualMode": "a",
+      "reflectionPasses": 0,
+      "reflectionUpdated": false,
+      "reflectionReason": "low-quality",
+      "reflectionTarget": null,
+      "reflectionBytes": 0,
+      "boats": [
+        {
+          "id": "cargo",
+          "x": -8.839999999999975,
+          "y": 0.017635226421769252,
+          "z": 3.15,
+          "yaw": 0,
+          "roll": -0.016226705807394385,
+          "pitch": 0.011973858948636892,
+          "headingX": 1,
+          "headingZ": 0,
+          "speed": 0.96
+        },
+        {
+          "id": "skiff",
+          "x": 27,
+          "y": 0.011415739953866515,
+          "z": -9,
+          "yaw": 0.19,
+          "roll": -0.0017680116229051327,
+          "pitch": 0.001617907505591825,
+          "headingX": 0.9820042351172703,
+          "headingZ": -0.18885889497650057,
+          "speed": 0
+        }
+      ],
+      "clearance": {
+        "arch": 0.6112279547961998,
+        "cargoBank": 1.534121287407265,
+        "skiffBank": 1.4762242313481355,
+        "vessels": 0.32262423134813556,
+        "endBank": 34.53412128740727,
+        "turnOuterX": 75.46587871259274,
+        "bridgeCrossingOuterZ": 6.1536,
+        "bridgeCrossingTopY": 3.4605999999999995,
+        "cargoEnvelope": {
+          "halfLength": 7.48,
+          "halfWidth": 2.61,
+          "top": 3.03,
+          "bottom": -0.53
+        },
+        "skiffEnvelope": {
+          "halfLength": 3.55,
+          "halfWidth": 1.58,
+          "top": 2.23,
+          "bottom": -0.42
+        }
+      }
+    },
+    "contextLost": false
+  },
+  "errors": []
+}

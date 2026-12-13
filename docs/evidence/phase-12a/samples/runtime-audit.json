@@ -1,0 +1,34 @@
+{
+  "baselineArchive": ".review-output/phase-11c/refinement/zip/into-the-paintings-phase-11c-refinement-verification-web.zip",
+  "baselineBytes": 4938702,
+  "baselineSHA256": "1b57ab2af4c36e574bcf288cd9fab98b46f9874447df16647c25597970b001ed",
+  "baselineFiles": 109,
+  "candidateFiles": 109,
+  "integrityError": null,
+  "missing": [],
+  "added": [],
+  "differentBytes": [],
+  "lineEndingsOnly": [],
+  "manifest": {
+    "schemaVersion": 1,
+    "units": []
+  },
+  "assignmentFiles": [
+    "assignments/manifest.json"
+  ],
+  "researchOriginalHashesVerified": 22,
+  "otherExistingArchivesVerified": {
+    "v1.0.0": {
+      "sha256": "151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499",
+      "bytes": 4867108
+    },
+    "Phase 11B": {
+      "sha256": "ebb250b750b5084b3ce928c2caf90a3f3e8421f1c7ee35728fa261eb574b8d9a",
+      "bytes": 4936160
+    },
+    "Phase 11C": {
+      "sha256": "c1374a3084b2e515bac5d8f10bc20c90badfb054f5f67f52503aecee258c6aac",
+      "bytes": 4938713
+    }
+  }
+}

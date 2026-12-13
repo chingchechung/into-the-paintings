@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { mkdir, writeFile } from 'node:fs/promises';
+import { dirname } from 'node:path';
+import { Group } from 'three';
+import { archMeshClearance, bridgeDimensions, createRainbowBridge, deckHeight } from '../../src/worlds/qingming-riverside/bridge-prototype.js';
+
+const output = process.argv[2];
+assert(output, 'Supply an ignored output path for the accepted bridge profile.');
+const { group } = createRainbowBridge(() => ({ group: new Group(), footprints: [] }));
+const body = group.getObjectByName('Rainbow Bridge deck and soffit');
+assert(body, 'The accepted bridge body must be available.');
+const positions = body.geometry.getAttribute('position');
+const zValues = new Set();
+for (let i = 0; i < positions.count; i += 1) zValues.add(positions.getZ(i));
+const stations = [...zValues].sort((a, b) => a - b).map((z) => ({ z, deck: deckHeight(z), soffit: archMeshClearance(z) }));
+assert.equal(stations[0].z, -21);
+assert.equal(stations.at(-1).z, 21);
+assert(stations.some(({ z, deck }) => z === 0 && deck === 6.45));
+await mkdir(dirname(output), { recursive: true });
+await writeFile(output, JSON.stringify({ bridgeDimensions, stationSource: 'Triangulated production bridge body and exported profile functions', stations }, null, 2) + '\n');

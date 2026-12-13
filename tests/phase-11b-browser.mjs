@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -25,6 +25,12 @@ assert(Number.isFinite(sampleMs) && sampleMs >= 500);
 const viewport = { width: 1920, height: 1080 };
 const mount = '/course/digital-electronics/into-the-paintings/';
 const query = '?painting=qingming-riverside&review=1&environment-motion=off';
+const bridgeFile = 'assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb';
+const bridgeAsset = /\/assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/;
+const hasProductionBridge = await stat(join(options.root, bridgeFile)).then((file) => file.isFile(), (error) => {
+  if (error.code !== 'ENOENT') throw error;
+  return false;
+});
 const site = await serveSite({ port: 0, root: options.root, mount, quiet: true });
 const get = (page, id) => page.locator('#' + id);
 const state = (page) => page.evaluate(() => window.__skyReview.state());
@@ -57,7 +63,16 @@ async function openReview(page, url = site.url + query) {
   assert((await page.goto(url)).ok());
   await ready(page);
   await page.waitForFunction(() => window.__skyReview.state().river.reflectionPasses === 1);
+  if (hasProductionBridge && url.startsWith(site.url)) {
+    await page.locator('#stage[data-bridge-state="ready"][data-bridge-lod="0"]').waitFor();
+  }
   return state(page);
+}
+
+function verifyQingmingAssets(paths) {
+  assert(!paths.some((path) => path.endsWith('/starry-night.js')
+    || path.includes('/samples/') || (path.includes('/assets/') && !bridgeAsset.test(path))));
+  if (hasProductionBridge) assert(paths.some((path) => path.endsWith('/' + bridgeFile)));
 }
 
 async function setQuality(page, value) {
@@ -536,7 +551,7 @@ async function phase11cSession(page, canonical) {
   const continuous = await timing;
   const seconds = (performance.now() - started) / 1000;
   const transfer = [...await page.evaluate(() => performance.getEntriesByType('resource').map(({ name }) => new URL(name).pathname))];
-  assert(!transfer.some((path) => path.endsWith('/starry-night.js') || path.includes('/assets/')));
+  verifyQingmingAssets(transfer);
 
   const switches = [];
   for (const painting of ['starry-night', 'qingming-riverside', 'starry-night', 'qingming-riverside']) {
@@ -633,7 +648,7 @@ try {
         ({ path: new URL(name).pathname, transferSize, encodedBodySize })) }));
       assert([...requested].some((path) => path.endsWith('/handscroll-layout.js')));
       if (options.mode !== 'session') {
-        assert(![...requested].some((path) => path.endsWith('/starry-night.js') || path.includes('/assets/')));
+        verifyQingmingAssets([...requested]);
       }
       assert.deepEqual(errors, []);
       report.errors = errors;

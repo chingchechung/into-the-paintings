@@ -1,0 +1,66 @@
+[
+  {
+    "assetId": "rainbow-bridge",
+    "lod": 0,
+    "blender": "4.5.17 LTS",
+    "sourceObjects": 1068,
+    "materials": [
+      "stone_body",
+      "stone_arch_trim",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "editable": "blender/rainbow-bridge.blend",
+    "blendBytes": 792153,
+    "blendSha256": "a797fc67b797a508c8606c169842d68e450144691a1e0f679589cd9de1fceece",
+    "render": "captures/blender-overview.jpg",
+    "glb": "glb/rainbow-bridge.glb",
+    "bytes": 2594612,
+    "sha256": "05b64a1aab367c56c544075d9bdfc86de3893e279aeab5a92725795c6413ce9e"
+  },
+  {
+    "assetId": "rainbow-bridge-lod1",
+    "lod": 1,
+    "blender": "4.5.17 LTS",
+    "sourceObjects": 427,
+    "materials": [
+      "stone_body",
+      "stone_arch_trim",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "glb": "glb/rainbow-bridge-lod1.glb",
+    "bytes": 1167916,
+    "sha256": "a916ae704e77423d131694d6ff78910c26c5aee2faf2b34c68782bf1f9e5c9ed"
+  },
+  {
+    "assetId": "rainbow-bridge-lod2",
+    "lod": 2,
+    "blender": "4.5.17 LTS",
+    "sourceObjects": 148,
+    "materials": [
+      "stone_body",
+      "stone_arch_trim",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "glb": "glb/rainbow-bridge-lod2.glb",
+    "bytes": 664464,
+    "sha256": "4864818b382dc28eedab34db973a4a84f824beeb287cc8268670575b9b1cdb67"
+  },
+  {
+    "assetId": "rainbow-bridge",
+    "lod": 0,
+    "blender": "4.5.17 LTS",
+    "sourceObjects": 1068,
+    "materials": [
+      "stone_body",
+      "stone_arch_trim",
+      "stone_paving",
+      "timber_rail"
+    ],
+    "glb": "glb/rainbow-bridge-before-materials.glb",
+    "bytes": 3261372,
+    "sha256": "7214c4ef27cad45cef5fdb95c850a0802c4a84330e33d05d4d1c41e4c7d57220"
+  }
+]

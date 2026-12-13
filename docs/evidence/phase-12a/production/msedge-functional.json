@@ -1,0 +1,372 @@
+{
+  "channel": "msedge",
+  "version": "159.0.4402.55",
+  "mode": "functional",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "headless": true,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "osRelease": "10.0.26300",
+  "isolation": [
+    {
+      "painting": "starry-night",
+      "runs": [
+        {
+          "pass": "cold",
+          "paths": [
+            "/course/paintings/assets/models/church.glb",
+            "/course/paintings/assets/models/west-branch-house.glb",
+            "/course/paintings/assets/models/east-branch-house.glb",
+            "/course/paintings/assets/models/first-cross-house.glb",
+            "/course/paintings/assets/models/second-cross-house.glb",
+            "/course/paintings/assets/vegetation/foreground-cypress.glb"
+          ]
+        },
+        {
+          "pass": "repeat",
+          "paths": [
+            "/course/paintings/assets/vegetation/foreground-cypress.glb",
+            "/course/paintings/assets/models/church.glb",
+            "/course/paintings/assets/models/west-branch-house.glb",
+            "/course/paintings/assets/models/east-branch-house.glb",
+            "/course/paintings/assets/models/first-cross-house.glb",
+            "/course/paintings/assets/models/second-cross-house.glb"
+          ]
+        }
+      ]
+    },
+    {
+      "painting": "qingming-riverside",
+      "runs": [
+        {
+          "pass": "cold",
+          "paths": [
+            "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+          ]
+        },
+        {
+          "pass": "repeat",
+          "paths": [
+            "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+          ]
+        }
+      ]
+    }
+  ],
+  "fallback": [
+    {
+      "kind": "delayed",
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": [
+          {
+            "level": 0,
+            "status": "loading"
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "ready",
+        "activeLod": 0,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": false,
+        "loadedLods": [
+          0
+        ],
+        "assets": [
+          {
+            "level": 0,
+            "status": "ready",
+            "elapsedMs": 119.20000000298023,
+            "transferBytes": 2594912,
+            "encodedBytes": 2594612
+          }
+        ]
+      },
+      "loads": 1
+    },
+    {
+      "kind": "missing",
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": [
+          {
+            "level": 0,
+            "status": "loading"
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": [
+          {
+            "level": 0,
+            "status": "fallback",
+            "elapsedMs": 77.29999999701977,
+            "transferBytes": null,
+            "encodedBytes": null,
+            "reason": "HTTP 404"
+          }
+        ]
+      },
+      "loads": 1
+    },
+    {
+      "kind": "invalid",
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": [
+          {
+            "level": 0,
+            "status": "loading"
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 32.53183056638529,
+        "proxyVisible": true,
+        "loadedLods": [],
+        "assets": [
+          {
+            "level": 0,
+            "status": "fallback",
+            "elapsedMs": 79.70000000298023,
+            "transferBytes": 312,
+            "encodedBytes": 12,
+            "reason": "Unexpected token 'i', \"invalid glTF\" is not valid JSON"
+          }
+        ]
+      },
+      "loads": 1
+    },
+    {
+      "kind": "navigation",
+      "loads": 2,
+      "staleCompletion": false
+    }
+  ],
+  "stability": {
+    "repeats": [
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 133,
+          "textures": 8
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 133,
+          "textures": 8
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 133,
+          "textures": 8
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 133,
+          "textures": 8
+        }
+      }
+    ],
+    "paintingSwitches": 4,
+    "reviewModesChecked": 5,
+    "maxima": {
+      "geometries": 133,
+      "textures": 8
+    },
+    "durationMs": 43244.7986
+  }
+}

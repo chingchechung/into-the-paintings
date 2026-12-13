@@ -1,0 +1,1373 @@
+{
+  "baseCommit": "d2867d99f5e07375fedde4f991516e18ca9ef236",
+  "commands": [
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-12a/production/site",
+      "exitCode": 0,
+      "result": "113 files"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "result": "126/126"
+    },
+    {
+      "command": "$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-12a/production/site'; npm.cmd run test:geography",
+      "exitCode": 0,
+      "result": "4/4"
+    },
+    {
+      "command": "node scripts/architecture/verify-rainbow-bridge-production.mjs .review-output/phase-12a/production-final .review-output/phase-4-validator/package/index.js",
+      "exitCode": 0,
+      "result": "Three complete GLBs passed"
+    },
+    {
+      "command": "node tests/phase-12a-production.mjs --root .review-output/phase-12a/production-final/extracted --output .review-output/phase-12a/production-final/browser --mode evidence --browser chrome --materialBaseline .review-output/phase-12a/production-final/glb/rainbow-bridge-before-materials.glb",
+      "exitCode": 0,
+      "result": "37 Chrome images"
+    },
+    {
+      "command": "node tests/phase-12a-production.mjs --root .review-output/phase-12a/production-final/extracted --output .review-output/phase-12a/production-final/browser --mode functional",
+      "exitCode": 0,
+      "result": "Final extracted ZIP. Both browsers passed four continuous rounds and five actual review control modes."
+    },
+    {
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-12a/production/site --output .review-output/phase-12a/production/regression/traversal-final --traversals 4 --current-anchors",
+      "exitCode": 0,
+      "result": "Four actual keyboard crossings per browser, both paces and directions, seven boundaries and four view restores"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root .review-output/phase-12a/production/site --output .review-output/phase-12a/production/regression/handscroll --mode walk --direction both --browser chrome",
+      "exitCode": 0,
+      "result": "Full handscroll in both directions"
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-12a/production/site --output .review-output/phase-12a/production/regression/multiworld",
+      "exitCode": 0,
+      "result": "Chrome and Edge"
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-12a/production/regression/starry --baseline-archive .review-output/phase-11c/refinement/zip/into-the-paintings-phase-11c-refinement-verification-web.zip --baseline-sha256 1b57ab2af4c36e574bcf288cd9fab98b46f9874447df16647c25597970b001ed",
+      "exitCode": 0,
+      "result": "14 matched Starry Night visual pairs per browser"
+    },
+    {
+      "command": "node tests/phase-6-review.mjs --root .review-output/phase-12a/production/site --output .review-output/phase-12a/production/regression/education",
+      "exitCode": 0,
+      "result": "Student workflow and existing rendering paths in Chrome and Edge"
+    },
+    {
+      "command": "node tests/phase-6-refinement.mjs --root .review-output/phase-12a/production/site --output .review-output/phase-12a/production/regression/education-refinement",
+      "exitCode": 0,
+      "result": "Form gates, marker appearance, delayed replacement and renderer fallbacks in Chrome and Edge"
+    },
+    {
+      "command": "node scripts/architecture/package-rainbow-bridge-verification.mjs .review-output/phase-12a/production-final/zip",
+      "exitCode": 0,
+      "result": "Separate validated ZIP"
+    },
+    {
+      "command": "node scripts/architecture/package-rainbow-bridge-verification.mjs .review-output/phase-12a/production-final/zip-repeat",
+      "exitCode": 0,
+      "result": "Independent ZIP bytes matched"
+    },
+    {
+      "command": "node tests/phase-12a-production.mjs --root .review-output/phase-12a/production-final/extracted --output .review-output/phase-12a/production-final/browser --mode measure --seconds 30",
+      "exitCode": 0,
+      "result": "Two 30 s proxy and LOD0 trials and one 10 s trial per lower LOD in each browser"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "multiworld": {
+        "urlCases": 11,
+        "historyScenarios": 8,
+        "actualBackForwardRestorations": 16,
+        "stressSwitches": 20,
+        "artworkTabs": 3
+      },
+      "bridgeCrossings": [
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 3.8,
+          "distanceMetres": 71.89600000000004,
+          "activeSeconds": 18.92000000000001,
+          "wallSeconds": 20.2011,
+          "maxRisePerFrameMetres": 0.05486384550740775,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              -25.902339999999985
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 3.8,
+          "distanceMetres": 49.532620000000016,
+          "activeSeconds": 13.034900000000016,
+          "wallSeconds": 13.0164,
+          "maxRisePerFrameMetres": 0.055150035765758165,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              -25.902339999999985
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              23.630280000000003
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.43724000000009,
+          "activeSeconds": 8.673199999999994,
+          "wallSeconds": 8.637699999999997,
+          "maxRisePerFrameMetres": 0.08229576826110341,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              23.630280000000003
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              -25.806959999999997
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.39848000000003,
+          "activeSeconds": 8.666400000000005,
+          "wallSeconds": 8.646400000000002,
+          "maxRisePerFrameMetres": 0.08250267447215842,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              -25.806959999999997
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.006339999999981902,
+              2.86,
+              23.59152000000004
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        }
+      ],
+      "bridgeBoundaries": [
+        {
+          "id": "near-west-quay",
+          "position": [
+            -10.543598043185442,
+            2.86,
+            13.3289511125643
+          ],
+          "boundary": 13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-east-quay",
+          "position": [
+            10.482737362528699,
+            2.86,
+            -13.353537215346172
+          ],
+          "boundary": -13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "near-approach",
+          "position": [
+            3.8068399999999842,
+            2.8695379372753655,
+            20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "bridge-deck",
+          "position": [
+            2.220004165942019,
+            8.093530421516766,
+            -0.6442306032700864
+          ],
+          "rejection": "stall-post"
+        },
+        {
+          "id": "far-approach",
+          "position": [
+            -3.789360000000017,
+            2.8695379372753655,
+            -20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "near-dock",
+          "entered": [
+            17.4,
+            2.86,
+            10.149260000000018
+          ],
+          "stopped": [
+            17.4,
+            2.86,
+            9.687845000000014
+          ],
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-dock",
+          "entered": [
+            -18.9,
+            2.86,
+            -10.16902
+          ],
+          "stopped": [
+            -18.9,
+            2.86,
+            -9.645759999999981
+          ],
+          "rejection": "edge-clearance"
+        }
+      ],
+      "bridgeRestores": [
+        {
+          "from": "near-bank",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "near-approach",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "bridge-deck",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        }
+      ],
+      "starryNightPairs": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        }
+      },
+      "assignmentDialogs": {
+        "publishedFixtures": 2,
+        "demos": 2,
+        "formOrderCounts": [
+          3,
+          4
+        ],
+        "preservation": true
+      },
+      "assetIsolationAndStability": "chrome-functional.json"
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "multiworld": {
+        "urlCases": 11,
+        "historyScenarios": 8,
+        "actualBackForwardRestorations": 16,
+        "stressSwitches": 20,
+        "artworkTabs": 3
+      },
+      "bridgeCrossings": [
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 3.8,
+          "distanceMetres": 71.68205999999981,
+          "activeSeconds": 18.8637,
+          "wallSeconds": 19.247,
+          "maxRisePerFrameMetres": 0.0552125621785029,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              -25.71613999999997
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 3.8,
+          "distanceMetres": 49.217219999999855,
+          "activeSeconds": 12.951900000000036,
+          "wallSeconds": 12.933,
+          "maxRisePerFrameMetres": 0.0815288102734879,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              -25.71613999999997
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              23.501079999999963
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "near-bank",
+          "to": "far-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.25939999999996,
+          "activeSeconds": 8.642,
+          "wallSeconds": 8.6055,
+          "maxRisePerFrameMetres": 0.1250191843981523,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "near-bank",
+            "near-approach",
+            "bridge-deck",
+            "far-approach",
+            "far-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              23.501079999999963
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              -25.758320000000033
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pace": 5.7,
+          "distanceMetres": 49.33007999999997,
+          "activeSeconds": 8.6544,
+          "wallSeconds": 8.636400000000002,
+          "maxRisePerFrameMetres": 0.08430843650662245,
+          "maxDiscontinuityBeyondGradeMetres": 0,
+          "transitions": [
+            "far-bank",
+            "far-approach",
+            "bridge-deck",
+            "near-approach",
+            "near-bank"
+          ],
+          "rejectedSteps": 0,
+          "start": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              -25.758320000000033
+            ],
+            "yaw": 0,
+            "pitch": 0
+          },
+          "end": {
+            "position": [
+              -0.034079999999988994,
+              2.86,
+              23.571759999999944
+            ],
+            "yaw": 0,
+            "pitch": 0
+          }
+        }
+      ],
+      "bridgeBoundaries": [
+        {
+          "id": "near-west-quay",
+          "position": [
+            -10.525863805113266,
+            2.86,
+            13.325323654776836
+          ],
+          "boundary": 13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-east-quay",
+          "position": [
+            10.52787905943962,
+            2.86,
+            -13.347088401501772
+          ],
+          "boundary": -13.32,
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "near-approach",
+          "position": [
+            3.776440000000012,
+            2.8695379372753655,
+            20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "bridge-deck",
+          "position": [
+            2.1788929776838444,
+            8.093597396767336,
+            -0.641610772645784
+          ],
+          "rejection": "stall-post"
+        },
+        {
+          "id": "far-approach",
+          "position": [
+            -3.7711200000000065,
+            2.8695379372753655,
+            -20.45
+          ],
+          "rejection": "bridge-side-railing"
+        },
+        {
+          "id": "near-dock",
+          "entered": [
+            17.4,
+            2.86,
+            10.19752
+          ],
+          "stopped": [
+            17.4,
+            2.86,
+            9.684520000000003
+          ],
+          "rejection": "edge-clearance"
+        },
+        {
+          "id": "far-dock",
+          "entered": [
+            -18.9,
+            2.86,
+            -10.008659999999985
+          ],
+          "stopped": [
+            -18.9,
+            2.86,
+            -9.697439999999993
+          ],
+          "rejection": "edge-clearance"
+        }
+      ],
+      "bridgeRestores": [
+        {
+          "from": "near-bank",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "near-approach",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "bridge-deck",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        },
+        {
+          "from": "far-bank",
+          "to": "near-bank",
+          "pose": {
+            "position": [
+              -22.6,
+              4.521078860522236,
+              23.4
+            ],
+            "yaw": -0.8032534085370009,
+            "pitch": -0.06841714989587996
+          },
+          "preservedPassed": [
+            "Q01"
+          ]
+        }
+      ],
+      "starryNightPairs": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 4,
+          "above8": 4,
+          "maximum": 16,
+          "meanChannelDifference": 2.025462962962963e-05
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        }
+      },
+      "assignmentDialogs": {
+        "publishedFixtures": 2,
+        "demos": 2,
+        "formOrderCounts": [
+          3,
+          4
+        ],
+        "preservation": true
+      },
+      "assetIsolationAndStability": "msedge-functional.json"
+    }
+  },
+  "fullHandscrollInChrome": [
+    {
+      "direction": "forward",
+      "speed": 3.8,
+      "distance": 839.1528600000108,
+      "activeSeconds": 220.82969999999975,
+      "elapsedSeconds": 221.574,
+      "frameCount": 8048,
+      "regions": [
+        "R1",
+        "R2a",
+        "R2b",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "supports": [
+        "rural-bank",
+        "rural-crossing",
+        "near-bank",
+        "near-approach",
+        "bridge-deck",
+        "far-approach",
+        "far-bank",
+        "gate-crossing",
+        "city-bank",
+        "timber-far-ramp",
+        "timber-deck",
+        "timber-near-ramp",
+        "near-bank",
+        "waterfront-crossing",
+        "garden-bank",
+        "garden-ramp",
+        "garden-terrace"
+      ],
+      "transitions": [
+        {
+          "frame": 0,
+          "distance": 0.11856000000000222,
+          "x": -256.88144,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "rural-bank"
+        },
+        {
+          "frame": 323,
+          "distance": 39.069319999999834,
+          "x": -217.93068000000017,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "rural-crossing"
+        },
+        {
+          "frame": 370,
+          "distance": 45.006819999999806,
+          "x": -211.9931800000002,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 2153,
+          "distance": 260.20690000000116,
+          "x": -0.18659915928466736,
+          "y": 1.2012936740203575,
+          "z": 20.91187545572259,
+          "supportId": "near-approach"
+        },
+        {
+          "frame": 2218,
+          "distance": 268.1622000000016,
+          "x": -0.15354688826548615,
+          "y": 2.8820464479075514,
+          "z": 12.95664411795614,
+          "supportId": "bridge-deck"
+        },
+        {
+          "frame": 2425,
+          "distance": 294.16902000000124,
+          "x": -0.04549509097474185,
+          "y": 2.8480048309535806,
+          "z": -13.04995141705192,
+          "supportId": "far-approach"
+        },
+        {
+          "frame": 2492,
+          "distance": 302.1247000000015,
+          "x": -0.012441241151117376,
+          "y": 1.2,
+          "z": -21.00556275153862,
+          "supportId": "far-bank"
+        },
+        {
+          "frame": 3299,
+          "distance": 397.9569000000031,
+          "x": 93.09712235942801,
+          "y": 1.2,
+          "z": -23.999999702949474,
+          "supportId": "gate-crossing"
+        },
+        {
+          "frame": 3349,
+          "distance": 403.89364000000376,
+          "x": 99.03386235942808,
+          "y": 1.2,
+          "z": -23.99999998997022,
+          "supportId": "city-bank"
+        },
+        {
+          "frame": 5233,
+          "distance": 627.7371999999973,
+          "x": 319.802019505107,
+          "y": 1.2300341202824225,
+          "z": -20.911010013978007,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "frame": 5300,
+          "distance": 635.6924999999974,
+          "x": 319.83708838748925,
+          "y": 3.9000000000000004,
+          "z": -12.955787310402165,
+          "supportId": "timber-deck"
+        },
+        {
+          "frame": 5627,
+          "distance": 661.6886799999959,
+          "x": 319.95168582301017,
+          "y": 3.8864527156445465,
+          "z": 13.040140101793938,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "frame": 5743,
+          "distance": 669.6986999999954,
+          "x": 319.98699592435855,
+          "y": 1.2,
+          "z": 21.050082273691572,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 6110,
+          "distance": 696.4035799999941,
+          "x": 344.0114607237485,
+          "y": 1.2,
+          "z": 23.87379896601166,
+          "supportId": "waterfront-crossing"
+        },
+        {
+          "frame": 6164,
+          "distance": 700.4121999999942,
+          "x": 348.02002032079844,
+          "y": 1.2,
+          "z": 23.895804903834513,
+          "supportId": "garden-bank"
+        },
+        {
+          "frame": 7722,
+          "distance": 816.3954200000123,
+          "x": 464.00295833082134,
+          "y": 1.2005259254793499,
+          "z": 23.99999999894973,
+          "supportId": "garden-ramp"
+        },
+        {
+          "frame": 7853,
+          "distance": 825.4572800000121,
+          "x": 473.06481833082125,
+          "y": 2.8,
+          "z": 23.99999999996818,
+          "supportId": "garden-terrace"
+        }
+      ],
+      "gradeResidual": 0,
+      "start": {
+        "position": [
+          -257,
+          2.86,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          486.7603983308211,
+          4.46,
+          23.999999999999957
+        ],
+        "yaw": -1.570796326795081,
+        "pitch": -0.03
+      },
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ],
+      "rejectedSubsteps": 0,
+      "restored": {
+        "support": "garden-terrace",
+        "pose": {
+          "position": [
+            486.7603983308211,
+            4.46,
+            23.999999999999957
+          ],
+          "yaw": -1.570796326795081,
+          "pitch": -0.03
+        },
+        "retained": [
+          "Q02",
+          "Q03",
+          "Q05"
+        ]
+      }
+    },
+    {
+      "direction": "reverse",
+      "speed": 5.699999999999999,
+      "distance": 839.0388600000149,
+      "activeSeconds": 147.1998000000002,
+      "elapsedSeconds": 147.18189999999998,
+      "frameCount": 7679,
+      "regions": [
+        "R5",
+        "R4",
+        "R3",
+        "R2b",
+        "R2a",
+        "R1"
+      ],
+      "supports": [
+        "garden-terrace",
+        "garden-ramp",
+        "garden-bank",
+        "waterfront-crossing",
+        "near-bank",
+        "timber-near-ramp",
+        "timber-deck",
+        "timber-far-ramp",
+        "city-bank",
+        "gate-crossing",
+        "far-bank",
+        "far-approach",
+        "bridge-deck",
+        "near-approach",
+        "near-bank",
+        "rural-crossing",
+        "rural-bank"
+      ],
+      "transitions": [
+        {
+          "frame": 0,
+          "distance": 0.10203000000001339,
+          "x": 486.89797,
+          "y": 2.8,
+          "z": 24,
+          "supportId": "garden-terrace"
+        },
+        {
+          "frame": 134,
+          "distance": 14.004900000000362,
+          "x": 472.99509999999964,
+          "y": 2.7991288888888244,
+          "z": 24,
+          "supportId": "garden-ramp"
+        },
+        {
+          "frame": 221,
+          "distance": 23.100390000000857,
+          "x": 463.89960999999914,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "garden-bank"
+        },
+        {
+          "frame": 1324,
+          "distance": 139.06347000000517,
+          "x": 347.93652999999483,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "waterfront-crossing"
+        },
+        {
+          "frame": 1363,
+          "distance": 143.1013500000056,
+          "x": 343.8986499999944,
+          "y": 1.2,
+          "z": 24,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 1619,
+          "distance": 169.75968000000648,
+          "x": 320.2448734162223,
+          "y": 1.2070723905840581,
+          "z": 20.979044768639827,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "frame": 1696,
+          "distance": 177.76989000000646,
+          "x": 320.2012651441954,
+          "y": 3.9000000000000004,
+          "z": 12.96895347311083,
+          "supportId": "timber-deck"
+        },
+        {
+          "frame": 1944,
+          "distance": 203.7544800000067,
+          "x": 320.0598028018558,
+          "y": 3.894852633107887,
+          "z": -13.015251457458113,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "frame": 2020,
+          "distance": 211.84677000000642,
+          "x": 320.01574767925086,
+          "y": 1.2,
+          "z": -21.10742153663154,
+          "supportId": "city-bank"
+        },
+        {
+          "frame": 4152,
+          "distance": 435.53643000000187,
+          "x": 98.91879110121334,
+          "y": 1.2,
+          "z": -23.99999999999998,
+          "supportId": "gate-crossing"
+        },
+        {
+          "frame": 4209,
+          "distance": 441.5049000000017,
+          "x": 92.9503211012132,
+          "y": 1.2,
+          "z": -23.999999999999993,
+          "supportId": "far-bank"
+        },
+        {
+          "frame": 4987,
+          "distance": 537.2660400000032,
+          "x": 0.24050118769276713,
+          "y": 1.2009937824935906,
+          "z": -20.932303943667094,
+          "supportId": "far-approach"
+        },
+        {
+          "frame": 5042,
+          "distance": 545.2899300000029,
+          "x": 0.19755374759112948,
+          "y": 2.899876785956544,
+          "z": -12.908528881423372,
+          "supportId": "bridge-deck"
+        },
+        {
+          "frame": 5255,
+          "distance": 571.2180900000047,
+          "x": 0.058774664310360554,
+          "y": 2.859049218028304,
+          "z": 13.019259712123468,
+          "supportId": "near-approach"
+        },
+        {
+          "frame": 5329,
+          "distance": 579.2140500000053,
+          "x": 0.015976718033043638,
+          "y": 1.2,
+          "z": 21.015105174449108,
+          "supportId": "near-bank"
+        },
+        {
+          "frame": 7283,
+          "distance": 794.3896200000158,
+          "x": -212.11171354150443,
+          "y": 1.2,
+          "z": 23.999999999998845,
+          "supportId": "rural-crossing"
+        },
+        {
+          "frame": 7336,
+          "distance": 800.3860200000158,
+          "x": -218.10811354150437,
+          "y": 1.2,
+          "z": 23.99999999999923,
+          "supportId": "rural-bank"
+        }
+      ],
+      "gradeResidual": 0,
+      "start": {
+        "position": [
+          487,
+          4.46,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          -256.7609535415033,
+          2.86,
+          23.999999999999993
+        ],
+        "yaw": 1.570796326794928,
+        "pitch": -0.03
+      },
+      "passedQuestions": [
+        "Q02",
+        "Q03",
+        "Q05"
+      ],
+      "rejectedSubsteps": 0,
+      "restored": {
+        "support": "rural-bank",
+        "pose": {
+          "position": [
+            -256.7609535415033,
+            2.86,
+            23.999999999999993
+          ],
+          "yaw": 1.570796326794928,
+          "pitch": -0.03
+        },
+        "retained": [
+          "Q02",
+          "Q03",
+          "Q05"
+        ]
+      }
+    }
+  ],
+  "localProtectedEvidence": {
+    "verifiedOriginalArtworkHashes": 22,
+    "archived11CAndReleaseMatchPreviousHashes": true
+  },
+  "developmentRetests": [
+    "Full exported-mesh rays detected excess recess near a springing in an early lower LOD. Widening the continuous backing resolved it. All final LODs passed.",
+    "The archived Phase 11A keyboard route originally used its historical Q03/Q04 and disallowed all models. Its current-anchor mode uses the existing regional Q01 and accepts only the authorized bridge GLBs.",
+    "Initial new resource attribution excluded the existing Starry Night cypress. The separate per-world checks now include its exact legitimate path. Both final browsers passed.",
+    "Final Blender proof exposed coincident fascia and upper ashlar on the A1 terminals. The ashlar was inset 3 mm. Fresh GLB export, clearance, package, visual and browser runtime checks covered the correction. Only the LOD0 archive payload changed."
+  ],
+  "limits": [
+    "Desktop headless local runs. Actual external Google Forms submission and school deployment were outside this phase."
+  ]
+}

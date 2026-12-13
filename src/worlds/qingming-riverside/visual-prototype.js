@@ -8,6 +8,7 @@ import { PLAYER } from '../../player-config.js';
 import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewport.js';
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
+import { bridgeModes, createBridgeAsset } from './bridge-asset.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
 import { createProxyBatch } from './greybox-parts.js';
 import { createHandscrollCells } from './handscroll-cells.js';
@@ -161,6 +162,14 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   const resize = createFrameSizer(renderer, camera, stage, $('viewport'));
   const bufferSize = new Vector2();
   const review = params.get('review') === '1';
+  const bridgeAsset = createBridgeAsset(bridge, {
+    lifecycle,
+    initialMode: review ? params.get('bridge') : 'auto',
+    onChange({ status, activeLod }) {
+      stage.dataset.bridgeState = status;
+      stage.dataset.bridgeLod = activeLod ?? '';
+    },
+  });
   const assetReady = performance.now() - started;
   let composition = params.get('frame') === 'painting';
   let quality = params.get('quality') === 'low' ? 'low' : 'review';
@@ -257,6 +266,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       learning: learning.state(), markers: markers.state(), audio: { enabled: false, playing: false, status: 'unsupported' },
       drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
+      bridge: bridgeAsset.state(),
       river: river.state(), population: population.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
@@ -277,7 +287,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
         lastCallback: null, callbacks: [], movementDeltas: [], hiddenCallbacks: 0, skipped: 0, visibility: [],
         longTasks, observer, collectLongTasks, memoryStart: performance.memory?.usedJSHeapSize ?? null,
         intervals: [], submit: [], actors: [], draws: [], triangles: [], reflection: [],
-        reflectionDraws: [], reflectionTriangles: [], walkingTimes: [], supportTimes: [], resolve };
+        reflectionDraws: [], reflectionTriangles: [], mainDraws: [], mainTriangles: [], walkingTimes: [], supportTimes: [], resolve };
     });
   }
 
@@ -303,6 +313,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
         hiddenCallbacks: probe.hiddenCallbacks, visibility: probe.visibility, overMs,
         cpuSubmit: summarizeTiming(probe.submit), actorUpdate: summarizeTiming(probe.actors),
         movementUpdate: summarizeTiming(probe.walkingTimes), supportResolution: summarizeTiming(probe.supportTimes),
+        mainDrawsMedian: percentile(probe.mainDraws, .5),
+        mainTrianglesMedian: percentile(probe.mainTriangles, .5),
         reflectionDrawsMedian: percentile(probe.reflectionDraws, .5),
         reflectionTrianglesMedian: percentile(probe.reflectionTriangles, .5),
         longTasks: probe.observer ? probe.longTasks : null,
@@ -363,6 +375,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
     if (bridge.group.visible) {
+      bridgeAsset.update(camera.position);
       architecture.update(time);
       bridge.update(time);
     }
@@ -392,6 +405,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       probe.actors.push(actorElapsed);
       probe.draws.push(renderer.info.render.calls);
       probe.triangles.push(renderer.info.render.triangles);
+      probe.mainDraws.push(renderer.info.render.calls - probe.reflectionDraws.at(-1));
+      probe.mainTriangles.push(renderer.info.render.triangles - probe.reflectionTriangles.at(-1));
       probe.reflection.push(river.state().reflectionPasses);
       if (now - probe.first >= probe.durationMs) finishMeasurement(probe, now);
     }
@@ -457,6 +472,20 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       reviewFields.set(key, select);
       panel.append(label, select);
     }
+    const bridgeLabel = document.createElement('label');
+    bridgeLabel.htmlFor = 'qingming-bridge';
+    bridgeLabel.textContent = 'Rainbow Bridge';
+    const bridgeSelect = document.createElement('select');
+    bridgeSelect.id = bridgeLabel.htmlFor;
+    const bridgeLabels = ['Procedural proxy', 'Production bridge · Automatic LOD', 'Force LOD0', 'Force LOD1', 'Force LOD2'];
+    bridgeSelect.append(...bridgeModes.map((mode, index) => new Option(bridgeLabels[index], mode)));
+    bridgeSelect.value = bridgeAsset.state().mode;
+    const setBridgeMode = (mode) => {
+      bridgeAsset.setMode(mode);
+      bridgeSelect.value = bridgeAsset.state().mode;
+    };
+    bridgeSelect.addEventListener('change', () => setBridgeMode(bridgeSelect.value));
+    panel.append(bridgeLabel, bridgeSelect);
     const timeLabel = document.createElement('label');
     timeLabel.htmlFor = 'qingming-time';
     timeLabel.textContent = 'Fixed time (seconds)';
@@ -489,6 +518,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     panel.hidden = false;
     window.__skyReview = {
       state: readState, setPrototype, setTime, setEnvironmentMotion, measure, canStand: walkingSurface.canStand,
+      setBridgeMode,
       setPose: (pose) => setPlayerPose(pose, false), setGroundedPose: (pose) => setPlayerPose(pose, true),
       setReflectionAvailable: river.setReflectionAvailable,
       walk: navigation.walk, orient: navigation.orient, stepCamera,

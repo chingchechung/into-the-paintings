@@ -1,0 +1,592 @@
+{
+  "baseSHA": "4409a71325ce93ef72e148a60d6d21551e25e552",
+  "commands": [
+    {
+      "command": "npm.cmd ci --cache .npm-cache --no-audit --no-fund",
+      "exitCode": 0,
+      "result": "Pinned Three.js r187 and Playwright from the lockfile"
+    },
+    {
+      "command": "npm.cmd run build -- --output .review-output/phase-12a/runtime",
+      "exitCode": 0,
+      "result": "109 files, byte-identical to the accepted Phase 11C refinement archive"
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "result": "122 passed, including support transitions, both bridge directions, geometric clearance, animated cargo, skiff, rigging and oars"
+    },
+    {
+      "command": "$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-12a/runtime'; npm.cmd run test:geography",
+      "exitCode": 0,
+      "result": "4 passed"
+    },
+    {
+      "command": "node scripts/architecture/rainbow-bridge-sample-profile.mjs .review-output/phase-12a/samples/bridge-profile.json",
+      "exitCode": 0,
+      "result": "Accepted triangulated deck, soffit and bridge dimensions"
+    },
+    {
+      "command": "blender.exe --background --factory-startup --threads 6 --python-exit-code 1 --python blender/worlds/qingming-riverside/scripts/rainbow_bridge_samples.py -- .review-output/phase-12a/samples/bridge-profile.json .review-output/phase-12a/samples-final --renders",
+      "exitCode": 0,
+      "result": "7 editable files, GLBs and Cycles renders"
+    },
+    {
+      "command": "node scripts/architecture/verify-rainbow-bridge-samples.mjs .review-output/phase-12a/samples-final",
+      "exitCode": 0,
+      "result": "7 passed"
+    },
+    {
+      "command": "node scripts/architecture/build-rainbow-bridge-review.mjs .review-output/phase-12a/runtime .review-output/phase-12a/samples-final .review-output/phase-12a/gallery",
+      "exitCode": 0,
+      "result": "Built gallery and standalone context copy"
+    },
+    {
+      "command": "node tests/phase-12a-samples.mjs --root .review-output/phase-12a/gallery --output .review-output/phase-12a/gallery-evidence",
+      "exitCode": 0,
+      "result": "Passed in Chrome and Edge"
+    },
+    {
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-12a/runtime --output .review-output/phase-12a/regression/multiworld",
+      "exitCode": 0,
+      "result": "Passed in Chrome and Edge"
+    },
+    {
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-12a/regression/starry --baseline-archive .review-output/phase-11c/refinement/zip/into-the-paintings-phase-11c-refinement-verification-web.zip --baseline-sha256 1b57ab2af4c36e574bcf288cd9fab98b46f9874447df16647c25597970b001ed --baseline-label \"Accepted Phase 11C refinement\" --candidate-label \"Phase 12A.1 unchanged runtime\"",
+      "exitCode": 0,
+      "result": "14 image pairs passed per browser"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root .review-output/phase-12a/runtime --output .review-output/phase-12a/regression/qingming --mode smoke --browser chrome",
+      "exitCode": 0,
+      "result": "Qingming crossings, restoration, motion and water modes passed"
+    },
+    {
+      "command": "node tests/phase-11b-browser.mjs --root .review-output/phase-12a/runtime --output .review-output/phase-12a/regression/qingming --mode smoke --browser msedge",
+      "exitCode": 0,
+      "result": "Qingming crossings, restoration, motion and water modes passed"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "gallery": {
+        "views": 21,
+        "canonicalFrames": 6,
+        "decodedMapsPerSample": {
+          "m1": 6,
+          "m2": 6,
+          "p1": 3,
+          "p2": 3,
+          "r1": 3,
+          "r2": 3,
+          "approach": 12
+        },
+        "ordinaryRequests": [
+          {
+            "painting": "starry-night",
+            "resources": [
+              "/review/phase-12a/assets/vegetation/foreground-cypress.glb",
+              "/review/phase-12a/assets/models/church.glb",
+              "/review/phase-12a/assets/models/west-branch-house.glb",
+              "/review/phase-12a/assets/models/east-branch-house.glb",
+              "/review/phase-12a/assets/models/first-cross-house.glb",
+              "/review/phase-12a/assets/models/second-cross-house.glb"
+            ]
+          },
+          {
+            "painting": "qingming-riverside",
+            "resources": []
+          }
+        ],
+        "fallback": "a"
+      },
+      "multiworld": {
+        "urlCases": 11,
+        "historyScenarios": 8,
+        "paintingRestorations": 16,
+        "stressSwitches": 20,
+        "artworkTabs": 3
+      },
+      "qingmingSmoke": {
+        "render": {
+          "low": "a",
+          "fallback": "a",
+          "restored": "b",
+          "motionCanAdvanceAndPause": true,
+          "prototype": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          }
+        },
+        "crossings": [
+          {
+            "from": [
+              -221,
+              24,
+              "rural-bank"
+            ],
+            "to": [
+              -209.20214000000033,
+              2.86,
+              24
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              0,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              0,
+              2.86,
+              -23.78423999999998
+            ],
+            "endSupport": "far-bank"
+          },
+          {
+            "from": [
+              103,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              118.80952000000033,
+              2.86,
+              -24
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              320,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              23.728380000000016
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              320,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              -23.798490000000026
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              462,
+              24,
+              "garden-bank"
+            ],
+            "to": [
+              486.79785000000254,
+              4.46,
+              24
+            ],
+            "endSupport": "garden-terrace"
+          }
+        ],
+        "originalViewRestores": 6,
+        "contextLost": false
+      },
+      "starryNightVisual": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 2,
+          "above8": 1,
+          "maximum": 10,
+          "meanChannelDifference": 6.430041152263374e-06
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 12,
+          "above8": 1,
+          "maximum": 9,
+          "meanChannelDifference": 1.6075102880658438e-05
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 5,
+          "above8": 0,
+          "maximum": 6,
+          "meanChannelDifference": 9.96656378600823e-06
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 5,
+          "above8": 0,
+          "maximum": 6,
+          "meanChannelDifference": 9.96656378600823e-06
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 5,
+          "above8": 0,
+          "maximum": 6,
+          "meanChannelDifference": 9.96656378600823e-06
+        }
+      }
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "gallery": {
+        "views": 21,
+        "canonicalFrames": 6,
+        "decodedMapsPerSample": {
+          "m1": 6,
+          "m2": 6,
+          "p1": 3,
+          "p2": 3,
+          "r1": 3,
+          "r2": 3,
+          "approach": 12
+        },
+        "ordinaryRequests": [
+          {
+            "painting": "starry-night",
+            "resources": []
+          },
+          {
+            "painting": "qingming-riverside",
+            "resources": [
+              "/review/phase-12a/assets/vegetation/foreground-cypress.glb",
+              "/review/phase-12a/assets/models/church.glb",
+              "/review/phase-12a/assets/models/west-branch-house.glb",
+              "/review/phase-12a/assets/models/east-branch-house.glb",
+              "/review/phase-12a/assets/models/first-cross-house.glb",
+              "/review/phase-12a/assets/models/second-cross-house.glb"
+            ]
+          }
+        ],
+        "fallback": "a"
+      },
+      "multiworld": {
+        "urlCases": 11,
+        "historyScenarios": 8,
+        "paintingRestorations": 16,
+        "stressSwitches": 20,
+        "artworkTabs": 3
+      },
+      "qingmingSmoke": {
+        "render": {
+          "low": "a",
+          "fallback": "a",
+          "restored": "b",
+          "motionCanAdvanceAndPause": true,
+          "prototype": {
+            "camera": "c2-refined",
+            "fov": 50,
+            "style": "l2",
+            "water": "b",
+            "population": "medium",
+            "technique": "batched",
+            "time": 6,
+            "motion": false
+          }
+        },
+        "crossings": [
+          {
+            "from": [
+              -221,
+              24,
+              "rural-bank"
+            ],
+            "to": [
+              -209.2420400000005,
+              2.86,
+              24
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              0,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              0,
+              2.86,
+              -23.744909999999955
+            ],
+            "endSupport": "far-bank"
+          },
+          {
+            "from": [
+              103,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              118.75537,
+              2.86,
+              -24
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              320,
+              -24,
+              "city-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              23.718690000000013
+            ],
+            "endSupport": "near-bank"
+          },
+          {
+            "from": [
+              320,
+              24,
+              "near-bank"
+            ],
+            "to": [
+              320,
+              2.86,
+              -23.756880000000002
+            ],
+            "endSupport": "city-bank"
+          },
+          {
+            "from": [
+              462,
+              24,
+              "garden-bank"
+            ],
+            "to": [
+              486.76878000000283,
+              4.46,
+              24
+            ],
+            "endSupport": "garden-terrace"
+          }
+        ],
+        "originalViewRestores": 6,
+        "contextLost": false
+      },
+      "starryNightVisual": {
+        "painting-1250": {
+          "width": 1250,
+          "height": 1000,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "painting-1920": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "downhill": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "village-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "left-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "right-road": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "first-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "second-cross-street": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "zenith": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "church-entrance-low": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-pending": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "q01-completed": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        },
+        "clean-view": {
+          "width": 1920,
+          "height": 1080,
+          "changed": 0,
+          "above8": 0,
+          "maximum": 0,
+          "meanChannelDifference": 0
+        }
+      }
+    }
+  },
+  "reviewFixes": [
+    "Changed context links to an explicit nested index.html after the local static server returned HTTP 404 for the directory URL.",
+    "Triangulated export-only n-gons and exported tangents to resolve Khronos missing-tangent warnings. The final validator output is clean.",
+    "The browser test excludes the optional root favicon HTTP 404 from console checks. It still requires all application requests and modules to succeed."
+  ],
+  "limits": [
+    "All browser checks used headless desktop Chrome and Edge against the local static server.",
+    "External Form URLs were exercised with synthetic fixtures. Actual Google Forms submission and production TLS were outside scope.",
+    "The 15-minute performance run and full replacement clearance were outside the sample gate."
+  ]
+}
