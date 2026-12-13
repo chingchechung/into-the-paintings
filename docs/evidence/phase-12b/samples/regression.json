@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-13 Asia/Taipei",
+  "base": "f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24",
+  "directBuild": {
+    "identicalFiles": 112,
+    "onlyDifference": "193 CRLF expansions in bridge-asset.js"
+  },
+  "verifiedBuild": {
+    "identicalFiles": 113,
+    "zipReceipt": "baseline.json",
+    "unitPassed": 126,
+    "geographyPassed": 4
+  },
+  "browsers": {
+    "chrome": {
+      "version": "159.0.8154.58",
+      "headless": true,
+      "verifiedMultiworld": {
+        "cases": 11,
+        "history": 8,
+        "paintingRestorations": 16,
+        "switches": 20,
+        "artworkTabs": 3,
+        "controls": {
+          "starry-night": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          },
+          "qingming-riverside": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          }
+        },
+        "errors": [],
+        "sampleRequests": 0
+      },
+      "verifiedBridge": {
+        "isolation": [
+          {
+            "painting": "starry-night",
+            "runs": [
+              {
+                "pass": "cold",
+                "paths": [
+                  "/course/paintings/assets/vegetation/foreground-cypress.glb",
+                  "/course/paintings/assets/models/church.glb",
+                  "/course/paintings/assets/models/west-branch-house.glb",
+                  "/course/paintings/assets/models/east-branch-house.glb",
+                  "/course/paintings/assets/models/first-cross-house.glb",
+                  "/course/paintings/assets/models/second-cross-house.glb"
+                ]
+              },
+              {
+                "pass": "repeat",
+                "paths": [
+                  "/course/paintings/assets/models/church.glb",
+                  "/course/paintings/assets/models/west-branch-house.glb",
+                  "/course/paintings/assets/models/east-branch-house.glb",
+                  "/course/paintings/assets/models/first-cross-house.glb",
+                  "/course/paintings/assets/models/second-cross-house.glb",
+                  "/course/paintings/assets/vegetation/foreground-cypress.glb"
+                ]
+              }
+            ]
+          },
+          {
+            "painting": "qingming-riverside",
+            "runs": [
+              {
+                "pass": "cold",
+                "paths": [
+                  "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+                ]
+              },
+              {
+                "pass": "repeat",
+                "paths": [
+                  "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+                ]
+              }
+            ]
+          }
+        ],
+        "fallbackCases": [
+          "delayed",
+          "missing",
+          "invalid",
+          "navigation"
+        ],
+        "repeats": 4,
+        "switches": 4,
+        "modes": 5
+      },
+      "directEducation": {
+        "workflow": "pass",
+        "video": "intercepted tab with controlled visibility",
+        "form": "intercepted tab with controlled visibility",
+        "experimental": [
+          "Native WebGPU",
+          "WebGL 2 (TSL)"
+        ],
+        "painting": [
+          {
+            "viewport": {
+              "width": 1250,
+              "height": 1000
+            },
+            "pixels": {
+              "width": 1250,
+              "height": 1000,
+              "any": 0,
+              "aboveTwo": 0,
+              "maximum": 0
+            },
+            "hashes": {
+              "baseline": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+              "assigned": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c"
+            }
+          },
+          {
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "pixels": {
+              "width": 1920,
+              "height": 1080,
+              "any": 8,
+              "aboveTwo": 6,
+              "maximum": 6
+            },
+            "hashes": {
+              "baseline": "9eb4833a2d98fc48e419c96cf9f80c7c11d2b64c32888e2b9f714c35d0930f28",
+              "assigned": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9"
+            }
+          }
+        ]
+      },
+      "verifiedEducation": {
+        "workflow": "completed",
+        "paintingComparisons": "within tolerance in paired runs",
+        "experimental": "timeout at startup (12000 ms)",
+        "fullSuite": "incomplete",
+        "acceptedControl": "timeout at the same assertion"
+      }
+    },
+    "msedge": {
+      "version": "159.0.4402.55",
+      "headless": true,
+      "verifiedMultiworld": {
+        "cases": 11,
+        "history": 8,
+        "paintingRestorations": 16,
+        "switches": 20,
+        "artworkTabs": 3,
+        "controls": {
+          "starry-night": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          },
+          "qingming-riverside": {
+            "backend": "WebGL 2",
+            "normalSpeed": 3.8,
+            "shiftSpeed": 5.7,
+            "mouseDrag": true,
+            "cameraReturn": true,
+            "promptClickableWithLearningPanelOpen": true
+          }
+        },
+        "errors": [],
+        "sampleRequests": 0
+      },
+      "verifiedBridge": {
+        "isolation": [
+          {
+            "painting": "starry-night",
+            "runs": [
+              {
+                "pass": "cold",
+                "paths": [
+                  "/course/paintings/assets/models/church.glb",
+                  "/course/paintings/assets/models/west-branch-house.glb",
+                  "/course/paintings/assets/models/east-branch-house.glb",
+                  "/course/paintings/assets/models/first-cross-house.glb",
+                  "/course/paintings/assets/models/second-cross-house.glb",
+                  "/course/paintings/assets/vegetation/foreground-cypress.glb"
+                ]
+              },
+              {
+                "pass": "repeat",
+                "paths": [
+                  "/course/paintings/assets/vegetation/foreground-cypress.glb",
+                  "/course/paintings/assets/models/church.glb",
+                  "/course/paintings/assets/models/west-branch-house.glb",
+                  "/course/paintings/assets/models/east-branch-house.glb",
+                  "/course/paintings/assets/models/first-cross-house.glb",
+                  "/course/paintings/assets/models/second-cross-house.glb"
+                ]
+              }
+            ]
+          },
+          {
+            "painting": "qingming-riverside",
+            "runs": [
+              {
+                "pass": "cold",
+                "paths": [
+                  "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+                ]
+              },
+              {
+                "pass": "repeat",
+                "paths": [
+                  "/course/paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb"
+                ]
+              }
+            ]
+          }
+        ],
+        "fallbackCases": [
+          "delayed",
+          "missing",
+          "invalid",
+          "navigation"
+        ],
+        "repeats": 4,
+        "switches": 4,
+        "modes": 5
+      },
+      "directEducation": {
+        "workflow": "pass",
+        "video": "intercepted tab with controlled visibility",
+        "form": "intercepted tab with controlled visibility",
+        "experimental": [
+          "Native WebGPU",
+          "WebGL 2 (TSL)"
+        ],
+        "painting": [
+          {
+            "viewport": {
+              "width": 1250,
+              "height": 1000
+            },
+            "pixels": {
+              "width": 1250,
+              "height": 1000,
+              "any": 0,
+              "aboveTwo": 0,
+              "maximum": 0
+            },
+            "hashes": {
+              "baseline": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c",
+              "assigned": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c"
+            }
+          },
+          {
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "pixels": {
+              "width": 1920,
+              "height": 1080,
+              "any": 0,
+              "aboveTwo": 0,
+              "maximum": 0
+            },
+            "hashes": {
+              "baseline": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+              "assigned": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9"
+            }
+          }
+        ]
+      },
+      "verifiedEducation": {
+        "workflow": "pass",
+        "video": "intercepted tab with controlled visibility",
+        "form": "intercepted tab with controlled visibility",
+        "experimental": [
+          "Native WebGPU",
+          "WebGL 2 (TSL)"
+        ],
+        "painting": [
+          {
+            "viewport": {
+              "width": 1250,
+              "height": 1000
+            },
+            "pixels": {
+              "width": 1250,
+              "height": 1000,
+              "any": 7,
+              "aboveTwo": 6,
+              "maximum": 10
+            },
+            "hashes": {
+              "baseline": "d4ad8d81c71e377205ed11e061ebcf2793e00a2e16879e5fdbdda93115186906",
+              "assigned": "a06b135308134cb6c41ae47c1a52027951f2673b29d6a564f8a794988a0c0b7c"
+            }
+          },
+          {
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "pixels": {
+              "width": 1920,
+              "height": 1080,
+              "any": 0,
+              "aboveTwo": 0,
+              "maximum": 0
+            },
+            "hashes": {
+              "baseline": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9",
+              "assigned": "1e1b8afd5789565abd2d1b944dd88ff785774fd6b12d0b29057bc177c6b434f9"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalRuns": [
+    "Two combined runs, one without comparisons and two independent Chrome runs stopped at experimental startup after the main workflow on the byte-matched build. The accepted static control also timed out.",
+    "An untracked diagnostic observed Chrome TSL WebGL ready in 14942 ms with a longer wait. Edge initially returned an empty circle list on walking in that diagnostic. Only original test runs count as passes."
+  ]
+}

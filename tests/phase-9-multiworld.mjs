@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { isLandmarkFile } from './landmark-paths.mjs';
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { createServer, get } from 'node:http';
 import { join } from 'node:path';
@@ -407,7 +408,7 @@ async function requestsFor({ page, requests }, url, expected) {
   const blobRequests = requestPaths.filter(({ protocol }) => protocol === 'blob:').length;
   assert(paths.includes('/assignments/manifest.json'));
   const starOnly = paths.filter((path) => path !== '/src/world/walking.js'
-    && !bridgeAsset.test(path)
+    && !bridgeAsset.test(path) && !isLandmarkFile(path)
     && /^\/(assets\/|src\/(?:world\/|sky\/|architecture\.js$|scene\.js$|environment-audio\.js$|viewpoints\.js$|starry-night\.js$))/.test(path));
   const qingmingOnly = paths.filter((path) => path.includes('/qingming-riverside/'));
   assert(!paths.some((path) => path.includes('/samples/')), url);

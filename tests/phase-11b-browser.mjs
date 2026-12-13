@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { isLandmarkFile } from './landmark-paths.mjs';
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -71,7 +72,7 @@ async function openReview(page, url = site.url + query) {
 
 function verifyQingmingAssets(paths) {
   assert(!paths.some((path) => path.endsWith('/starry-night.js')
-    || path.includes('/samples/') || (path.includes('/assets/') && !bridgeAsset.test(path))));
+    || path.includes('/samples/') || (path.includes('/assets/') && !bridgeAsset.test(path) && !isLandmarkFile(path))));
   if (hasProductionBridge) assert(paths.some((path) => path.endsWith('/' + bridgeFile)));
 }
 
@@ -542,6 +543,7 @@ async function phase11cSession(page, canonical) {
     const home = await state(page);
     assert.deepEqual(home.handscroll.visibleCells, canonical.handscroll.visibleCells);
     checkpoints.push({ site: stop.site, wallSeconds: (performance.now() - started) / 1000,
+      landmarks: reached.landmarks, homeCache: home.landmarks?.cache,
       reached: reached.pose, support: reached.support.supportId, quality: reached.quality, water: reached.river.actualMode,
       cells: reached.handscroll, geometry: reached.allocations, environmentTime: reached.prototype.time, restored });
     round += 1;
@@ -553,6 +555,16 @@ async function phase11cSession(page, canonical) {
   const transfer = [...await page.evaluate(() => performance.getEntriesByType('resource').map(({ name }) => new URL(name).pathname))];
   verifyQingmingAssets(transfer);
 
+  if (continuous.landmarks) {
+    const {placements, peak, cache} = continuous.landmarks;
+    assert(peak <= 2 && cache.uniqueTextures === 6);
+    for (const p of Object.values(placements)) {
+      assert(p.assets.length > 0 && p.assets.every(a => a.status === 'ready'));
+      assert.equal(p.visibleModels + Number(p.proxyVisible), 1);
+    }
+    const requests = transfer.filter(isLandmarkFile);
+    assert.equal(requests.length, new Set(requests).size);
+  }
   const switches = [];
   for (const painting of ['starry-night', 'qingming-riverside', 'starry-night', 'qingming-riverside']) {
     await get(page, 'painting-selection').click();

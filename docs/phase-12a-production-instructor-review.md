@@ -1,12 +1,24 @@
 # Gate 12A.2 完整虹橋審查
 
-Phase 12A.1 已在 2026-12-13（Asia/Taipei）通過七項驗收，製作方案為 M2／P1／R1／A1。以下為 Phase 12A.2 教師複驗表，人工結果待填。[樣品驗收](phase-12a-sample-instructor-review.md#教師驗收紀錄) · [啟動方式](phase-12a-production.md#static-review-and-archive) · [圖像與量測](evidence/phase-12a/production/README.md)
+Phase 12A.1 已在 2026-12-13（Asia/Taipei）通過七項驗收，製作方案為 M2／P1／R1／A1。教師於同日確認正式虹橋通過 14/14 項，無其他意見。[樣品驗收](phase-12a-sample-instructor-review.md#教師驗收紀錄) · [啟動方式](phase-12a-production.md#static-review-and-archive) · [圖像與量測](evidence/phase-12a/production/README.md)
 
-- [ ] 以固定 1250 × 1000 及寬畫面比較 C2 Refined 的既有灰盒與完整虹橋，審查拱口、三道拱帶、市集輪廓與倒影。
-- [ ] 近看 M2 石砌、P1 石鋪、R1 木欄與雙岸橋臺，檢查材質細紋、拱腹砌縫、欄尾及登橋接縫。
-- [ ] 以普通速度與 Shift 從兩岸往返，確認坡度、欄邊、攤位、走道及岸上轉接。返回原畫後查看作答進度。
-- [ ] 檢查貨船進出拱下、繫泊小船與水面倒影。切換 Low，確認 Water A。
-- [ ] 檢查自動與強制 LOD0／1／2、載入中的灰盒和錯誤備援。從《星夜》切換到清院本後返回，確認兩個世界的學習狀態。
-- [ ] 從空白作業清單的靜態驗證 ZIP 啟動巢狀網址。按後續學校流程另行驗證實際課程清單。
+## 教師驗收紀錄
 
-本 PR 等候 Gate 12A.2 審查。Phase 12B 需要另行授權。
+2026-12-13（Asia/Taipei） · `0e5253a7f9b202421faed7aa1ec8ff7bdf9e57aa`
+
+1. 通過，完整正式虹橋顯示正常。
+2. 通過，M2 石砌和三道拱帶可接受。
+3. 通過，改善後的石材微紋理可接受。
+4. 通過，P1 鋪面與材質可接受。
+5. 通過，R1 欄杆和改善後的木紋可接受。
+6. 通過，兩端引道和河岸銜接正常。
+7. 通過，C2 Refined 與 Water B 倒影正常。
+8. 通過，雙向步行過橋和 Shift 加速正常。
+9. 通過，橋面、欄杆及市集攤位碰撞正常。
+10. 通過，貨船穿越橋下，未見穿模。
+11. 通過，LOD0、LOD1、LOD2 和自動切換可接受。
+12. 通過，原畫視角與學習進度正常。
+13. 通過，《星夜》、選畫與其他控制正常。
+14. 通過，認可正式虹橋為後續 Blender 資產基準。
+
+[PR #15](https://github.com/chingchechung/into-the-paintings/pull/15) 已合併至 `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`。沿用 M2／P1／R1／A1 與[正式 Blender 流程](phase-12a-production.md)。教師已另行授權 Phase 12B.1 地標樣本。

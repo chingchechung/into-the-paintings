@@ -8,6 +8,8 @@ import { PLAYER } from '../../player-config.js';
 import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewport.js';
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
+import { createLandmarkAssets, modes } from './landmark-assets.js';
+import { landmarks } from './landmark-registry.js';
 import { bridgeModes, createBridgeAsset } from './bridge-asset.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
 import { createProxyBatch } from './greybox-parts.js';
@@ -170,6 +172,9 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       stage.dataset.bridgeLod = activeLod ?? '';
     },
   });
+  const models = createLandmarkAssets({ lifecycle, cells,
+    proxies: Object.assign({}, ...reaches.map(reach => reach.proxies)) });
+  let refreshLandmarks, lastInspection = -Infinity;
   const assetReady = performance.now() - started;
   let composition = params.get('frame') === 'painting';
   let quality = params.get('quality') === 'low' ? 'low' : 'review';
@@ -266,7 +271,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       learning: learning.state(), markers: markers.state(), audio: { enabled: false, playing: false, status: 'unsupported' },
       drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
-      bridge: bridgeAsset.state(),
+      bridge: bridgeAsset.state(), landmarks: models.state(),
       river: river.state(), population: population.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
@@ -370,6 +375,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const nearest = markers.update({ camera, walking, reducedMotion: reducedMotion.matches, delta, quality });
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     cells.update(camera.position.x);
+    models.update(camera.position);
     const actorStart = performance.now();
     population.update(time, camera, quality);
     const actorElapsed = performance.now() - actorStart;
@@ -409,6 +415,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       probe.mainTriangles.push(renderer.info.render.triangles - probe.reflectionTriangles.at(-1));
       probe.reflection.push(river.state().reflectionPasses);
       if (now - probe.first >= probe.durationMs) finishMeasurement(probe, now);
+    }
+    if (review && now - lastInspection > 330) {
+      refreshLandmarks();
+      lastInspection = now;
     }
     if (controls.showDiagnostics && now - lastDiagnostics > 330) {
       const { res, drawCalls, triangles, support, handscroll } = readState();
@@ -486,6 +496,36 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     };
     bridgeSelect.addEventListener('change', () => setBridgeMode(bridgeSelect.value));
     panel.append(bridgeLabel, bridgeSelect);
+    const target = document.createElement('select'), detail = document.createElement('select');
+    target.id = 'qingming-landmark';
+    detail.id = 'qingming-landmark-lod';
+    target.append(...landmarks.map(({id}) => new Option(id, id)));
+    detail.append(...modes.map(mode => new Option(mode,mode)));
+    const inspect = document.createElement('button');
+    inspect.type = 'button';
+    inspect.textContent = 'Inspect landmark';
+    inspect.onclick = () => {
+      const {pivot:[x,y,z], yaw, size} = landmarks.find(s => s.id === target.value);
+      const d = Math.max(...size) * 1.36;
+      const angle = target.value === 'south' ? Math.PI : target.value === 'timber' ? -1.22 : yaw + .24;
+      setPlayerPose({position:[x+d*Math.sin(angle),y+size[1]*.67,z+d*Math.cos(angle)],
+        yaw:angle,pitch:-Math.atan2(size[1]*.24,d)}, false);
+    };
+    const info = document.createElement('output');
+    info.style.gridColumn = '1 / -1';
+    refreshLandmarks = () => {
+      const {placements,cache,pending} = models.state();
+      const item = placements[target.value];
+      detail.value = item.mode;
+      const label = [item.status, item.activeLod === null ? 'proxy' : 'LOD'+item.activeLod,
+        cache.uniqueTextures + ' textures', pending + ' pending'].join(' · ');
+      if (info.textContent !== label) info.textContent = label;
+    };
+    target.onchange = refreshLandmarks;
+    detail.onchange = () => models.setMode(target.value,detail.value);
+    target.setAttribute('aria-label','Landmark');
+    detail.setAttribute('aria-label','Landmark detail');
+    panel.append(inspect,target,detail,info);
     const timeLabel = document.createElement('label');
     timeLabel.htmlFor = 'qingming-time';
     timeLabel.textContent = 'Fixed time (seconds)';
@@ -518,7 +558,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     panel.hidden = false;
     window.__skyReview = {
       state: readState, setPrototype, setTime, setEnvironmentMotion, measure, canStand: walkingSurface.canStand,
-      setBridgeMode,
+      setBridgeMode, setLandmarkMode: models.setMode,
       setPose: (pose) => setPlayerPose(pose, false), setGroundedPose: (pose) => setPlayerPose(pose, true),
       setReflectionAvailable: river.setReflectionAvailable,
       walk: navigation.walk, orient: navigation.orient, stepCamera,

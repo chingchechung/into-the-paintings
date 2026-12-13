@@ -1,0 +1,1949 @@
+[
+  {
+    "source": {
+      "sampleId": "timber",
+      "assetId": "large-wooden-bridge",
+      "worldPivotM": [
+        320,
+        1.2,
+        0
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "timber/timber.blend",
+      "blendBytes": 468009,
+      "blendSha256": "72ca434b53ebb7ee93848175a1076824f3ff5516faaaa865a5910ce7ca938d8f",
+      "glb": "timber/timber.glb",
+      "glbSha256": "d5d0df7d4c986201446041c3554ca24e7ea09fef622dd5ce3294f46ab46fab57",
+      "components": {
+        "frame_timber": 81,
+        "deck_planks": 126,
+        "stone_footing": 118,
+        "rail_timber": 204
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "frame_timber": "78553C",
+        "deck_planks": "AD8963",
+        "stone_footing": "BDAE94",
+        "rail_timber": "805F42"
+      },
+      "generator": "landmark_timber.py",
+      "camera": [
+        [
+          -32,
+          13,
+          19
+        ],
+        [
+          0,
+          1.33,
+          0
+        ]
+      ],
+      "lens": 22
+    },
+    "assetId": "large-wooden-bridge",
+    "bytes": 976536,
+    "sha256": "d5d0df7d4c986201446041c3554ca24e7ea09fef622dd5ce3294f46ab46fab57",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      9,
+      5.275999903678894,
+      42
+    ],
+    "boundsM": {
+      "min": [
+        -4.5,
+        -1.4199999570846558,
+        -21
+      ],
+      "max": [
+        4.5,
+        3.8559999465942383,
+        21
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 6348,
+    "materials": [
+      "deck_planks",
+      "frame_timber",
+      "rail_timber",
+      "stone_footing"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 2,
+    "deck": {
+      "samples": 9,
+      "maxDifferenceM": 0.012000036239624201
+    },
+    "roles": [
+      {
+        "role": "deck_planks",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "frame_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "rail_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "stone_footing",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "deckRays": 5887,
+      "maxDeviationM": 0.012000036239624645,
+      "minRailX": 4.275000095367432,
+      "minSoffitM": 3.640000057220459,
+      "soffitRays": 145
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        9,
+        5.4,
+        42
+      ],
+      "deckRaySamplesM": [
+        [
+          0,
+          0,
+          -21
+        ],
+        [
+          0,
+          1.35,
+          -17
+        ],
+        [
+          0,
+          2.7,
+          -13
+        ],
+        [
+          0,
+          2.7,
+          -8
+        ],
+        [
+          0,
+          2.7,
+          0
+        ],
+        [
+          0,
+          2.7,
+          8
+        ],
+        [
+          0,
+          2.7,
+          13
+        ],
+        [
+          0,
+          1.35,
+          17
+        ],
+        [
+          0,
+          0,
+          21
+        ]
+      ],
+      "deckToleranceM": 0.025,
+      "protectedBoxesM": [
+        {
+          "label": "open timber bay at midspan",
+          "min": [
+            -4.45,
+            -1.17,
+            -0.35
+          ],
+          "max": [
+            4.45,
+            2.42,
+            0.35
+          ]
+        },
+        {
+          "label": "unoccupied centre of river",
+          "min": [
+            -4.5,
+            -1.6,
+            -7
+          ],
+          "max": [
+            4.5,
+            2.44,
+            7
+          ]
+        }
+      ]
+    },
+    "budget": {
+      "lod0": 19000,
+      "lod1": 7980,
+      "lod2": 3040
+    },
+    "instances": 1,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "gate",
+      "assetId": "city-gate-and-tower",
+      "worldPivotM": [
+        111,
+        1.2,
+        -24
+      ],
+      "yawRadians": 1.5707963267948966,
+      "blender": "4.5.17 LTS",
+      "editable": "gate/gate.blend",
+      "blendBytes": 852140,
+      "blendSha256": "29ff22776a7b88c7ade265c2274699cf9856738cb58b3014095c1eed41f600ef",
+      "glb": "gate/gate.glb",
+      "glbSha256": "17a57a4e1551d3ea2bdab5f3063184186d8292ac2e734d6288b1cdaab5c18de8",
+      "components": {
+        "stone_trim": 358,
+        "wall_masonry": 622,
+        "door_timber": 90,
+        "timber_frame": 154,
+        "painted_fascia": 146,
+        "tile_roof": 58
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_trim": "CEBFA3",
+        "wall_masonry": "948B79",
+        "door_timber": "774335",
+        "timber_frame": "8B5437",
+        "painted_fascia": "426E70",
+        "tile_roof": "51605C"
+      },
+      "generator": "landmark_city.py",
+      "camera": [
+        [
+          -14,
+          10,
+          28
+        ],
+        [
+          0,
+          7.896,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "city-gate-and-tower",
+    "bytes": 2416728,
+    "sha256": "17a57a4e1551d3ea2bdab5f3063184186d8292ac2e734d6288b1cdaab5c18de8",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      14.5,
+      16.799999237060547,
+      10.359999656677246
+    ],
+    "boundsM": {
+      "min": [
+        -7.25,
+        0,
+        -5.179999828338623
+      ],
+      "max": [
+        7.25,
+        16.799999237060547,
+        5.179999828338623
+      ]
+    },
+    "meshCount": 6,
+    "triangles": 17484,
+    "materials": [
+      "door_timber",
+      "painted_fascia",
+      "stone_trim",
+      "tile_roof",
+      "timber_frame",
+      "wall_masonry"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 18,
+    "verifiedOpeningCount": 3,
+    "deck": null,
+    "roles": [
+      {
+        "role": "door_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "painted_fascia",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "stone_trim",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "tile_roof",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "timber_frame",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "wall_masonry",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "vaultRays": 3300,
+      "sideRays": 396,
+      "maxVaultErrorM": 9.924409356543151e-7,
+      "narrowestSampleM": 5.225299278792772,
+      "studGapM": 5.21999979019165,
+      "checkedEdges": 64000,
+      "minArchResidualM": -9.973939505414364e-7,
+      "leaves": 2,
+      "crownM": 4.9000000953674325,
+      "tunnelM": 7.2
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        14.5,
+        16.8,
+        13.1
+      ],
+      "protectedBoxesM": [
+        {
+          "label": "main portal below spring",
+          "min": [
+            -2.57,
+            0.035,
+            -3.605
+          ],
+          "max": [
+            2.57,
+            2.75,
+            3.605
+          ]
+        },
+        {
+          "label": "portal crown",
+          "min": [
+            -0.18,
+            2.7,
+            -3.605
+          ],
+          "max": [
+            0.18,
+            4.86,
+            3.605
+          ]
+        },
+        {
+          "label": "full spring including door studs",
+          "min": [
+            -2.61,
+            0,
+            -3.6
+          ],
+          "max": [
+            2.61,
+            2.8,
+            3.6
+          ]
+        }
+      ]
+    },
+    "budget": {
+      "lod0": 21000,
+      "lod1": 8820,
+      "lod2": 3360
+    },
+    "instances": 1,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "wall",
+      "assetId": "city-wall-modules",
+      "worldPivotM": [
+        111,
+        1.2,
+        -14.875
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "wall/wall.blend",
+      "blendBytes": 297722,
+      "blendSha256": "463dfb4b85873b13814d819a4b448b018d92f29d096021770392b2bb6a54f17f",
+      "glb": "wall/wall.glb",
+      "glbSha256": "a364e337a289e218ca98ecc793366a11923367071225d10254b5da156a9a3bb0",
+      "components": {
+        "wall_masonry": 249,
+        "stone_footing": 21,
+        "stone_coping": 11
+      },
+      "maps": {
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "wall_masonry": "948B79",
+        "stone_footing": "BDAE94",
+        "stone_coping": "A79B84"
+      },
+      "generator": "landmark_city.py",
+      "camera": [
+        [
+          -14,
+          9,
+          7
+        ],
+        [
+          0,
+          3.8634,
+          0
+        ]
+      ],
+      "lens": 26
+    },
+    "assetId": "city-wall-modules",
+    "bytes": 310260,
+    "sha256": "a364e337a289e218ca98ecc793366a11923367071225d10254b5da156a9a3bb0",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      7.200000286102295,
+      8.220000267028809,
+      3.75
+    ],
+    "boundsM": {
+      "min": [
+        -3.6000001430511475,
+        0,
+        -1.875
+      ],
+      "max": [
+        3.6000001430511475,
+        8.220000267028809,
+        1.875
+      ]
+    },
+    "meshCount": 3,
+    "triangles": 1452,
+    "materials": [
+      "stone_coping",
+      "stone_footing",
+      "wall_masonry"
+    ],
+    "images": [
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 9,
+    "verifiedOpeningCount": 0,
+    "deck": null,
+    "roles": [
+      {
+        "role": "stone_coping",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "stone_footing",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "wall_masonry",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "retainedFlankM": [
+        -16.75,
+        -13
+      ],
+      "jointAtGateZ": -16.75
+    },
+    "decodedRGBA8Bytes": 786432,
+    "mipEstimateBytes": 1048576,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        7.2,
+        8.22,
+        3.75
+      ]
+    },
+    "budget": {
+      "lod0": 3400,
+      "lod1": 1428,
+      "lod2": 544
+    },
+    "instances": 2,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "gateway",
+      "assetId": "garden-ceremonial-gateway",
+      "worldPivotM": [
+        386,
+        1.2,
+        24
+      ],
+      "yawRadians": 1.5707963267948966,
+      "blender": "4.5.17 LTS",
+      "editable": "gateway/gateway.blend",
+      "blendBytes": 495574,
+      "blendSha256": "0c1e3e5be8e950d4f5e1deba566dbabbbbb69d67bd9634fea0692c36c71481e2",
+      "glb": "gateway/gateway.glb",
+      "glbSha256": "9a525afee708ad0129010b4a4fb2d88e65c0e60e40908653a31d14441095d0b7",
+      "components": {
+        "stone_plinth": 36,
+        "vermilion_timber": 75,
+        "painted_fascia": 86,
+        "tile_roof": 90
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_plinth": "C3B6A0",
+        "vermilion_timber": "AE4730",
+        "painted_fascia": "426E70",
+        "tile_roof": "51605C"
+      },
+      "generator": "landmark_garden.py",
+      "camera": [
+        [
+          8,
+          5,
+          14
+        ],
+        [
+          0,
+          3.1584,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "garden-ceremonial-gateway",
+    "bytes": 1203880,
+    "sha256": "9a525afee708ad0129010b4a4fb2d88e65c0e60e40908653a31d14441095d0b7",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      14,
+      6.720000267028809,
+      4
+    ],
+    "boundsM": {
+      "min": [
+        -7,
+        0,
+        -2
+      ],
+      "max": [
+        7,
+        6.720000267028809,
+        2
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 7612,
+    "materials": [
+      "painted_fascia",
+      "stone_plinth",
+      "tile_roof",
+      "vermilion_timber"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 2,
+    "deck": null,
+    "roles": [
+      {
+        "role": "painted_fascia",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "stone_plinth",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "tile_roof",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "vermilion_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      }
+    ],
+    "geometry": {
+      "clearWidthM": 5.259999752044678,
+      "clearHeightM": 4.440000057220459
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        14,
+        6.72,
+        4
+      ],
+      "protectedBoxesM": [
+        {
+          "label": "garden gateway opening",
+          "min": [
+            -2.6,
+            0.035,
+            -2
+          ],
+          "max": [
+            2.6,
+            4.4,
+            2
+          ]
+        },
+        {
+          "label": "entire central passage",
+          "min": [
+            -2.63,
+            0,
+            -2
+          ],
+          "max": [
+            2.63,
+            4.44,
+            2
+          ]
+        }
+      ]
+    },
+    "budget": {
+      "lod0": 10800,
+      "lod1": 4536,
+      "lod2": 1728
+    },
+    "instances": 1,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "island",
+      "assetId": "garden-pavilions",
+      "worldPivotM": [
+        439,
+        1.2,
+        47.1
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "island/island.blend",
+      "blendBytes": 385554,
+      "blendSha256": "84cbc934b71e1053be2580181dd05adc46ca4f74631c19864fb51d489d3bd506",
+      "glb": "island/island.glb",
+      "glbSha256": "d5287d8c7c8468f4c3d2d6c5eb399194436310eaf946e6398e84a68015f3c904",
+      "components": {
+        "stone_plinth": 16,
+        "painted_timber": 106,
+        "roof_tile_green": 18,
+        "roof_tile_gold": 3
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_plinth": "C3B6A0",
+        "painted_timber": "9E4935",
+        "roof_tile_green": "497467",
+        "roof_tile_gold": "BD9248"
+      },
+      "generator": "landmark_garden.py",
+      "camera": [
+        [
+          7,
+          4,
+          8
+        ],
+        [
+          0,
+          1.9833999999999998,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "garden-pavilions",
+    "bytes": 617640,
+    "sha256": "d5287d8c7c8468f4c3d2d6c5eb399194436310eaf946e6398e84a68015f3c904",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      6.840000152587891,
+      4.21999979019165,
+      6.050000190734863
+    ],
+    "boundsM": {
+      "min": [
+        -3.4200000762939453,
+        0,
+        -3.0250000953674316
+      ],
+      "max": [
+        3.4200000762939453,
+        4.21999979019165,
+        3.0250000953674316
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 3200,
+    "materials": [
+      "painted_timber",
+      "roof_tile_gold",
+      "roof_tile_green",
+      "stone_plinth"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 2,
+    "deck": null,
+    "roles": [
+      {
+        "role": "painted_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "roof_tile_gold",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "roof_tile_green",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "stone_plinth",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "postCount": 4,
+      "clearXZ": [
+        [
+          4.355999946594239,
+          3.3680000305175777
+        ],
+        [
+          4.355999946594238,
+          3.3680000305175777
+        ],
+        [
+          4.355999946594239,
+          3.368000030517578
+        ],
+        [
+          4.355999946594238,
+          3.3680000305175777
+        ]
+      ],
+      "canopyM": 2.8549999999999995
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        6.84,
+        4.22,
+        6.05
+      ],
+      "protectedBoxesM": [
+        {
+          "label": "approach",
+          "min": [
+            -2.178,
+            0,
+            -6
+          ],
+          "max": [
+            2.178,
+            2.855,
+            6
+          ]
+        },
+        {
+          "label": "side passage",
+          "min": [
+            -7,
+            0,
+            -1.684
+          ],
+          "max": [
+            7,
+            2.855,
+            1.684
+          ]
+        }
+      ]
+    },
+    "budget": {
+      "lod0": 9300,
+      "lod1": 3906,
+      "lod2": 1488
+    },
+    "instances": 2,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "outlook",
+      "assetId": "garden-pavilions",
+      "worldPivotM": [
+        480,
+        2.8,
+        24.7
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "outlook/outlook.blend",
+      "blendBytes": 455158,
+      "blendSha256": "5ef4ea652f3c2825e1502cb0f9b3539f1c36a7f5cf9b215a93b27af4db279825",
+      "glb": "outlook/outlook.glb",
+      "glbSha256": "5420388c80638e33ffff9d18cb33fc954ea01b5f52de5fff2b88d634572e53aa",
+      "components": {
+        "stone_plinth": 16,
+        "painted_timber": 211,
+        "roof_tile_gold": 22,
+        "roof_tile_green": 18
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_plinth": "C3B6A0",
+        "painted_timber": "9E4935",
+        "roof_tile_gold": "BD9248",
+        "roof_tile_green": "497467"
+      },
+      "generator": "landmark_garden.py",
+      "camera": [
+        [
+          10,
+          6,
+          15
+        ],
+        [
+          0,
+          3.3369999999999997,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "garden-pavilions",
+    "bytes": 977844,
+    "sha256": "5420388c80638e33ffff9d18cb33fc954ea01b5f52de5fff2b88d634572e53aa",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      11.239999771118164,
+      7.099999904632568,
+      9.25
+    ],
+    "boundsM": {
+      "min": [
+        -5.619999885559082,
+        0,
+        -4.625
+      ],
+      "max": [
+        5.619999885559082,
+        7.099999904632568,
+        4.625
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 6060,
+    "materials": [
+      "painted_timber",
+      "roof_tile_gold",
+      "roof_tile_green",
+      "stone_plinth"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 2,
+    "deck": null,
+    "roles": [
+      {
+        "role": "painted_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "roof_tile_gold",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "roof_tile_green",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "stone_plinth",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "postCount": 4,
+      "clearXZ": [
+        [
+          7.787999629974365,
+          5.736000061035156
+        ],
+        [
+          7.787999629974364,
+          5.736000061035156
+        ],
+        [
+          7.787999629974365,
+          5.736000061035156
+        ],
+        [
+          7.787999629974365,
+          5.736000061035156
+        ]
+      ],
+      "canopyM": 3.6549999999999994
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        11.24,
+        7.1,
+        9.25
+      ],
+      "protectedBoxesM": [
+        {
+          "label": "approach",
+          "min": [
+            -3.894,
+            0,
+            -6
+          ],
+          "max": [
+            3.894,
+            3.655,
+            6
+          ]
+        },
+        {
+          "label": "side passage",
+          "min": [
+            -7,
+            0,
+            -2.868
+          ],
+          "max": [
+            7,
+            3.655,
+            2.868
+          ]
+        }
+      ]
+    },
+    "budget": {
+      "lod0": 9300,
+      "lod1": 3906,
+      "lod2": 1488
+    },
+    "instances": 2,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "palace",
+      "assetId": "palace-buildings",
+      "worldPivotM": [
+        476,
+        1.2,
+        49
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "palace/palace.blend",
+      "blendBytes": 608704,
+      "blendSha256": "df3451fd8908b3e00ef526bbf17c35156c056c4466f3939d67ef7d8fef362121",
+      "glb": "palace/palace.glb",
+      "glbSha256": "78e3e2d8f8b97459557899b7ebf284de0ee3d6efa4a03e594c563398a879f467",
+      "components": {
+        "stone_podium": 77,
+        "warm_wall": 54,
+        "colored_timber": 394,
+        "corbel_trim": 154,
+        "roof_tile": 36
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_podium": "C9BDA5",
+        "warm_wall": "DEB588",
+        "colored_timber": "A44D36",
+        "corbel_trim": "40716E",
+        "roof_tile": "547766"
+      },
+      "generator": "landmark_palace.py",
+      "camera": [
+        [
+          -13,
+          8,
+          20
+        ],
+        [
+          0,
+          4.183,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "palace-buildings",
+    "bytes": 1693920,
+    "sha256": "78e3e2d8f8b97459557899b7ebf284de0ee3d6efa4a03e594c563398a879f467",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      18.299999237060547,
+      8.90000057220459,
+      11.319999694824219
+    ],
+    "boundsM": {
+      "min": [
+        -9.149999618530273,
+        0,
+        -5.659999847412109
+      ],
+      "max": [
+        9.149999618530273,
+        8.90000057220459,
+        5.659999847412109
+      ]
+    },
+    "meshCount": 5,
+    "triangles": 12268,
+    "materials": [
+      "colored_timber",
+      "corbel_trim",
+      "roof_tile",
+      "stone_podium",
+      "warm_wall"
+    ],
+    "images": [
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      },
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      }
+    ],
+    "textureCount": 15,
+    "verifiedOpeningCount": 0,
+    "deck": null,
+    "roles": [
+      {
+        "role": "colored_timber",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "corbel_trim",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "roof_tile",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "stone_podium",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "warm_wall",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "exteriorOnly": "garden-palace-central",
+      "lowVertices": 5628,
+      "footprintM": [
+        17.82,
+        10.83
+      ]
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        18.3,
+        8.9,
+        11.32
+      ]
+    },
+    "budget": {
+      "lod0": 14500,
+      "lod1": 6090,
+      "lod2": 2320
+    },
+    "instances": 3,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  {
+    "source": {
+      "sampleId": "songzhu",
+      "assetId": "songzhu-hall-candidate",
+      "worldPivotM": [
+        288,
+        1.2,
+        -37
+      ],
+      "yawRadians": 0,
+      "blender": "4.5.17 LTS",
+      "editable": "songzhu/songzhu.blend",
+      "blendBytes": 515735,
+      "blendSha256": "b7f92e653fae97c50cd055dea6a131747c5ee292ede0c502556f2a50b29a4b5a",
+      "glb": "songzhu/songzhu.glb",
+      "glbSha256": "1162851428fe7c657b3859104a6fe1d9a66720e7d4d82bc26225efaa867fba33",
+      "components": {
+        "stone_plinth": 23,
+        "wall_infill": 35,
+        "timber_frame": 432,
+        "tile_roof": 18
+      },
+      "maps": {
+        "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+        "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+        "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+        "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+        "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+        "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+      },
+      "swatches": {
+        "stone_plinth": "C3B6A0",
+        "wall_infill": "E4CFAB",
+        "timber_frame": "8B5437",
+        "tile_roof": "51605C"
+      },
+      "generator": "landmark_palace.py",
+      "camera": [
+        [
+          11,
+          6,
+          18
+        ],
+        [
+          0,
+          3.04278,
+          0
+        ]
+      ],
+      "lens": 30
+    },
+    "assetId": "songzhu-hall-candidate",
+    "bytes": 1178788,
+    "sha256": "1162851428fe7c657b3859104a6fe1d9a66720e7d4d82bc26225efaa867fba33",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "localFront": "+Z",
+    "localPivotM": [
+      0,
+      0,
+      0
+    ],
+    "localFrontMarkerM": [
+      0,
+      0,
+      2
+    ],
+    "sizeM": [
+      14.982793807983398,
+      6.473999977111816,
+      9.9399995803833
+    ],
+    "boundsM": {
+      "min": [
+        -7.491396903991699,
+        0,
+        -4.96999979019165
+      ],
+      "max": [
+        7.491396903991699,
+        6.473999977111816,
+        4.96999979019165
+      ]
+    },
+    "meshCount": 4,
+    "triangles": 7892,
+    "materials": [
+      "stone_plinth",
+      "tile_roof",
+      "timber_frame",
+      "wall_infill"
+    ],
+    "images": [
+      {
+        "name": "mineral-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 73668,
+        "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+      },
+      {
+        "name": "mineral-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 21103,
+        "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+      },
+      {
+        "name": "mineral-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 25112,
+        "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+      },
+      {
+        "name": "grain-normal",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 57383,
+        "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+      },
+      {
+        "name": "grain-albedo",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 19640,
+        "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+      },
+      {
+        "name": "grain-roughness",
+        "mimeType": "image/png",
+        "width": 256,
+        "height": 256,
+        "bytes": 23005,
+        "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+      }
+    ],
+    "textureCount": 12,
+    "verifiedOpeningCount": 0,
+    "deck": null,
+    "roles": [
+      {
+        "role": "stone_plinth",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "tile_roof",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      },
+      {
+        "role": "timber_frame",
+        "images": [
+          4,
+          3,
+          5
+        ],
+        "normalScale": 0.27000001072883606
+      },
+      {
+        "role": "wall_infill",
+        "images": [
+          1,
+          0,
+          2
+        ],
+        "normalScale": 0.3199999928474426
+      }
+    ],
+    "geometry": {
+      "exteriorOnly": "songzhu-hall-candidate",
+      "lowVertices": 5616,
+      "footprintM": [
+        14.36,
+        9.16
+      ]
+    },
+    "decodedRGBA8Bytes": 1572864,
+    "mipEstimateBytes": 2097152,
+    "sampleLimits": {
+      "maxLocalSizeM": [
+        15,
+        6.474,
+        9.94
+      ]
+    },
+    "budget": {
+      "lod0": 13000,
+      "lod1": 5460,
+      "lod2": 2080
+    },
+    "instances": 1,
+    "khronos": {
+      "version": "2.0.0-dev.3.10",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  }
+]

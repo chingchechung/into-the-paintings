@@ -1,0 +1,2376 @@
+{
+  "channel": "msedge",
+  "failures": [
+    {
+      "kind": "missing-near",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod0.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod0.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod0.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": 2,
+        "desiredLod": 0,
+        "distanceM": 17,
+        "relevant": true,
+        "proxyVisible": false,
+        "visibleModels": 1,
+        "reflective": true,
+        "assets": [
+          {
+            "status": "ready",
+            "level": 2,
+            "bytes": 544656,
+            "decodeMs": 138.5,
+            "loadMs": 301.59999999403954,
+            "readyAtMs": 651.2999999821186,
+            "transfer": 544956
+          },
+          {
+            "status": "loading",
+            "level": 0
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 0,
+        "distanceM": 17,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "ready",
+            "level": 2,
+            "bytes": 544656,
+            "decodeMs": 138.5,
+            "loadMs": 301.59999999403954,
+            "readyAtMs": 651.2999999821186,
+            "transfer": 544956
+          },
+          {
+            "status": "fallback",
+            "level": 0,
+            "error": "HTTP 404",
+            "loadMs": 71.69999998807907,
+            "readyAtMs": 869.6999999880791,
+            "transfer": null
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "duplicates": 12,
+        "mipBytes": 2097152,
+        "refs": [
+          5,
+          5,
+          5,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "missing-far",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "fallback",
+            "level": 2,
+            "error": "HTTP 404",
+            "loadMs": 385.2999999821186,
+            "readyAtMs": 721.7999999821186,
+            "transfer": null
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 3,
+        "uniqueImages": 3,
+        "duplicates": 3,
+        "mipBytes": 1048576,
+        "refs": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "malformed",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "fallback",
+            "level": 2,
+            "error": "Invalid GLB",
+            "loadMs": 372.80000001192093,
+            "readyAtMs": 715.9000000059605,
+            "transfer": 306
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 3,
+        "uniqueImages": 3,
+        "duplicates": 3,
+        "mipBytes": 1048576,
+        "refs": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "root",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "fallback",
+            "level": 2,
+            "error": "Invalid landmark identity",
+            "loadMs": 401.09999999403954,
+            "readyAtMs": 730.1999999880791,
+            "transfer": 544968
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 3,
+        "uniqueImages": 3,
+        "duplicates": 3,
+        "mipBytes": 1048576,
+        "refs": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "identity",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "fallback",
+            "level": 2,
+            "error": "Invalid landmark identity",
+            "loadMs": 415.19999998807907,
+            "readyAtMs": 755,
+            "transfer": 544940
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 3,
+        "uniqueImages": 3,
+        "duplicates": 3,
+        "mipBytes": 1048576,
+        "refs": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "bounds",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "fallback",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "fallback",
+            "level": 2,
+            "error": "Invalid landmark bounds",
+            "loadMs": 410.39999997615814,
+            "readyAtMs": 800.5,
+            "transfer": 545092
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 3,
+        "uniqueImages": 3,
+        "duplicates": 3,
+        "mipBytes": 1048576,
+        "refs": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "delayed",
+      "paths": [
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+      ],
+      "before": {
+        "mode": "auto",
+        "status": "loading",
+        "activeLod": null,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": true,
+        "visibleModels": 0,
+        "reflective": false,
+        "assets": [
+          {
+            "status": "loading",
+            "level": 2
+          }
+        ]
+      },
+      "after": {
+        "mode": "auto",
+        "status": "ready",
+        "activeLod": 2,
+        "desiredLod": 2,
+        "distanceM": 141.75937358778077,
+        "relevant": true,
+        "proxyVisible": false,
+        "visibleModels": 1,
+        "reflective": true,
+        "assets": [
+          {
+            "status": "ready",
+            "level": 2,
+            "bytes": 544656,
+            "decodeMs": 10.299999982118607,
+            "loadMs": 1069.5999999940395,
+            "readyAtMs": 1484.0999999940395,
+            "transfer": 544956
+          }
+        ]
+      },
+      "cache": {
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "duplicates": 6,
+        "mipBytes": 2097152,
+        "refs": [
+          3,
+          3,
+          3,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "version": "159.0.4402.55",
+  "success": {
+    "paths": [
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/timber-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/songzhu-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gateway-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/island-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wing-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/south-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/songzhu-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gateway-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/island-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wing-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/south-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/outlook-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/palace-lod0.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/timber-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gateway-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/island-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wing-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/south-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/outlook-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/palace-lod1.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/timber-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/songzhu-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/outlook-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/palace-lod2.glb"
+    ],
+    "home": {
+      "placements": {
+        "timber": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 343.3981945205886,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "gate": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 141.75937358778077,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 544656,
+              "decodeMs": 26.099999994039536,
+              "loadMs": 224.2999999821186,
+              "readyAtMs": 852.0999999940395,
+              "transfer": 544956
+            }
+          ]
+        },
+        "wall": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 138.97458625590505,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 137948,
+              "decodeMs": 33.79999998211861,
+              "loadMs": 222.59999999403954,
+              "readyAtMs": 849.4000000059605,
+              "transfer": 138248
+            }
+          ]
+        },
+        "north": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 148.36588430296231,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 160612,
+              "decodeMs": 4.799999982118607,
+              "loadMs": 10.200000017881393,
+              "readyAtMs": 859.8000000119209,
+              "transfer": 160912
+            }
+          ]
+        },
+        "gateway": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 408.6004405283969,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "island": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 462.2080159408749,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "outlook": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 502.6016812546492,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "palace": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 499.256767605608,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "wing": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 490.7296302445982,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "south": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 497.9147015302923,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        },
+        "songzhu": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 316.41826748783006,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": []
+        }
+      },
+      "pending": 0,
+      "busy": 0,
+      "peak": 2,
+      "started": 3,
+      "cache": {
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "duplicates": 6,
+        "mipBytes": 2097152,
+        "refs": [
+          3,
+          3,
+          3,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "cycles": [
+      {
+        "round": 0,
+        "x": 95,
+        "z": -24,
+        "mode": "lod0",
+        "started": 6,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 18,
+          "mipBytes": 2097152,
+          "refs": [
+            6,
+            6,
+            6,
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 95,
+        "z": -24,
+        "mode": "lod1",
+        "started": 9,
+        "levels": [
+          null,
+          1,
+          1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 30,
+          "mipBytes": 2097152,
+          "refs": [
+            9,
+            9,
+            9,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 95,
+        "z": -24,
+        "mode": "lod2",
+        "started": 9,
+        "levels": [
+          null,
+          2,
+          2,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 30,
+          "mipBytes": 2097152,
+          "refs": [
+            9,
+            9,
+            9,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 95,
+        "z": -24,
+        "mode": "auto",
+        "started": 9,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 30,
+          "mipBytes": 2097152,
+          "refs": [
+            9,
+            9,
+            9,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 320,
+        "z": 0,
+        "mode": "lod0",
+        "started": 22,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 108,
+          "mipBytes": 2097152,
+          "refs": [
+            22,
+            22,
+            22,
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 320,
+        "z": 0,
+        "mode": "lod1",
+        "started": 29,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 150,
+          "mipBytes": 2097152,
+          "refs": [
+            29,
+            29,
+            29,
+            23,
+            23,
+            23
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 320,
+        "z": 0,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 320,
+        "z": 0,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 468,
+        "z": 46,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 468,
+        "z": 46,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 468,
+        "z": 46,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 0,
+        "x": 468,
+        "z": 46,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 95,
+        "z": -24,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 95,
+        "z": -24,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          null,
+          1,
+          1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 95,
+        "z": -24,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          null,
+          2,
+          2,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 95,
+        "z": -24,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 320,
+        "z": 0,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 320,
+        "z": 0,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 320,
+        "z": 0,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 320,
+        "z": 0,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 468,
+        "z": 46,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 468,
+        "z": 46,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 468,
+        "z": 46,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "x": 468,
+        "z": 46,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 95,
+        "z": -24,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 95,
+        "z": -24,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          null,
+          1,
+          1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 95,
+        "z": -24,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          null,
+          2,
+          2,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 95,
+        "z": -24,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 320,
+        "z": 0,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 320,
+        "z": 0,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 320,
+        "z": 0,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 320,
+        "z": 0,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 468,
+        "z": 46,
+        "mode": "lod0",
+        "started": 33,
+        "levels": [
+          0,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 468,
+        "z": 46,
+        "mode": "lod1",
+        "started": 33,
+        "levels": [
+          1,
+          null,
+          null,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 468,
+        "z": 46,
+        "mode": "lod2",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "x": 468,
+        "z": 46,
+        "mode": "auto",
+        "started": 33,
+        "levels": [
+          2,
+          null,
+          null,
+          null,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          null
+        ],
+        "cache": {
+          "uniqueTextures": 6,
+          "uniqueImages": 6,
+          "duplicates": 174,
+          "mipBytes": 2097152,
+          "refs": [
+            33,
+            33,
+            33,
+            27,
+            27,
+            27
+          ]
+        }
+      }
+    ],
+    "all": {
+      "placements": {
+        "timber": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 343.3981945205886,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1254636,
+              "decodeMs": 24.799999982118607,
+              "loadMs": 40.400000005960464,
+              "readyAtMs": 2103.300000011921,
+              "transfer": 1254936
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 778200,
+              "decodeMs": 18.400000005960464,
+              "loadMs": 63.69999998807907,
+              "readyAtMs": 2516.199999988079,
+              "transfer": 778500
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 456276,
+              "decodeMs": 16.5,
+              "loadMs": 30,
+              "readyAtMs": 2764.199999988079,
+              "transfer": 456576
+            }
+          ]
+        },
+        "gate": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 141.75937358778077,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 544656,
+              "decodeMs": 26.099999994039536,
+              "loadMs": 224.2999999821186,
+              "readyAtMs": 852.0999999940395,
+              "transfer": 544956
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 2419572,
+              "decodeMs": 12,
+              "loadMs": 41.900000005960464,
+              "readyAtMs": 1260.5999999940395,
+              "transfer": 2419872
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 1130876,
+              "decodeMs": 9.299999982118607,
+              "loadMs": 18.399999976158142,
+              "readyAtMs": 1493.699999988079,
+              "transfer": 1131176
+            }
+          ]
+        },
+        "wall": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 138.97458625590505,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 137948,
+              "decodeMs": 33.79999998211861,
+              "loadMs": 222.59999999403954,
+              "readyAtMs": 849.4000000059605,
+              "transfer": 138248
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 227984,
+              "decodeMs": 9.400000005960464,
+              "loadMs": 20.400000005960464,
+              "readyAtMs": 1239.4000000059605,
+              "transfer": 228284
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 185492,
+              "decodeMs": 6.700000017881393,
+              "loadMs": 18.80000001192093,
+              "readyAtMs": 1494.5,
+              "transfer": 185792
+            }
+          ]
+        },
+        "north": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 148.36588430296231,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 160612,
+              "decodeMs": 4.799999982118607,
+              "loadMs": 10.200000017881393,
+              "readyAtMs": 859.8000000119209,
+              "transfer": 160912
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 478432,
+              "decodeMs": 6,
+              "loadMs": 22.19999998807907,
+              "readyAtMs": 1261.699999988079,
+              "transfer": 478732
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 230148,
+              "decodeMs": 6.0999999940395355,
+              "loadMs": 9.399999976158142,
+              "readyAtMs": 1503.199999988079,
+              "transfer": 230448
+            }
+          ]
+        },
+        "gateway": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 408.6004405283969,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 367052,
+              "decodeMs": 23.900000005960464,
+              "loadMs": 32.19999998807907,
+              "readyAtMs": 2135.699999988079,
+              "transfer": 367352
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1212388,
+              "decodeMs": 16.69999998807907,
+              "loadMs": 47,
+              "readyAtMs": 2218.5999999940395,
+              "transfer": 1212688
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 536784,
+              "decodeMs": 25.80000001192093,
+              "loadMs": 61.400000005960464,
+              "readyAtMs": 2514.300000011921,
+              "transfer": 537084
+            }
+          ]
+        },
+        "island": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 462.2080159408749,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 273400,
+              "decodeMs": 18.600000023841858,
+              "loadMs": 32.099999994039536,
+              "readyAtMs": 2137.5,
+              "transfer": 273700
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 617652,
+              "decodeMs": 14.699999988079071,
+              "loadMs": 28.900000005960464,
+              "readyAtMs": 2245.800000011921,
+              "transfer": 617952
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 374292,
+              "decodeMs": 26.100000023841858,
+              "loadMs": 36.89999997615814,
+              "readyAtMs": 2551.199999988079,
+              "transfer": 374592
+            }
+          ]
+        },
+        "outlook": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 502.6016812546492,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 977856,
+              "decodeMs": 29.80000001192093,
+              "loadMs": 46.60000002384186,
+              "readyAtMs": 2327.300000011921,
+              "transfer": 978156
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 459556,
+              "decodeMs": 13.399999976158142,
+              "loadMs": 32.400000005960464,
+              "readyAtMs": 2585.800000011921,
+              "transfer": 459856
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 291496,
+              "decodeMs": 21.19999998807907,
+              "loadMs": 27.799999982118607,
+              "readyAtMs": 2790.199999988079,
+              "transfer": 291796
+            }
+          ]
+        },
+        "palace": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 499.256767605608,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1693932,
+              "decodeMs": 18,
+              "loadMs": 37.29999998211861,
+              "readyAtMs": 2328.5999999940395,
+              "transfer": 1694232
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 483604,
+              "decodeMs": 9.099999994039536,
+              "loadMs": 35.19999998807907,
+              "readyAtMs": 2618.5,
+              "transfer": 483904
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 322700,
+              "decodeMs": 17,
+              "loadMs": 26.80000001192093,
+              "readyAtMs": 2791,
+              "transfer": 323000
+            }
+          ]
+        },
+        "wing": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 490.7296302445982,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 311316,
+              "decodeMs": 23.80000001192093,
+              "loadMs": 33,
+              "readyAtMs": 2168.800000011921,
+              "transfer": 311616
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1101464,
+              "decodeMs": 24,
+              "loadMs": 62.099999994039536,
+              "readyAtMs": 2280.699999988079,
+              "transfer": 1101764
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 397024,
+              "decodeMs": 21.299999982118607,
+              "loadMs": 37,
+              "readyAtMs": 2553.300000011921,
+              "transfer": 397324
+            }
+          ]
+        },
+        "south": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 497.9147015302923,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 298104,
+              "decodeMs": 18.900000005960464,
+              "loadMs": 34,
+              "readyAtMs": 2171.5,
+              "transfer": 298404
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 900856,
+              "decodeMs": 23.200000017881393,
+              "loadMs": 45.29999998211861,
+              "readyAtMs": 2291.199999988079,
+              "transfer": 901156
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 358076,
+              "decodeMs": 24.69999998807907,
+              "loadMs": 32.10000002384186,
+              "readyAtMs": 2583.300000011921,
+              "transfer": 358376
+            }
+          ]
+        },
+        "songzhu": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 316.41826748783006,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 440312,
+              "decodeMs": 16.400000005960464,
+              "loadMs": 42,
+              "readyAtMs": 2105.4000000059605,
+              "transfer": 440612
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1178804,
+              "decodeMs": 30.19999998807907,
+              "loadMs": 48.099999994039536,
+              "readyAtMs": 2216.9000000059605,
+              "transfer": 1179104
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 334348,
+              "decodeMs": 20.5,
+              "loadMs": 27.900000005960464,
+              "readyAtMs": 2762.4000000059605,
+              "transfer": 334648
+            }
+          ]
+        }
+      },
+      "pending": 0,
+      "busy": 0,
+      "peak": 2,
+      "started": 33,
+      "cache": {
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "duplicates": 174,
+        "mipBytes": 2097152,
+        "refs": [
+          33,
+          33,
+          33,
+          27,
+          27,
+          27
+        ]
+      }
+    }
+  },
+  "switched": {
+    "paths": [
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+      "/worlds/review/assets/models/church.glb",
+      "/worlds/review/assets/models/west-branch-house.glb",
+      "/worlds/review/assets/models/east-branch-house.glb",
+      "/worlds/review/assets/models/first-cross-house.glb",
+      "/worlds/review/assets/models/second-cross-house.glb",
+      "/worlds/review/assets/vegetation/foreground-cypress.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "/worlds/review/assets/worlds/qingming-riverside/landmarks/north-lod2.glb"
+    ],
+    "offset": 10
+  }
+}

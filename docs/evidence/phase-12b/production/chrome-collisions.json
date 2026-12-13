@@ -1,0 +1,1212 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "headless": true,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "backend": "WebGL 2",
+  "quality": "review",
+  "water": "b",
+  "journeys": [
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        320,
+        2.86,
+        -23
+      ],
+      "to": [
+        320,
+        2.86,
+        22.838260000000126
+      ],
+      "target": [
+        320,
+        23
+      ],
+      "distance": 45.838260000000126,
+      "activeSeconds": 12.062700000000003,
+      "elapsedMs": 12031.300000000001,
+      "frames": 386,
+      "supports": [
+        "city-bank",
+        "timber-far-ramp",
+        "timber-deck",
+        "timber-near-ramp",
+        "near-bank"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.5318000000000002,
+          "x": 320,
+          "z": -20.979159999999965,
+          "footY": 1.2070335000000119,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "activeSeconds": 2.6567,
+          "x": 320,
+          "z": -12.904539999999892,
+          "footY": 3.9000000000000004,
+          "supportId": "timber-deck"
+        },
+        {
+          "activeSeconds": 9.500000000000009,
+          "x": 320,
+          "z": 13.100000000000115,
+          "footY": 3.866249999999961,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "activeSeconds": 11.593600000000004,
+          "x": 320,
+          "z": 21.055680000000123,
+          "footY": 1.2,
+          "supportId": "near-bank"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        320,
+        2.86,
+        23
+      ],
+      "to": [
+        320,
+        2.86,
+        -22.83750000000006
+      ],
+      "target": [
+        320,
+        -23
+      ],
+      "distance": 45.83750000000006,
+      "activeSeconds": 12.0625,
+      "elapsedMs": 12031.5,
+      "frames": 386,
+      "supports": [
+        "near-bank",
+        "timber-near-ramp",
+        "timber-deck",
+        "timber-far-ramp",
+        "city-bank"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.5319000000000016,
+          "x": 320,
+          "z": 20.978779999999993,
+          "footY": 1.2071617500000023,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "activeSeconds": 2.6571000000000002,
+          "x": 320,
+          "z": 12.903019999999977,
+          "footY": 3.9000000000000004,
+          "supportId": "timber-deck"
+        },
+        {
+          "activeSeconds": 9.5002,
+          "x": 320,
+          "z": -13.100760000000054,
+          "footY": 3.8659934999999814,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "activeSeconds": 11.594,
+          "x": 320,
+          "z": -21.057200000000062,
+          "footY": 1.2,
+          "supportId": "city-bank"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": true,
+      "speed": 5.699999999999999,
+      "from": [
+        320,
+        2.86,
+        -23
+      ],
+      "to": [
+        320,
+        2.86,
+        22.77612999999999
+      ],
+      "target": [
+        320,
+        23
+      ],
+      "distance": 45.776129999999995,
+      "activeSeconds": 8.030899999999997,
+      "elapsedMs": 7999.9000000000015,
+      "frames": 257,
+      "supports": [
+        "city-bank",
+        "timber-far-ramp",
+        "timber-deck",
+        "timber-near-ramp",
+        "near-bank"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.37460000000000215,
+          "x": 320,
+          "z": -20.864779999999996,
+          "footY": 1.2456367500000012,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "activeSeconds": 1.7816000000000023,
+          "x": 320,
+          "z": -12.844880000000003,
+          "footY": 3.9000000000000004,
+          "supportId": "timber-deck"
+        },
+        {
+          "activeSeconds": 6.343899999999999,
+          "x": 320,
+          "z": 13.160229999999991,
+          "footY": 3.8459223750000033,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "activeSeconds": 7.750099999999995,
+          "x": 320,
+          "z": 21.175569999999976,
+          "footY": 1.2,
+          "supportId": "near-bank"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": true,
+      "speed": 5.699999999999999,
+      "from": [
+        320,
+        2.86,
+        23
+      ],
+      "to": [
+        320,
+        2.86,
+        -22.778409999999994
+      ],
+      "target": [
+        320,
+        -23
+      ],
+      "distance": 45.778409999999994,
+      "activeSeconds": 8.0313,
+      "elapsedMs": 8000,
+      "frames": 257,
+      "supports": [
+        "near-bank",
+        "timber-near-ramp",
+        "timber-deck",
+        "timber-far-ramp",
+        "city-bank"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.375,
+          "x": 320,
+          "z": 20.862500000000004,
+          "footY": 1.2464062499999986,
+          "supportId": "timber-near-ramp"
+        },
+        {
+          "activeSeconds": 1.781599999999998,
+          "x": 320,
+          "z": 12.844880000000039,
+          "footY": 3.9000000000000004,
+          "supportId": "timber-deck"
+        },
+        {
+          "activeSeconds": 6.343700000000003,
+          "x": 320,
+          "z": -13.159089999999999,
+          "footY": 3.846307125,
+          "supportId": "timber-far-ramp"
+        },
+        {
+          "activeSeconds": 7.750300000000001,
+          "x": 320,
+          "z": -21.176709999999993,
+          "footY": 1.2,
+          "supportId": "city-bank"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        104,
+        2.86,
+        -24
+      ],
+      "to": [
+        117.77614000000003,
+        2.86,
+        -24
+      ],
+      "target": [
+        118,
+        -24
+      ],
+      "distance": 13.776140000000026,
+      "activeSeconds": 3.625299999999996,
+      "elapsedMs": 3593.899999999994,
+      "frames": 116,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": true,
+      "speed": 5.699999999999999,
+      "from": [
+        118,
+        2.86,
+        -24
+      ],
+      "to": [
+        104.10340000000005,
+        2.86,
+        -24
+      ],
+      "target": [
+        104,
+        -24
+      ],
+      "distance": 13.89659999999995,
+      "activeSeconds": 2.4379999999999997,
+      "elapsedMs": 2406.699999999997,
+      "frames": 78,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "gateway",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        380,
+        2.86,
+        24
+      ],
+      "to": [
+        391.8768999999994,
+        2.86,
+        24
+      ],
+      "target": [
+        392,
+        24
+      ],
+      "distance": 11.87689999999941,
+      "activeSeconds": 3.1254999999999993,
+      "elapsedMs": 3094,
+      "frames": 100,
+      "supports": [
+        "garden-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "gateway",
+      "lod": 0,
+      "shift": true,
+      "speed": 5.699999999999999,
+      "from": [
+        392,
+        2.86,
+        24
+      ],
+      "to": [
+        380.06363000000033,
+        2.86,
+        24
+      ],
+      "target": [
+        380,
+        24
+      ],
+      "distance": 11.93636999999967,
+      "activeSeconds": 2.0940999999999983,
+      "elapsedMs": 2062.9000000000015,
+      "frames": 67,
+      "supports": [
+        "garden-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "island",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        439,
+        2.86,
+        31
+      ],
+      "to": [
+        439,
+        2.86,
+        48.81706000000005
+      ],
+      "target": [
+        439,
+        49
+      ],
+      "distance": 17.817060000000048,
+      "activeSeconds": 4.6887,
+      "elapsedMs": 4656.699999999997,
+      "frames": 150,
+      "supports": [
+        "garden-bank",
+        "pool-causeway",
+        "pool-island"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.8134999999999999,
+          "x": 439,
+          "z": 34.09130000000004,
+          "footY": 1.2,
+          "supportId": "pool-causeway"
+        },
+        {
+          "activeSeconds": 3.1880999999999995,
+          "x": 439,
+          "z": 43.114780000000074,
+          "footY": 1.2,
+          "supportId": "pool-island"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "island",
+      "lod": 0,
+      "shift": true,
+      "speed": 5.699999999999999,
+      "from": [
+        439,
+        2.86,
+        49
+      ],
+      "to": [
+        439,
+        2.86,
+        31.186359999999887
+      ],
+      "target": [
+        439,
+        31
+      ],
+      "distance": 17.813640000000113,
+      "activeSeconds": 3.1251999999999973,
+      "elapsedMs": 3094,
+      "frames": 100,
+      "supports": [
+        "pool-island",
+        "pool-causeway",
+        "garden-bank"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 1.062699999999997,
+          "x": 439,
+          "z": 42.942609999999945,
+          "footY": 1.2,
+          "supportId": "pool-causeway"
+        },
+        {
+          "activeSeconds": 2.6565000000000003,
+          "x": 439,
+          "z": 33.85794999999989,
+          "footY": 1.2,
+          "supportId": "garden-bank"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    },
+    {
+      "id": "outlook",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        462,
+        2.86,
+        24
+      ],
+      "to": [
+        482.7822,
+        4.46,
+        24
+      ],
+      "target": [
+        483,
+        24
+      ],
+      "distance": 20.78219999999999,
+      "activeSeconds": 5.468999999999999,
+      "elapsedMs": 5438,
+      "frames": 175,
+      "supports": [
+        "garden-bank",
+        "garden-ramp",
+        "garden-terrace"
+      ],
+      "transitions": [
+        {
+          "activeSeconds": 0.530699999999997,
+          "x": 464.0166599999999,
+          "z": 24,
+          "footY": 1.202961777777758,
+          "supportId": "garden-ramp"
+        },
+        {
+          "activeSeconds": 2.906199999999997,
+          "x": 473.04355999999996,
+          "z": 24,
+          "footY": 2.8,
+          "supportId": "garden-terrace"
+        }
+      ],
+      "rejectedSteps": 0,
+      "collision": null
+    }
+  ],
+  "barriers": [
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        320,
+        5.5600000000000005,
+        0
+      ],
+      "to": [
+        323.9196999999998,
+        5.5600000000000005,
+        -2.4717903599950154e-16
+      ],
+      "target": [
+        324.275,
+        0
+      ],
+      "distance": 3.919699999999807,
+      "activeSeconds": 1.0622999999999885,
+      "elapsedMs": 1031.199999999997,
+      "frames": 34,
+      "supports": [
+        "timber-deck"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "timber-side-railing"
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        320,
+        5.5600000000000005,
+        0
+      ],
+      "to": [
+        316.07992,
+        5.5600000000000005,
+        -2.4717903599950504e-16
+      ],
+      "target": [
+        315.725,
+        0
+      ],
+      "distance": 3.9200799999999845,
+      "activeSeconds": 1.062300000000003,
+      "elapsedMs": 1031.5,
+      "frames": 34,
+      "supports": [
+        "timber-deck"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "timber-side-railing"
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        313,
+        2.86,
+        16
+      ],
+      "to": [
+        313,
+        2.86,
+        13.327269999999976
+      ],
+      "target": [
+        313,
+        13
+      ],
+      "distance": 2.6727300000000245,
+      "activeSeconds": 0.7186000000000059,
+      "elapsedMs": 687.7000000000116,
+      "frames": 23,
+      "supports": [
+        "near-east-quay"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "edge-clearance"
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        313,
+        2.86,
+        -16
+      ],
+      "to": [
+        313,
+        2.86,
+        -13.32441999999998
+      ],
+      "target": [
+        313,
+        -13
+      ],
+      "distance": 2.6755800000000196,
+      "activeSeconds": 0.719800000000003,
+      "elapsedMs": 688.5,
+      "frames": 23,
+      "supports": [
+        "far-east-quay"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "edge-clearance"
+    },
+    {
+      "id": "timber",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        313,
+        2.86,
+        17
+      ],
+      "to": [
+        315.13825999999995,
+        2.86,
+        17
+      ],
+      "target": [
+        315.5,
+        17
+      ],
+      "distance": 2.1382599999999456,
+      "activeSeconds": 0.5939999999999999,
+      "elapsedMs": 562,
+      "frames": 19,
+      "supports": [
+        "near-east-quay"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "edge-clearance"
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        105,
+        2.86,
+        -29
+      ],
+      "to": [
+        107.07936,
+        2.86,
+        -29
+      ],
+      "target": [
+        107.4,
+        -29
+      ],
+      "distance": 2.079359999999994,
+      "activeSeconds": 0.562800000000003,
+      "elapsedMs": 531.7000000000116,
+      "frames": 18,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "city-wall"
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        105,
+        2.86,
+        -20
+      ],
+      "to": [
+        107.07708000000002,
+        2.86,
+        -20
+      ],
+      "target": [
+        107.4,
+        -20
+      ],
+      "distance": 2.0770800000000236,
+      "activeSeconds": 0.5621000000000059,
+      "elapsedMs": 530.9000000000087,
+      "frames": 18,
+      "supports": [
+        "far-east-quay"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "city-wall"
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        108.67,
+        2.86,
+        -24
+      ],
+      "to": [
+        108.67,
+        2.86,
+        -26.257959999999997
+      ],
+      "target": [
+        108.67,
+        -26.61
+      ],
+      "distance": 2.257959999999997,
+      "activeSeconds": 0.625800000000003,
+      "elapsedMs": 594.4000000000087,
+      "frames": 20,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "city-gate-open-leaf"
+    },
+    {
+      "id": "gate",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        108.67,
+        2.86,
+        -24
+      ],
+      "to": [
+        108.67,
+        2.86,
+        -21.7447
+      ],
+      "target": [
+        108.67,
+        -21.39
+      ],
+      "distance": 2.2552999999999983,
+      "activeSeconds": 0.6251999999999971,
+      "elapsedMs": 593.9000000000087,
+      "frames": 20,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "city-gate-open-leaf"
+    },
+    {
+      "id": "north",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        105,
+        2.86,
+        -40
+      ],
+      "to": [
+        107.07860000000002,
+        2.86,
+        -40
+      ],
+      "target": [
+        107.4,
+        -40
+      ],
+      "distance": 2.078600000000023,
+      "activeSeconds": 0.5628000000000031,
+      "elapsedMs": 532,
+      "frames": 18,
+      "supports": [
+        "city-inland"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "city-wall"
+    },
+    {
+      "id": "wall",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        105,
+        2.86,
+        -15
+      ],
+      "to": [
+        107.0780300000001,
+        2.86,
+        -15
+      ],
+      "target": [
+        107.4,
+        -15
+      ],
+      "distance": 2.0780300000000977,
+      "activeSeconds": 0.5625000000000001,
+      "elapsedMs": 531.0999999999913,
+      "frames": 18,
+      "supports": [
+        "far-east-quay"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "city-wall"
+    },
+    {
+      "id": "gateway",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        383,
+        2.86,
+        27.12
+      ],
+      "to": [
+        385.13977999999986,
+        2.86,
+        27.12
+      ],
+      "target": [
+        385.51,
+        27.12
+      ],
+      "distance": 2.1397799999998597,
+      "activeSeconds": 0.5941000000000058,
+      "elapsedMs": 562.3000000000029,
+      "frames": 19,
+      "supports": [
+        "garden-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "ceremonial-gate-column"
+    },
+    {
+      "id": "gateway",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        383,
+        2.86,
+        27.7
+      ],
+      "to": [
+        384.48618000000005,
+        2.86,
+        27.7
+      ],
+      "target": [
+        384.85,
+        27.7
+      ],
+      "distance": 1.4861800000000471,
+      "activeSeconds": 0.40689999999999416,
+      "elapsedMs": 375.5,
+      "frames": 13,
+      "supports": [
+        "garden-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "ceremonial-gate-brace"
+    },
+    {
+      "id": "island",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        439,
+        2.86,
+        38
+      ],
+      "to": [
+        440.4246199999999,
+        2.86,
+        38
+      ],
+      "target": [
+        440.745,
+        38
+      ],
+      "distance": 1.4246199999998908,
+      "activeSeconds": 0.405800000000003,
+      "elapsedMs": 374.6999999999971,
+      "frames": 13,
+      "supports": [
+        "pool-causeway"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "pool-causeway-railing"
+    },
+    {
+      "id": "island",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        439,
+        2.86,
+        45.176
+      ],
+      "to": [
+        440.8418599999999,
+        2.86,
+        45.176
+      ],
+      "target": [
+        441.178,
+        45.176
+      ],
+      "distance": 1.8418599999998833,
+      "activeSeconds": 0.5001999999999972,
+      "elapsedMs": 468.8999999999942,
+      "frames": 16,
+      "supports": [
+        "pool-island"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "island-pavilion-post"
+    },
+    {
+      "id": "island",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        434,
+        2.86,
+        31
+      ],
+      "to": [
+        434,
+        2.86,
+        33.67121000000005
+      ],
+      "target": [
+        434,
+        34
+      ],
+      "distance": 2.671210000000052,
+      "activeSeconds": 0.7186000000000059,
+      "elapsedMs": 687.3000000000029,
+      "frames": 23,
+      "supports": [
+        "garden-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "edge-clearance"
+    },
+    {
+      "id": "outlook",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        480,
+        4.46,
+        21.592
+      ],
+      "to": [
+        483.56478000000004,
+        4.46,
+        21.592
+      ],
+      "target": [
+        483.894,
+        21.592
+      ],
+      "distance": 3.5647800000000416,
+      "activeSeconds": 0.9695000000000003,
+      "elapsedMs": 937.5999999999913,
+      "frames": 31,
+      "supports": [
+        "garden-terrace"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "outlook-pavilion-post"
+    },
+    {
+      "id": "outlook",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        483,
+        4.46,
+        24
+      ],
+      "to": [
+        483,
+        4.46,
+        20.79393999999995
+      ],
+      "target": [
+        483,
+        20.44
+      ],
+      "distance": 3.2060600000000505,
+      "activeSeconds": 0.875,
+      "elapsedMs": 843.5999999999913,
+      "frames": 28,
+      "supports": [
+        "garden-terrace"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "outlook-terrace-parapet"
+    },
+    {
+      "id": "palace",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        488,
+        2.86,
+        49
+      ],
+      "to": [
+        485.2674199999998,
+        2.86,
+        49
+      ],
+      "target": [
+        484.91,
+        49
+      ],
+      "distance": 2.732580000000212,
+      "activeSeconds": 0.750300000000003,
+      "elapsedMs": 718.8000000000029,
+      "frames": 24,
+      "supports": [
+        "pool-east"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "garden-palace-central"
+    },
+    {
+      "id": "wing",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        466.8,
+        2.86,
+        66
+      ],
+      "to": [
+        466.8,
+        2.86,
+        63.742799999999995
+      ],
+      "target": [
+        466.8,
+        63.415
+      ],
+      "distance": 2.2572000000000045,
+      "activeSeconds": 0.6250000000000001,
+      "elapsedMs": 593.6999999999971,
+      "frames": 20,
+      "supports": [
+        "pool-east"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "garden-palace-wing"
+    },
+    {
+      "id": "south",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        475,
+        2.86,
+        35
+      ],
+      "to": [
+        475,
+        2.86,
+        37.911179999999995
+      ],
+      "target": [
+        475,
+        38.235
+      ],
+      "distance": 2.9111799999999945,
+      "activeSeconds": 0.7815000000000001,
+      "elapsedMs": 750.5999999999913,
+      "frames": 25,
+      "supports": [
+        "pool-east"
+      ],
+      "transitions": [],
+      "rejectedSteps": 1,
+      "collision": "garden-palace-south-gate"
+    },
+    {
+      "id": "songzhu",
+      "lod": 0,
+      "shift": false,
+      "speed": 3.8,
+      "from": [
+        288,
+        2.86,
+        -29
+      ],
+      "to": [
+        288,
+        2.86,
+        -32.08940000000002
+      ],
+      "target": [
+        288,
+        -32.42
+      ],
+      "distance": 3.089400000000019,
+      "activeSeconds": 0.844099999999991,
+      "elapsedMs": 812.6999999999971,
+      "frames": 27,
+      "supports": [
+        "city-bank"
+      ],
+      "transitions": [],
+      "rejectedSteps": 2,
+      "collision": "songzhu-hall-candidate"
+    }
+  ],
+  "errors": [],
+  "drag": {
+    "from": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "to": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.983253408537001,
+      "pitch": -0.008417149895879973
+    }
+  },
+  "question": "Q05"
+}

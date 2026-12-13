@@ -1,0 +1,4404 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "headless": true,
+  "dpr": 1,
+  "errors": [],
+  "captures": [
+    {
+      "filename": "c2-proxy-1250x1000.jpg",
+      "focus": "gate",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1250,
+        "height": 1000
+      },
+      "buffer": [
+        1250,
+        1000
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 203,
+      "triangles": 301466,
+      "sha256": "df6e7afd5b246c9c1cfac26ab650e92ff456594a36f5dba1cffbdc6e23735426"
+    },
+    {
+      "filename": "c2-production-1250x1000.jpg",
+      "focus": "gate",
+      "level": 2,
+      "active": {
+        "gate": 2,
+        "wall": 2,
+        "north": 2
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1250,
+        "height": 1000
+      },
+      "buffer": [
+        1250,
+        1000
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 215,
+      "triangles": 301362,
+      "sha256": "3e7a6d2d680c8933e68f216831b12bb360edb26cbcba0a5856da3751447a3802"
+    },
+    {
+      "filename": "c2-proxy-1920x1080.jpg",
+      "focus": "gate",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 205,
+      "triangles": 309902,
+      "sha256": "2693c9ad838a24bca5d32a5fe3e5626edcaf4f48aae8def012bb5d949747c6a8"
+    },
+    {
+      "filename": "c2-production-1920x1080.jpg",
+      "focus": "gate",
+      "level": 2,
+      "active": {
+        "gate": 2,
+        "wall": 2,
+        "north": 2
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 217,
+      "triangles": 309798,
+      "sha256": "8835574953a43d164d24b264cafd92bb5dfdb960cbf12ed7a7b486de540ea6af"
+    },
+    {
+      "filename": "gate-proxy.jpg",
+      "focus": "gate",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          87,
+          12,
+          -23
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.12834529082877305
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 130,
+      "triangles": 87622,
+      "sha256": "4f60f9ae24937ca3fdf5f35869edd78ff2da33dfa381e93487ee3944f292b702"
+    },
+    {
+      "filename": "gate-lod0.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          87,
+          12,
+          -23
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.12834529082877305
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 139,
+      "triangles": 113164,
+      "sha256": "60440f7712c36656550b2122876d7236d4c543feebf0e31088d12c703d10a94b"
+    },
+    {
+      "filename": "gate-lod1.jpg",
+      "focus": "gate",
+      "level": 1,
+      "active": {
+        "gate": 1,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          87,
+          12,
+          -23
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.12834529082877305
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 139,
+      "triangles": 97796,
+      "sha256": "5a8c0152998efea5d0576548d5847dbe8e347e291dd31bc670fbf75283549205"
+    },
+    {
+      "filename": "gate-lod2.jpg",
+      "focus": "gate",
+      "level": 2,
+      "active": {
+        "gate": 2,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          87,
+          12,
+          -23
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.12834529082877305
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 139,
+      "triangles": 88816,
+      "sha256": "1e9eaf1e078ad40764254e1ecba4ddecbde860dbbf530348366774937d172103"
+    },
+    {
+      "filename": "gate-street.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          100,
+          2.86,
+          -23.5
+        ],
+        "yaw": -1.5253730473733196,
+        "pitch": 0.1522895632390331
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 129,
+      "triangles": 84410,
+      "sha256": "abb2efa17da93e711564403499233843770672a609ba73d87b9c0edc0a002ed2"
+    },
+    {
+      "filename": "gate-reverse.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gate": 0,
+        "wall": 0,
+        "north": 0,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          122,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": 0.11225338901228232
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 223,
+      "triangles": 284826,
+      "sha256": "a55d22bb703c0dedee1720d599791b9095383bea482c1548cd2bcbad2a3b7f4c"
+    },
+    {
+      "filename": "gate-through.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          108,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.06391283278873404
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 114,
+      "triangles": 72722,
+      "sha256": "17730bb6ddfea116a3c2c1cb88e1238af559d04f9d58d292ca6a6a8bd6e91322"
+    },
+    {
+      "filename": "gate-leaf-left.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          108.25,
+          2.8,
+          -24.6
+        ],
+        "yaw": -0.16670752260558366,
+        "pitch": -0.07099608466416303
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 65,
+      "triangles": 44706,
+      "sha256": "4ffbba3cc4b69e2ad765ac65976bdb38e50cc34b0766fd86c4c4f2ce4ac9da5c"
+    },
+    {
+      "filename": "gate-leaf-right.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          108.25,
+          2.8,
+          -23.4
+        ],
+        "yaw": -2.9748851309842097,
+        "pitch": -0.07099608466416303
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 77,
+      "triangles": 82554,
+      "sha256": "fe2afad0c4aa44729f02f4de3d856986b9cae9f421c59125209981a42be64ba9"
+    },
+    {
+      "filename": "gate-eaves.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          98,
+          13,
+          -15
+        ],
+        "yaw": -0.9652516631899266,
+        "pitch": 0.05370702227039941
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 108,
+      "triangles": 67206,
+      "sha256": "0f586e4b01547c71e92bf6aae6b51f92189b417a6e1af641def0862cfde4722e"
+    },
+    {
+      "filename": "north-proxy.jpg",
+      "focus": "north",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          91,
+          13,
+          -43
+        ],
+        "yaw": -1.664273107953486,
+        "pitch": -0.3703773545394216
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 133,
+      "triangles": 64456,
+      "sha256": "d8b83a0dbf3d59981653c55c5b46582040a06042b0a623b07ae9be18332ee654"
+    },
+    {
+      "filename": "north-lod0.jpg",
+      "focus": "north",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          91,
+          13,
+          -43
+        ],
+        "yaw": -1.664273107953486,
+        "pitch": -0.3703773545394216
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 143,
+      "triangles": 100174,
+      "sha256": "b88419e4896d8f66617a32be12e4e7a89c9f3e3141837b65125658335968501a"
+    },
+    {
+      "filename": "north-lod1.jpg",
+      "focus": "north",
+      "level": 1,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          91,
+          13,
+          -43
+        ],
+        "yaw": -1.664273107953486,
+        "pitch": -0.3703773545394216
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 143,
+      "triangles": 95966,
+      "sha256": "19e721403272498361d7bda5cec33210cc1f23ba2eaf06ac157b9b0b8ba81145"
+    },
+    {
+      "filename": "north-lod2.jpg",
+      "focus": "north",
+      "level": 2,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          91,
+          13,
+          -43
+        ],
+        "yaw": -1.664273107953486,
+        "pitch": -0.3703773545394216
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 143,
+      "triangles": 94834,
+      "sha256": "5439b8fa46d31926885383fbdf9d91a8b65b0fb3dfffe862ad0b3ac0de4bde15"
+    },
+    {
+      "filename": "north-joint.jpg",
+      "focus": "north",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          103,
+          7.8,
+          -35.7
+        ],
+        "yaw": -2.2980590147915874,
+        "pitch": -0.14830251960271504
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 123,
+      "triangles": 74562,
+      "sha256": "e942d7fc45227de6b9db041d5b3aec1a508be4473b77a279dc9a948f01293281"
+    },
+    {
+      "filename": "north-end-cap.jpg",
+      "focus": "north",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          102,
+          8.6,
+          -60
+        ],
+        "yaw": -2.408777551803287,
+        "pitch": -0.2475370293333809
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 132,
+      "triangles": 81748,
+      "sha256": "bb0750b66cdd2e1e23f554ea68a307d2a0e1000ea6682b621952ec34d3577a67"
+    },
+    {
+      "filename": "north-both-flanks.jpg",
+      "focus": "north",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          75,
+          15,
+          -32
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.20273168849747417
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 140,
+      "triangles": 124410,
+      "sha256": "fe61a3983806b3e110205e77d1ea6f5bc0c59d3746f152849e2ea3ca9c47ed6a"
+    },
+    {
+      "filename": "wall-proxy.jpg",
+      "focus": "wall",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 116,
+      "triangles": 51068,
+      "sha256": "941295f628b840d4e44b96ada9a525765f33ee2bcb8072d858adbe9871cc85ac"
+    },
+    {
+      "filename": "wall-lod0.jpg",
+      "focus": "wall",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 125,
+      "triangles": 77330,
+      "sha256": "53abab229cf77f6297e297cf0fa1527da716d5ef4867cb8a30d0e2581ffd9301"
+    },
+    {
+      "filename": "wall-lod1.jpg",
+      "focus": "wall",
+      "level": 1,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 125,
+      "triangles": 76610,
+      "sha256": "812dfcc67da9b13d3cb98eb02441bd05eb5d9ddb36e5a7a905a3aa65363062d1"
+    },
+    {
+      "filename": "wall-lod2.jpg",
+      "focus": "wall",
+      "level": 2,
+      "active": {
+        "gate": 0,
+        "wall": 2,
+        "north": 1
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 125,
+      "triangles": 75910,
+      "sha256": "1aae1efa17610ebbd2f7370beb45b7ddae046a6bf0e0ffb536cfbf2b0f143dbf"
+    },
+    {
+      "filename": "wall-joint.jpg",
+      "focus": "wall",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          102,
+          9.8,
+          -14.5
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.1972288375793385
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 122,
+      "triangles": 76766,
+      "sha256": "0ad36d2e42ce990dfebb16ae898ba9920fe7afa1eb3a97d1f5c8460f882e95a1"
+    },
+    {
+      "filename": "wall-courses.jpg",
+      "focus": "wall",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 0,
+        "north": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          104,
+          2.86,
+          -14.7
+        ],
+        "yaw": -1.545801533175976,
+        "pitch": -0.03497479982441246
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 119,
+      "triangles": 73974,
+      "sha256": "f1affc480ec684fb49da6694a01d608512699787c8d2d6acd3f2058261e44825"
+    },
+    {
+      "filename": "songzhu-proxy.jpg",
+      "focus": "songzhu",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          299,
+          7.9,
+          -21
+        ],
+        "yaw": 0.6022873461349642,
+        "pitch": -0.19822255653048887
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 80,
+      "triangles": 41480,
+      "sha256": "b506bfe312887c544f35fff6c9a5a85a8f83b2d3d040f74921c5e443576b15b6"
+    },
+    {
+      "filename": "songzhu-lod0.jpg",
+      "focus": "songzhu",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          299,
+          7.9,
+          -21
+        ],
+        "yaw": 0.6022873461349642,
+        "pitch": -0.19822255653048887
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 83,
+      "triangles": 54888,
+      "sha256": "02443d7cedac9a6d0f8f43b942071eefdcbe791ea888ebec0bf4a9eaf875fc57"
+    },
+    {
+      "filename": "songzhu-lod1.jpg",
+      "focus": "songzhu",
+      "level": 1,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          299,
+          7.9,
+          -21
+        ],
+        "yaw": 0.6022873461349642,
+        "pitch": -0.19822255653048887
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 83,
+      "triangles": 42744,
+      "sha256": "144ec3aeabcf581fa2cf82cf619149a3b77d00a65a4e1ec8c98ebcd88b4d829a"
+    },
+    {
+      "filename": "songzhu-lod2.jpg",
+      "focus": "songzhu",
+      "level": 2,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          299,
+          7.9,
+          -21
+        ],
+        "yaw": 0.6022873461349642,
+        "pitch": -0.19822255653048887
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 83,
+      "triangles": 40952,
+      "sha256": "56c98ddd5f3d414d46287b845a08727b83a2ac272bec9b031d64355af758522e"
+    },
+    {
+      "filename": "songzhu-frame.jpg",
+      "focus": "songzhu",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          292.5,
+          3.5,
+          -29
+        ],
+        "yaw": 0.5166951387622774,
+        "pitch": 0
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 69,
+      "triangles": 51206,
+      "sha256": "f2e422f7d0c1f1d8b78379148d2b1527c6e01a5275fdfa0bee1b514799949186"
+    },
+    {
+      "filename": "songzhu-quay.jpg",
+      "focus": "songzhu",
+      "level": 0,
+      "active": {
+        "timber": 1,
+        "gate": 2,
+        "wall": 2,
+        "north": 2,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          282,
+          2.86,
+          -24
+        ],
+        "yaw": -0.43240777557053783,
+        "pitch": 0.07250940744854552
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 58,
+      "triangles": 39672,
+      "sha256": "db078e8a0384d8574776e8b195837dc8853e1c69475cbdbec6287a84e20d52b8"
+    },
+    {
+      "filename": "songzhu-waterfront.jpg",
+      "focus": "songzhu",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          297,
+          6.5,
+          -26
+        ],
+        "yaw": -2.234842489621581,
+        "pitch": -0.11926894418725385
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 174,
+      "triangles": 66102,
+      "sha256": "e01abf78497cd21d940923c144b86f1cb4ea36cbfd0ab6aa270d53c0fe978285"
+    },
+    {
+      "filename": "timber-proxy.jpg",
+      "focus": "timber",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          288,
+          9,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461503
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 152,
+      "triangles": 47084,
+      "sha256": "9972bbda92b606433321e5b8786a59c23f2eb1b68eddedfdb1804a013354ef67"
+    },
+    {
+      "filename": "timber-lod0.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "wing": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          288,
+          9,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461503
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 157,
+      "triangles": 60556,
+      "sha256": "3f73532f9d5dfe03cc1643ff4c0ce311eeb4948556076ca1062bf431bee189ce"
+    },
+    {
+      "filename": "timber-lod1.jpg",
+      "focus": "timber",
+      "level": 1,
+      "active": {
+        "timber": 1,
+        "gateway": 2,
+        "island": 2,
+        "wing": 2,
+        "songzhu": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          288,
+          9,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461503
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 157,
+      "triangles": 52612,
+      "sha256": "19b8fa547bf56a42a35b443b12d5a4d97615ee357f458ae2bb1f6410b4f85754"
+    },
+    {
+      "filename": "timber-lod2.jpg",
+      "focus": "timber",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "wing": 2,
+        "songzhu": 1
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          288,
+          9,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461503
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 157,
+      "triangles": 47164,
+      "sha256": "b02c07b41d0fe77ed8fa15233cf5e8bb5ef197dd3acb0b7c810b371c76ebc763"
+    },
+    {
+      "filename": "timber-side.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          288,
+          5,
+          0
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.08107191254516395
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 156,
+      "triangles": 60916,
+      "sha256": "2281f949e22ea648ef62e4a4857deee046cb88c423ed6ae287c0927074022d93"
+    },
+    {
+      "filename": "timber-bay.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          304,
+          1.25,
+          0
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.046840712915969654
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 202,
+      "triangles": 64998,
+      "sha256": "cca160578401d82750e1408f65e44dd5601af131e0a64b978ceef070fd6995f8"
+    },
+    {
+      "filename": "timber-deck.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          318,
+          5.56,
+          8
+        ],
+        "yaw": 0,
+        "pitch": -0.1547526906780236
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 85,
+      "triangles": 51962,
+      "sha256": "eee6f7d645cde72edf3ebb487551994ec08918f0f0f11e77b07392ca05f320b9"
+    },
+    {
+      "filename": "timber-near-trestle.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          310,
+          1.24,
+          6
+        ],
+        "yaw": -2.0701430484750274,
+        "pitch": 0.08077269311501035
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 192,
+      "triangles": 67712,
+      "sha256": "c7f33cb8deffb3e38cb0fd00d755b13edd592f77d789bb8de7d678f4ca76cab1"
+    },
+    {
+      "filename": "timber-far-trestle.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          310,
+          1.24,
+          -6
+        ],
+        "yaw": -1.071449605114766,
+        "pitch": 0.08077269311501035
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 109,
+      "triangles": 50856,
+      "sha256": "a7d2dd97bf6bded42ef744c70975f2b2bd31c8713e64145ecec816c805a6551e"
+    },
+    {
+      "filename": "timber-near-approach.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          319,
+          2.86,
+          23
+        ],
+        "yaw": 0,
+        "pitch": 0.08380326423131076
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 103,
+      "triangles": 61318,
+      "sha256": "42d681581b4e8103c225afddbbd5b9aad7954377bed34f953e862239ee097e68"
+    },
+    {
+      "filename": "timber-far-approach.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          321,
+          2.86,
+          -23
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.08380326423131076
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 104,
+      "triangles": 51042,
+      "sha256": "edb75754166cfce1b2e17bdd792e46a233ce34537a639ff8eef0477ae96e8853"
+    },
+    {
+      "filename": "timber-rail.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          318.1,
+          5.15,
+          10
+        ],
+        "yaw": 2.2455372690184494,
+        "pitch": -0.17619194984834738
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 90,
+      "triangles": 58804,
+      "sha256": "3f6d7544b0e1368e6753ab4bac44e5b69959c7808da1ed9aaeccc7d4277fcac5"
+    },
+    {
+      "filename": "timber-transition.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          317,
+          4.21,
+          17
+        ],
+        "yaw": 0,
+        "pitch": -0.031989084039315135
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 93,
+      "triangles": 59866,
+      "sha256": "dc0a57780fef7d4df25f0efe313f72f548ac4152f7f266d5415b687f63006a57"
+    },
+    {
+      "filename": "timber-reflection.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          297,
+          3.3,
+          3.6
+        ],
+        "yaw": -1.4582307109912116,
+        "pitch": -0.07116472640154209
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 191,
+      "triangles": 64526,
+      "sha256": "74c3e5b68f497a789acf325f0320e51e9a64877789645101988725a941131586"
+    },
+    {
+      "filename": "gateway-proxy.jpg",
+      "focus": "gateway",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          370,
+          5,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.035777725648548885
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 153,
+      "triangles": 43480,
+      "sha256": "93138aa6fb053ca3fab1148ae81f987caf681406627e2e9c094c21760ba38e47"
+    },
+    {
+      "filename": "gateway-lod0.jpg",
+      "focus": "gateway",
+      "level": 0,
+      "active": {
+        "timber": 1,
+        "gateway": 0,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          370,
+          5,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.035777725648548885
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 175,
+      "triangles": 60936,
+      "sha256": "7a6668d4a14ffae30a0a4c328d636f5f7aa04951d81388f5cf6d2ab13233480c"
+    },
+    {
+      "filename": "gateway-lod1.jpg",
+      "focus": "gateway",
+      "level": 1,
+      "active": {
+        "timber": 1,
+        "gateway": 1,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          370,
+          5,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.035777725648548885
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 175,
+      "triangles": 50600,
+      "sha256": "08ce8020a20bf168e26a143c65ea7f0d25af14bf5a9baa8047033e4d6b1749e3"
+    },
+    {
+      "filename": "gateway-lod2.jpg",
+      "focus": "gateway",
+      "level": 2,
+      "active": {
+        "timber": 1,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          370,
+          5,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.035777725648548885
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 175,
+      "triangles": 47864,
+      "sha256": "67e8f89dd608bacc575b843c29785ef5651719b455bb6e37fa506519b085621d"
+    },
+    {
+      "filename": "gateway-passage.jpg",
+      "focus": "gateway",
+      "level": 0,
+      "active": {
+        "timber": 1,
+        "gateway": 0,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          380,
+          2.86,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.17970682921564798
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 172,
+      "triangles": 57112,
+      "sha256": "8b33e67eae53106de1960f3233a14f08ff13a4827ae9ca9e0e566acd8c3a45d1"
+    },
+    {
+      "filename": "gateway-paint.jpg",
+      "focus": "gateway",
+      "level": 0,
+      "active": {
+        "timber": 1,
+        "gateway": 0,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          390.4,
+          5.4,
+          19.7
+        ],
+        "yaw": 2.0068012091529805,
+        "pitch": 0.17335133716477427
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 147,
+      "triangles": 62974,
+      "sha256": "bebf850dab9c478c54fe6640f143bca31b45628d2e0c13d7598e7674c4cb6ffa"
+    },
+    {
+      "filename": "gateway-braces.jpg",
+      "focus": "gateway",
+      "level": 0,
+      "active": {
+        "timber": 1,
+        "gateway": 0,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          381,
+          2.86,
+          19
+        ],
+        "yaw": -1.7681918866447774,
+        "pitch": -0.021569429253503795
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 168,
+      "triangles": 61868,
+      "sha256": "e5ccfeba120b7238a699eb6fcf8e365140b8af7e51a0effd658099745e97878c"
+    },
+    {
+      "filename": "island-proxy.jpg",
+      "focus": "island",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 56,
+      "triangles": 16720,
+      "sha256": "4ec122a1e68ecf85d999bd8a841b92082fa715409f2c108718d7d4155b7da32c"
+    },
+    {
+      "filename": "island-lod0.jpg",
+      "focus": "island",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 1,
+        "island": 0,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 54,
+      "triangles": 22260,
+      "sha256": "4f86d3fafbd9615f49fdd502d45c2a077c96369c2bf77be0298e9d5a2e71b66c"
+    },
+    {
+      "filename": "island-lod1.jpg",
+      "focus": "island",
+      "level": 1,
+      "active": {
+        "timber": 2,
+        "gateway": 1,
+        "island": 1,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 54,
+      "triangles": 18388,
+      "sha256": "85a29bfa764a0e65d7d9e1002a2739678566967a8904d500f743003b13de0d79"
+    },
+    {
+      "filename": "island-lod2.jpg",
+      "focus": "island",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 1,
+        "island": 2,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 54,
+      "triangles": 16668,
+      "sha256": "fd045183cb7bcd0779124aa1186cc7efa4bf5c0c0fd1846cd0aa7f98264259f8"
+    },
+    {
+      "filename": "island-shore.jpg",
+      "focus": "island",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 1,
+        "island": 0,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          426,
+          4.7,
+          34
+        ],
+        "yaw": -2.360025889068933,
+        "pitch": -0.08109778664236116
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 88,
+      "triangles": 31522,
+      "sha256": "a9d351dd591070f7eb91fd2c75c33689c6d38b4e84fcb26e69973e5c43185ae1"
+    },
+    {
+      "filename": "island-ceiling.jpg",
+      "focus": "island",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 1,
+        "island": 0,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          45
+        ],
+        "yaw": -2.7985687131690895,
+        "pitch": 0.4483007678507115
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 49,
+      "triangles": 20224,
+      "sha256": "7c90d4bc75a917146c6088c0e41249faeee8e6e533ebfd34593d2f81029ece91"
+    },
+    {
+      "filename": "outlook-proxy.jpg",
+      "focus": "outlook",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          465,
+          5.5,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504241
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 49,
+      "triangles": 17010,
+      "sha256": "ffa0f3b0f1b236b00b8245b6df8c1fbc920fa5909050be2708ce08c84d700b7b"
+    },
+    {
+      "filename": "outlook-lod0.jpg",
+      "focus": "outlook",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          465,
+          5.5,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504241
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 55,
+      "triangles": 45782,
+      "sha256": "c56a28e7d059656d93128f1ebb6193ab3f8694ba6a0c456fe651aa9a90f6ca31"
+    },
+    {
+      "filename": "outlook-lod1.jpg",
+      "focus": "outlook",
+      "level": 1,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          465,
+          5.5,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504241
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 55,
+      "triangles": 38762,
+      "sha256": "4de3498435b535facdda31ea418f9b9483f93ac2028db2c6670fa844a7db4649"
+    },
+    {
+      "filename": "outlook-lod2.jpg",
+      "focus": "outlook",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 2,
+        "palace": 0,
+        "wing": 1,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          465,
+          5.5,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504241
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 55,
+      "triangles": 35982,
+      "sha256": "8958f3a430975c7ed695c3797013789da6efc8ba190d6d1ef3bf4bc3e57180ac"
+    },
+    {
+      "filename": "outlook-q05-approach.jpg",
+      "focus": "outlook",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          473.5,
+          4.46,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.12468318619891007
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 36,
+      "triangles": 24404,
+      "sha256": "38ba7337f319aae0cbb3281c177044f3f3bc8d1edb9900991e969214e42f984c"
+    },
+    {
+      "filename": "outlook-q05-pool.jpg",
+      "focus": "outlook",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          483,
+          4.46,
+          24
+        ],
+        "yaw": 2.0344439357957027,
+        "pitch": -0.019512298394767917
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 214,
+      "triangles": 89296,
+      "sha256": "02390dfa7194a370e3207e5a4cddaca869568abb4f2c68c0b042e313492100e9"
+    },
+    {
+      "filename": "outlook-roof.jpg",
+      "focus": "outlook",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          472,
+          8.6,
+          17.9
+        ],
+        "yaw": -2.2752903910371143,
+        "pitch": -0.06182866304291123
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 61,
+      "triangles": 60422,
+      "sha256": "207dfca3b65b44a1a0a3b8d44dfdb50690cdd480d4e1c047f27b46d492a8fd38"
+    },
+    {
+      "filename": "palace-proxy.jpg",
+      "focus": "palace",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          484,
+          10.6,
+          67
+        ],
+        "yaw": 0.4182243295792291,
+        "pitch": -0.26756972249829164
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 154,
+      "triangles": 38354,
+      "sha256": "f23d952e18ea8531ff9604cde87f644aa07ca41f60893e2ae7014f7cdac690a5"
+    },
+    {
+      "filename": "palace-lod0.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          484,
+          10.6,
+          67
+        ],
+        "yaw": 0.4182243295792291,
+        "pitch": -0.26756972249829164
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 177,
+      "triangles": 81822,
+      "sha256": "8dd7776d13e7b69f1eb795b0b5fae899332963f71130631f20c1a12a1b7e683d"
+    },
+    {
+      "filename": "palace-lod1.jpg",
+      "focus": "palace",
+      "level": 1,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 1,
+        "palace": 1,
+        "wing": 0,
+        "south": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          484,
+          10.6,
+          67
+        ],
+        "yaw": 0.4182243295792291,
+        "pitch": -0.26756972249829164
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 177,
+      "triangles": 61598,
+      "sha256": "bca6252228116ed19ed9735f78a857edc49e54ac5a1b861ea6e5ae1c8aaa9336"
+    },
+    {
+      "filename": "palace-lod2.jpg",
+      "focus": "palace",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 1,
+        "palace": 2,
+        "wing": 0,
+        "south": 1
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          484,
+          10.6,
+          67
+        ],
+        "yaw": 0.4182243295792291,
+        "pitch": -0.26756972249829164
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 177,
+      "triangles": 58894,
+      "sha256": "9a9188d88e457033da542c5a574408c74287f03fd7c5a1b8f96353aaea507a99"
+    },
+    {
+      "filename": "palace-podium.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          476,
+          3.1,
+          59.2
+        ],
+        "yaw": 0,
+        "pitch": 0.01428474258739664
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 122,
+      "triangles": 61322,
+      "sha256": "de341301135bb789a50f6c3c0069eeef72d1988b3e495dea9d3a8a1ab7c662a4"
+    },
+    {
+      "filename": "palace-eave.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          481,
+          6.5,
+          58
+        ],
+        "yaw": 0.3947911196997617,
+        "pitch": -0.038442590021188036
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 137,
+      "triangles": 70084,
+      "sha256": "d6d0b76c893bc2ba466337fd0d92962609e09ba8d6a1659d57ab52409a641bf2"
+    },
+    {
+      "filename": "palace-court.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 0,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 1,
+        "songzhu": 2
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          448,
+          21,
+          48.4
+        ],
+        "yaw": -1.6322572826776627,
+        "pitch": -0.5646292117017143
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 87,
+      "triangles": 60286,
+      "sha256": "9eb9418658888279a9ffbb3b17c3c01459f14bc637c783d2c2acbf38d9dd2d6f"
+    },
+    {
+      "filename": "palace-wing-joint.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 0,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          456,
+          13,
+          53.8
+        ],
+        "yaw": -1.6628431756583035,
+        "pitch": -0.5271840117054287
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 67,
+      "triangles": 58100,
+      "sha256": "e3b5b69dbdffd876ba04900d610b4e220dcd5f3d06fcefe8b0e174db062f6c8d"
+    },
+    {
+      "filename": "palace-south-joint.jpg",
+      "focus": "palace",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          462,
+          7,
+          43.6
+        ],
+        "yaw": -1.5980622952504908,
+        "pitch": -0.21473798738616398
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 60,
+      "triangles": 55080,
+      "sha256": "76ad356ef3e1dd56d5be66796d11e2893cffb541bd1018ddaee7ac00f61a77ad"
+    },
+    {
+      "filename": "wing-proxy.jpg",
+      "focus": "wing",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          461,
+          7.2,
+          73
+        ],
+        "yaw": -0.4057854410963385,
+        "pitch": -0.1883066236103932
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 96,
+      "triangles": 18678,
+      "sha256": "cb390e8549ea2f87d6462c609b362534ca38bc34dba53e8c96cd47d44c3d5737"
+    },
+    {
+      "filename": "wing-lod0.jpg",
+      "focus": "wing",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 0,
+        "south": 1
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          461,
+          7.2,
+          73
+        ],
+        "yaw": -0.4057854410963385,
+        "pitch": -0.1883066236103932
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 116,
+      "triangles": 61318,
+      "sha256": "73cd37f98489febee2bb6eb99a761fb95f75be189e16dc2e9806aca98cab6f36"
+    },
+    {
+      "filename": "wing-lod1.jpg",
+      "focus": "wing",
+      "level": 1,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 1,
+        "south": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          461,
+          7.2,
+          73
+        ],
+        "yaw": -0.4057854410963385,
+        "pitch": -0.1883066236103932
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 116,
+      "triangles": 49782,
+      "sha256": "e1b9b4999534f958c09a54a89bd812240111e26a287155d3da248789b7640586"
+    },
+    {
+      "filename": "wing-lod2.jpg",
+      "focus": "wing",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 1,
+        "palace": 0,
+        "wing": 2,
+        "south": 1
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          461,
+          7.2,
+          73
+        ],
+        "yaw": -0.4057854410963385,
+        "pitch": -0.1883066236103932
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 116,
+      "triangles": 48398,
+      "sha256": "76d73044d83b90f38cc2dd7f68267d32e8548742109b0d2574ead02541e97de5"
+    },
+    {
+      "filename": "south-proxy.jpg",
+      "focus": "south",
+      "level": null,
+      "active": {},
+      "mode": "proxy",
+      "pose": {
+        "position": [
+          474,
+          8.4,
+          30
+        ],
+        "yaw": -3.0517451138951657,
+        "pitch": -0.3760134346465777
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 55,
+      "triangles": 17392,
+      "sha256": "1f4aa64aa1f4b357468e11ca99ede36c35ea3570907653c4e95284bcc2cca37e"
+    },
+    {
+      "filename": "south-lod0.jpg",
+      "focus": "south",
+      "level": 0,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 0
+      },
+      "mode": "lod0",
+      "pose": {
+        "position": [
+          474,
+          8.4,
+          30
+        ],
+        "yaw": -3.0517451138951657,
+        "pitch": -0.3760134346465777
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 71,
+      "triangles": 57032,
+      "sha256": "c50b39fe786f34a06fc9148e0b6407c2ec7af05f9650adc86e7052f80b72d581"
+    },
+    {
+      "filename": "south-lod1.jpg",
+      "focus": "south",
+      "level": 1,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 1
+      },
+      "mode": "lod1",
+      "pose": {
+        "position": [
+          474,
+          8.4,
+          30
+        ],
+        "yaw": -3.0517451138951657,
+        "pitch": -0.3760134346465777
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 71,
+      "triangles": 47852,
+      "sha256": "04c878d0039ea5827650714cbbeda9db8f9857dda1b3a988d1cdc68d639d79d9"
+    },
+    {
+      "filename": "south-lod2.jpg",
+      "focus": "south",
+      "level": 2,
+      "active": {
+        "timber": 2,
+        "gateway": 2,
+        "island": 1,
+        "outlook": 0,
+        "palace": 0,
+        "wing": 1,
+        "south": 2
+      },
+      "mode": "lod2",
+      "pose": {
+        "position": [
+          474,
+          8.4,
+          30
+        ],
+        "yaw": -3.0517451138951657,
+        "pitch": -0.3760134346465777
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 71,
+      "triangles": 46868,
+      "sha256": "3cef5e5a757f2743f3726afd6a63939b720a924a49fd8815833bd54738043f48"
+    },
+    {
+      "filename": "gate-auto-x87.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          87,
+          11.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.10379234045704283
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 2,
+      "draws": 138,
+      "triangles": 111268,
+      "sha256": "ff34da4a8805bf88d8218f96021448dc7813b699d2ae66794bd3343d3bc72d58"
+    },
+    {
+      "filename": "gate-auto-x64.jpg",
+      "focus": "gate",
+      "level": 1,
+      "active": {
+        "gate": 1,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          64,
+          11.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.053141408844935456
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 153,
+      "triangles": 164902,
+      "sha256": "fb730921344df27914474909267c91742c4f8021e270c832151ebeda0227da51"
+    },
+    {
+      "filename": "gate-auto-x19.jpg",
+      "focus": "gate",
+      "level": 2,
+      "active": {
+        "gate": 2,
+        "wall": 2,
+        "north": 2
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          19,
+          11.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.027167227404323164
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 154,
+      "triangles": 216702,
+      "sha256": "0ca545b1901f4a3664c6d4a525416a474747ac0ce0423452cea8759f9e444e02"
+    },
+    {
+      "filename": "gate-auto-x48.jpg",
+      "focus": "gate",
+      "level": 1,
+      "active": {
+        "gate": 1,
+        "wall": 2,
+        "north": 2
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          48,
+          11.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03966172992312753
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 173,
+      "triangles": 232260,
+      "sha256": "af02ca19645d7694e70634655ba0827548fbe8206be0785ec71d5e38221bdfaf"
+    },
+    {
+      "filename": "gate-auto-x85.jpg",
+      "focus": "gate",
+      "level": 0,
+      "active": {
+        "gate": 0,
+        "wall": 1,
+        "north": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          85,
+          11.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.09585914711001318
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 1,
+      "draws": 143,
+      "triangles": 113446,
+      "sha256": "7171ce1f97dbf0b80b20fad2e73db0429e7bd4cccc28ad5da7852455cacd7821"
+    },
+    {
+      "filename": "gate-from-rainbow.jpg",
+      "focus": "gate",
+      "level": 2,
+      "active": {
+        "gate": 2,
+        "wall": 2,
+        "north": 2
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          10,
+          16,
+          -11
+        ],
+        "yaw": -1.4427872681216998,
+        "pitch": -0.07839882459080048
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 159,
+      "triangles": 241980,
+      "sha256": "d2392bb75976b46dd2b2f6a5fbfedc8f2951db81f958e6effe118366ddb04c15"
+    },
+    {
+      "filename": "review-water-b.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          297,
+          3.3,
+          3.6
+        ],
+        "yaw": -1.4582307109912116,
+        "pitch": -0.07116472640154209
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 191,
+      "triangles": 64526,
+      "sha256": "74c3e5b68f497a789acf325f0320e51e9a64877789645101988725a941131586"
+    },
+    {
+      "filename": "clean-view.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          297,
+          3.3,
+          3.6
+        ],
+        "yaw": -1.4582307109912116,
+        "pitch": -0.07116472640154209
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1920,
+        1080
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "review",
+      "water": "b",
+      "bridgeLod": 0,
+      "draws": 191,
+      "triangles": 64526,
+      "sha256": "70cf59974736c5f928f262225485abd483bef6d5bcd0e2c7cdc20a1784169ad1"
+    },
+    {
+      "filename": "low-water-a.jpg",
+      "focus": "timber",
+      "level": 0,
+      "active": {
+        "timber": 0,
+        "gateway": 2,
+        "island": 2,
+        "outlook": 2,
+        "palace": 2,
+        "wing": 2,
+        "south": 2,
+        "songzhu": 1
+      },
+      "mode": "auto",
+      "pose": {
+        "position": [
+          297,
+          3.3,
+          3.6
+        ],
+        "yaw": -1.4582307109912116,
+        "pitch": -0.07116472640154209
+      },
+      "fov": 50,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "buffer": [
+        1382,
+        777
+      ],
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "quality": "low",
+      "water": "a",
+      "bridgeLod": 0,
+      "draws": 100,
+      "triangles": 33638,
+      "sha256": "050f56d024f749ba671c1f2b9a80517899b27d98577c2dc654eaa4bdb0ebf312"
+    }
+  ]
+}
