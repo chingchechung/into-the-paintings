@@ -1,0 +1,130 @@
+{
+  "placed": 2,
+  "embeddedBytes": 2468428,
+  "geometryGlbBytes": 1147812,
+  "imageBytes": 219911,
+  "fileCount": 12,
+  "chrome": "159.0.8154.58",
+  "none": {
+    "alive": {
+      "uniqueImages": 6,
+      "uniqueTextures": 6,
+      "refs": 6,
+      "mapMs": 8.099999994039536,
+      "mipBytes": 2097152,
+      "mapError": null
+    },
+    "closed": {
+      "uniqueImages": 0,
+      "uniqueTextures": 0,
+      "refs": 0,
+      "mapMs": 8.099999994039536,
+      "mipBytes": 0,
+      "mapError": null
+    },
+    "pairs": [
+      {
+        "id": "west-quay-store",
+        "lod": 0,
+        "changed": 42,
+        "peak": 33,
+        "mean": 0.000487037037037037,
+        "orderedChanges": 0,
+        "nonBlack": 503205,
+        "readyMs": 14
+      },
+      {
+        "id": "west-quay-store",
+        "lod": 1,
+        "changed": 39,
+        "peak": 33,
+        "mean": 0.00046018518518518517,
+        "orderedChanges": 0,
+        "nonBlack": 501624,
+        "readyMs": 2.9000000059604645
+      },
+      {
+        "id": "west-quay-store",
+        "lod": 2,
+        "changed": 60,
+        "peak": 33,
+        "mean": 0.0006717592592592592,
+        "orderedChanges": 0,
+        "nonBlack": 503067,
+        "readyMs": 2.4000000059604645
+      },
+      {
+        "id": "stage-village-farmhouse",
+        "lod": 0,
+        "changed": 20,
+        "peak": 37,
+        "mean": 0.0002458333333333333,
+        "orderedChanges": 0,
+        "nonBlack": 298947,
+        "readyMs": 5.4000000059604645
+      },
+      {
+        "id": "stage-village-farmhouse",
+        "lod": 1,
+        "changed": 0,
+        "peak": 0,
+        "mean": 0,
+        "orderedChanges": 0,
+        "nonBlack": 298962,
+        "readyMs": 5.800000011920929
+      },
+      {
+        "id": "stage-village-farmhouse",
+        "lod": 2,
+        "changed": 0,
+        "peak": 0,
+        "mean": 0,
+        "orderedChanges": 0,
+        "nonBlack": 298707,
+        "readyMs": 2.5999999940395355
+      }
+    ],
+    "requests": [
+      "grain-albedo.png",
+      "grain-normal.png",
+      "grain-roughness.png",
+      "mineral-albedo.png",
+      "mineral-normal.png",
+      "mineral-roughness.png"
+    ]
+  },
+  "missing": {
+    "error": "grain-normal.png HTTP 404",
+    "uniqueImages": 0,
+    "uniqueTextures": 0,
+    "refs": 0,
+    "mapMs": 8.5,
+    "mipBytes": 0,
+    "mapError": "grain-normal.png HTTP 404",
+    "requests": [
+      "grain-albedo.png",
+      "grain-normal.png",
+      "grain-roughness.png",
+      "mineral-albedo.png",
+      "mineral-normal.png",
+      "mineral-roughness.png"
+    ]
+  },
+  "corrupt": {
+    "error": "Ordinary asset mismatch: grain-normal.png",
+    "uniqueImages": 0,
+    "uniqueTextures": 0,
+    "refs": 0,
+    "mapMs": 7.199999988079071,
+    "mipBytes": 0,
+    "mapError": "Ordinary asset mismatch: grain-normal.png",
+    "requests": [
+      "grain-albedo.png",
+      "grain-normal.png",
+      "grain-roughness.png",
+      "mineral-albedo.png",
+      "mineral-normal.png",
+      "mineral-roughness.png"
+    ]
+  }
+}

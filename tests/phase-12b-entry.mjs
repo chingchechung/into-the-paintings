@@ -65,9 +65,9 @@ try {
             },mode);
             await page.waitForFunction(mode=>{
               const expected=mode==='proxy'?'proxy · proxy':'ready · LOD'+(mode==='auto'?'0':mode.at(-1));
-              return document.querySelector('#qingming-review output').textContent===expected+' · 6 textures · 0 pending';
+              return document.querySelector('#qingming-landmark-lod + output').textContent===expected+' · 6 textures · 0 pending';
             },mode);
-            entry.modes.push([mode,await page.locator('#qingming-review output').textContent()]);
+            entry.modes.push([mode,await page.locator('#qingming-landmark-lod + output').textContent()]);
           }
         }
         entry.paths=paths;

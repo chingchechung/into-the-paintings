@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.1** The instructor accepted Gate 12B.2 **16/16** on 2026-12-13 (Asia/Taipei), without additional comments, at `a8949147b5690fbfe70ee7ded6fef47e6e1f6046`. [PR #16](https://github.com/chingchechung/into-the-paintings/pull/16) merged at `400b0586a9edeaba29dfe5283d68b83770dcfb22`. The instructor authorized only Phase 12C.1 for palace GPU diagnostics, isolated H1 and S1 families, per-cell rendering comparisons and a production proposal. Preserve the ordinary 149-file site. Stop at Gate 12C.1.
+**CURRENT SCOPE — PHASE 12C.2** The instructor accepted Gate 12C.1 **15/15** on 2026-12-13 (Asia/Taipei) at `1bfba15d2217910dc2daa90e7ee86caabdfd1646`. [PR #17](https://github.com/chingchechung/into-the-paintings/pull/17) merged at `1ca472f9a4006fb9adc78ecaf7cf05f8e7e2943e`. Phase 12C.2 authorizes the 34 registered hosts, approved H1/S1, both inns, court and dome, blank shop signs, local map sharing, cell batching with individual exceptions and selective instancing. Preserve the production palace, navigation, coursework and Starry Night. Stop at Gate 12C.2.
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -120,8 +120,8 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.1
+## 10. Gate 12C.2
 
-[Results](docs/phase-12c1-results.md) · [教師審查與啟動指令](docs/phase-12c1-instructor-review.md)
+[Review checklist](docs/phase-12c2-instructor-review.md) · [Delivery and verification](docs/phase-12c2-results.md). Keep the ordinary GLB/PNG set together. Continue to require embedded maps for all protected landmark files. The instructor has not yet accepted this gate.
 
-Use `feature/phase-12c1-modular-architecture` with a draft PR to main. Preserve all 36 production GLBs, previous samples, research data, backups and archives. Keep experiments outside the ordinary build. No permanent replacement, merge, release, deployment or Phase 12C.2/12C.3 work.
+Use `feature/phase-12c2-modular-architecture-production` with a draft PR to main. Preserve all 36 landmark GLBs, samples, research data, backups and archives. Inventory the live builders before mass authoring. Keep the additional proxy buildings and other phases out of production scope. Validate nested deployment and the empty bootstrap manifest in isolated outputs. No merge, tag, release, deployment or 12C.3 work.

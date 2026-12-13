@@ -1,0 +1,1967 @@
+{
+  "blender": "4.5.17 LTS",
+  "palette": {
+    "wall_infill": "DDC49A",
+    "timber_frame": "805337",
+    "awning": "B5905C",
+    "roof_tile": "58605F",
+    "stone_threshold": "BAAF99",
+    "lime_wall": "E4D6B9"
+  },
+  "packedImages": {
+    "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+    "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+    "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+    "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+    "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+    "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+  },
+  "editableBytes": 35252898,
+  "embeddedGlbBytes": 41511824,
+  "scenes": [
+    {
+      "id": "west-quay-store",
+      "productionVariant": "S1-quay-5-13.2-6.8-5.403-short-4058491869",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "west-quay-store-lod0.blend",
+      "bytes": 409480,
+      "sha256": "fc61248b0ab2ec733d7010e48a436cc7b866e56779fbd62c242b08eda60206b6",
+      "embeddedGlbBytes": 673472,
+      "embeddedGlbSha256": "9819ebf023af7f6862f2d00e31b6ec54fcedc229ff20f718ceb800c9911a082e",
+      "triangles": 3806,
+      "components": {
+        "wall_infill": 15,
+        "timber_frame": 206,
+        "awning": 12,
+        "roof_tile": 14
+      },
+      "sign": "west-quay-store-sign"
+    },
+    {
+      "id": "west-quay-store",
+      "productionVariant": "S1-quay-5-13.2-6.8-5.403-short-4058491869",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "west-quay-store-lod1.blend",
+      "bytes": 340805,
+      "sha256": "0b59948ccd0e5bb22d22b411afc1b39547f1423da20b5f32a1cf11c0a6a8e3ce",
+      "embeddedGlbBytes": 389036,
+      "embeddedGlbSha256": "8e9885158f16c7f884ec1513267ba28aa7cec2b719bfbe5ec1141e260668c154",
+      "triangles": 1340,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 97,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "west-quay-store-sign"
+    },
+    {
+      "id": "west-quay-store",
+      "productionVariant": "S1-quay-5-13.2-6.8-5.403-short-4058491869",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "west-quay-store-lod2.blend",
+      "bytes": 315076,
+      "sha256": "33ab31bbc4e86280eaab0b4be3a35476d5d82204f4a47bf4597f8b38f53e669f",
+      "embeddedGlbBytes": 286044,
+      "embeddedGlbSha256": "5e15c3c4f43f8d7176c80ce769cfda5f72ac10d424f0f01e411275ea2cf34cb7",
+      "triangles": 492,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 32,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "west-quay-store-sign"
+    },
+    {
+      "id": "west-storage-wing",
+      "productionVariant": "H1-outbuilding-2-8.9-6.4-4.689-none-1628037002",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "west-storage-wing-lod0.blend",
+      "bytes": 362126,
+      "sha256": "4dee801086b57b2505779a86912263d73e19733fde7ba7ec2230225e9b60667f",
+      "embeddedGlbBytes": 516060,
+      "embeddedGlbSha256": "7fbe2b318881ffea18a29f8e7110a954cc8eb6b19b9d8bcaf9cc84d94c3801d5",
+      "triangles": 2442,
+      "components": {
+        "stone_threshold": 9,
+        "lime_wall": 3,
+        "timber_frame": 96,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "west-storage-wing",
+      "productionVariant": "H1-outbuilding-2-8.9-6.4-4.689-none-1628037002",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "west-storage-wing-lod1.blend",
+      "bytes": 319738,
+      "sha256": "25d287b243fb882035698baa23ea3e213bb23ffed28f4c982982d8caff22270e",
+      "embeddedGlbBytes": 298568,
+      "embeddedGlbSha256": "103a18dbeb4c9e41c4ef1c6184e22285aadb12c1148537825310e8952e3d91ff",
+      "triangles": 608,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 41
+      },
+      "sign": null
+    },
+    {
+      "id": "west-storage-wing",
+      "productionVariant": "H1-outbuilding-2-8.9-6.4-4.689-none-1628037002",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "west-storage-wing-lod2.blend",
+      "bytes": 308200,
+      "sha256": "7835d8a3232294439818f95baf04510b5cb05ad65de8b93c30c4a347da1989c8",
+      "embeddedGlbBytes": 256080,
+      "embeddedGlbSha256": "3fa1b31b1bedf7fd1f3f40f65d2d7225a04e134d607839b6a7a747131cdae39e",
+      "triangles": 248,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 12
+      },
+      "sign": null
+    },
+    {
+      "id": "quay-side-workshop",
+      "productionVariant": "S1-workshop-3-9.3-3.7-4.57-bare-3632261213",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "quay-side-workshop-lod0.blend",
+      "bytes": 372267,
+      "sha256": "6a8a6afa42d4f5ee0859ceb0c7eb5ffd04bae62cff60af11e6d5fb1707d2716c",
+      "embeddedGlbBytes": 516704,
+      "embeddedGlbSha256": "eed5f919c6bc1cc674f1e294c900c1db2ca391d13ca7cb66a5a62c3af06ccb7d",
+      "triangles": 2398,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 121,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "quay-side-workshop-sign"
+    },
+    {
+      "id": "quay-side-workshop",
+      "productionVariant": "S1-workshop-3-9.3-3.7-4.57-bare-3632261213",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "quay-side-workshop-lod1.blend",
+      "bytes": 326668,
+      "sha256": "2b1f88a3aa2cd25981bb7d4ba804b141634b6728c1bc792aa1d38525e2d3db05",
+      "embeddedGlbBytes": 328120,
+      "embeddedGlbSha256": "9f098e60091bd1a7c0217ae565ec3e0f3dd601de2842862226540e4580821c22",
+      "triangles": 824,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 55,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "quay-side-workshop-sign"
+    },
+    {
+      "id": "quay-side-workshop",
+      "productionVariant": "S1-workshop-3-9.3-3.7-4.57-bare-3632261213",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "quay-side-workshop-lod2.blend",
+      "bytes": 310919,
+      "sha256": "0d1ab7677de1be24de9123706266a3c4e38dd7913844948cb861ec0051eddbde",
+      "embeddedGlbBytes": 267612,
+      "embeddedGlbSha256": "922f69381bc27af331de201e159990c4c85856409f2218382fa77d9556d9eb0f",
+      "triangles": 336,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 20,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "quay-side-workshop-sign"
+    },
+    {
+      "id": "west-river-dwelling",
+      "productionVariant": "H1-compact-3-8.5-5.5-4.5105-none-810356286",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "west-river-dwelling-lod0.blend",
+      "bytes": 374500,
+      "sha256": "383666e09d72658a2deff9d5f47ec8841c8e183a85c0fca52ea3c157cf7510a4",
+      "embeddedGlbBytes": 532600,
+      "embeddedGlbSha256": "10199fcff21b4a530847258973ec0213736ab87a15201e8c721ca994d99c89ec",
+      "triangles": 2466,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 1,
+        "roof_tile": 14,
+        "timber_frame": 105
+      },
+      "sign": null
+    },
+    {
+      "id": "west-river-dwelling",
+      "productionVariant": "H1-compact-3-8.5-5.5-4.5105-none-810356286",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "west-river-dwelling-lod1.blend",
+      "bytes": 325147,
+      "sha256": "39225c45ebe3dd084944c2ec56c7c7fa3642dd4cd25ef7b4906f42729a6f5b0f",
+      "embeddedGlbBytes": 322484,
+      "embeddedGlbSha256": "73205737cdf5e020cd7404cf2a2434737ffb29a06a6a53d61b8c70e0d479724a",
+      "triangles": 776,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 51
+      },
+      "sign": null
+    },
+    {
+      "id": "west-river-dwelling",
+      "productionVariant": "H1-compact-3-8.5-5.5-4.5105-none-810356286",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "west-river-dwelling-lod2.blend",
+      "bytes": 308414,
+      "sha256": "ce144313bea5ff991b9f83685b156e4a1fd135c4a94dc1d38eecba67e2cb4793",
+      "embeddedGlbBytes": 259116,
+      "embeddedGlbSha256": "26e83758462c77027d4ee8b91e37af8cd0773b232dcb7a3672af30976b5613af",
+      "triangles": 264,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 15
+      },
+      "sign": null
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "productionVariant": "S1-wide-5-12.4-6.3-5.641-bare-2608790042",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "bridgeward-shop-row-lod0.blend",
+      "bytes": 405425,
+      "sha256": "6efb178db96029802fc5881ad86619a68a3e32ebc74c318432d310d343587374",
+      "embeddedGlbBytes": 642656,
+      "embeddedGlbSha256": "ecbc4f593769be2525455be2bd2719f20aec8474ca95d391959eea9cb02c4dfc",
+      "triangles": 3562,
+      "components": {
+        "wall_infill": 15,
+        "timber_frame": 201,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "bridgeward-shop-row-sign"
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "productionVariant": "S1-wide-5-12.4-6.3-5.641-bare-2608790042",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "bridgeward-shop-row-lod1.blend",
+      "bytes": 340789,
+      "sha256": "a9be73a4550bcb0b0d098b746530e71a2c17856ea1ae67c2bc7bf501622e8a9b",
+      "embeddedGlbBytes": 386204,
+      "embeddedGlbSha256": "92935059e447b5eb48992b6b19708c2908f13cf31da339587d7273f13d97b148",
+      "triangles": 1316,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 96,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "bridgeward-shop-row-sign"
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "productionVariant": "S1-wide-5-12.4-6.3-5.641-bare-2608790042",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "bridgeward-shop-row-lod2.blend",
+      "bytes": 314427,
+      "sha256": "2ab9f631dad64d297e5aea8490a50767a206698f240f760d4ac8647860b17234",
+      "embeddedGlbBytes": 283216,
+      "embeddedGlbSha256": "8ef2d7b989c71129e20f9ca3bb8aece8c6e1dc58ff81e012465291cf2a9bb4c8",
+      "triangles": 468,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "bridgeward-shop-row-sign"
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "productionVariant": "S1-quay-5-15.1-6.9-6.0575-short-1319215201",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "far-bank-outlying-shops-lod0.blend",
+      "bytes": 416364,
+      "sha256": "dd12eca9c593f6a5cb47f38b70a471dcf004ec73c91d998875085211449fa646",
+      "embeddedGlbBytes": 687400,
+      "embeddedGlbSha256": "def6bc731986f30e1a031bfcfb7fdf97c4bb4d0acf10e97798dc9887888cc6b3",
+      "triangles": 3896,
+      "components": {
+        "wall_infill": 15,
+        "timber_frame": 206,
+        "awning": 13,
+        "roof_tile": 14
+      },
+      "sign": "far-bank-outlying-shops-sign"
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "productionVariant": "S1-quay-5-15.1-6.9-6.0575-short-1319215201",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "far-bank-outlying-shops-lod1.blend",
+      "bytes": 341589,
+      "sha256": "239e39d808a63fef184e951a71e182a3d4a88463981ad49fa9219d61627532ef",
+      "embeddedGlbBytes": 388976,
+      "embeddedGlbSha256": "c5f6fe3820d2ee6648a43c53905e6db59d4438730348668cfcbd394b2e3b9e18",
+      "triangles": 1340,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 97,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "far-bank-outlying-shops-sign"
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "productionVariant": "S1-quay-5-15.1-6.9-6.0575-short-1319215201",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "far-bank-outlying-shops-lod2.blend",
+      "bytes": 315400,
+      "sha256": "e944e8f5c5d8c7e2957fdaa4d64a555b2095c9178b74ad4fd0789a968c1e677a",
+      "embeddedGlbBytes": 285976,
+      "embeddedGlbSha256": "5d9415fcff5057c186a4eed424477199731e8af69de2e4d7e95cf2ea8216b501",
+      "triangles": 492,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 32,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "far-bank-outlying-shops-sign"
+    },
+    {
+      "id": "working-bank-storehouse",
+      "productionVariant": "H1-outbuilding-3-10.4-4.4-4.7485-none-4172071235",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "working-bank-storehouse-lod0.blend",
+      "bytes": 375864,
+      "sha256": "b4c9e862fc572b4764e7de526ed257b5629b535e2e556cb1c91e6bba9ed63d33",
+      "embeddedGlbBytes": 597428,
+      "embeddedGlbSha256": "db4bf376265f2de7639e1c358340034cf396fbe98ac3331678f8bd6710156e75",
+      "triangles": 2936,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 3,
+        "timber_frame": 121,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "working-bank-storehouse",
+      "productionVariant": "H1-outbuilding-3-10.4-4.4-4.7485-none-4172071235",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "working-bank-storehouse-lod1.blend",
+      "bytes": 324594,
+      "sha256": "71d05a3f1a48df618def392c89b404958c4449c5b3ada38470b7c39fca3c174f",
+      "embeddedGlbBytes": 315572,
+      "embeddedGlbSha256": "cd7f8e573f65def23aeeeae7a0cf57b86caa4752632c9c17fe9f4c7556fcb052",
+      "triangles": 752,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 53
+      },
+      "sign": null
+    },
+    {
+      "id": "working-bank-storehouse",
+      "productionVariant": "H1-outbuilding-3-10.4-4.4-4.7485-none-4172071235",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "working-bank-storehouse-lod2.blend",
+      "bytes": 309319,
+      "sha256": "7394aea792b5eee8f25fd1790514f9cf1bd38c904e2272a37e5be2bd66f0a2ad",
+      "embeddedGlbBytes": 260336,
+      "embeddedGlbSha256": "6e96f5701be5c15237cfa355e7ddf6ba5d10a5596360d2e8bf65fbf676838ccb",
+      "triangles": 284,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 15
+      },
+      "sign": null
+    },
+    {
+      "id": "working-bank-shop",
+      "productionVariant": "S1-narrow-3-9-4.25-4.3915-short-1409680474",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "working-bank-shop-lod0.blend",
+      "bytes": 378044,
+      "sha256": "ec64169767ced4bbeaacc14ef8eb459fddd2053c022465f7fa3b877a7a6d9478",
+      "embeddedGlbBytes": 534420,
+      "embeddedGlbSha256": "d0ca2109ad66006a199516be5d061597ec3aefeda003a61fdb2226019dc28d7d",
+      "triangles": 2530,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 124,
+        "awning": 9,
+        "roof_tile": 14
+      },
+      "sign": "working-bank-shop-sign"
+    },
+    {
+      "id": "working-bank-shop",
+      "productionVariant": "S1-narrow-3-9-4.25-4.3915-short-1409680474",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "working-bank-shop-lod1.blend",
+      "bytes": 327703,
+      "sha256": "c561becc702c9653d686b4b41ee0ed1727d938c514d8c90e8c2dd994caf370cd",
+      "embeddedGlbBytes": 330956,
+      "embeddedGlbSha256": "d8c42edf6ebac2f056b60466e844cc63a91d8b3eaf63fb459193ddd8208a3454",
+      "triangles": 848,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 56,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "working-bank-shop-sign"
+    },
+    {
+      "id": "working-bank-shop",
+      "productionVariant": "S1-narrow-3-9-4.25-4.3915-short-1409680474",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "working-bank-shop-lod2.blend",
+      "bytes": 311909,
+      "sha256": "de9a45de564537ac3a69d9d8c1b6b66652a7de316605d6520f3d6dd0cc2ee537",
+      "embeddedGlbBytes": 270448,
+      "embeddedGlbSha256": "2a702abb1bada90f8837452859641813a8b6937a0afe8c1f9ff735320171b834",
+      "triangles": 360,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 21,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "working-bank-shop-sign"
+    },
+    {
+      "id": "eastern-bank-shop",
+      "productionVariant": "S1-wide-4-9.9-6.8-4.8675-short-331163053",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "eastern-bank-shop-lod0.blend",
+      "bytes": 386866,
+      "sha256": "8ea8877832d57913691ffe3fef1098eaeac81c2a1dbafed1a464f62738b490da",
+      "embeddedGlbBytes": 564380,
+      "embeddedGlbSha256": "065ed71a782dcb36370d41d3f3f75ef4f55d2544e0ddc39f66a94846138c20f5",
+      "triangles": 2856,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 146,
+        "awning": 10,
+        "roof_tile": 14
+      },
+      "sign": "eastern-bank-shop-sign"
+    },
+    {
+      "id": "eastern-bank-shop",
+      "productionVariant": "S1-wide-4-9.9-6.8-4.8675-short-331163053",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "eastern-bank-shop-lod1.blend",
+      "bytes": 330568,
+      "sha256": "6f8f2dc8a97254a9ba5e3e86a91b81bb5e9029522274b0e2146aa9d203e6c863",
+      "embeddedGlbBytes": 345112,
+      "embeddedGlbSha256": "92892cb9e2dfff93f328941b272582ef3a684d538ddcf065ae3b658b98f94d5d",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 66,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "eastern-bank-shop-sign"
+    },
+    {
+      "id": "eastern-bank-shop",
+      "productionVariant": "S1-wide-4-9.9-6.8-4.8675-short-331163053",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "eastern-bank-shop-lod2.blend",
+      "bytes": 313078,
+      "sha256": "90a98ff71e207ca9791bb4ff4f837606476608d0ad9b57fac109b7a5e5625c1a",
+      "embeddedGlbBytes": 274688,
+      "embeddedGlbSha256": "a3b93fa28ae9e35275aec058ac39bd92ffd8ac9a316e8858040dc250769e1b10",
+      "triangles": 396,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 24,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "eastern-bank-shop-sign"
+    },
+    {
+      "id": "orchard-shed",
+      "productionVariant": "H1-outbuilding-2-6.1-4-3.856-none-3337785607",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "orchard-shed-lod0.blend",
+      "bytes": 358316,
+      "sha256": "45f27e9f264b59561a52d62da032c8695b8d730d3b3866294ae7b2798ef383d5",
+      "embeddedGlbBytes": 478472,
+      "embeddedGlbSha256": "28f2a17786b4683f8c16da787cad0bf2127158ab20fa08193f7fff7553b4e478",
+      "triangles": 2128,
+      "components": {
+        "stone_threshold": 9,
+        "lime_wall": 3,
+        "timber_frame": 96,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "orchard-shed",
+      "productionVariant": "H1-outbuilding-2-6.1-4-3.856-none-3337785607",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "orchard-shed-lod1.blend",
+      "bytes": 319866,
+      "sha256": "05eee1ee2a1eb691767af9c61e464d8d8ab524d869a6e1b7cf86410d98ff9425",
+      "embeddedGlbBytes": 298592,
+      "embeddedGlbSha256": "b757c050ba00c36aadab65352bb785db50298db7b4a1eca87d0f2f21c1bfba70",
+      "triangles": 608,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 41
+      },
+      "sign": null
+    },
+    {
+      "id": "orchard-shed",
+      "productionVariant": "H1-outbuilding-2-6.1-4-3.856-none-3337785607",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "orchard-shed-lod2.blend",
+      "bytes": 308425,
+      "sha256": "0830d4a049124e64cd7de1f7138b2d93d3d782a8d4dfdd577a9f1cedaa60c3ea",
+      "embeddedGlbBytes": 256096,
+      "embeddedGlbSha256": "a54e64de36e64e9d388bfbb4231dd40d9d486107744eb2195e0cb0b122cc977a",
+      "triangles": 248,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 12
+      },
+      "sign": null
+    },
+    {
+      "id": "far-rural-cottage",
+      "productionVariant": "H1-compact-3-8.2-5.6-4.332-none-34186649",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "far-rural-cottage-lod0.blend",
+      "bytes": 374520,
+      "sha256": "f53899573068a485eb9b32bb72a019d1da092e92c07c14564b0bc76528db2362",
+      "embeddedGlbBytes": 526488,
+      "embeddedGlbSha256": "c0dad8b7f55259bf2c5a95163a117ca14063c6975fafdc335faed7e99b98ea45",
+      "triangles": 2440,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 1,
+        "roof_tile": 14,
+        "timber_frame": 105
+      },
+      "sign": null
+    },
+    {
+      "id": "far-rural-cottage",
+      "productionVariant": "H1-compact-3-8.2-5.6-4.332-none-34186649",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "far-rural-cottage-lod1.blend",
+      "bytes": 324993,
+      "sha256": "3549dde86c1e2ff5b4ffa8765ab9c04e47292802756b6ac66b6a59972697f1d4",
+      "embeddedGlbBytes": 322460,
+      "embeddedGlbSha256": "14ccf1ef7d72ec0d18442584b1d50b16ad28db23aa8b72561acecfba8c9f91c2",
+      "triangles": 776,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 51
+      },
+      "sign": null
+    },
+    {
+      "id": "far-rural-cottage",
+      "productionVariant": "H1-compact-3-8.2-5.6-4.332-none-34186649",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "far-rural-cottage-lod2.blend",
+      "bytes": 308394,
+      "sha256": "6452338baa7dd609975f1edf1a17d0f511a4f4828f98d0a8a355df27bb662a0e",
+      "embeddedGlbBytes": 259128,
+      "embeddedGlbSha256": "326da8292e2af926e1ac9a60f6c75b1fd68b81caee6151853bd6cf4c2cf4dd66",
+      "triangles": 264,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 15
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "productionVariant": "H1-farmhouse-3-8.7-6.6-4.57-none-2038021257",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "stage-village-farmhouse-lod0.blend",
+      "bytes": 374905,
+      "sha256": "08c0b4ec92fa5a3266ac1dc7dee8701130f4972aea9cbc1058bca7a006f3460c",
+      "embeddedGlbBytes": 550956,
+      "embeddedGlbSha256": "72c9e27345bab2c469eca7766241e028c6664b5647e5b7ea8fc6735afca9ecf5",
+      "triangles": 2780,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 3,
+        "timber_frame": 125,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "productionVariant": "H1-farmhouse-3-8.7-6.6-4.57-none-2038021257",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "stage-village-farmhouse-lod1.blend",
+      "bytes": 324166,
+      "sha256": "4c9087bbe028442829655a2b154ce59515fd15d21f9a67d2f5cbec3f6c2810ea",
+      "embeddedGlbBytes": 315612,
+      "embeddedGlbSha256": "bb5a3e6dab062b72438cf5348bb102cfd1e78db0f4d81b858a3b7b4cecfdc3ed",
+      "triangles": 752,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 53
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "productionVariant": "H1-farmhouse-3-8.7-6.6-4.57-none-2038021257",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "stage-village-farmhouse-lod2.blend",
+      "bytes": 309612,
+      "sha256": "374ddf2e13d256be45d491c909fb85f4a0c9eecc0cb7acc4e157ec95f23668bb",
+      "embeddedGlbBytes": 260388,
+      "embeddedGlbSha256": "cdf6beeffbfa8b3a8ee270e6e2e64a585f33f80c6a369cd94b2db2a1538f6d57",
+      "triangles": 284,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 15
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "productionVariant": "H1-outbuilding-2-5.8-4.2-3.975-none-2861446177",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "stage-village-outbuilding-lod0.blend",
+      "bytes": 358382,
+      "sha256": "f55039a30cdb58f0840f8363d0ecfa1cafbe6b4ba2edff36fab2f3d033ffac5b",
+      "embeddedGlbBytes": 477112,
+      "embeddedGlbSha256": "907c5b4919252ed1ffc054cbfcdb6b321d26a8d3fecdaf625a881a9d519aacc8",
+      "triangles": 2102,
+      "components": {
+        "stone_threshold": 9,
+        "lime_wall": 3,
+        "timber_frame": 96,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "productionVariant": "H1-outbuilding-2-5.8-4.2-3.975-none-2861446177",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "stage-village-outbuilding-lod1.blend",
+      "bytes": 320228,
+      "sha256": "2e33dde22791ab4b42e74cf8c6e2276ef2b889b78b322fdb4ec82ed89a370c44",
+      "embeddedGlbBytes": 298620,
+      "embeddedGlbSha256": "441f8ca0121bd965a6042598d9b7e5ecdc5b5a5710b377d9f8eb16eeadca91bb",
+      "triangles": 608,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 41
+      },
+      "sign": null
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "productionVariant": "H1-outbuilding-2-5.8-4.2-3.975-none-2861446177",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "stage-village-outbuilding-lod2.blend",
+      "bytes": 308546,
+      "sha256": "f33f63db23a6d714fe382e21b5d02a3ae170221cbfad02a7912b618b29f2caad",
+      "embeddedGlbBytes": 256132,
+      "embeddedGlbSha256": "7daebc17358abfab1c078dc8388bc2f5a1fd300364182ca102cacfaa08c41d06",
+      "triangles": 248,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 12
+      },
+      "sign": null
+    },
+    {
+      "id": "rural-river-shelter",
+      "productionVariant": "H1-outbuilding-2-6.2-4.7-4.0345-none-4077984992",
+      "family": "rural-houses",
+      "lod": 0,
+      "editable": "rural-river-shelter-lod0.blend",
+      "bytes": 358392,
+      "sha256": "4fa2b38a254e54506c803a16447e657672c20082852ed6b1fe1b0fa45992e522",
+      "embeddedGlbBytes": 478992,
+      "embeddedGlbSha256": "9777ec6cea95bbc37f3740010100a9e82f6b5757a855f0431a0333c0b2873024",
+      "triangles": 2136,
+      "components": {
+        "stone_threshold": 9,
+        "lime_wall": 3,
+        "timber_frame": 96,
+        "roof_tile": 5
+      },
+      "sign": null
+    },
+    {
+      "id": "rural-river-shelter",
+      "productionVariant": "H1-outbuilding-2-6.2-4.7-4.0345-none-4077984992",
+      "family": "rural-houses",
+      "lod": 1,
+      "editable": "rural-river-shelter-lod1.blend",
+      "bytes": 320255,
+      "sha256": "ccddc9a06778fca94db63a73ca8b88233c42537df624e121d5f7f2946f343792",
+      "embeddedGlbBytes": 298612,
+      "embeddedGlbSha256": "2cb87e924acd794b37e126587c8dc7c641f182bc6a06b422bf33d7dcbedfaa99",
+      "triangles": 608,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 41
+      },
+      "sign": null
+    },
+    {
+      "id": "rural-river-shelter",
+      "productionVariant": "H1-outbuilding-2-6.2-4.7-4.0345-none-4077984992",
+      "family": "rural-houses",
+      "lod": 2,
+      "editable": "rural-river-shelter-lod2.blend",
+      "bytes": 308737,
+      "sha256": "b180162b0238af427f92913173f3df7c0862b5d703ecc1f5be1de6202db01d48",
+      "embeddedGlbBytes": 256128,
+      "embeddedGlbSha256": "0b577fcc0ccdf51cfacc2d2189a2c2676052f1f13674fc869531b8d254ffdd5b",
+      "triangles": 248,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 12
+      },
+      "sign": null
+    },
+    {
+      "id": "city-shop-123",
+      "productionVariant": "S1-narrow-3-9.4-7.4-5.522-bare-1308252300",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-123-lod0.blend",
+      "bytes": 380268,
+      "sha256": "5704760ee5de2bc92479edfaf3926f41e3a280ea6e6892a2d96bc6441177ec3c",
+      "embeddedGlbBytes": 541976,
+      "embeddedGlbSha256": "f964012f0c0996cbbc657754e9000f1f13c052a43b0787165f68085b6bd17b50",
+      "triangles": 2638,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 141,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-123-sign"
+    },
+    {
+      "id": "city-shop-123",
+      "productionVariant": "S1-narrow-3-9.4-7.4-5.522-bare-1308252300",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-123-lod1.blend",
+      "bytes": 331253,
+      "sha256": "38d08e793810a641e0b047e07d1cc85b1e978dd413db0fa9521cf4c3f3e4cffb",
+      "embeddedGlbBytes": 345092,
+      "embeddedGlbSha256": "42f34567ed4ab4511ade078e2afc4ea5e5bacec33fb0d978f74bfeaf84e978ac",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-123-sign"
+    },
+    {
+      "id": "city-shop-123",
+      "productionVariant": "S1-narrow-3-9.4-7.4-5.522-bare-1308252300",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-123-lod2.blend",
+      "bytes": 312206,
+      "sha256": "f92db27bd764a7bdde1d555f9ce1a49cffa6ce3db6c925ab9702e4e2bd769cc8",
+      "embeddedGlbBytes": 271828,
+      "embeddedGlbSha256": "391634f49684606f15397d971f4218e97d882dbb82fa2b2c58a560ba2d28453b",
+      "triangles": 372,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-123-sign"
+    },
+    {
+      "id": "city-shop-128",
+      "productionVariant": "S1-narrow-3-7.7-5.7-5.76-posted-1308252305",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-128-lod0.blend",
+      "bytes": 381740,
+      "sha256": "fd6daa41de95c1d22c740c3d3465e2302483992f392b169ab3f29df57edac75b",
+      "embeddedGlbBytes": 549048,
+      "embeddedGlbSha256": "e07bd1e64f98805a81c237f772dbb211a78c82beb19d5f787f2473d18766a844",
+      "triangles": 2688,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 141,
+        "awning": 9,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-128-sign"
+    },
+    {
+      "id": "city-shop-128",
+      "productionVariant": "S1-narrow-3-7.7-5.7-5.76-posted-1308252305",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-128-lod1.blend",
+      "bytes": 334303,
+      "sha256": "d39631df8ba87830d68023d2a987f839e5cfb9f75d1fc7a2fd2cf16d3e2c78f5",
+      "embeddedGlbBytes": 355080,
+      "embeddedGlbSha256": "031569f72cbd686de5f308604b197c4a544920c1d49bcbcd3124e99948a62883",
+      "triangles": 1060,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 71,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-128-sign"
+    },
+    {
+      "id": "city-shop-128",
+      "productionVariant": "S1-narrow-3-7.7-5.7-5.76-posted-1308252305",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-128-lod2.blend",
+      "bytes": 315289,
+      "sha256": "504ddc295a24570aa3ddad440208b62817cb5db13b9c61ed281a0814f1701078",
+      "embeddedGlbBytes": 281832,
+      "embeddedGlbSha256": "2806eb6088814eb816ac3d192e88461a3ed3f7ade43302ccfed15628dc0ca41a",
+      "triangles": 464,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 27,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-128-sign"
+    },
+    {
+      "id": "city-shop-153",
+      "productionVariant": "S1-narrow-3-8.3-6.9-5.284-bare-1308252393",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-153-lod0.blend",
+      "bytes": 377796,
+      "sha256": "a7c21eb340b69a64d3d60f0256689af48f869c1c75048eecc722ef1feee87616",
+      "embeddedGlbBytes": 530736,
+      "embeddedGlbSha256": "ebfb15016dfb37293c9839148c3c31e34f87f129f745d9e4efb5b08e915df705",
+      "triangles": 2538,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 137,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-153-sign"
+    },
+    {
+      "id": "city-shop-153",
+      "productionVariant": "S1-narrow-3-8.3-6.9-5.284-bare-1308252393",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-153-lod1.blend",
+      "bytes": 330626,
+      "sha256": "2eda5da2c499422e1d990b27058205981afd38f0807ca1612b7c65e230cb38ff",
+      "embeddedGlbBytes": 345088,
+      "embeddedGlbSha256": "85a20f72df2c7491b18a8e40e7e6fce779e9a7a232f64c1c2fd87bbe77c85ce6",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-153-sign"
+    },
+    {
+      "id": "city-shop-153",
+      "productionVariant": "S1-narrow-3-8.3-6.9-5.284-bare-1308252393",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-153-lod2.blend",
+      "bytes": 311859,
+      "sha256": "05d0b108fd332d8287cd9b381617b44f171a51c054b58bdfb24f83193167685e",
+      "embeddedGlbBytes": 271824,
+      "embeddedGlbSha256": "aa1a60c6d60d2727b611ac1ecb0e8b1c7b23cbed1739caf11173854081932fac",
+      "triangles": 372,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-153-sign"
+    },
+    {
+      "id": "city-shop-155",
+      "productionVariant": "S1-wide-4-10.4-5.2-5.76-short-1308252395",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-155-lod0.blend",
+      "bytes": 396822,
+      "sha256": "97601663203509f12ea11a987221c6fd733418552a6529da4b49b50fbefef3c3",
+      "embeddedGlbBytes": 602248,
+      "embeddedGlbSha256": "200e31085b8b8287d8f6ef76983e6a0b8163e9021917e52bac939ababff65598",
+      "triangles": 3170,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 170,
+        "awning": 10,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-155-sign"
+    },
+    {
+      "id": "city-shop-155",
+      "productionVariant": "S1-wide-4-10.4-5.2-5.76-short-1308252395",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-155-lod1.blend",
+      "bytes": 337463,
+      "sha256": "493e7ffbf4f961beb80e33d13037a458266ca23fe2022c928f3c99a4b63ebdb1",
+      "embeddedGlbBytes": 367796,
+      "embeddedGlbSha256": "a051a4985a8f0c4f3818cc46abf778f36ef066d530580e060048803fe9700d86",
+      "triangles": 1160,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 82,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-155-sign"
+    },
+    {
+      "id": "city-shop-155",
+      "productionVariant": "S1-wide-4-10.4-5.2-5.76-short-1308252395",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-155-lod2.blend",
+      "bytes": 314420,
+      "sha256": "8d1a064f12e8b9720416c2e162743bdb770e92e1a5fbcbfe57d5f99607bcdf72",
+      "embeddedGlbBytes": 280384,
+      "embeddedGlbSha256": "855de6250016dd38de860f1063274662f6f732ce2b01869d52c9d49d612eadfb",
+      "triangles": 444,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 28,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-155-sign"
+    },
+    {
+      "id": "city-shop-174",
+      "productionVariant": "S1-wide-4-11.6-5.2-6.236-bare-1308252456",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-174-lod0.blend",
+      "bytes": 394361,
+      "sha256": "b0a569604bdad7b5531d3c93eb6a76ec7b0f7ee180d1131bc87b66f22901445f",
+      "embeddedGlbBytes": 596256,
+      "embeddedGlbSha256": "7ee712a7b576d7cead9f0f7a7e712f18ff6bad304b6725398a9e305a1f683cc9",
+      "triangles": 3128,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 169,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-174-sign"
+    },
+    {
+      "id": "city-shop-174",
+      "productionVariant": "S1-wide-4-11.6-5.2-6.236-bare-1308252456",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-174-lod1.blend",
+      "bytes": 335939,
+      "sha256": "d019f56811e9f9a0c4ecc980eb96b3828fa55f686bc199fcb43efb31a74c6fd3",
+      "embeddedGlbBytes": 364964,
+      "embeddedGlbSha256": "255b110ecfdbd1d012eb289447aa264c9bb51f63ad33454a8cde91ca66144dbf",
+      "triangles": 1136,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 81,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-174-sign"
+    },
+    {
+      "id": "city-shop-174",
+      "productionVariant": "S1-wide-4-11.6-5.2-6.236-bare-1308252456",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-174-lod2.blend",
+      "bytes": 313199,
+      "sha256": "12ee59eeab7bc505348447955af1e40bb62319d457bf6a549c1b85bbe6e6289e",
+      "embeddedGlbBytes": 277552,
+      "embeddedGlbSha256": "24ca54aadf1ac6df96da1af0643a412700a4d45f3db62e9e4b73de2ea99fcc3f",
+      "triangles": 420,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 27,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-174-sign"
+    },
+    {
+      "id": "city-shop-182",
+      "productionVariant": "S1-narrow-3-10.6-6.8-5.4625-short-1308252485",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-182-lod0.blend",
+      "bytes": 384364,
+      "sha256": "f8a34541c9614335b0b6f59b344cf70cfc03c253ddec5667d52517e1e0a872a9",
+      "embeddedGlbBytes": 561732,
+      "embeddedGlbSha256": "412552c7f2aedbc194c3570f2b34e0b800df5dddef63d1671173be50b60bc898",
+      "triangles": 2788,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 138,
+        "awning": 10,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-182-sign"
+    },
+    {
+      "id": "city-shop-182",
+      "productionVariant": "S1-narrow-3-10.6-6.8-5.4625-short-1308252485",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-182-lod1.blend",
+      "bytes": 332153,
+      "sha256": "fb8aabe9f289659d64b0088d43a2e2a6c8d6e0048107a796cb5c73f070c71942",
+      "embeddedGlbBytes": 347944,
+      "embeddedGlbSha256": "697ad71b94214e520d71821cdff7e5d2972b4f791bf555ffd57973407dba6096",
+      "triangles": 992,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 68,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-182-sign"
+    },
+    {
+      "id": "city-shop-182",
+      "productionVariant": "S1-narrow-3-10.6-6.8-5.4625-short-1308252485",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-182-lod2.blend",
+      "bytes": 312964,
+      "sha256": "a3ac8f2d3a930d01547f9ba762a149029b49c0e1eae2537ab7667dfc0d9ea79c",
+      "embeddedGlbBytes": 274688,
+      "embeddedGlbSha256": "2fb09e9c9b10f71ee75c510e356643fd497dda70fa1f7781f8943d21a1e51f31",
+      "triangles": 396,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 24,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-182-sign"
+    },
+    {
+      "id": "city-shop-189",
+      "productionVariant": "S1-wide-4-11.8-5-7.307-posted-1308252492",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-189-lod0.blend",
+      "bytes": 400472,
+      "sha256": "c8898d35ea2aa357a1f1148c3e9410d26c1e1478c21b656e0df421a8c887e8c9",
+      "embeddedGlbBytes": 622268,
+      "embeddedGlbSha256": "a6cc2a6e0ec86a98cf68e0160e6dcd947247f218c093fd798cc135a98c94c04b",
+      "triangles": 3340,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 173,
+        "awning": 12,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-189-sign"
+    },
+    {
+      "id": "city-shop-189",
+      "productionVariant": "S1-wide-4-11.8-5-7.307-posted-1308252492",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-189-lod1.blend",
+      "bytes": 338820,
+      "sha256": "e90f54cd092457174b979f001ebd0f7778deea8cf6668e24b8a70cbb120e9ffa",
+      "embeddedGlbBytes": 374904,
+      "embeddedGlbSha256": "f7a0dfa65d539f502b0d8c1b447c7dad4f8c65be57ae242ac7623c75abcd764e",
+      "triangles": 1228,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 85,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-189-sign"
+    },
+    {
+      "id": "city-shop-189",
+      "productionVariant": "S1-wide-4-11.8-5-7.307-posted-1308252492",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-189-lod2.blend",
+      "bytes": 316706,
+      "sha256": "ad2ec51741d94347403e384b65eb68fd106c6c0320ae753219f902fd182b1406",
+      "embeddedGlbBytes": 287492,
+      "embeddedGlbSha256": "e75f77b6313133f0c92f796882ca47df9655f452e2f9f8f902d8d6bf63dd7821",
+      "triangles": 512,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-189-sign"
+    },
+    {
+      "id": "city-shop-198",
+      "productionVariant": "S1-narrow-3-9.5-7.1-5.641-bare-1308252522",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-198-lod0.blend",
+      "bytes": 381095,
+      "sha256": "f958ce70cc11bc8ec34e5372273e60b60ffd37cfaaa67fbebb84a784fe0fdae6",
+      "embeddedGlbBytes": 546968,
+      "embeddedGlbSha256": "e6603bb75a517bde9e0b93053fd4fac9f658a378cb46d3254aeb8a4512ba8a63",
+      "triangles": 2664,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 141,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-198-sign"
+    },
+    {
+      "id": "city-shop-198",
+      "productionVariant": "S1-narrow-3-9.5-7.1-5.641-bare-1308252522",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-198-lod1.blend",
+      "bytes": 331370,
+      "sha256": "5e220707963db9623c12e7b83c72abd19fe94664f3afbaf70782905086acc32a",
+      "embeddedGlbBytes": 345116,
+      "embeddedGlbSha256": "794a90495ab29f643785348d6b8e58fc14e0fa9a2a61994296ff940fed356afe",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-198-sign"
+    },
+    {
+      "id": "city-shop-198",
+      "productionVariant": "S1-narrow-3-9.5-7.1-5.641-bare-1308252522",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-198-lod2.blend",
+      "bytes": 312281,
+      "sha256": "21e4374baab83a7d3c54ee3db8f53950cafa23fa6103e3522aabcda708f45e35",
+      "embeddedGlbBytes": 271864,
+      "embeddedGlbSha256": "caedd60e631eb40099b947ce11cbba34f21f736bfdcc708ac95d2fc59860d757",
+      "triangles": 372,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-198-sign"
+    },
+    {
+      "id": "city-shop-206",
+      "productionVariant": "S1-wide-5-12.3-5.5-5.403-bare-1308253202",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-206-lod0.blend",
+      "bytes": 406312,
+      "sha256": "8a1aafcb356c55f4cf6a813f2f4a5db83e8906985b1fd04a1b57db3cc67c1710",
+      "embeddedGlbBytes": 647788,
+      "embeddedGlbSha256": "e3560b37eca0662cafcea34764531773d9ef1211d6093e6270db1a16718fe181",
+      "triangles": 3562,
+      "components": {
+        "wall_infill": 15,
+        "timber_frame": 201,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-206-sign"
+    },
+    {
+      "id": "city-shop-206",
+      "productionVariant": "S1-wide-5-12.3-5.5-5.403-bare-1308253202",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-206-lod1.blend",
+      "bytes": 340950,
+      "sha256": "ed9b71b2eaf9960a116c4d52140ce6cac68d2f4a10ad57305451fdaa1638d344",
+      "embeddedGlbBytes": 386196,
+      "embeddedGlbSha256": "62dcc795f5f037ed82d6d5e4c6270e5f17c007d0ffd00e23309d0dcb9b6b5d3b",
+      "triangles": 1316,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 96,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-206-sign"
+    },
+    {
+      "id": "city-shop-206",
+      "productionVariant": "S1-wide-5-12.3-5.5-5.403-bare-1308253202",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-206-lod2.blend",
+      "bytes": 314881,
+      "sha256": "4535157ba5f6287a9781a2942be069011f4ddfac3b15607fcbd8121e1248e433",
+      "embeddedGlbBytes": 283212,
+      "embeddedGlbSha256": "94e99ae85896c61b496faa089191634b98b98990cd43245b3833f47d59b8c3e9",
+      "triangles": 468,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-206-sign"
+    },
+    {
+      "id": "city-shop-215",
+      "productionVariant": "S1-wide-4-10.4-7-6.5335-posted-1308253232",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-215-lod0.blend",
+      "bytes": 397745,
+      "sha256": "5c6615146d0b943dbf6ec7bcb55a54d5b96fa5e9825e1a68a5280897cc0867d7",
+      "embeddedGlbBytes": 610964,
+      "embeddedGlbSha256": "d47245a9f9b0e8887269ec06e8089467a1db110d02acddd0792ee1b33152daf4",
+      "triangles": 3250,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 173,
+        "awning": 11,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-215-sign"
+    },
+    {
+      "id": "city-shop-215",
+      "productionVariant": "S1-wide-4-10.4-7-6.5335-posted-1308253232",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-215-lod1.blend",
+      "bytes": 338522,
+      "sha256": "6cdc047c04de6e90ab30062ad2be29bd59b1d191daccd6f4f19b09153193d03d",
+      "embeddedGlbBytes": 374884,
+      "embeddedGlbSha256": "3c8b9a28ac122100af1ede27690ece334fbd052bfc8af2e502b996167485018d",
+      "triangles": 1228,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 85,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-215-sign"
+    },
+    {
+      "id": "city-shop-215",
+      "productionVariant": "S1-wide-4-10.4-7-6.5335-posted-1308253232",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-215-lod2.blend",
+      "bytes": 316126,
+      "sha256": "7a9740cb378b81af0d126d1f075ddf2707f25ce24cb9dcceaf37c9c979e6bdda",
+      "embeddedGlbBytes": 287472,
+      "embeddedGlbSha256": "c339eec972a2ace62f2f27341a6d000c4b31e34c9430c7fc8361e870a408b75a",
+      "triangles": 512,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-215-sign"
+    },
+    {
+      "id": "city-shop-220",
+      "productionVariant": "S1-narrow-3-9.6-5.3-6.117-short-1308253258",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-220-lod0.blend",
+      "bytes": 385014,
+      "sha256": "b3a6315fc90c965d97ea026028d7204473f7e4880dafb6c5f25f915418075f79",
+      "embeddedGlbBytes": 559980,
+      "embeddedGlbSha256": "2c2331c11c8e4a188a87bc022443a6327f5c25b06e0e338763967b2c404309da",
+      "triangles": 2772,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 142,
+        "awning": 9,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-220-sign"
+    },
+    {
+      "id": "city-shop-220",
+      "productionVariant": "S1-narrow-3-9.6-5.3-6.117-short-1308253258",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-220-lod1.blend",
+      "bytes": 332359,
+      "sha256": "4f446b28855926725e839692ea5b95bad6efb93f170bd9cc24d93395fcb34345",
+      "embeddedGlbBytes": 347968,
+      "embeddedGlbSha256": "edd5de3d54aa35095898ac793b5065e978663f8a63b6ebbff3536057a7340bb5",
+      "triangles": 992,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 68,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-220-sign"
+    },
+    {
+      "id": "city-shop-220",
+      "productionVariant": "S1-narrow-3-9.6-5.3-6.117-short-1308253258",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-220-lod2.blend",
+      "bytes": 313129,
+      "sha256": "2cb77cb186ac595a4ff53c0c444a6885543d6f0e4886fbb8029b6c040ab6b2b6",
+      "embeddedGlbBytes": 274716,
+      "embeddedGlbSha256": "0a96a28eaada58ee63d877832fba4ae3fa25c43beab29b25140f02f4e4646af5",
+      "triangles": 396,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 24,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-220-sign"
+    },
+    {
+      "id": "city-shop-242",
+      "productionVariant": "S1-narrow-3-9.5-7-6.355-bare-1308253322",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-242-lod0.blend",
+      "bytes": 381659,
+      "sha256": "1c3bb2efc262d3691e7fae55ad43eca14124c82bb71b6afbc332a62fac637ccd",
+      "embeddedGlbBytes": 546392,
+      "embeddedGlbSha256": "55fbfdeedb9edd695114e2190a3e2e8628db7619ad3e67ee034f4ab6b0e03152",
+      "triangles": 2664,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 141,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-242-sign"
+    },
+    {
+      "id": "city-shop-242",
+      "productionVariant": "S1-narrow-3-9.5-7-6.355-bare-1308253322",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-242-lod1.blend",
+      "bytes": 331191,
+      "sha256": "d46733e601d861256f5a1a29409abd536ba3bcd607d8a73c06cc014b5569647b",
+      "embeddedGlbBytes": 345104,
+      "embeddedGlbSha256": "024d49405b32beccc5f492c9012209c4da47607ed4c7ff1b5bb89b8f8fff879d",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-242-sign"
+    },
+    {
+      "id": "city-shop-242",
+      "productionVariant": "S1-narrow-3-9.5-7-6.355-bare-1308253322",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-242-lod2.blend",
+      "bytes": 312625,
+      "sha256": "aec91dbdf4d3e0d799af9c9a4f67661499c39aa740e91a7cc5f3402930d94620",
+      "embeddedGlbBytes": 271852,
+      "embeddedGlbSha256": "7eb9eaabe601334d33776f0d303df7f2b7a69ac91ef13810476db62a35480377",
+      "triangles": 372,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-242-sign"
+    },
+    {
+      "id": "city-shop-247",
+      "productionVariant": "S1-wide-4-10.7-5.4-5.522-posted-1308253327",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-247-lod0.blend",
+      "bytes": 399156,
+      "sha256": "e32c7438827c5de22d084c08159919f728571586cf1e92d89154d1c8bfd63433",
+      "embeddedGlbBytes": 615036,
+      "embeddedGlbSha256": "4836c9027e91454debcb681ea3b0412ce57f761f3da397c8542539687771fdb3",
+      "triangles": 3276,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 173,
+        "awning": 11,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-247-sign"
+    },
+    {
+      "id": "city-shop-247",
+      "productionVariant": "S1-wide-4-10.7-5.4-5.522-posted-1308253327",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-247-lod1.blend",
+      "bytes": 339143,
+      "sha256": "2ade44f598b482e1005d17312e5063db2b5f129ed29f20abdbcae775ce192581",
+      "embeddedGlbBytes": 374876,
+      "embeddedGlbSha256": "44b922cf64629498decf2f26b5897efebe05f954f0f2df1071984689d35c58c5",
+      "triangles": 1228,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 85,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-247-sign"
+    },
+    {
+      "id": "city-shop-247",
+      "productionVariant": "S1-wide-4-10.7-5.4-5.522-posted-1308253327",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-247-lod2.blend",
+      "bytes": 316509,
+      "sha256": "b055deaea530552de5bf8d22a6468efbcda12318398aabf2c84b7ca6cee12c17",
+      "embeddedGlbBytes": 287452,
+      "embeddedGlbSha256": "8b5c8b759d44b60a0f27963e75552ae49ed470da0347c655f8b41658abb38b40",
+      "triangles": 512,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-247-sign"
+    },
+    {
+      "id": "city-shop-255",
+      "productionVariant": "S1-narrow-3-9.6-7.5-5.403-bare-1308253356",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-255-lod0.blend",
+      "bytes": 381181,
+      "sha256": "500b965c35551c8a340f7444e8a4544140e28a6e0b55401dac76067978ae2802",
+      "embeddedGlbBytes": 545516,
+      "embeddedGlbSha256": "d0a47e53914ff56734d9f7b3557a081616a735ae9a3aeaca64a5ed2b236d2c8b",
+      "triangles": 2664,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 141,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-255-sign"
+    },
+    {
+      "id": "city-shop-255",
+      "productionVariant": "S1-narrow-3-9.6-7.5-5.403-bare-1308253356",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-255-lod1.blend",
+      "bytes": 331785,
+      "sha256": "eed53cdad4f6e9b3b0095b793fee655378620e885e7449789d482a00d6b4cb06",
+      "embeddedGlbBytes": 345120,
+      "embeddedGlbSha256": "c7c8090b3eb7d5103d94d5e6d8297f2feee8b5d399c4362b69c521d28402b840",
+      "triangles": 968,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-255-sign"
+    },
+    {
+      "id": "city-shop-255",
+      "productionVariant": "S1-narrow-3-9.6-7.5-5.403-bare-1308253356",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-255-lod2.blend",
+      "bytes": 312368,
+      "sha256": "24146d49bd207309d89cc0c756c7d021099d1cf3d4eb1609a6f87a934a778501",
+      "embeddedGlbBytes": 271868,
+      "embeddedGlbSha256": "188b7e12896b3eb865fec7c2e2945fe707650a35b33226eeeda495f5cdc3bee3",
+      "triangles": 372,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-255-sign"
+    },
+    {
+      "id": "city-shop-262",
+      "productionVariant": "S1-narrow-3-7.8-5.4-5.046-short-1308253384",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-262-lod0.blend",
+      "bytes": 382302,
+      "sha256": "9f88c3ba562696f18276f367ccc71f7c2ae83a7639f1309f579f0aae1602ad18",
+      "embeddedGlbBytes": 550452,
+      "embeddedGlbSha256": "35d2f0ca907554afb4543c766288da0a53c77811f73376336a130fa884579ff9",
+      "triangles": 2682,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 142,
+        "awning": 8,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-262-sign"
+    },
+    {
+      "id": "city-shop-262",
+      "productionVariant": "S1-narrow-3-7.8-5.4-5.046-short-1308253384",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-262-lod1.blend",
+      "bytes": 331785,
+      "sha256": "fa0a38db938ec81c999fe5af22fb8d137b89695d828c50e34e0d2e974c0ed1af",
+      "embeddedGlbBytes": 347940,
+      "embeddedGlbSha256": "a843f3743ca487b48d91bc201298885ed18116e1ae5d6bc29cf42eeabb9580b7",
+      "triangles": 992,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 68,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-262-sign"
+    },
+    {
+      "id": "city-shop-262",
+      "productionVariant": "S1-narrow-3-7.8-5.4-5.046-short-1308253384",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-262-lod2.blend",
+      "bytes": 313438,
+      "sha256": "31f0cc6dcdd6af390ba90cc1a603f16f3d72ce9984d8c3e378ff68362e50cf4e",
+      "embeddedGlbBytes": 274676,
+      "embeddedGlbSha256": "feb816f50ae8db10588ecab9fbe01e379c10aa2be2e1ac5716a6b56d13c3de53",
+      "triangles": 396,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 24,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-262-sign"
+    },
+    {
+      "id": "city-shop-266",
+      "productionVariant": "S1-narrow-3-7.4-5.8-4.808-posted-1308253388",
+      "family": "riverside-shop-modules",
+      "lod": 0,
+      "editable": "city-shop-266-lod0.blend",
+      "bytes": 377450,
+      "sha256": "dda015c12004a97c3b799553a18445c12006eb33153a6a3e95a18635ab9a3a9b",
+      "embeddedGlbBytes": 528344,
+      "embeddedGlbSha256": "3e4f5bfbf963712e012e12b89994a252dd94a6c7fdaa591a443dafb5588e71ba",
+      "triangles": 2508,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 127,
+        "awning": 8,
+        "roof_tile": 14
+      },
+      "sign": "city-shop-266-sign"
+    },
+    {
+      "id": "city-shop-266",
+      "productionVariant": "S1-narrow-3-7.4-5.8-4.808-posted-1308253388",
+      "family": "riverside-shop-modules",
+      "lod": 1,
+      "editable": "city-shop-266-lod1.blend",
+      "bytes": 329752,
+      "sha256": "ddc9606ec163557ddfc0806f72ab6f6d0093cc5d9a34cdaf8127fd0fa090a888",
+      "embeddedGlbBytes": 338072,
+      "embeddedGlbSha256": "d7e250e39fb76c8a76326de6b31bf7cfb0b3355f5a71f0fe46e4f695e5d0119e",
+      "triangles": 916,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 59,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-266-sign"
+    },
+    {
+      "id": "city-shop-266",
+      "productionVariant": "S1-narrow-3-7.4-5.8-4.808-posted-1308253388",
+      "family": "riverside-shop-modules",
+      "lod": 2,
+      "editable": "city-shop-266-lod2.blend",
+      "bytes": 313759,
+      "sha256": "68697ae4443b173f02e18342a4b4217c28edc6c75dc9de6b8e4604df0934ab64",
+      "embeddedGlbBytes": 277560,
+      "embeddedGlbSha256": "ea5eda6415b89e2227a673a4f73b9fc204dd3d3af0078851577c98e7bee227f5",
+      "triangles": 428,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 24,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-shop-266-sign"
+    },
+    {
+      "id": "city-inn-proxy",
+      "productionVariant": "inn-inn-5-12-7.2-7.902-posted-1920934905",
+      "family": "inns-and-restaurants",
+      "lod": 0,
+      "editable": "city-inn-proxy-lod0.blend",
+      "bytes": 453896,
+      "sha256": "c80e066a350068e5431eca025fc946a17f8d0b6cb5ac6728642213483ff89e53",
+      "embeddedGlbBytes": 825684,
+      "embeddedGlbSha256": "5e7e82f794800907482a1c7cff43a449bfbf33841aa525bd462f865295b8789e",
+      "triangles": 5294,
+      "components": {
+        "stone_threshold": 14,
+        "wall_infill": 2,
+        "timber_frame": 309,
+        "awning": 12,
+        "roof_tile": 14
+      },
+      "sign": "city-inn-proxy-sign"
+    },
+    {
+      "id": "city-inn-proxy",
+      "productionVariant": "inn-inn-5-12-7.2-7.902-posted-1920934905",
+      "family": "inns-and-restaurants",
+      "lod": 1,
+      "editable": "city-inn-proxy-lod1.blend",
+      "bytes": 377249,
+      "sha256": "5303db2883ee12985849b2f0229b62d421f3c3336f6f0713b2128b384449e162",
+      "embeddedGlbBytes": 526404,
+      "embeddedGlbSha256": "53051eaacbece8f5e49281ed6d1532cc00de863e4793c78fb261e199cec92aae",
+      "triangles": 2500,
+      "components": {
+        "stone_threshold": 14,
+        "wall_infill": 2,
+        "timber_frame": 178,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-inn-proxy-sign"
+    },
+    {
+      "id": "city-inn-proxy",
+      "productionVariant": "inn-inn-5-12-7.2-7.902-posted-1920934905",
+      "family": "inns-and-restaurants",
+      "lod": 2,
+      "editable": "city-inn-proxy-lod2.blend",
+      "bytes": 325357,
+      "sha256": "9ffa9fb96c0e3e672904401485ec6eea9b963913fc85182676f46b4e55d0dad5",
+      "embeddedGlbBytes": 316936,
+      "embeddedGlbSha256": "90c2c944ce04001191857770c50ff13dd81a0e2f6a49d307c312f2ebe0c02f7e",
+      "triangles": 752,
+      "components": {
+        "stone_threshold": 2,
+        "wall_infill": 2,
+        "timber_frame": 50,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "city-inn-proxy-sign"
+    },
+    {
+      "id": "west-inn-front",
+      "productionVariant": "inn-inn-5-11.3-6.7-5.165-short-1829812984",
+      "family": "inns-and-restaurants",
+      "lod": 0,
+      "editable": "west-inn-front-lod0.blend",
+      "bytes": 419032,
+      "sha256": "6791868d843d2f4b04ef94d24601dc7b681b541e823eb23fcf068c188375465f",
+      "embeddedGlbBytes": 661532,
+      "embeddedGlbSha256": "6c7af7d7bcca68fd1311c917d3d5d5c308fbb40bb4b82d6eaca15a40ec091012",
+      "triangles": 3894,
+      "components": {
+        "stone_threshold": 14,
+        "wall_infill": 2,
+        "timber_frame": 209,
+        "awning": 11,
+        "roof_tile": 14
+      },
+      "sign": "west-inn-front-sign"
+    },
+    {
+      "id": "west-inn-front",
+      "productionVariant": "inn-inn-5-11.3-6.7-5.165-short-1829812984",
+      "family": "inns-and-restaurants",
+      "lod": 1,
+      "editable": "west-inn-front-lod1.blend",
+      "bytes": 357626,
+      "sha256": "cc4a8f92ce398c0ac053229cf30f7a01ed746871d6d26f3b139617a8bbbcfebd",
+      "embeddedGlbBytes": 445652,
+      "embeddedGlbSha256": "73b1a3604d6871389a4ba72f5e090a59b6d4c3ac0cf7e41da83f2c65c592dad2",
+      "triangles": 1808,
+      "components": {
+        "stone_threshold": 14,
+        "wall_infill": 2,
+        "timber_frame": 123,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "west-inn-front-sign"
+    },
+    {
+      "id": "west-inn-front",
+      "productionVariant": "inn-inn-5-11.3-6.7-5.165-short-1829812984",
+      "family": "inns-and-restaurants",
+      "lod": 2,
+      "editable": "west-inn-front-lod2.blend",
+      "bytes": 318615,
+      "sha256": "f5fc27cbe17d4de74abe67c98e1476f0b33fe4ee7deca191bffd83808c17fb88",
+      "embeddedGlbBytes": 291388,
+      "embeddedGlbSha256": "b626daeb788848dc677f47f604982e5afe0df6f185357f207815b73830081f86",
+      "triangles": 528,
+      "components": {
+        "stone_threshold": 2,
+        "wall_infill": 2,
+        "timber_frame": 34,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "sign": "west-inn-front-sign"
+    },
+    {
+      "id": "city-residential-courtyard",
+      "productionVariant": "court-court-3-13-6.8-4.08-none-4090582443",
+      "family": "courtyard-buildings",
+      "lod": 0,
+      "editable": "city-residential-courtyard-lod0.blend",
+      "bytes": 442590,
+      "sha256": "d1792c8b1e0060965ac47480322149774282f04e4cd59fca5edfd8001e00ca9e",
+      "embeddedGlbBytes": 825364,
+      "embeddedGlbSha256": "0a37975851cb024733665af9db78733123316291092ef3281e822b72ebb0411c",
+      "triangles": 4836,
+      "components": {
+        "stone_threshold": 12,
+        "lime_wall": 6,
+        "roof_tile": 133,
+        "timber_frame": 115
+      },
+      "sign": null
+    },
+    {
+      "id": "city-residential-courtyard",
+      "productionVariant": "court-court-3-13-6.8-4.08-none-4090582443",
+      "family": "courtyard-buildings",
+      "lod": 1,
+      "editable": "city-residential-courtyard-lod1.blend",
+      "bytes": 339271,
+      "sha256": "4f91e6dc760b73946f357eed47c7433c0ea69d0b20bc31cd3bfb3104e2d55b0e",
+      "embeddedGlbBytes": 379956,
+      "embeddedGlbSha256": "73669626e7cfc698e496e737fb17b55d51dac4c278a2f1b1fbe73d2f246cd87c",
+      "triangles": 1244,
+      "components": {
+        "stone_threshold": 12,
+        "lime_wall": 6,
+        "roof_tile": 14,
+        "timber_frame": 51
+      },
+      "sign": null
+    },
+    {
+      "id": "city-residential-courtyard",
+      "productionVariant": "court-court-3-13-6.8-4.08-none-4090582443",
+      "family": "courtyard-buildings",
+      "lod": 2,
+      "editable": "city-residential-courtyard-lod2.blend",
+      "bytes": 320808,
+      "sha256": "1f933baa30bf7d6f874aa61fcb2124bb18148cedbdc1f757cc1c498a77399009",
+      "embeddedGlbBytes": 305676,
+      "embeddedGlbSha256": "36b06c8580748530dbfb4715738757c1c042ced62f5d10c54082ca68f571455f",
+      "triangles": 664,
+      "components": {
+        "stone_threshold": 8,
+        "lime_wall": 6,
+        "roof_tile": 14,
+        "timber_frame": 18
+      },
+      "sign": null
+    },
+    {
+      "id": "city-domed-pavilion",
+      "productionVariant": "dome-dome-3-7.8-5.6-8.46-none-4111689309",
+      "family": "courtyard-buildings",
+      "lod": 0,
+      "editable": "city-domed-pavilion-lod0.blend",
+      "bytes": 418970,
+      "sha256": "1a8d5c321ee61988f06d6301db701659fe922bf09b2a059d6b4df62783df5059",
+      "embeddedGlbBytes": 794192,
+      "embeddedGlbSha256": "66aee7e823fbe39efea214c801138d17c4b233f4931ecbb754ac5ffccc58f9f4",
+      "triangles": 4626,
+      "components": {
+        "stone_threshold": 112,
+        "lime_wall": 3,
+        "roof_tile": 15,
+        "timber_frame": 83
+      },
+      "sign": null
+    },
+    {
+      "id": "city-domed-pavilion",
+      "productionVariant": "dome-dome-3-7.8-5.6-8.46-none-4111689309",
+      "family": "courtyard-buildings",
+      "lod": 1,
+      "editable": "city-domed-pavilion-lod1.blend",
+      "bytes": 342287,
+      "sha256": "a71f38a716dba1a6bf14c61262f5af05af8cc130caf895f3a3963a7e5ba57073",
+      "embeddedGlbBytes": 400232,
+      "embeddedGlbSha256": "ffd09e9959025f0ff1fdb4ad3b1626d9c886b39a704560423daf43c321e62940",
+      "triangles": 1432,
+      "components": {
+        "stone_threshold": 31,
+        "lime_wall": 3,
+        "roof_tile": 11,
+        "timber_frame": 24
+      },
+      "sign": null
+    },
+    {
+      "id": "city-domed-pavilion",
+      "productionVariant": "dome-dome-3-7.8-5.6-8.46-none-4111689309",
+      "family": "courtyard-buildings",
+      "lod": 2,
+      "editable": "city-domed-pavilion-lod2.blend",
+      "bytes": 317271,
+      "sha256": "42f31d9ffc01a02a8f83c5105478f96f38787c7744dd88a901f32374c58fe0b0",
+      "embeddedGlbBytes": 283236,
+      "embeddedGlbSha256": "d26a0302a17ae40b89f0301d23782f137860d658587685f54ba0b7fd067fb8e3",
+      "triangles": 546,
+      "components": {
+        "stone_threshold": 19,
+        "lime_wall": 3,
+        "roof_tile": 4,
+        "timber_frame": 7
+      },
+      "sign": null
+    }
+  ]
+}

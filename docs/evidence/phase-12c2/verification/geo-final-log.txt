@@ -1,0 +1,15 @@
+> into-the-paintings@1.0.0 test:geography
+> node --test tests/research-data.mjs
+
+✔ the preserved IGN snapshot and its provenance match the recorded original (14.5611ms)
+✔ the geography generator verifies all tracked outputs from its default relative input (524.0201ms)
+✔ Git ignores the complete local research-data directory (87.6092ms)
+✔ the static build includes the derived profile and excludes raw research data (27.9066ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 721.6531

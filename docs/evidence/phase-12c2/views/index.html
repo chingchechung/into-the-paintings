@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清明上河圖 · 建築對照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:2.5vw;max-width:1550px;background:#192725;color:#fff9e8;font:16px/1.6 system-ui,sans-serif}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+h1{font:normal clamp(1.5rem,3.4vw,2.5rem) serif;margin:.4rem 0 1rem}
+a,small{color:#d3c699}small{letter-spacing:.14em}button,select{background:#243935;border:1px solid #68847b;color:inherit;font:inherit;padding:.42rem .8rem;border-radius:.3rem}
+button,select,input{cursor:pointer}select{max-width:68vw}button:hover{background:#405d56}
+figure{position:relative;margin:1rem 0;aspect-ratio:16/9;background:#13201f;overflow:hidden}
+img{position:absolute;inset:0;width:100%;height:100%}#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#edge{position:absolute;left:var(--split);height:100%;width:2px;background:#fff8d5}
+label{display:flex;align-items:center;gap:.8rem;flex:1}input{flex:1;accent-color:#d4b56f}
+footer{margin-top:.8rem;color:#c5d0cb;font-size:.9rem} [hidden]{display:none}
+</style>
+<small>走進名畫　/　GATE 12C.2　/　瀏覽器實景</small>
+<header><h1>清明上河圖　建築對照</h1>
+<nav><button id="prev" aria-label="上一張">←</button><select id="scene" aria-label="選擇視角"><optgroup label="全景與街道"><option value="canonical" data-pair="true" data-view="50° · review · Water B · 0 棟">虹橋原畫視角</option>
+<option value="fields" data-pair="true" data-view="50° · review · Water B · 1 棟">田野與果園</option>
+<option value="village" data-pair="true" data-view="50° · review · Water B · 3 棟">農舍與村落</option>
+<option value="settlement" data-pair="true" data-view="50° · review · Water B · 4 棟">河岸聚落</option>
+<option value="store-workshop" data-pair="true" data-view="50° · review · Water B · 6 棟">碼頭店舖與工坊</option>
+<option value="water" data-pair="true" data-view="50° · review · Water B · 2 棟">水面倒影</option>
+<option value="street-east" data-pair="true" data-view="50° · review · Water B · 8 棟">商街向東</option>
+<option value="street-west" data-pair="true" data-view="50° · review · Water B · 10 棟">商街向西</option>
+<option value="side-street" data-pair="true" data-view="50° · review · Water B · 10 棟">城內側街</option>
+<option value="posted" data-pair="true" data-view="50° · review · Water B · 11 棟">189 號棚架</option>
+<option value="working-bank" data-pair="true" data-view="50° · review · Water B · 6 棟">作業河岸</option></optgroup>
+<optgroup label="H1"><option value="west-storage-wing" data-pair="true" data-view="50° · review · Water B · 5 棟">west-storage-wing</option>
+<option value="west-river-dwelling" data-pair="true" data-view="50° · review · Water B · 5 棟">west-river-dwelling</option>
+<option value="working-bank-storehouse" data-pair="true" data-view="50° · review · Water B · 8 棟">working-bank-storehouse</option>
+<option value="orchard-shed" data-pair="true" data-view="50° · review · Water B · 1 棟">orchard-shed</option>
+<option value="far-rural-cottage" data-pair="true" data-view="50° · review · Water B · 1 棟">far-rural-cottage</option>
+<option value="stage-village-farmhouse" data-pair="true" data-view="50° · review · Water B · 3 棟">stage-village-farmhouse</option>
+<option value="stage-village-outbuilding" data-pair="true" data-view="50° · review · Water B · 4 棟">stage-village-outbuilding</option>
+<option value="rural-river-shelter" data-pair="true" data-view="50° · review · Water B · 6 棟">rural-river-shelter</option></optgroup>
+<optgroup label="S1"><option value="west-quay-store" data-pair="true" data-view="50° · review · Water B · 6 棟">west-quay-store</option>
+<option value="quay-side-workshop" data-pair="true" data-view="50° · review · Water B · 6 棟">quay-side-workshop</option>
+<option value="bridgeward-shop-row" data-pair="true" data-view="50° · review · Water B · 3 棟">bridgeward-shop-row</option>
+<option value="far-bank-outlying-shops" data-pair="true" data-view="50° · review · Water B · 2 棟">far-bank-outlying-shops</option>
+<option value="working-bank-shop" data-pair="true" data-view="50° · review · Water B · 4 棟">working-bank-shop</option>
+<option value="eastern-bank-shop" data-pair="true" data-view="50° · review · Water B · 1 棟">eastern-bank-shop</option>
+<option value="city-shop-123" data-pair="true" data-view="50° · review · Water B · 5 棟">city-shop-123</option>
+<option value="city-shop-128" data-pair="true" data-view="50° · review · Water B · 5 棟">city-shop-128</option>
+<option value="city-shop-153" data-pair="true" data-view="50° · review · Water B · 8 棟">city-shop-153</option>
+<option value="city-shop-155" data-pair="true" data-view="50° · review · Water B · 9 棟">city-shop-155</option>
+<option value="city-shop-174" data-pair="true" data-view="50° · review · Water B · 10 棟">city-shop-174</option>
+<option value="city-shop-182" data-pair="true" data-view="50° · review · Water B · 11 棟">city-shop-182</option>
+<option value="city-shop-189" data-pair="true" data-view="50° · review · Water B · 11 棟">city-shop-189</option>
+<option value="city-shop-198" data-pair="true" data-view="50° · review · Water B · 10 棟">city-shop-198</option>
+<option value="city-shop-206" data-pair="true" data-view="50° · review · Water B · 11 棟">city-shop-206</option>
+<option value="city-shop-215" data-pair="true" data-view="50° · review · Water B · 12 棟">city-shop-215</option>
+<option value="city-shop-220" data-pair="true" data-view="50° · review · Water B · 11 棟">city-shop-220</option>
+<option value="city-shop-242" data-pair="true" data-view="50° · review · Water B · 10 棟">city-shop-242</option>
+<option value="city-shop-247" data-pair="true" data-view="50° · review · Water B · 10 棟">city-shop-247</option>
+<option value="city-shop-255" data-pair="true" data-view="50° · review · Water B · 9 棟">city-shop-255</option>
+<option value="city-shop-262" data-pair="true" data-view="50° · review · Water B · 8 棟">city-shop-262</option>
+<option value="city-shop-266" data-pair="true" data-view="50° · review · Water B · 8 棟">city-shop-266</option></optgroup>
+<optgroup label="inn"><option value="city-inn-proxy" data-pair="true" data-view="50° · review · Water B · 10 棟">city-inn-proxy</option>
+<option value="west-inn-front" data-pair="true" data-view="50° · review · Water B · 6 棟">west-inn-front</option></optgroup>
+<optgroup label="court"><option value="city-residential-courtyard" data-pair="true" data-view="50° · review · Water B · 10 棟">city-residential-courtyard</option></optgroup>
+<optgroup label="dome"><option value="city-domed-pavilion" data-pair="true" data-view="50° · review · Water B · 11 棟">city-domed-pavilion</option></optgroup>
+<optgroup label="專項與操作"><option value="city-inn-proxy-street" data-pair="false" data-view="50° · review · Water B · 11 棟">city-inn-proxy-street</option>
+<option value="city-inn-proxy-detail" data-pair="false" data-view="50° · review · Water B · 11 棟">city-inn-proxy-detail</option>
+<option value="city-inn-proxy-roof" data-pair="false" data-view="50° · review · Water B · 11 棟">city-inn-proxy-roof</option>
+<option value="city-inn-proxy-middle" data-pair="false" data-view="50° · review · Water B · 11 棟">city-inn-proxy-middle</option>
+<option value="city-inn-proxy-far" data-pair="false" data-view="50° · review · Water B · 7 棟">city-inn-proxy-far</option>
+<option value="west-inn-front-street" data-pair="false" data-view="50° · review · Water B · 6 棟">west-inn-front-street</option>
+<option value="west-inn-front-detail" data-pair="false" data-view="50° · review · Water B · 6 棟">west-inn-front-detail</option>
+<option value="west-inn-front-roof" data-pair="false" data-view="50° · review · Water B · 6 棟">west-inn-front-roof</option>
+<option value="west-inn-front-middle" data-pair="false" data-view="50° · review · Water B · 6 棟">west-inn-front-middle</option>
+<option value="west-inn-front-far" data-pair="false" data-view="50° · review · Water B · 5 棟">west-inn-front-far</option>
+<option value="city-residential-courtyard-street" data-pair="false" data-view="50° · review · Water B · 11 棟">city-residential-courtyard-street</option>
+<option value="city-residential-courtyard-detail" data-pair="false" data-view="50° · review · Water B · 11 棟">city-residential-courtyard-detail</option>
+<option value="city-residential-courtyard-roof" data-pair="false" data-view="50° · review · Water B · 11 棟">city-residential-courtyard-roof</option>
+<option value="city-residential-courtyard-middle" data-pair="false" data-view="50° · review · Water B · 11 棟">city-residential-courtyard-middle</option>
+<option value="city-residential-courtyard-far" data-pair="false" data-view="50° · review · Water B · 11 棟">city-residential-courtyard-far</option>
+<option value="city-domed-pavilion-street" data-pair="false" data-view="50° · review · Water B · 11 棟">city-domed-pavilion-street</option>
+<option value="city-domed-pavilion-detail" data-pair="false" data-view="50° · review · Water B · 11 棟">city-domed-pavilion-detail</option>
+<option value="city-domed-pavilion-roof" data-pair="false" data-view="50° · review · Water B · 11 棟">city-domed-pavilion-roof</option>
+<option value="city-domed-pavilion-middle" data-pair="false" data-view="50° · review · Water B · 11 棟">city-domed-pavilion-middle</option>
+<option value="city-domed-pavilion-far" data-pair="false" data-view="50° · review · Water B · 11 棟">city-domed-pavilion-far</option>
+<option value="transition-01" data-pair="false" data-view="50° · review · Water B · 2 棟">transition-01</option>
+<option value="transition-02" data-pair="false" data-view="50° · review · Water B · 3 棟">transition-02</option>
+<option value="transition-03" data-pair="false" data-view="50° · review · Water B · 4 棟">transition-03</option>
+<option value="transition-04" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-04</option>
+<option value="transition-05" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-05</option>
+<option value="transition-06" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-06</option>
+<option value="transition-07" data-pair="false" data-view="50° · review · Water B · 5 棟">transition-07</option>
+<option value="transition-08" data-pair="false" data-view="50° · review · Water B · 5 棟">transition-08</option>
+<option value="transition-09" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-09</option>
+<option value="transition-10" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-10</option>
+<option value="transition-11" data-pair="false" data-view="50° · review · Water B · 6 棟">transition-11</option>
+<option value="transition-12" data-pair="false" data-view="50° · review · Water B · 4 棟">transition-12</option>
+<option value="transition-13" data-pair="false" data-view="50° · review · Water B · 3 棟">transition-13</option>
+<option value="water-low" data-pair="false" data-view="50° · low · Water A · 2 棟">water-low</option>
+<option value="review-controls" data-pair="false" data-view="50° · review · Water B · 11 棟">review-controls</option>
+<option value="clean" data-pair="false" data-view="50° · review · Water B · 10 棟">clean</option>
+<option value="education" data-pair="false" data-view="62° · review · Water B · 10 棟">education</option></optgroup></select><button id="next" aria-label="下一張">→</button></nav></header>
+<figure><img id="after" alt="製作版實景"><img id="before" alt="原有建築實景"><span id="edge"></span></figure>
+<label>原有建築<input type="range" aria-label="調整對照分界" value="50" min="0" max="100">製作版</label>
+<footer><span id="note"></span><a href="captures.json">相機與 LOD 紀錄</a></footer>
+<script>
+const find = s=>document.querySelector(s);
+const menu = find('#scene'), range = find('input');
+function display() {
+  const opt = menu.selectedOptions[0], pair = opt.dataset.pair==='true';
+  find('#after').src = opt.value+'.jpg';
+  if (pair) find('#before').src=opt.value+'-proxy.jpg';
+  for (const sel of ['#before','#edge','label']) find(sel).hidden=!pair;
+  find('#note').textContent=(menu.selectedIndex+1)+' / '+menu.length+'　'+opt.dataset.view;
+}
+function advance(d) { menu.selectedIndex=(menu.selectedIndex+d+menu.length)%menu.length; display(); }
+find('#next').onclick=()=>advance(1);
+find('#prev').onclick=()=>advance(-1);
+menu.onchange=display;
+range.oninput=()=>find('figure').style.setProperty('--split',range.value+'%');
+range.oninput();
+display();
+</script>
+</html>

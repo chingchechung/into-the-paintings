@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryBuildingFiles } from './landmark-paths.mjs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -15,6 +15,7 @@ const { values: options } = parseArgs({ options: {
   seconds: { type: 'string', default: '2' }, case: { type: 'string' }, 'current-anchors': { type: 'boolean' },
 } });
 assert(options.root && options.output, 'Supply the isolated static root and report directory');
+const isOrdinaryBuildingFile = ordinaryBuildingFiles(options.root);
 assert(!options.browser || ['chrome', 'msedge'].includes(options.browser));
 assert(!options.case || options.measure, 'The case selector requires a timing run.');
 const traversalCount = Number(options.traversals);
@@ -442,7 +443,8 @@ try {
       assert(!observed.requests.has('src/starry-night.js'));
       if (options['current-anchors']) {
         assert(assets.includes('assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb'));
-        assert(assets.every((path) => isLandmarkFile(path) || /^assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/.test(path)));
+        assert(assets.every((path) => isLandmarkFile(path) || isOrdinaryBuildingFile(path)
+          || /^assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/.test(path)));
       } else assert.deepEqual(assets, []);
       assert.deepEqual(observed.errors, []);
       report.errors = observed.errors;

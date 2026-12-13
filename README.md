@@ -40,6 +40,14 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## Phase 12C.2 production architecture
+
+[Engineering results](docs/phase-12c2-results.md) · [教師審查與啟動指令](docs/phase-12c2-instructor-review.md) · [Local before/after browser views](docs/evidence/phase-12c2/views/index.html)
+
+Ordinary Qingming entries now use 34 registered building exteriors. Keep the 102 GLBs and six local PNGs together under `assets/worlds/qingming-riverside/ordinary/`. The independent landmark files are unchanged. Open Settings with `?painting=qingming-riverside&review=1` for per-building comparison. The review evidence and earlier experimental gallery are excluded from the website.
+
+The instructor accepted Gate 12C.1 **15/15** on 2026-12-13 (Asia/Taipei) at `1bfba15d2217910dc2daa90e7ee86caabdfd1646`. [PR #17](https://github.com/chingchechung/into-the-paintings/pull/17) merged at `1ca472f9a4006fb9adc78ecaf7cf05f8e7e2943e`. Phase 12C.2 authorizes the 34 registered hosts, approved H1/S1, both inns, court and dome, blank shop signs, local map sharing, cell batching with individual exceptions and selective instancing. Preserve the production palace, navigation, coursework and Starry Night. Stop at Gate 12C.2.
+
 ## Phase 12C.1 modular architecture
 
 The instructor accepted Gate 12B.2 **16/16** on 2026-12-13 (Asia/Taipei), without additional comments, at `a8949147b5690fbfe70ee7ded6fef47e6e1f6046`. [PR #16](https://github.com/chingchechung/into-the-paintings/pull/16) merged at `400b0586a9edeaba29dfe5283d68b83770dcfb22`. The instructor authorized only Phase 12C.1 for palace GPU diagnostics, isolated H1 and S1 families, per-cell rendering comparisons and a production proposal. Preserve the ordinary 149-file site. Stop at Gate 12C.1.

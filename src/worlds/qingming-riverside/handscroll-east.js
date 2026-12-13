@@ -181,7 +181,9 @@ function workingBuildings(batch, footprints, landmark, groundY, hall) {
   for (const [id, x, z, w, h, d, role] of buildings) {
     const y = groundY(x, z);
     const owner = id === 'songzhu-hall-candidate' ? hall : batch;
+    owner.tag(id);
     owner.building(x, y, z, w, h, d, { wall: 0xe0caa5, tile: 0x657470, timber: oldWood });
+    owner.tag(null);
     footprint(footprints, id, x, z, w + .36, d + .36, y, y + h);
     landmark(id, 'R4', x, y, z, w + 1, h * 1.19 + 1, d + 1.14, role);
   }

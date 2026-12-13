@@ -1,0 +1,4340 @@
+{
+  "chrome": "159.0.8154.58",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 1,
+  "shots": [
+    {
+      "name": "canonical-proxy",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "canonical",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "west-quay-store-proxy",
+      "pose": {
+        "position": [
+          -123,
+          4.65792,
+          19.389999999999997
+        ],
+        "yaw": -2.977568765641604,
+        "pitch": -0.0792364913776594
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "west-quay-store",
+      "pose": {
+        "position": [
+          -123,
+          4.65792,
+          19.389999999999997
+        ],
+        "yaw": -2.977568765641604,
+        "pitch": -0.0792364913776594
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 0,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 0,
+        "west-river-dwelling": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "west-storage-wing-proxy",
+      "pose": {
+        "position": [
+          -138.584,
+          4.20096,
+          24.7
+        ],
+        "yaw": -2.9667257616834326,
+        "pitch": -0.09243790555111514
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "west-storage-wing",
+      "pose": {
+        "position": [
+          -138.584,
+          4.20096,
+          24.7
+        ],
+        "yaw": -2.9667257616834326,
+        "pitch": -0.09243790555111514
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 0,
+        "quay-side-workshop": 0,
+        "west-inn-front": 2,
+        "rural-river-shelter": 1
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "quay-side-workshop-proxy",
+      "pose": {
+        "position": [
+          -126.352,
+          4.1248000000000005,
+          24.88
+        ],
+        "yaw": 0.19113772871436008,
+        "pitch": -0.09454391994832283
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "quay-side-workshop",
+      "pose": {
+        "position": [
+          -126.352,
+          4.1248000000000005,
+          24.88
+        ],
+        "yaw": 0.19113772871436008,
+        "pitch": -0.09454391994832283
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 0,
+        "west-storage-wing": 0,
+        "quay-side-workshop": 0,
+        "west-river-dwelling": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 1
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "west-river-dwelling-proxy",
+      "pose": {
+        "position": [
+          -87.92,
+          4.086720000000001,
+          26.03
+        ],
+        "yaw": -2.963465756384721,
+        "pitch": -0.09436096386651477
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "west-river-dwelling",
+      "pose": {
+        "position": [
+          -87.92,
+          4.086720000000001,
+          26.03
+        ],
+        "yaw": -2.963465756384721,
+        "pitch": -0.09436096386651477
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "quay-side-workshop": 2,
+        "west-river-dwelling": 0,
+        "bridgeward-shop-row": 0,
+        "west-inn-front": 0
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "bridgeward-shop-row-proxy",
+      "pose": {
+        "position": [
+          -64.5,
+          8.9,
+          19.1
+        ],
+        "yaw": 2.515416079734013,
+        "pitch": -0.36150010495475093
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "bridgeward-shop-row",
+      "pose": {
+        "position": [
+          -64.5,
+          8.9,
+          19.1
+        ],
+        "yaw": 2.515416079734013,
+        "pitch": -0.36150010495475093
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-river-dwelling": 1,
+        "bridgeward-shop-row": 0,
+        "west-inn-front": 2
+      },
+      "batches": 11,
+      "instances": 0
+    },
+    {
+      "name": "far-bank-outlying-shops-proxy",
+      "pose": {
+        "position": [
+          -103,
+          8.9,
+          -14.15
+        ],
+        "yaw": -0.6308431090261524,
+        "pitch": -0.3515036258017855
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "far-bank-outlying-shops",
+      "pose": {
+        "position": [
+          -103,
+          8.9,
+          -14.15
+        ],
+        "yaw": -0.6308431090261524,
+        "pitch": -0.3515036258017855
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 2,
+        "far-bank-outlying-shops": 0
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "working-bank-storehouse-proxy",
+      "pose": {
+        "position": [
+          278.176,
+          4.23904,
+          -26.65
+        ],
+        "yaw": -2.9514282340861633,
+        "pitch": -0.08834475313345964
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "working-bank-storehouse",
+      "pose": {
+        "position": [
+          278.176,
+          4.23904,
+          -26.65
+        ],
+        "yaw": -2.9514282340861633,
+        "pitch": -0.08834475313345964
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 0,
+        "working-bank-shop": 1,
+        "city-shop-242": 2,
+        "city-shop-247": 1,
+        "city-shop-255": 1,
+        "city-shop-262": 1,
+        "city-shop-266": 0,
+        "city-residential-courtyard": 2
+      },
+      "batches": 14,
+      "instances": 0
+    },
+    {
+      "name": "working-bank-shop-proxy",
+      "pose": {
+        "position": [
+          301.79999999999995,
+          4.01056,
+          -25.545
+        ],
+        "yaw": -2.954573574520289,
+        "pitch": -0.09160087944155056
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "working-bank-shop",
+      "pose": {
+        "position": [
+          301.79999999999995,
+          4.01056,
+          -25.545
+        ],
+        "yaw": -2.954573574520289,
+        "pitch": -0.09160087944155056
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 1,
+        "working-bank-shop": 0,
+        "city-shop-262": 2,
+        "city-shop-266": 2
+      },
+      "batches": 10,
+      "instances": 0
+    },
+    {
+      "name": "eastern-bank-shop-proxy",
+      "pose": {
+        "position": [
+          361.744,
+          4.3152,
+          -6.4
+        ],
+        "yaw": 0.17657782993072016,
+        "pitch": -0.08802080266620088
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "eastern-bank-shop",
+      "pose": {
+        "position": [
+          361.744,
+          4.3152,
+          -6.4
+        ],
+        "yaw": 0.17657782993072016,
+        "pitch": -0.08802080266620088
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "eastern-bank-shop": 0
+      },
+      "batches": 4,
+      "instances": 0
+    },
+    {
+      "name": "orchard-shed-proxy",
+      "pose": {
+        "position": [
+          -235.1489728759075,
+          3.66784,
+          40.17635893537452
+        ],
+        "yaw": -3.0947803671146352,
+        "pitch": -0.10705693044483254
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "orchard-shed",
+      "pose": {
+        "position": [
+          -235.1489728759075,
+          3.66784,
+          40.17635893537452
+        ],
+        "yaw": -3.0947803671146352,
+        "pitch": -0.10705693044483254
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "orchard-shed": 0
+      },
+      "batches": 4,
+      "instances": 0
+    },
+    {
+      "name": "far-rural-cottage-proxy",
+      "pose": {
+        "position": [
+          -217.528,
+          3.97248,
+          -33.69
+        ],
+        "yaw": 0.17636104369825426,
+        "pitch": -0.0926736656569171
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "far-rural-cottage",
+      "pose": {
+        "position": [
+          -217.528,
+          3.97248,
+          -33.69
+        ],
+        "yaw": 0.17636104369825426,
+        "pitch": -0.0926736656569171
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "far-rural-cottage": 0
+      },
+      "batches": 4,
+      "instances": 0
+    },
+    {
+      "name": "stage-village-farmhouse-proxy",
+      "pose": {
+        "position": [
+          -191.852,
+          4.1248000000000005,
+          34.34
+        ],
+        "yaw": -2.968561708378966,
+        "pitch": -0.09100187161322669
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "stage-village-farmhouse",
+      "pose": {
+        "position": [
+          -191.852,
+          4.1248000000000005,
+          34.34
+        ],
+        "yaw": -2.968561708378966,
+        "pitch": -0.09100187161322669
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "stage-village-farmhouse": 0,
+        "stage-village-outbuilding": 0,
+        "rural-river-shelter": 2
+      },
+      "batches": 4,
+      "instances": 0
+    },
+    {
+      "name": "stage-village-outbuilding-proxy",
+      "pose": {
+        "position": [
+          -180.488,
+          3.7439999999999998,
+          39.27
+        ],
+        "yaw": -2.96792694398451,
+        "pitch": -0.11314898055702742
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "stage-village-outbuilding",
+      "pose": {
+        "position": [
+          -180.488,
+          3.7439999999999998,
+          39.27
+        ],
+        "yaw": -2.96792694398451,
+        "pitch": -0.11314898055702742
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-storage-wing": 2,
+        "stage-village-farmhouse": 0,
+        "stage-village-outbuilding": 0,
+        "rural-river-shelter": 1
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "rural-river-shelter-proxy",
+      "pose": {
+        "position": [
+          -156.948,
+          3.7820800000000006,
+          25.21
+        ],
+        "yaw": 0.1723744945502602,
+        "pitch": -0.10770750286949693
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "rural-river-shelter",
+      "pose": {
+        "position": [
+          -156.948,
+          3.7820800000000006,
+          25.21
+        ],
+        "yaw": 0.1723744945502602,
+        "pitch": -0.10770750286949693
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 2,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 1,
+        "stage-village-farmhouse": 2,
+        "stage-village-outbuilding": 1,
+        "rural-river-shelter": 0
+      },
+      "batches": 10,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-123-proxy",
+      "pose": {
+        "position": [
+          124.664,
+          4.7340800000000005,
+          -21.450000000000003
+        ],
+        "yaw": 0.17187733684163606,
+        "pitch": -0.10180980885838749
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-123",
+      "pose": {
+        "position": [
+          124.664,
+          4.7340800000000005,
+          -21.450000000000003
+        ],
+        "yaw": 0.17187733684163606,
+        "pitch": -0.10180980885838749
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 0,
+        "city-shop-128": 0,
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-inn-proxy": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-128-proxy",
+      "pose": {
+        "position": [
+          126.608,
+          4.8864,
+          -27.744
+        ],
+        "yaw": -2.978719102092927,
+        "pitch": -0.12019488997460762
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-128",
+      "pose": {
+        "position": [
+          126.608,
+          4.8864,
+          -27.744
+        ],
+        "yaw": -2.978719102092927,
+        "pitch": -0.12019488997460762
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 0,
+        "city-shop-128": 0,
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-inn-proxy": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-153-proxy",
+      "pose": {
+        "position": [
+          154.488,
+          4.58176,
+          -23.97
+        ],
+        "yaw": 0.16976292654095218,
+        "pitch": -0.10757402675507474
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-153",
+      "pose": {
+        "position": [
+          154.488,
+          4.58176,
+          -23.97
+        ],
+        "yaw": 0.16976292654095218,
+        "pitch": -0.10757402675507474
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 1,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-inn-proxy": 0
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-155-proxy",
+      "pose": {
+        "position": [
+          153.176,
+          4.8864,
+          -28.95
+        ],
+        "yaw": -2.955568240144091,
+        "pitch": -0.10474661232011791
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-155",
+      "pose": {
+        "position": [
+          153.176,
+          4.8864,
+          -28.95
+        ],
+        "yaw": -2.955568240144091,
+        "pitch": -0.10474661232011791
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 1,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-174-proxy",
+      "pose": {
+        "position": [
+          172,
+          5.19104,
+          -29.29
+        ],
+        "yaw": -2.953926200028493,
+        "pitch": -0.10432859262031996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-174",
+      "pose": {
+        "position": [
+          172,
+          5.19104,
+          -29.29
+        ],
+        "yaw": -2.953926200028493,
+        "pitch": -0.10432859262031996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 2,
+        "city-shop-215": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-182-proxy",
+      "pose": {
+        "position": [
+          183.856,
+          4.696000000000001,
+          -21.81
+        ],
+        "yaw": 0.1788964949960465,
+        "pitch": -0.09399121622833904
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-182",
+      "pose": {
+        "position": [
+          183.856,
+          4.696000000000001,
+          -21.81
+        ],
+        "yaw": 0.1788964949960465,
+        "pitch": -0.09399121622833904
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 1,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 2
+      },
+      "batches": 18,
+      "instances": 32
+    },
+    {
+      "name": "city-shop-189-proxy",
+      "pose": {
+        "position": [
+          187,
+          5.876480000000001,
+          -29.729999999999997
+        ],
+        "yaw": -2.955411203677953,
+        "pitch": -0.12113635574655424
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-189",
+      "pose": {
+        "position": [
+          187,
+          5.876480000000001,
+          -29.729999999999997
+        ],
+        "yaw": -2.955411203677953,
+        "pitch": -0.12113635574655424
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 2
+      },
+      "batches": 18,
+      "instances": 40
+    },
+    {
+      "name": "city-shop-198-proxy",
+      "pose": {
+        "position": [
+          199.68,
+          4.81024,
+          -21.730000000000004
+        ],
+        "yaw": 0.17369252926308842,
+        "pitch": -0.10407407690951029
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-198",
+      "pose": {
+        "position": [
+          199.68,
+          4.81024,
+          -21.730000000000004
+        ],
+        "yaw": 0.17369252926308842,
+        "pitch": -0.10407407690951029
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 2,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 0,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-206-proxy",
+      "pose": {
+        "position": [
+          204,
+          4.65792,
+          -30.130000000000003
+        ],
+        "yaw": -2.9633692062341668,
+        "pitch": -0.08599404314628165
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-206",
+      "pose": {
+        "position": [
+          204,
+          4.65792,
+          -30.130000000000003
+        ],
+        "yaw": -2.9633692062341668,
+        "pitch": -0.08599404314628165
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 1,
+        "city-shop-198": 0,
+        "city-inn-proxy": 2,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 0,
+        "city-shop-215": 0,
+        "city-shop-220": 1,
+        "city-shop-242": 2,
+        "city-residential-courtyard": 2
+      },
+      "batches": 21,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-215-proxy",
+      "pose": {
+        "position": [
+          216.824,
+          5.3814400000000004,
+          -21.45
+        ],
+        "yaw": 0.17733109670916336,
+        "pitch": -0.11324985468325287
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-215",
+      "pose": {
+        "position": [
+          216.824,
+          5.3814400000000004,
+          -21.45
+        ],
+        "yaw": 0.17733109670916336,
+        "pitch": -0.11324985468325287
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-174": 2,
+        "city-shop-182": 2,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 0,
+        "city-shop-215": 0,
+        "city-shop-220": 0,
+        "city-shop-242": 1,
+        "city-shop-247": 1,
+        "city-shop-255": 2,
+        "city-residential-courtyard": 2
+      },
+      "batches": 17,
+      "instances": 36
+    },
+    {
+      "name": "city-shop-220-proxy",
+      "pose": {
+        "position": [
+          218.304,
+          5.11488,
+          -28.339999999999996
+        ],
+        "yaw": -2.9584896559260385,
+        "pitch": -0.11766313552299121
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-220",
+      "pose": {
+        "position": [
+          218.304,
+          5.11488,
+          -28.339999999999996
+        ],
+        "yaw": -2.9584896559260385,
+        "pitch": -0.11766313552299121
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-182": 2,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 0,
+        "city-shop-215": 0,
+        "city-shop-220": 0,
+        "city-shop-242": 1,
+        "city-shop-247": 1,
+        "city-shop-255": 2,
+        "city-residential-courtyard": 1
+      },
+      "batches": 17,
+      "instances": 36
+    },
+    {
+      "name": "city-shop-242-proxy",
+      "pose": {
+        "position": [
+          243.68,
+          5.267200000000001,
+          -21.83
+        ],
+        "yaw": 0.1741738500546189,
+        "pitch": -0.11745194045349176
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-242",
+      "pose": {
+        "position": [
+          243.68,
+          5.267200000000001,
+          -21.83
+        ],
+        "yaw": 0.1741738500546189,
+        "pitch": -0.11745194045349176
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 0,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 1
+      },
+      "batches": 12,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-247-proxy",
+      "pose": {
+        "position": [
+          245.128,
+          4.7340800000000005,
+          -29.060000000000002
+        ],
+        "yaw": -2.9557316928112987,
+        "pitch": -0.09780477737967996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-247",
+      "pose": {
+        "position": [
+          245.128,
+          4.7340800000000005,
+          -29.060000000000002
+        ],
+        "yaw": -2.9557316928112987,
+        "pitch": -0.09780477737967996
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 0,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 0
+      },
+      "batches": 12,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-255-proxy",
+      "pose": {
+        "position": [
+          256.696,
+          4.65792,
+          -22.66
+        ],
+        "yaw": 0.17217696760751608,
+        "pitch": -0.0979303538922817
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-255",
+      "pose": {
+        "position": [
+          256.696,
+          4.65792,
+          -22.66
+        ],
+        "yaw": 0.17217696760751608,
+        "pitch": -0.0979303538922817
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 1,
+        "city-shop-215": 2,
+        "city-shop-220": 2,
+        "city-shop-242": 1,
+        "city-shop-247": 0,
+        "city-shop-255": 0,
+        "city-shop-262": 0,
+        "city-shop-266": 0,
+        "city-residential-courtyard": 1
+      },
+      "batches": 13,
+      "instances": 36
+    },
+    {
+      "name": "city-shop-262-proxy",
+      "pose": {
+        "position": [
+          260.592,
+          4.4294400000000005,
+          -27.23
+        ],
+        "yaw": -2.9657791407954246,
+        "pitch": -0.11235612959874773
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-262",
+      "pose": {
+        "position": [
+          260.592,
+          4.4294400000000005,
+          -27.23
+        ],
+        "yaw": -2.9657791407954246,
+        "pitch": -0.11235612959874773
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 1,
+        "city-shop-220": 2,
+        "city-shop-242": 1,
+        "city-shop-247": 0,
+        "city-shop-255": 0,
+        "city-shop-262": 0,
+        "city-shop-266": 0,
+        "city-residential-courtyard": 1
+      },
+      "batches": 13,
+      "instances": 36
+    },
+    {
+      "name": "city-shop-266-proxy",
+      "pose": {
+        "position": [
+          267.344,
+          4.27712,
+          -24.65
+        ],
+        "yaw": 0.17162907003862285,
+        "pitch": -0.10953491098274243
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-shop-266",
+      "pose": {
+        "position": [
+          267.344,
+          4.27712,
+          -24.65
+        ],
+        "yaw": 0.17162907003862285,
+        "pitch": -0.10953491098274243
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 0,
+        "working-bank-shop": 2,
+        "city-shop-242": 1,
+        "city-shop-247": 1,
+        "city-shop-255": 0,
+        "city-shop-262": 0,
+        "city-shop-266": 0,
+        "city-residential-courtyard": 1
+      },
+      "batches": 14,
+      "instances": 0
+    },
+    {
+      "name": "city-inn-proxy-proxy",
+      "pose": {
+        "position": [
+          168,
+          6.257280000000001,
+          -20.330000000000002
+        ],
+        "yaw": 0.17439377991327004,
+        "pitch": -0.12277699194231297
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-inn-proxy",
+      "pose": {
+        "position": [
+          168,
+          6.257280000000001,
+          -20.330000000000002
+        ],
+        "yaw": 0.17439377991327004,
+        "pitch": -0.12277699194231297
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-128": 2,
+        "city-shop-153": 1,
+        "city-shop-155": 0,
+        "city-shop-174": 0,
+        "city-shop-182": 1,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-inn-proxy-street",
+      "pose": {
+        "position": [
+          163.7,
+          2.86,
+          -24.73
+        ],
+        "yaw": -0.41641016248036705,
+        "pitch": 0.2450120388916858
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 2,
+        "city-shop-128": 2,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 0,
+        "city-shop-182": 1,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 2
+      },
+      "batches": 22,
+      "instances": 32
+    },
+    {
+      "name": "city-inn-proxy-detail",
+      "pose": {
+        "position": [
+          167.6,
+          6.8894400000000005,
+          -25.53
+        ],
+        "yaw": 0.3313568639150785,
+        "pitch": -0.11199874110309924
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 2,
+        "city-shop-128": 2,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 1,
+        "city-shop-198": 1,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 2
+      },
+      "batches": 22,
+      "instances": 40
+    },
+    {
+      "name": "city-inn-proxy-roof",
+      "pose": {
+        "position": [
+          160.2,
+          14.802,
+          -24.43
+        ],
+        "yaw": -0.5639724562876672,
+        "pitch": -0.671557955158666
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 2,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 0,
+        "city-shop-182": 1,
+        "city-shop-189": 1,
+        "city-shop-198": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 2
+      },
+      "batches": 22,
+      "instances": 32
+    },
+    {
+      "name": "city-inn-proxy-middle",
+      "pose": {
+        "position": [
+          159,
+          18.2,
+          -12.600000000000001
+        ],
+        "yaw": -0.3217505543966422,
+        "pitch": -0.5510000678602944
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 2,
+        "city-shop-128": 1,
+        "city-shop-153": 1,
+        "city-shop-155": 0,
+        "city-shop-174": 0,
+        "city-shop-182": 1,
+        "city-shop-189": 1,
+        "city-shop-198": 2,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 2
+      },
+      "batches": 21,
+      "instances": 0
+    },
+    {
+      "name": "city-inn-proxy-far",
+      "pose": {
+        "position": [
+          156,
+          29.2,
+          3.3999999999999986
+        ],
+        "yaw": -0.2639637236257046,
+        "pitch": -0.5706542887941215
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-128": 1,
+        "city-shop-153": 2,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 2,
+        "city-shop-189": 2,
+        "city-inn-proxy": 2
+      },
+      "batches": 9,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-proxy",
+      "pose": {
+        "position": [
+          -102.968,
+          4.5056,
+          20.269999999999996
+        ],
+        "yaw": -2.960144808190771,
+        "pitch": -0.08504232482534697
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front",
+      "pose": {
+        "position": [
+          -102.968,
+          4.5056,
+          20.269999999999996
+        ],
+        "yaw": -2.960144808190771,
+        "pitch": -0.08504232482534697
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 1,
+        "west-river-dwelling": 1,
+        "bridgeward-shop-row": 1,
+        "west-inn-front": 0
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-street",
+      "pose": {
+        "position": [
+          -98.7,
+          2.86,
+          24.179999999999996
+        ],
+        "yaw": 2.723038182061516,
+        "pitch": 0.06253663607313283
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 1,
+        "west-river-dwelling": 0,
+        "bridgeward-shop-row": 1,
+        "west-inn-front": 0
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-detail",
+      "pose": {
+        "position": [
+          -102.6,
+          4.9188,
+          24.979999999999997
+        ],
+        "yaw": -2.8072331467763942,
+        "pitch": -0.07401937952699207
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 1,
+        "west-river-dwelling": 0,
+        "bridgeward-shop-row": 1,
+        "west-inn-front": 0
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-roof",
+      "pose": {
+        "position": [
+          -95.2,
+          12.065,
+          23.879999999999995
+        ],
+        "yaw": 2.565059828586991,
+        "pitch": -0.6209435138810441
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 1,
+        "west-river-dwelling": 0,
+        "bridgeward-shop-row": 1,
+        "west-inn-front": 0
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-middle",
+      "pose": {
+        "position": [
+          -94,
+          18.2,
+          11.799999999999997
+        ],
+        "yaw": 2.819842099193151,
+        "pitch": -0.5886826651797993
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "quay-side-workshop": 1,
+        "west-river-dwelling": 1,
+        "bridgeward-shop-row": 1,
+        "far-bank-outlying-shops": 2,
+        "west-inn-front": 1
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "west-inn-front-far",
+      "pose": {
+        "position": [
+          -91,
+          29.2,
+          -4.200000000000002
+        ],
+        "yaw": 2.8776289299640885,
+        "pitch": -0.5920981463741211
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 2,
+        "west-river-dwelling": 2,
+        "bridgeward-shop-row": 2,
+        "far-bank-outlying-shops": 1,
+        "west-inn-front": 2
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard-proxy",
+      "pose": {
+        "position": [
+          244.5,
+          10.7,
+          -36.6
+        ],
+        "yaw": 0.15824032445087907,
+        "pitch": -0.6958012096639421
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard",
+      "pose": {
+        "position": [
+          244.5,
+          10.7,
+          -36.6
+        ],
+        "yaw": 0.15824032445087907,
+        "pitch": -0.6958012096639421
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 1,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 0
+      },
+      "batches": 12,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard-street",
+      "pose": {
+        "position": [
+          240.7,
+          2.86,
+          -37.705
+        ],
+        "yaw": -0.42137332264817934,
+        "pitch": -0.012234244147814438
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 1,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 0
+      },
+      "batches": 16,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard-detail",
+      "pose": {
+        "position": [
+          244.6,
+          4.1376,
+          -38.505
+        ],
+        "yaw": 0.3383421045602857,
+        "pitch": -0.05917918855461579
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 1,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 0
+      },
+      "batches": 16,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard-roof",
+      "pose": {
+        "position": [
+          237.2,
+          10.98,
+          -37.405
+        ],
+        "yaw": -0.5936197706283692,
+        "pitch": -0.607571517906614
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 2,
+        "city-shop-215": 1,
+        "city-shop-220": 1,
+        "city-shop-242": 0,
+        "city-shop-247": 1,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 0
+      },
+      "batches": 16,
+      "instances": 0
+    },
+    {
+      "name": "city-residential-courtyard-middle",
+      "pose": {
+        "position": [
+          236,
+          18.2,
+          -25
+        ],
+        "yaw": -0.3217505543966422,
+        "pitch": -0.603119381879324
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 0,
+        "city-shop-242": 0,
+        "city-shop-247": 0,
+        "city-shop-255": 0,
+        "city-shop-262": 1,
+        "city-shop-266": 1,
+        "city-residential-courtyard": 1
+      },
+      "batches": 17,
+      "instances": 36
+    },
+    {
+      "name": "city-residential-courtyard-far",
+      "pose": {
+        "position": [
+          233,
+          29.2,
+          -9
+        ],
+        "yaw": -0.2639637236257046,
+        "pitch": -0.6004321365005232
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 0,
+        "city-shop-242": 1,
+        "city-shop-247": 0,
+        "city-shop-255": 1,
+        "city-shop-262": 1,
+        "city-shop-266": 2,
+        "city-residential-courtyard": 2
+      },
+      "batches": 16,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion-proxy",
+      "pose": {
+        "position": [
+          194.312,
+          11.522,
+          -33.186
+        ],
+        "yaw": 0.11463443627897962,
+        "pitch": -0.5109592673421129
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion",
+      "pose": {
+        "position": [
+          194.312,
+          11.522,
+          -33.186
+        ],
+        "yaw": 0.11463443627897962,
+        "pitch": -0.5109592673421129
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 1
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion-street",
+      "pose": {
+        "position": [
+          190.7,
+          2.86,
+          -38.215
+        ],
+        "yaw": -0.4258693792220335,
+        "pitch": 0.2863660684722737
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 1
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion-detail",
+      "pose": {
+        "position": [
+          194.6,
+          7.291200000000001,
+          -39.015
+        ],
+        "yaw": 0.3447788431154351,
+        "pitch": -0.12445149526398509
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 1,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 1
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion-roof",
+      "pose": {
+        "position": [
+          187.2,
+          15.36,
+          -37.915
+        ],
+        "yaw": -0.6222939950799142,
+        "pitch": -0.7258302025249463
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 1,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "city-domed-pavilion-middle",
+      "pose": {
+        "position": [
+          186,
+          18.2,
+          -25
+        ],
+        "yaw": -0.3217505543966422,
+        "pitch": -0.5430936265642705
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 2
+      },
+      "batches": 18,
+      "instances": 40
+    },
+    {
+      "name": "city-domed-pavilion-far",
+      "pose": {
+        "position": [
+          183,
+          29.2,
+          -9
+        ],
+        "yaw": -0.2639637236257046,
+        "pitch": -0.5662081390361713
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 1,
+        "city-shop-189": 0,
+        "city-shop-198": 1,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 2,
+        "city-shop-206": 1,
+        "city-shop-215": 2,
+        "city-shop-220": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "fields-proxy",
+      "pose": {
+        "position": [
+          -246,
+          15,
+          24
+        ],
+        "yaw": -2.1206495094714817,
+        "pitch": -0.34337829507936146
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "fields",
+      "pose": {
+        "position": [
+          -246,
+          15,
+          24
+        ],
+        "yaw": -2.1206495094714817,
+        "pitch": -0.34337829507936146
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "orchard-shed": 1
+      },
+      "batches": 4,
+      "instances": 0
+    },
+    {
+      "name": "village-proxy",
+      "pose": {
+        "position": [
+          -204,
+          12,
+          31
+        ],
+        "yaw": -2.191045812777718,
+        "pitch": -0.36967744548613585
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "village",
+      "pose": {
+        "position": [
+          -204,
+          12,
+          31
+        ],
+        "yaw": -2.191045812777718,
+        "pitch": -0.36967744548613585
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "orchard-shed": 2,
+        "stage-village-farmhouse": 1,
+        "stage-village-outbuilding": 1
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "settlement-proxy",
+      "pose": {
+        "position": [
+          -148,
+          18,
+          7
+        ],
+        "yaw": -2.214297435588181,
+        "pitch": -0.4048917862850834
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "settlement",
+      "pose": {
+        "position": [
+          -148,
+          18,
+          7
+        ],
+        "yaw": -2.214297435588181,
+        "pitch": -0.4048917862850834
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 2,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 1,
+        "rural-river-shelter": 0
+      },
+      "batches": 10,
+      "instances": 0
+    },
+    {
+      "name": "store-workshop-proxy",
+      "pose": {
+        "position": [
+          -143,
+          2.86,
+          24
+        ],
+        "yaw": -1.602036160225165,
+        "pitch": 0.0043728374606282275
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "store-workshop",
+      "pose": {
+        "position": [
+          -143,
+          2.86,
+          24
+        ],
+        "yaw": -1.602036160225165,
+        "pitch": 0.0043728374606282275
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 0,
+        "quay-side-workshop": 0,
+        "west-inn-front": 2,
+        "stage-village-outbuilding": 2,
+        "rural-river-shelter": 0
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "water-proxy",
+      "pose": {
+        "position": [
+          -116,
+          3,
+          -14
+        ],
+        "yaw": 2.8842689386187046,
+        "pitch": -0.0508547741142376
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "water",
+      "pose": {
+        "position": [
+          -116,
+          3,
+          -14
+        ],
+        "yaw": 2.8842689386187046,
+        "pitch": -0.0508547741142376
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 1,
+        "far-bank-outlying-shops": 1
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "street-east-proxy",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.00482754870417497
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "street-east",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.00482754870417497
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 1,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-inn-proxy": 0
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "street-west-proxy",
+      "pose": {
+        "position": [
+          196,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": 0.003999978666871468
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "street-west",
+      "pose": {
+        "position": [
+          196,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": 0.003999978666871468
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 0,
+        "city-shop-215": 1,
+        "city-shop-220": 1
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "side-street-proxy",
+      "pose": {
+        "position": [
+          155,
+          2.86,
+          -40
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.0036841938573549814
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "side-street",
+      "pose": {
+        "position": [
+          155,
+          2.86,
+          -40
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.0036841938573549814
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 1,
+        "city-shop-128": 2,
+        "city-shop-153": 0,
+        "city-shop-155": 1,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-shop-198": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "posted-proxy",
+      "pose": {
+        "position": [
+          185,
+          2.86,
+          -24
+        ],
+        "yaw": -2.5535900500422257,
+        "pitch": 0.019412068160827065
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "posted",
+      "pose": {
+        "position": [
+          185,
+          2.86,
+          -24
+        ],
+        "yaw": -2.5535900500422257,
+        "pitch": 0.019412068160827065
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 2
+      },
+      "batches": 18,
+      "instances": 40
+    },
+    {
+      "name": "working-bank-proxy",
+      "pose": {
+        "position": [
+          287,
+          10,
+          -33
+        ],
+        "yaw": -2.5269297016676275,
+        "pitch": -0.3245066917182115
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {},
+      "batches": 0,
+      "instances": 0
+    },
+    {
+      "name": "working-bank",
+      "pose": {
+        "position": [
+          287,
+          10,
+          -33
+        ],
+        "yaw": -2.5269297016676275,
+        "pitch": -0.3245066917182115
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "working-bank-storehouse": 1,
+        "working-bank-shop": 1,
+        "city-shop-247": 2,
+        "city-shop-255": 1,
+        "city-shop-262": 1,
+        "city-shop-266": 1
+      },
+      "batches": 10,
+      "instances": 0
+    },
+    {
+      "name": "transition-01",
+      "pose": {
+        "position": [
+          -104.6,
+          9.2,
+          -13.75
+        ],
+        "yaw": -0.643501108793284,
+        "pitch": -0.3353936222234427
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 2,
+        "far-bank-outlying-shops": 0
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "transition-02",
+      "pose": {
+        "position": [
+          -107.6,
+          9.2,
+          -9.75
+        ],
+        "yaw": -0.6435011087932841,
+        "pitch": -0.259579588019901
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 1,
+        "far-bank-outlying-shops": 0,
+        "west-inn-front": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "transition-03",
+      "pose": {
+        "position": [
+          -109.4,
+          9.2,
+          -7.349999999999998
+        ],
+        "yaw": -0.6435011087932845,
+        "pitch": -0.22832288932808484
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 2,
+        "quay-side-workshop": 1,
+        "far-bank-outlying-shops": 1,
+        "west-inn-front": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "transition-04",
+      "pose": {
+        "position": [
+          -117.2,
+          9.2,
+          3.0500000000000007
+        ],
+        "yaw": -0.6435011087932845,
+        "pitch": -0.14960354320468314
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 1,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-05",
+      "pose": {
+        "position": [
+          -119,
+          9.2,
+          5.449999999999999
+        ],
+        "yaw": -0.6435011087932844,
+        "pitch": -0.13853195036759675
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-06",
+      "pose": {
+        "position": [
+          -122.6,
+          9.2,
+          10.250000000000004
+        ],
+        "yaw": -0.6435011087932843,
+        "pitch": -0.12065028663310919
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-07",
+      "pose": {
+        "position": [
+          -124.4,
+          9.2,
+          12.650000000000002
+        ],
+        "yaw": -0.6435011087932845,
+        "pitch": -0.11332864662134355
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 0,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "transition-08",
+      "pose": {
+        "position": [
+          -122.6,
+          9.2,
+          10.250000000000004
+        ],
+        "yaw": -0.6435011087932843,
+        "pitch": -0.12065028663310919
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 0,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 15,
+      "instances": 0
+    },
+    {
+      "name": "transition-09",
+      "pose": {
+        "position": [
+          -120.8,
+          9.2,
+          7.849999999999998
+        ],
+        "yaw": -0.6435011087932844,
+        "pitch": -0.12897769137475645
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 1,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-10",
+      "pose": {
+        "position": [
+          -116,
+          9.2,
+          1.4499999999999993
+        ],
+        "yaw": -0.6435011087932844,
+        "pitch": -0.15801445666444505
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 2,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-11",
+      "pose": {
+        "position": [
+          -114.8,
+          9.2,
+          -0.14999999999999858
+        ],
+        "yaw": -0.6435011087932843,
+        "pitch": -0.16741808509264153
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 1,
+        "west-storage-wing": 2,
+        "quay-side-workshop": 0,
+        "far-bank-outlying-shops": 1,
+        "west-inn-front": 1,
+        "rural-river-shelter": 2
+      },
+      "batches": 19,
+      "instances": 0
+    },
+    {
+      "name": "transition-12",
+      "pose": {
+        "position": [
+          -106.4,
+          9.2,
+          -11.35
+        ],
+        "yaw": -0.6435011087932846,
+        "pitch": -0.28550710388259926
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "west-quay-store": 2,
+        "quay-side-workshop": 2,
+        "far-bank-outlying-shops": 1,
+        "west-inn-front": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "transition-13",
+      "pose": {
+        "position": [
+          -105.2,
+          9.2,
+          -12.95
+        ],
+        "yaw": -0.6435011087932845,
+        "pitch": -0.3169960079728634
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "quay-side-workshop": 2,
+        "far-bank-outlying-shops": 0,
+        "west-inn-front": 2
+      },
+      "batches": 13,
+      "instances": 0
+    },
+    {
+      "name": "water-low",
+      "pose": {
+        "position": [
+          -116,
+          3,
+          -14
+        ],
+        "yaw": 2.8842689386187046,
+        "pitch": -0.0508547741142376
+      },
+      "quality": "low",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "a",
+      "lods": {
+        "quay-side-workshop": 1,
+        "far-bank-outlying-shops": 1
+      },
+      "batches": 8,
+      "instances": 0
+    },
+    {
+      "name": "review-controls",
+      "pose": {
+        "position": [
+          189,
+          5.94955,
+          -30.882
+        ],
+        "yaw": 3.141592653589793,
+        "pitch": -0.11041242395248797
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 2,
+        "city-shop-155": 2,
+        "city-shop-174": 1,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 0,
+        "city-inn-proxy": 1,
+        "city-domed-pavilion": 0,
+        "city-shop-206": 1,
+        "city-shop-215": 1,
+        "city-shop-220": 1
+      },
+      "batches": 45,
+      "instances": 0
+    },
+    {
+      "name": "clean",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.00482754870417497
+      },
+      "quality": "review",
+      "fov": 50,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-123": 1,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-shop-198": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2
+      },
+      "batches": 17,
+      "instances": 0
+    },
+    {
+      "name": "education",
+      "pose": {
+        "position": [
+          176.19,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0
+      },
+      "quality": "review",
+      "fov": 62,
+      "prototype": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "water": "b",
+      "lods": {
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 1,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 1,
+        "city-shop-206": 1,
+        "city-shop-215": 2
+      },
+      "batches": 18,
+      "instances": 32
+    }
+  ],
+  "requests": [
+    "quay-side-workshop-lod0.glb",
+    "west-quay-store-lod0.glb",
+    "grain-albedo.png",
+    "grain-normal.png",
+    "grain-roughness.png",
+    "mineral-albedo.png",
+    "mineral-normal.png",
+    "mineral-roughness.png",
+    "west-storage-wing-lod1.glb",
+    "west-inn-front-lod1.glb",
+    "rural-river-shelter-lod2.glb",
+    "west-river-dwelling-lod2.glb",
+    "west-storage-wing-lod0.glb",
+    "west-quay-store-lod1.glb",
+    "rural-river-shelter-lod1.glb",
+    "west-inn-front-lod2.glb",
+    "west-river-dwelling-lod0.glb",
+    "west-inn-front-lod0.glb",
+    "bridgeward-shop-row-lod0.glb",
+    "quay-side-workshop-lod2.glb",
+    "west-river-dwelling-lod1.glb",
+    "far-bank-outlying-shops-lod0.glb",
+    "working-bank-storehouse-lod0.glb",
+    "city-shop-266-lod0.glb",
+    "city-shop-262-lod1.glb",
+    "city-shop-255-lod1.glb",
+    "working-bank-shop-lod1.glb",
+    "city-shop-247-lod1.glb",
+    "city-shop-242-lod2.glb",
+    "city-residential-courtyard-lod2.glb",
+    "working-bank-shop-lod0.glb",
+    "working-bank-storehouse-lod1.glb",
+    "city-shop-266-lod2.glb",
+    "city-shop-262-lod2.glb",
+    "eastern-bank-shop-lod0.glb",
+    "orchard-shed-lod0.glb",
+    "far-rural-cottage-lod0.glb",
+    "stage-village-farmhouse-lod0.glb",
+    "stage-village-outbuilding-lod0.glb",
+    "west-storage-wing-lod2.glb",
+    "rural-river-shelter-lod0.glb",
+    "quay-side-workshop-lod1.glb",
+    "stage-village-outbuilding-lod1.glb",
+    "west-quay-store-lod2.glb",
+    "stage-village-farmhouse-lod2.glb",
+    "city-shop-128-lod0.glb",
+    "city-shop-123-lod0.glb",
+    "city-shop-155-lod1.glb",
+    "city-shop-153-lod1.glb",
+    "city-inn-proxy-lod2.glb",
+    "city-shop-155-lod0.glb",
+    "city-shop-153-lod0.glb",
+    "city-inn-proxy-lod0.glb",
+    "city-shop-174-lod1.glb",
+    "city-shop-128-lod1.glb",
+    "city-shop-182-lod1.glb",
+    "city-shop-123-lod1.glb",
+    "city-shop-189-lod2.glb",
+    "city-domed-pavilion-lod2.glb",
+    "city-shop-182-lod0.glb",
+    "city-shop-174-lod0.glb",
+    "city-shop-189-lod1.glb",
+    "city-shop-198-lod1.glb",
+    "city-domed-pavilion-lod1.glb",
+    "city-shop-206-lod2.glb",
+    "city-shop-215-lod2.glb",
+    "city-shop-189-lod0.glb",
+    "city-inn-proxy-lod1.glb",
+    "city-shop-206-lod1.glb",
+    "city-shop-215-lod1.glb",
+    "city-shop-220-lod2.glb",
+    "city-shop-198-lod0.glb",
+    "city-domed-pavilion-lod0.glb",
+    "city-shop-155-lod2.glb",
+    "city-shop-153-lod2.glb",
+    "city-shop-206-lod0.glb",
+    "city-shop-220-lod1.glb",
+    "city-shop-215-lod0.glb",
+    "city-shop-220-lod0.glb",
+    "city-shop-242-lod1.glb",
+    "city-shop-182-lod2.glb",
+    "city-shop-255-lod2.glb",
+    "city-shop-174-lod2.glb",
+    "city-residential-courtyard-lod1.glb",
+    "city-shop-247-lod0.glb",
+    "city-shop-242-lod0.glb",
+    "city-shop-255-lod0.glb",
+    "city-shop-266-lod1.glb",
+    "working-bank-storehouse-lod2.glb",
+    "city-residential-courtyard-lod0.glb",
+    "city-shop-262-lod0.glb",
+    "working-bank-shop-lod2.glb",
+    "city-shop-128-lod2.glb",
+    "city-shop-123-lod2.glb",
+    "city-shop-198-lod2.glb",
+    "bridgeward-shop-row-lod1.glb",
+    "far-bank-outlying-shops-lod2.glb",
+    "far-bank-outlying-shops-lod1.glb",
+    "bridgeward-shop-row-lod2.glb",
+    "orchard-shed-lod1.glb",
+    "stage-village-farmhouse-lod1.glb",
+    "orchard-shed-lod2.glb",
+    "stage-village-outbuilding-lod2.glb",
+    "city-shop-247-lod2.glb"
+  ],
+  "errors": []
+}

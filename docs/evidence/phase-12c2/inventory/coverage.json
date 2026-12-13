@@ -1,0 +1,4874 @@
+{
+  "authorized": [
+    {
+      "id": "west-quay-store",
+      "variantId": "S1-quay-5-13.2-6.8-5.403-short-4058491869",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Timber landing and storage yards",
+      "variant": "quay",
+      "seed": 4058491869,
+      "bays": 5,
+      "awning": "short",
+      "sign": "west-quay-store-sign",
+      "width": 13.2,
+      "height": 5.403,
+      "depth": 6.8,
+      "pivot": [
+        -121,
+        1.2,
+        33.3
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        14.2,
+        5.403,
+        7.94
+      ],
+      "solid": {
+        "id": "west-quay-store",
+        "x": -121,
+        "z": 33.3,
+        "halfWidth": 6.725,
+        "halfDepth": 3.525,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.9
+      },
+      "solids": [
+        {
+          "id": "west-quay-store",
+          "x": -121,
+          "z": 33.3,
+          "halfWidth": 6.725,
+          "halfDepth": 3.525,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.9
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road",
+        "landing-spur"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "west-quay-store",
+      "canopyReach": null
+    },
+    {
+      "id": "west-storage-wing",
+      "variantId": "H1-outbuilding-2-8.9-6.4-4.689-none-1628037002",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Timber landing and storage yards",
+      "variant": "outbuilding",
+      "seed": 1628037002,
+      "bays": 2,
+      "awning": null,
+      "sign": null,
+      "width": 8.9,
+      "height": 4.689,
+      "depth": 6.4,
+      "pivot": [
+        -137,
+        1.2,
+        35.4
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        9.9,
+        4.689,
+        7.54
+      ],
+      "solid": {
+        "id": "west-storage-wing",
+        "x": -137,
+        "z": 35.4,
+        "halfWidth": 4.575,
+        "halfDepth": 3.325,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.3
+      },
+      "solids": [
+        {
+          "id": "west-storage-wing",
+          "x": -137,
+          "z": 35.4,
+          "halfWidth": 4.575,
+          "halfDepth": 3.325,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.3
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "west-storage-wing",
+      "canopyReach": null
+    },
+    {
+      "id": "quay-side-workshop",
+      "variantId": "S1-workshop-3-9.3-3.7-4.57-bare-3632261213",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Timber landing and storage yards",
+      "variant": "workshop",
+      "seed": 3632261213,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "quay-side-workshop-sign",
+      "width": 9.3,
+      "height": 4.57,
+      "depth": 3.7,
+      "pivot": [
+        -128,
+        1.2,
+        15.25
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        10.3,
+        4.57,
+        4.84
+      ],
+      "solid": {
+        "id": "quay-side-workshop",
+        "x": -128,
+        "z": 15.25,
+        "halfWidth": 4.775,
+        "halfDepth": 1.975,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.2
+      },
+      "solids": [
+        {
+          "id": "quay-side-workshop",
+          "x": -128,
+          "z": 15.25,
+          "halfWidth": 4.775,
+          "halfDepth": 1.975,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.2
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road",
+        "landing-spur"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "quay-side-workshop",
+      "canopyReach": null
+    },
+    {
+      "id": "west-river-dwelling",
+      "variantId": "H1-compact-3-8.5-5.5-4.5105-none-810356286",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "variant": "compact",
+      "seed": 810356286,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 8.5,
+      "height": 4.5105,
+      "depth": 5.5,
+      "pivot": [
+        -86.4,
+        1.2,
+        36
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        9.5,
+        4.5105,
+        6.64
+      ],
+      "solid": {
+        "id": "west-river-dwelling",
+        "x": -86.4,
+        "z": 36,
+        "halfWidth": 4.375,
+        "halfDepth": 2.875,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.15
+      },
+      "solids": [
+        {
+          "id": "west-river-dwelling",
+          "x": -86.4,
+          "z": 36,
+          "halfWidth": 4.375,
+          "halfDepth": 2.875,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.15
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "west-river-dwelling",
+      "canopyReach": null
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "variantId": "S1-wide-5-12.4-6.3-5.641-bare-2608790042",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "variant": "wide",
+      "seed": 2608790042,
+      "bays": 5,
+      "awning": "bare",
+      "sign": "bridgeward-shop-row-sign",
+      "width": 12.4,
+      "height": 5.641,
+      "depth": 6.3,
+      "pivot": [
+        -72.5,
+        1.2,
+        31.5
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        13.4,
+        5.641,
+        7.44
+      ],
+      "solid": {
+        "id": "bridgeward-shop-row",
+        "x": -72.5,
+        "z": 31.5,
+        "halfWidth": 6.325,
+        "halfDepth": 3.275,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.1
+      },
+      "solids": [
+        {
+          "id": "bridgeward-shop-row",
+          "x": -72.5,
+          "z": 31.5,
+          "halfWidth": 6.325,
+          "halfDepth": 3.275,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.1
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "bridgeward-shop-row",
+      "canopyReach": null
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "variantId": "S1-quay-5-15.1-6.9-6.0575-short-1319215201",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R2a",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "variant": "quay",
+      "seed": 1319215201,
+      "bays": 5,
+      "awning": "short",
+      "sign": "far-bank-outlying-shops-sign",
+      "width": 15.1,
+      "height": 6.0575,
+      "depth": 6.9,
+      "pivot": [
+        -95,
+        1.2,
+        -26.55
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        16.1,
+        6.0575,
+        8.04
+      ],
+      "solid": {
+        "id": "far-bank-outlying-shops",
+        "x": -95,
+        "z": -26.55,
+        "halfWidth": 7.675,
+        "halfDepth": 3.575,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.45
+      },
+      "solids": [
+        {
+          "id": "far-bank-outlying-shops",
+          "x": -95,
+          "z": -26.55,
+          "halfWidth": 7.675,
+          "halfDepth": 3.575,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.45
+        }
+      ],
+      "posts": [],
+      "roads": [],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "far-bank-outlying-shops",
+      "canopyReach": null
+    },
+    {
+      "id": "working-bank-storehouse",
+      "variantId": "H1-outbuilding-3-10.4-4.4-4.7485-none-4172071235",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "riverside-shop-modules",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "variant": "outbuilding",
+      "seed": 4172071235,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 10.4,
+      "height": 4.7485,
+      "depth": 4.4,
+      "pivot": [
+        280,
+        1.2,
+        -15.9
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        11.4,
+        4.7485,
+        5.54
+      ],
+      "solid": {
+        "id": "working-bank-storehouse",
+        "x": 280,
+        "z": -15.9,
+        "halfWidth": 5.38,
+        "halfDepth": 2.3800000000000003,
+        "minY": 1.2,
+        "maxY": 4.35,
+        "yaw": 0
+      },
+      "solids": [
+        {
+          "id": "working-bank-storehouse",
+          "x": 280,
+          "z": -15.9,
+          "halfWidth": 5.38,
+          "halfDepth": 2.3800000000000003,
+          "minY": 1.2,
+          "maxY": 4.35,
+          "yaw": 0
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "timber-waterfront-route"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "working-bank-storehouse",
+      "canopyReach": null
+    },
+    {
+      "id": "working-bank-shop",
+      "variantId": "S1-narrow-3-9-4.25-4.3915-short-1409680474",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "variant": "narrow",
+      "seed": 1409680474,
+      "bays": 3,
+      "awning": "short",
+      "sign": "working-bank-shop-sign",
+      "width": 9,
+      "height": 4.3915,
+      "depth": 4.25,
+      "pivot": [
+        303.4,
+        1.2,
+        -15.85
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10,
+        4.3915,
+        5.39
+      ],
+      "solid": {
+        "id": "working-bank-shop",
+        "x": 303.4,
+        "z": -15.85,
+        "halfWidth": 4.68,
+        "halfDepth": 2.305,
+        "minY": 1.2,
+        "maxY": 4.05,
+        "yaw": 0
+      },
+      "solids": [
+        {
+          "id": "working-bank-shop",
+          "x": 303.4,
+          "z": -15.85,
+          "halfWidth": 4.68,
+          "halfDepth": 2.305,
+          "minY": 1.2,
+          "maxY": 4.05,
+          "yaw": 0
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "timber-waterfront-route"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "working-bank-shop",
+      "canopyReach": null
+    },
+    {
+      "id": "eastern-bank-shop",
+      "variantId": "S1-wide-4-9.9-6.8-4.8675-short-331163053",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "riverside-shop-modules",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "variant": "wide",
+      "seed": 331163053,
+      "bays": 4,
+      "awning": "short",
+      "sign": "eastern-bank-shop-sign",
+      "width": 9.9,
+      "height": 4.8675,
+      "depth": 6.8,
+      "pivot": [
+        360,
+        1.2,
+        -18
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": 0,
+      "envelope": [
+        10.9,
+        4.8675,
+        7.94
+      ],
+      "solid": {
+        "id": "eastern-bank-shop",
+        "x": 360,
+        "z": -18,
+        "halfWidth": 5.13,
+        "halfDepth": 3.58,
+        "minY": 1.2,
+        "maxY": 4.45,
+        "yaw": 0
+      },
+      "solids": [
+        {
+          "id": "eastern-bank-shop",
+          "x": 360,
+          "z": -18,
+          "halfWidth": 5.13,
+          "halfDepth": 3.58,
+          "minY": 1.2,
+          "maxY": 4.45,
+          "yaw": 0
+        }
+      ],
+      "posts": [],
+      "roads": [],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "eastern-bank-shop",
+      "canopyReach": null
+    },
+    {
+      "id": "orchard-shed",
+      "variantId": "H1-outbuilding-2-6.1-4-3.856-none-3337785607",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "rural-houses",
+      "region": "R1",
+      "cell": "R1 · Opening fields and orchard",
+      "variant": "outbuilding",
+      "seed": 3337785607,
+      "bays": 2,
+      "awning": null,
+      "sign": null,
+      "width": 6.1,
+      "height": 3.856,
+      "depth": 4,
+      "pivot": [
+        -235,
+        1.2,
+        47.8
+      ],
+      "yaw": 3.0115926535897932,
+      "proxyYaw": -0.13,
+      "streetZ": 34,
+      "envelope": [
+        7.1,
+        3.856,
+        5.14
+      ],
+      "solid": {
+        "id": "orchard-shed",
+        "x": -235,
+        "z": 47.8,
+        "halfWidth": 3.175,
+        "halfDepth": 2.125,
+        "yaw": -0.13,
+        "minY": 1.2,
+        "maxY": 3.5999999999999996
+      },
+      "solids": [
+        {
+          "id": "orchard-shed",
+          "x": -235,
+          "z": 47.8,
+          "halfWidth": 3.175,
+          "halfDepth": 2.125,
+          "yaw": -0.13,
+          "minY": 1.2,
+          "maxY": 3.5999999999999996
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "field-loop"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "orchard-shed",
+      "canopyReach": null
+    },
+    {
+      "id": "far-rural-cottage",
+      "variantId": "H1-compact-3-8.2-5.6-4.332-none-34186649",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "rural-houses",
+      "region": "R1",
+      "cell": "R1 · Opening fields and orchard",
+      "variant": "compact",
+      "seed": 34186649,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 8.2,
+      "height": 4.332,
+      "depth": 5.6,
+      "pivot": [
+        -219,
+        1.2,
+        -43.5
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        9.2,
+        4.332,
+        6.74
+      ],
+      "solid": {
+        "id": "far-rural-cottage",
+        "x": -219,
+        "z": -43.5,
+        "halfWidth": 4.225,
+        "halfDepth": 2.925,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4
+      },
+      "solids": [
+        {
+          "id": "far-rural-cottage",
+          "x": -219,
+          "z": -43.5,
+          "halfWidth": 4.225,
+          "halfDepth": 2.925,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4
+        }
+      ],
+      "posts": [],
+      "roads": [],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "far-rural-cottage",
+      "canopyReach": null
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "variantId": "H1-farmhouse-3-8.7-6.6-4.57-none-2038021257",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "rural-houses",
+      "region": "R1",
+      "cell": "R1 · Village and theater clearing",
+      "variant": "farmhouse",
+      "seed": 2038021257,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 8.7,
+      "height": 4.57,
+      "depth": 6.6,
+      "pivot": [
+        -190.3,
+        1.2,
+        45
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 34,
+      "envelope": [
+        9.7,
+        4.57,
+        7.74
+      ],
+      "solid": {
+        "id": "stage-village-farmhouse",
+        "x": -190.3,
+        "z": 45,
+        "halfWidth": 4.475,
+        "halfDepth": 3.425,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.2
+      },
+      "solids": [
+        {
+          "id": "stage-village-farmhouse",
+          "x": -190.3,
+          "z": 45,
+          "halfWidth": 4.475,
+          "halfDepth": 3.425,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.2
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "theater-loop"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "stage-village-farmhouse",
+      "canopyReach": null
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "variantId": "H1-outbuilding-2-5.8-4.2-3.975-none-2861446177",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "rural-houses",
+      "region": "R1",
+      "cell": "R1 · Village and theater clearing",
+      "variant": "outbuilding",
+      "seed": 2861446177,
+      "bays": 2,
+      "awning": null,
+      "sign": null,
+      "width": 5.8,
+      "height": 3.975,
+      "depth": 4.2,
+      "pivot": [
+        -179.4,
+        1.2,
+        46.7
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 34,
+      "envelope": [
+        6.8,
+        3.975,
+        5.34
+      ],
+      "solid": {
+        "id": "stage-village-outbuilding",
+        "x": -179.4,
+        "z": 46.7,
+        "halfWidth": 3.025,
+        "halfDepth": 2.225,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 3.7
+      },
+      "solids": [
+        {
+          "id": "stage-village-outbuilding",
+          "x": -179.4,
+          "z": 46.7,
+          "halfWidth": 3.025,
+          "halfDepth": 2.225,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.7
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "theater-loop"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "stage-village-outbuilding",
+      "canopyReach": null
+    },
+    {
+      "id": "rural-river-shelter",
+      "variantId": "H1-outbuilding-2-6.2-4.7-4.0345-none-4077984992",
+      "type": "H1",
+      "family": "rural-houses",
+      "category": "rural-houses",
+      "region": "R1",
+      "cell": "R1 · Village and theater clearing",
+      "variant": "outbuilding",
+      "seed": 4077984992,
+      "bays": 2,
+      "awning": null,
+      "sign": null,
+      "width": 6.2,
+      "height": 4.0345,
+      "depth": 4.7,
+      "pivot": [
+        -158.1,
+        1.2,
+        17.25
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        7.2,
+        4.0345,
+        5.84
+      ],
+      "solid": {
+        "id": "rural-river-shelter",
+        "x": -158.1,
+        "z": 17.25,
+        "halfWidth": 3.225,
+        "halfDepth": 2.475,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 3.75
+      },
+      "solids": [
+        {
+          "id": "rural-river-shelter",
+          "x": -158.1,
+          "z": 17.25,
+          "halfWidth": 3.225,
+          "halfDepth": 2.475,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.75
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "rural-road",
+        "theater-loop"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "rural-river-shelter",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-123",
+      "variantId": "S1-narrow-3-9.4-7.4-5.522-bare-1308252300",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-gate-approach",
+      "variant": "narrow",
+      "seed": 1308252300,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "city-shop-123-sign",
+      "width": 9.4,
+      "height": 5.522,
+      "depth": 7.4,
+      "pivot": [
+        123,
+        1.2,
+        -33
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10.4,
+        5.522,
+        8.54
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 123,
+        "z": -33,
+        "halfWidth": 4.825,
+        "halfDepth": 3.825,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 123,
+          "z": -33,
+          "halfWidth": 4.825,
+          "halfDepth": 3.825,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-123",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-128",
+      "variantId": "S1-narrow-3-7.7-5.7-5.76-posted-1308252305",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "narrow",
+      "seed": 1308252305,
+      "bays": 3,
+      "awning": "posted",
+      "sign": "city-shop-128-sign",
+      "width": 7.7,
+      "height": 5.76,
+      "depth": 5.7,
+      "pivot": [
+        128,
+        1.2,
+        -17.7
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        8.7,
+        5.76,
+        6.84
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 128,
+        "z": -17.7,
+        "halfWidth": 3.975,
+        "halfDepth": 2.975,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.2
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 128,
+          "z": -17.7,
+          "halfWidth": 3.975,
+          "halfDepth": 2.975,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.2
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 125.074,
+          "z": -21.54,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 130.926,
+          "z": -21.54,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-128",
+      "canopyReach": 4.105
+    },
+    {
+      "id": "city-shop-153",
+      "variantId": "S1-narrow-3-8.3-6.9-5.284-bare-1308252393",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "narrow",
+      "seed": 1308252393,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "city-shop-153-sign",
+      "width": 8.3,
+      "height": 5.284,
+      "depth": 6.9,
+      "pivot": [
+        153,
+        1.2,
+        -34.5
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        9.3,
+        5.284,
+        8.04
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 153,
+        "z": -34.5,
+        "halfWidth": 4.275,
+        "halfDepth": 3.575,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.8
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 153,
+          "z": -34.5,
+          "halfWidth": 4.275,
+          "halfDepth": 3.575,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.8
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 18,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-shop-153",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-155",
+      "variantId": "S1-wide-4-10.4-5.2-5.76-short-1308252395",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "wide",
+      "seed": 1308252395,
+      "bays": 4,
+      "awning": "short",
+      "sign": "city-shop-155-sign",
+      "width": 10.4,
+      "height": 5.76,
+      "depth": 5.2,
+      "pivot": [
+        155,
+        1.2,
+        -17.8
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        11.4,
+        5.76,
+        6.34
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 155,
+        "z": -17.8,
+        "halfWidth": 5.325,
+        "halfDepth": 2.725,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.2
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 155,
+          "z": -17.8,
+          "halfWidth": 5.325,
+          "halfDepth": 2.725,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.2
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-155",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-174",
+      "variantId": "S1-wide-4-11.6-5.2-6.236-bare-1308252456",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "wide",
+      "seed": 1308252456,
+      "bays": 4,
+      "awning": "bare",
+      "sign": "city-shop-174-sign",
+      "width": 11.6,
+      "height": 6.236,
+      "depth": 5.2,
+      "pivot": [
+        174,
+        1.2,
+        -17.3
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        12.6,
+        6.236,
+        6.34
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 174,
+        "z": -17.3,
+        "halfWidth": 5.925,
+        "halfDepth": 2.725,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.6000000000000005
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 174,
+          "z": -17.3,
+          "halfWidth": 5.925,
+          "halfDepth": 2.725,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.6000000000000005
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 18,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-shop-174",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-182",
+      "variantId": "S1-narrow-3-10.6-6.8-5.4625-short-1308252485",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "narrow",
+      "seed": 1308252485,
+      "bays": 3,
+      "awning": "short",
+      "sign": "city-shop-182-sign",
+      "width": 10.6,
+      "height": 5.4625,
+      "depth": 6.8,
+      "pivot": [
+        182,
+        1.2,
+        -33.9
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        11.6,
+        5.4625,
+        7.94
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 182,
+        "z": -33.9,
+        "halfWidth": 5.425,
+        "halfDepth": 3.525,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.95
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 182,
+          "z": -33.9,
+          "halfWidth": 5.425,
+          "halfDepth": 3.525,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.95
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-182",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-189",
+      "variantId": "S1-wide-4-11.8-5-7.307-posted-1308252492",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "wide",
+      "seed": 1308252492,
+      "bays": 4,
+      "awning": "posted",
+      "sign": "city-shop-189-sign",
+      "width": 11.8,
+      "height": 7.307,
+      "depth": 5,
+      "pivot": [
+        189,
+        1.2,
+        -17.7
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        12.8,
+        7.307,
+        6.14
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 189,
+        "z": -17.7,
+        "halfWidth": 6.025,
+        "halfDepth": 2.625,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 6.5
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 189,
+          "z": -17.7,
+          "halfWidth": 6.025,
+          "halfDepth": 2.625,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 6.5
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 184.516,
+          "z": -21.189999999999998,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 193.484,
+          "z": -21.189999999999998,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-189",
+      "canopyReach": 3.755
+    },
+    {
+      "id": "city-shop-198",
+      "variantId": "S1-narrow-3-9.5-7.1-5.641-bare-1308252522",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "narrow",
+      "seed": 1308252522,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "city-shop-198-sign",
+      "width": 9.5,
+      "height": 5.641,
+      "depth": 7.1,
+      "pivot": [
+        198,
+        1.2,
+        -33.2
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10.5,
+        5.641,
+        8.24
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 198,
+        "z": -33.2,
+        "halfWidth": 4.875,
+        "halfDepth": 3.675,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.1
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 198,
+          "z": -33.2,
+          "halfWidth": 4.875,
+          "halfDepth": 3.675,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.1
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 18,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-shop-198",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-206",
+      "variantId": "S1-wide-5-12.3-5.5-5.403-bare-1308253202",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "wide",
+      "seed": 1308253202,
+      "bays": 5,
+      "awning": "bare",
+      "sign": "city-shop-206-sign",
+      "width": 12.3,
+      "height": 5.403,
+      "depth": 5.5,
+      "pivot": [
+        206,
+        1.2,
+        -17.5
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        13.3,
+        5.403,
+        6.64
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 206,
+        "z": -17.5,
+        "halfWidth": 6.275,
+        "halfDepth": 2.875,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.9
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 206,
+          "z": -17.5,
+          "halfWidth": 6.275,
+          "halfDepth": 2.875,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.9
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-206",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-215",
+      "variantId": "S1-wide-4-10.4-7-6.5335-posted-1308253232",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "wide",
+      "seed": 1308253232,
+      "bays": 4,
+      "awning": "posted",
+      "sign": "city-shop-215-sign",
+      "width": 10.4,
+      "height": 6.5335,
+      "depth": 7,
+      "pivot": [
+        215,
+        1.2,
+        -33.5
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        11.4,
+        6.5335,
+        8.14
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 215,
+        "z": -33.5,
+        "halfWidth": 5.325,
+        "halfDepth": 3.625,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.8500000000000005
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 215,
+          "z": -33.5,
+          "halfWidth": 5.325,
+          "halfDepth": 3.625,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.8500000000000005
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 211.048,
+          "z": -29.01,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 218.952,
+          "z": -29.01,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-215",
+      "canopyReach": 4.755
+    },
+    {
+      "id": "city-shop-220",
+      "variantId": "S1-narrow-3-9.6-5.3-6.117-short-1308253258",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "narrow",
+      "seed": 1308253258,
+      "bays": 3,
+      "awning": "short",
+      "sign": "city-shop-220-sign",
+      "width": 9.6,
+      "height": 6.117,
+      "depth": 5.3,
+      "pivot": [
+        220,
+        1.2,
+        -17.7
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10.6,
+        6.117,
+        6.44
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 220,
+        "z": -17.7,
+        "halfWidth": 4.925,
+        "halfDepth": 2.775,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.5
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 220,
+          "z": -17.7,
+          "halfWidth": 4.925,
+          "halfDepth": 2.775,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.5
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 18,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-shop-220",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-242",
+      "variantId": "S1-narrow-3-9.5-7-6.355-bare-1308253322",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "narrow",
+      "seed": 1308253322,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "city-shop-242-sign",
+      "width": 9.5,
+      "height": 6.355,
+      "depth": 7,
+      "pivot": [
+        242,
+        1.2,
+        -33.25
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10.5,
+        6.355,
+        8.14
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 242,
+        "z": -33.25,
+        "halfWidth": 4.875,
+        "halfDepth": 3.625,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.7
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 242,
+          "z": -33.25,
+          "halfWidth": 4.875,
+          "halfDepth": 3.625,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.7
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-side-street-loop",
+        "city-courtyard-approach"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-242",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-247",
+      "variantId": "S1-wide-4-10.7-5.4-5.522-posted-1308253327",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "wide",
+      "seed": 1308253327,
+      "bays": 4,
+      "awning": "posted",
+      "sign": "city-shop-247-sign",
+      "width": 10.7,
+      "height": 5.522,
+      "depth": 5.4,
+      "pivot": [
+        247,
+        1.2,
+        -17.6
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        11.7,
+        5.522,
+        6.54
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 247,
+        "z": -17.6,
+        "halfWidth": 5.475,
+        "halfDepth": 2.825,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 247,
+          "z": -17.6,
+          "halfWidth": 5.475,
+          "halfDepth": 2.825,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 242.934,
+          "z": -21.29,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 251.066,
+          "z": -21.29,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-247",
+      "canopyReach": 3.955
+    },
+    {
+      "id": "city-shop-255",
+      "variantId": "S1-narrow-3-9.6-7.5-5.403-bare-1308253356",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "narrow",
+      "seed": 1308253356,
+      "bays": 3,
+      "awning": "bare",
+      "sign": "city-shop-255-sign",
+      "width": 9.6,
+      "height": 5.403,
+      "depth": 7.5,
+      "pivot": [
+        255,
+        1.2,
+        -34.4
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        10.6,
+        5.403,
+        8.64
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 255,
+        "z": -34.4,
+        "halfWidth": 4.925,
+        "halfDepth": 3.875,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.9
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 255,
+          "z": -34.4,
+          "halfWidth": 4.925,
+          "halfDepth": 3.875,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.9
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street",
+        "city-courtyard-approach"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 18,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-shop-255",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-262",
+      "variantId": "S1-narrow-3-7.8-5.4-5.046-short-1308253384",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "narrow",
+      "seed": 1308253384,
+      "bays": 3,
+      "awning": "short",
+      "sign": "city-shop-262-sign",
+      "width": 7.8,
+      "height": 5.046,
+      "depth": 5.4,
+      "pivot": [
+        262,
+        1.2,
+        -17.8
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        8.8,
+        5.046,
+        6.54
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 262,
+        "z": -17.8,
+        "halfWidth": 4.025,
+        "halfDepth": 2.825,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.6
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 262,
+          "z": -17.8,
+          "halfWidth": 4.025,
+          "halfDepth": 2.825,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.6
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 19,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-262",
+      "canopyReach": null
+    },
+    {
+      "id": "city-shop-266",
+      "variantId": "S1-narrow-3-7.4-5.8-4.808-posted-1308253388",
+      "type": "S1",
+      "family": "riverside-shop-modules",
+      "category": "commercial-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "narrow",
+      "seed": 1308253388,
+      "bays": 3,
+      "awning": "posted",
+      "sign": "city-shop-266-sign",
+      "width": 7.4,
+      "height": 4.808,
+      "depth": 5.8,
+      "pivot": [
+        266,
+        1.2,
+        -34
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        8.4,
+        4.808,
+        6.94
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 266,
+        "z": -34,
+        "halfWidth": 3.825,
+        "halfDepth": 3.025,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.4
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 266,
+          "z": -34,
+          "halfWidth": 3.825,
+          "halfDepth": 3.025,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.4
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 263.188,
+          "z": -30.110000000000003,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 268.812,
+          "z": -30.110000000000003,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-shop-266",
+      "canopyReach": 4.154999999999999
+    },
+    {
+      "id": "city-inn-proxy",
+      "variantId": "inn-inn-5-12-7.2-7.902-posted-1920934905",
+      "type": "inn",
+      "family": "inns-and-restaurants",
+      "category": "inns-and-restaurants",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "inn",
+      "seed": 1920934905,
+      "bays": 5,
+      "awning": "posted",
+      "sign": "city-inn-proxy-sign",
+      "width": 12,
+      "height": 7.902,
+      "depth": 7.2,
+      "pivot": [
+        166,
+        1.2,
+        -33.6
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -24,
+      "envelope": [
+        13,
+        7.902,
+        8.34
+      ],
+      "solid": {
+        "id": "city-shop",
+        "x": 166,
+        "z": -33.6,
+        "halfWidth": 6.125,
+        "halfDepth": 3.725,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 7
+      },
+      "solids": [
+        {
+          "id": "city-shop",
+          "x": 166,
+          "z": -33.6,
+          "halfWidth": 6.125,
+          "halfDepth": 3.725,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 7
+        }
+      ],
+      "posts": [
+        {
+          "id": "city-awning-post",
+          "x": 161.44,
+          "z": -29.01,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        },
+        {
+          "id": "city-awning-post",
+          "x": 170.56,
+          "z": -29.01,
+          "radius": 0.095,
+          "minY": 1.2,
+          "maxY": 3.5199999999999996
+        }
+      ],
+      "roads": [
+        "city-street",
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "individual",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 22,
+      "separate": [],
+      "originalSign": true,
+      "proxyAttachmentOwner": "city-inn-proxy",
+      "canopyReach": 4.855
+    },
+    {
+      "id": "west-inn-front",
+      "variantId": "inn-inn-5-11.3-6.7-5.165-short-1829812984",
+      "type": "inn",
+      "family": "inns-and-restaurants",
+      "category": "inns-and-restaurants",
+      "region": "R2a",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "variant": "inn",
+      "seed": 1829812984,
+      "bays": 5,
+      "awning": "short",
+      "sign": "west-inn-front-sign",
+      "width": 11.3,
+      "height": 5.165,
+      "depth": 6.7,
+      "pivot": [
+        -101,
+        1.2,
+        32.8
+      ],
+      "yaw": 3.141592653589793,
+      "proxyYaw": 0,
+      "streetZ": 24,
+      "envelope": [
+        12.3,
+        5.165,
+        7.84
+      ],
+      "solid": {
+        "id": "west-inn-front",
+        "x": -101,
+        "z": 32.8,
+        "halfWidth": 5.775,
+        "halfDepth": 3.475,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.7
+      },
+      "solids": [
+        {
+          "id": "west-inn-front",
+          "x": -101,
+          "z": 32.8,
+          "halfWidth": 5.775,
+          "halfDepth": 3.475,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.7
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "settlement-road",
+        "landing-spur"
+      ],
+      "roles": [
+        "awning",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "individual",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 17,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "west-inn-front",
+      "canopyReach": null
+    },
+    {
+      "id": "city-residential-courtyard",
+      "variantId": "court-court-3-13-6.8-4.08-none-4090582443",
+      "type": "court",
+      "family": "courtyard-buildings",
+      "category": "courtyard-buildings",
+      "region": "R3",
+      "cell": "city-east-street",
+      "variant": "court",
+      "seed": 4090582443,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 13,
+      "height": 4.08,
+      "depth": 6.8,
+      "pivot": [
+        243,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -40,
+      "envelope": [
+        13.6,
+        4.08,
+        7.19
+      ],
+      "solid": {
+        "id": "city-courtyard-wall",
+        "x": 236.5,
+        "z": -46,
+        "halfWidth": 0.195,
+        "halfDepth": 3.4,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 3.24
+      },
+      "solids": [
+        {
+          "id": "city-courtyard-wall",
+          "x": 236.5,
+          "z": -46,
+          "halfWidth": 0.195,
+          "halfDepth": 3.4,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.24
+        },
+        {
+          "id": "city-courtyard-wall",
+          "x": 238.64,
+          "z": -42.6,
+          "halfWidth": 2.15,
+          "halfDepth": 0.195,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.24
+        },
+        {
+          "id": "city-courtyard-wall",
+          "x": 249.5,
+          "z": -46,
+          "halfWidth": 0.195,
+          "halfDepth": 3.4,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.24
+        },
+        {
+          "id": "city-courtyard-wall",
+          "x": 247.36,
+          "z": -42.6,
+          "halfWidth": 2.15,
+          "halfDepth": 0.195,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.24
+        },
+        {
+          "id": "city-courtyard-wall",
+          "x": 243,
+          "z": -49.4,
+          "halfWidth": 6.5,
+          "halfDepth": 0.195,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.24
+        },
+        {
+          "id": "city-courtyard-rear-hall",
+          "x": 243,
+          "z": -47.8,
+          "halfWidth": 4.025,
+          "halfDepth": 1.3,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 3.75
+        },
+        {
+          "id": "city-courtyard-post",
+          "x": 240.58,
+          "z": -42.6,
+          "radius": 0.165,
+          "minY": 1.2,
+          "maxY": 3.2800000000000002
+        },
+        {
+          "id": "city-courtyard-post",
+          "x": 245.42,
+          "z": -42.6,
+          "radius": 0.165,
+          "minY": 1.2,
+          "maxY": 3.2800000000000002
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-side-street-loop",
+        "city-courtyard-approach"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "individual",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 30,
+      "separate": [],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-residential-courtyard",
+      "canopyReach": null
+    },
+    {
+      "id": "city-domed-pavilion",
+      "variantId": "dome-dome-3-7.8-5.6-8.46-none-4111689309",
+      "type": "dome",
+      "family": "courtyard-buildings",
+      "category": "courtyard-buildings",
+      "region": "R3",
+      "cell": "city-market",
+      "variant": "dome",
+      "seed": 4111689309,
+      "bays": 3,
+      "awning": null,
+      "sign": null,
+      "width": 7.8,
+      "height": 8.46,
+      "depth": 5.6,
+      "pivot": [
+        193,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "proxyYaw": 0,
+      "streetZ": -40,
+      "envelope": [
+        8.2,
+        8.46,
+        6.17
+      ],
+      "solid": {
+        "id": "city-domed-pavilion",
+        "x": 193,
+        "z": -46,
+        "halfWidth": 3.9,
+        "halfDepth": 2.8,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 8
+      },
+      "solids": [
+        {
+          "id": "city-domed-pavilion",
+          "x": 193,
+          "z": -46,
+          "halfWidth": 3.9,
+          "halfDepth": 2.8,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 8
+        }
+      ],
+      "posts": [],
+      "roads": [
+        "city-side-street-loop"
+      ],
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "individual",
+      "classification": "registered",
+      "replacement": "production with retained proxy",
+      "proxyRows": 7,
+      "separate": [
+        "Pale domed roof",
+        "Round window surrounds and dark recesses"
+      ],
+      "originalSign": false,
+      "proxyAttachmentOwner": "city-domed-pavilion",
+      "canopyReach": null
+    }
+  ],
+  "deferred": [
+    {
+      "id": "far-bank-long-house",
+      "region": "R2a",
+      "cell": "R2a · Timber landing and storage yards",
+      "pivot": [
+        -133.7,
+        1.2,
+        -25.6
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "far-bank-long-house",
+          "x": -133.7,
+          "z": -25.6,
+          "halfWidth": 7.625,
+          "halfDepth": 3.925,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.1
+        }
+      ],
+      "dimensions": [
+        15,
+        3.9,
+        7.6
+      ],
+      "envelope": [
+        16,
+        5.641,
+        8.74
+      ],
+      "proxyRows": 17,
+      "sign": null,
+      "awning": null,
+      "proposal": "assess H1/S1 or specialist",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "auxiliary",
+      "proxyAttachmentOwner": "far-bank-long-house"
+    },
+    {
+      "id": "side-shop-151",
+      "region": "R3",
+      "cell": "city-market",
+      "pivot": [
+        151,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "city-shop",
+          "x": 151,
+          "z": -46,
+          "halfWidth": 4.625,
+          "halfDepth": 3.125,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.8
+        }
+      ],
+      "dimensions": [
+        9,
+        3.6,
+        6
+      ],
+      "envelope": [
+        10,
+        5.284,
+        7.14
+      ],
+      "proxyRows": 18,
+      "sign": null,
+      "awning": null,
+      "proposal": "S1 side frontage",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "side-shop",
+      "proxyAttachmentOwner": "side-shop-151"
+    },
+    {
+      "id": "side-shop-166",
+      "region": "R3",
+      "cell": "city-market",
+      "pivot": [
+        166,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "city-shop",
+          "x": 166,
+          "z": -46,
+          "halfWidth": 4.675,
+          "halfDepth": 3.375,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5.7
+        }
+      ],
+      "dimensions": [
+        9.1,
+        4.5,
+        6.5
+      ],
+      "envelope": [
+        10.1,
+        6.355,
+        7.64
+      ],
+      "proxyRows": 18,
+      "sign": null,
+      "awning": null,
+      "proposal": "S1 side frontage",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "side-shop",
+      "proxyAttachmentOwner": "side-shop-166"
+    },
+    {
+      "id": "side-shop-181",
+      "region": "R3",
+      "cell": "city-market",
+      "pivot": [
+        181,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "city-shop",
+          "x": 181,
+          "z": -46,
+          "halfWidth": 4.625,
+          "halfDepth": 3.325,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 5
+        }
+      ],
+      "dimensions": [
+        9,
+        3.8,
+        6.4
+      ],
+      "envelope": [
+        10,
+        5.522,
+        7.54
+      ],
+      "proxyRows": 18,
+      "sign": null,
+      "awning": null,
+      "proposal": "S1 side frontage",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "side-shop",
+      "proxyAttachmentOwner": "side-shop-181"
+    },
+    {
+      "id": "side-shop-207",
+      "region": "R3",
+      "cell": "city-east-street",
+      "pivot": [
+        207,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "city-shop",
+          "x": 207,
+          "z": -46,
+          "halfWidth": 5.125,
+          "halfDepth": 3.325,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.9
+        }
+      ],
+      "dimensions": [
+        10,
+        3.7,
+        6.4
+      ],
+      "envelope": [
+        11,
+        5.403,
+        7.54
+      ],
+      "proxyRows": 18,
+      "sign": null,
+      "awning": null,
+      "proposal": "S1 side frontage",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "side-shop",
+      "proxyAttachmentOwner": "side-shop-207"
+    },
+    {
+      "id": "side-shop-222",
+      "region": "R3",
+      "cell": "city-east-street",
+      "pivot": [
+        222,
+        1.2,
+        -46
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "city-shop",
+          "x": 222,
+          "z": -46,
+          "halfWidth": 4.375,
+          "halfDepth": 2.825,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.8
+        }
+      ],
+      "dimensions": [
+        8.5,
+        3.6,
+        5.4
+      ],
+      "envelope": [
+        9.5,
+        5.284,
+        6.54
+      ],
+      "proxyRows": 18,
+      "sign": null,
+      "awning": null,
+      "proposal": "S1 side frontage",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "side-shop",
+      "proxyAttachmentOwner": "side-shop-222"
+    },
+    {
+      "id": "waterside-school-candidate",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "pivot": [
+        334,
+        1.2,
+        -38
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "waterside-school-candidate",
+          "x": 334,
+          "z": -38,
+          "halfWidth": 6.18,
+          "halfDepth": 4.2299999999999995,
+          "minY": 1.2,
+          "maxY": 5.55,
+          "yaw": 0
+        }
+      ],
+      "dimensions": [
+        12,
+        4.35,
+        8.1
+      ],
+      "envelope": [
+        13,
+        6.1765,
+        9.24
+      ],
+      "proxyRows": 17,
+      "sign": null,
+      "awning": null,
+      "proposal": "assess H1/S1 or specialist",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "auxiliary",
+      "proxyAttachmentOwner": "waterside-school-candidate"
+    },
+    {
+      "id": "bank-bathhouse-candidate",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "pivot": [
+        337,
+        1.2,
+        35.3
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "bank-bathhouse-candidate",
+          "x": 337,
+          "z": 35.3,
+          "halfWidth": 4.93,
+          "halfDepth": 4.58,
+          "minY": 1.2,
+          "maxY": 4.8,
+          "yaw": 0
+        }
+      ],
+      "dimensions": [
+        9.5,
+        3.6,
+        8.8
+      ],
+      "envelope": [
+        10.5,
+        5.284,
+        9.94
+      ],
+      "proxyRows": 17,
+      "sign": null,
+      "awning": null,
+      "proposal": "assess H1/S1 or specialist",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "auxiliary",
+      "proxyAttachmentOwner": "bank-bathhouse-candidate"
+    },
+    {
+      "id": "waterfront-yard",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "pivot": [
+        357,
+        1.2,
+        36
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "waterfront-yard",
+          "x": 357,
+          "z": 36,
+          "halfWidth": 5.7299999999999995,
+          "halfDepth": 3.7800000000000002,
+          "minY": 1.2,
+          "maxY": 4.7,
+          "yaw": 0
+        }
+      ],
+      "dimensions": [
+        11.1,
+        3.5,
+        7.2
+      ],
+      "envelope": [
+        12.1,
+        5.165,
+        8.34
+      ],
+      "proxyRows": 17,
+      "sign": null,
+      "awning": null,
+      "proposal": "assess H1/S1 or specialist",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "auxiliary",
+      "proxyAttachmentOwner": "waterfront-yard"
+    },
+    {
+      "id": "overbank-timber-house",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "pivot": [
+        346,
+        1.2,
+        -37.4
+      ],
+      "yaw": 0,
+      "colliders": [
+        {
+          "id": "overbank-timber-house",
+          "x": 346,
+          "z": -37.4,
+          "halfWidth": 5.4799999999999995,
+          "halfDepth": 4.08,
+          "minY": 1.2,
+          "maxY": 4.9,
+          "yaw": 0
+        }
+      ],
+      "dimensions": [
+        10.6,
+        3.7,
+        7.8
+      ],
+      "envelope": [
+        11.6,
+        5.403,
+        8.94
+      ],
+      "proxyRows": 17,
+      "sign": null,
+      "awning": null,
+      "proposal": "assess H1/S1 or specialist",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "auxiliary",
+      "proxyAttachmentOwner": "overbank-timber-house"
+    },
+    {
+      "id": "market-shop--34-34",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        -34,
+        1.2,
+        34
+      ],
+      "yaw": 3.141592653589793,
+      "dimensions": [
+        9,
+        2.35,
+        6
+      ],
+      "envelope": [
+        10.02,
+        3.42,
+        7.13
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": -34,
+          "z": 33.8,
+          "halfWidth": 4.69,
+          "halfDepth": 3.32,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop--34-34"
+    },
+    {
+      "id": "market-shop--17-33.5",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        -17,
+        1.2,
+        33.5
+      ],
+      "yaw": 3.141592653589793,
+      "dimensions": [
+        8.4,
+        2.75,
+        5.8
+      ],
+      "envelope": [
+        9.42,
+        4.25,
+        6.93
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": -17,
+          "z": 33.3,
+          "halfWidth": 4.390000000000001,
+          "halfDepth": 3.2199999999999998,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop--17-33.5"
+    },
+    {
+      "id": "market-shop-17-35",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        17,
+        1.2,
+        35
+      ],
+      "yaw": 3.141592653589793,
+      "dimensions": [
+        9.6,
+        5.15,
+        6.7
+      ],
+      "envelope": [
+        10.62,
+        7.28,
+        7.83
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 17,
+          "z": 34.8,
+          "halfWidth": 4.99,
+          "halfDepth": 3.67,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 6.65
+        }
+      ],
+      "awning": "upper gallery",
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-17-35"
+    },
+    {
+      "id": "market-shop-30-34",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        30,
+        1.2,
+        34
+      ],
+      "yaw": 3.141592653589793,
+      "dimensions": [
+        7.7,
+        2.35,
+        5.3
+      ],
+      "envelope": [
+        8.72,
+        3.42,
+        6.43
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 30,
+          "z": 33.8,
+          "halfWidth": 4.04,
+          "halfDepth": 2.9699999999999998,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-30-34"
+    },
+    {
+      "id": "market-shop--36--29",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        -36,
+        1.2,
+        -29
+      ],
+      "yaw": 0,
+      "dimensions": [
+        10.3,
+        2.35,
+        6.7
+      ],
+      "envelope": [
+        11.32,
+        3.42,
+        7.83
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": -36,
+          "z": -28.8,
+          "halfWidth": 5.340000000000001,
+          "halfDepth": 3.67,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop--36--29"
+    },
+    {
+      "id": "market-shop--22--28",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        -22,
+        1.2,
+        -28
+      ],
+      "yaw": 0,
+      "dimensions": [
+        10.1,
+        2.75,
+        6.9
+      ],
+      "envelope": [
+        11.12,
+        4.25,
+        8.03
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": -22,
+          "z": -27.8,
+          "halfWidth": 5.24,
+          "halfDepth": 3.77,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop--22--28"
+    },
+    {
+      "id": "market-shop--8.6--32",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        -8.6,
+        1.2,
+        -32
+      ],
+      "yaw": 0,
+      "dimensions": [
+        8.4,
+        2.75,
+        5.9
+      ],
+      "envelope": [
+        9.42,
+        4.25,
+        7.03
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": -8.6,
+          "z": -31.8,
+          "halfWidth": 4.390000000000001,
+          "halfDepth": 3.27,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop--8.6--32"
+    },
+    {
+      "id": "market-shop-10--29",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        10,
+        1.2,
+        -29
+      ],
+      "yaw": 0,
+      "dimensions": [
+        11.8,
+        5.15,
+        7
+      ],
+      "envelope": [
+        12.82,
+        7.28,
+        8.13
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 10,
+          "z": -28.8,
+          "halfWidth": 6.090000000000001,
+          "halfDepth": 3.82,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 6.65
+        }
+      ],
+      "awning": "upper gallery",
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-10--29"
+    },
+    {
+      "id": "market-shop-26.8--28",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        26.8,
+        1.2,
+        -28
+      ],
+      "yaw": 0,
+      "dimensions": [
+        9.4,
+        2.75,
+        6
+      ],
+      "envelope": [
+        10.42,
+        4.25,
+        7.13
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 26.8,
+          "z": -27.8,
+          "halfWidth": 4.890000000000001,
+          "halfDepth": 3.32,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-26.8--28"
+    },
+    {
+      "id": "market-shop-42--29",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        42,
+        1.2,
+        -29
+      ],
+      "yaw": 0,
+      "dimensions": [
+        9.1,
+        2.35,
+        6
+      ],
+      "envelope": [
+        10.12,
+        3.42,
+        7.13
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 42,
+          "z": -28.8,
+          "halfWidth": 4.74,
+          "halfDepth": 3.32,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 4.25
+        }
+      ],
+      "awning": null,
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-42--29"
+    },
+    {
+      "id": "market-shop-28--41",
+      "region": "R2b",
+      "cell": "Rainbow Bridge core",
+      "pivot": [
+        28,
+        1.2,
+        -41
+      ],
+      "yaw": 0,
+      "dimensions": [
+        9.3,
+        5.15,
+        6.9
+      ],
+      "envelope": [
+        10.32,
+        7.28,
+        8.03
+      ],
+      "colliders": [
+        {
+          "id": "shop-wall",
+          "x": 28,
+          "z": -40.8,
+          "halfWidth": 4.840000000000001,
+          "halfDepth": 3.77,
+          "yaw": 0,
+          "minY": 1.2,
+          "maxY": 6.65
+        }
+      ],
+      "awning": "upper gallery",
+      "sign": null,
+      "proposal": "preserve bridge-market facade until composition review",
+      "classification": "unregistered",
+      "replacement": "retain",
+      "variant": null,
+      "family": "bridge-market",
+      "proxyAttachmentOwner": "market-shop-28--41"
+    }
+  ],
+  "protected": [
+    "rainbow-bridge",
+    "timber",
+    "gate",
+    "wall",
+    "north",
+    "gateway",
+    "island",
+    "outlook",
+    "palace",
+    "wing",
+    "south",
+    "songzhu"
+  ],
+  "compositionOnly": [
+    {
+      "x": 16,
+      "z": -54,
+      "w": 8.2,
+      "h": 4.1,
+      "d": 5.8,
+      "yaw": -0.09
+    },
+    {
+      "x": 28,
+      "z": -57,
+      "w": 7.1,
+      "h": 3.6,
+      "d": 5.4,
+      "yaw": 0.17
+    }
+  ],
+  "laterStructures": [
+    {
+      "id": "rural-theater",
+      "region": "R1",
+      "position": [
+        -168,
+        1.2,
+        43.6
+      ],
+      "size": [
+        13.91,
+        6.08,
+        8.629999999999999
+      ],
+      "yaw": 0,
+      "role": "Covered raised theater beside an open gathering area",
+      "pivot": "Platform center projected to bank ground",
+      "access": "Public audience apron on the southern-facing front",
+      "collision": "Scenic platform is solid",
+      "sightlines": "Eye-height view from audience apron and from the R2a approach"
+    }
+  ],
+  "phase12c3": [
+    {
+      "proxyId": "scholar-crossing",
+      "region": "R1",
+      "worldOriginM": [
+        -215,
+        1.2,
+        24.5
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        7,
+        1,
+        6
+      ],
+      "adjacentRoads": [
+        "rural-road",
+        "field-loop"
+      ],
+      "adjacentWater": [],
+      "nearbyColliderIds": [
+        "scholar-crossing-rail"
+      ],
+      "existingOpenings": [],
+      "category": "small-wooden-crossings"
+    },
+    {
+      "proxyId": "city-short-crossing",
+      "region": "R3",
+      "worldOriginM": [
+        96,
+        1.2,
+        -24.5
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        7,
+        1.02,
+        6
+      ],
+      "adjacentRoads": [
+        "city-street"
+      ],
+      "adjacentWater": [
+        "city-drainage"
+      ],
+      "nearbyColliderIds": [
+        "city-short-crossing-parapet"
+      ],
+      "existingOpenings": [
+        "+/-X"
+      ],
+      "category": "small-stone-crossings"
+    },
+    {
+      "proxyId": "waterfront-low-arch",
+      "region": "R4",
+      "worldOriginM": [
+        346,
+        1.2,
+        24.5
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        7,
+        0.88,
+        4
+      ],
+      "adjacentRoads": [
+        "timber-waterfront-route"
+      ],
+      "adjacentWater": [],
+      "nearbyColliderIds": [
+        "low-arch-parapet"
+      ],
+      "existingOpenings": [
+        [
+          344,
+          1.2,
+          24
+        ],
+        [
+          348,
+          1.2,
+          24
+        ]
+      ],
+      "category": "small-stone-crossings"
+    },
+    {
+      "proxyId": "jinming-garden-crossing",
+      "region": "R5",
+      "worldOriginM": [
+        439,
+        1.2,
+        38.5
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        4,
+        0.76,
+        9
+      ],
+      "adjacentRoads": [
+        "jinming-promenade",
+        "garden-pool-causeway"
+      ],
+      "adjacentWater": [
+        "jinming-pool"
+      ],
+      "nearbyColliderIds": [
+        "pool-causeway-railing"
+      ],
+      "existingOpenings": [
+        [
+          439,
+          1.2,
+          34
+        ],
+        [
+          439,
+          1.2,
+          43
+        ]
+      ],
+      "category": "small-stone-crossings"
+    },
+    {
+      "proxyId": "west-dock",
+      "region": "R2a",
+      "worldOriginM": [
+        -113,
+        1.2,
+        10.5
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        6,
+        2.14,
+        5
+      ],
+      "adjacentRoads": [
+        "settlement-road",
+        "landing-spur"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "west-dock-side"
+      ],
+      "existingOpenings": [],
+      "category": "quays-and-docks"
+    },
+    {
+      "proxyId": "near-dock",
+      "region": "R2b",
+      "worldOriginM": [
+        17.4,
+        1.2,
+        11.16
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.45,
+        1.48,
+        4.23
+      ],
+      "adjacentRoads": [],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "dock-post"
+      ],
+      "existingOpenings": [
+        [
+          17.4,
+          1.2,
+          13
+        ]
+      ],
+      "note": "Structural envelope includes posts down to Y −0.10 and joists beyond the walkable board edge.",
+      "category": "quays-and-docks"
+    },
+    {
+      "proxyId": "far-dock",
+      "region": "R2b",
+      "worldOriginM": [
+        -18.9,
+        1.2,
+        -11.16
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.45,
+        1.48,
+        4.23
+      ],
+      "adjacentRoads": [],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "dock-post"
+      ],
+      "existingOpenings": [
+        [
+          -18.9,
+          1.2,
+          -13
+        ]
+      ],
+      "note": "Structural envelope includes posts down to Y −0.10 and joists beyond the walkable board edge.",
+      "category": "quays-and-docks"
+    },
+    {
+      "proxyId": "working-waterfront-dock",
+      "region": "R4",
+      "worldOriginM": [
+        300,
+        1.2,
+        11.2
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        4,
+        2.08,
+        3.6
+      ],
+      "adjacentRoads": [
+        "waterfront-dock-turnout"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "waterfront-dock-rail",
+        "waterfront-dock-end"
+      ],
+      "existingOpenings": [],
+      "category": "quays-and-docks"
+    },
+    {
+      "proxyId": "jinming-pool-quay",
+      "region": "R5",
+      "worldOriginM": [
+        415,
+        1.2,
+        33.52
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        10,
+        0.55,
+        1.02
+      ],
+      "adjacentRoads": [
+        "jinming-promenade"
+      ],
+      "adjacentWater": [
+        "jinming-pool"
+      ],
+      "nearbyColliderIds": [],
+      "existingOpenings": [],
+      "category": "quays-and-docks"
+    },
+    {
+      "proxyId": "rainbow-cargo",
+      "region": "R2b",
+      "worldOriginM": [
+        -8.84,
+        0.0176,
+        3.15
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        5.22,
+        3.56,
+        14.96
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-post",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child.",
+      "category": "working-cargo-boats"
+    },
+    {
+      "proxyId": "moored-cargo-vessel",
+      "region": "R2a",
+      "worldOriginM": [
+        -124,
+        0,
+        8.1
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.9,
+        2.6,
+        9.4
+      ],
+      "adjacentRoads": [
+        "settlement-road",
+        "landing-spur"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [],
+      "existingOpenings": [],
+      "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child.",
+      "category": "working-cargo-boats"
+    },
+    {
+      "proxyId": "working-waterfront-moored-junk",
+      "region": "R4",
+      "worldOriginM": [
+        287.2,
+        0,
+        -9.1
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.25,
+        1.82,
+        7.5
+      ],
+      "adjacentRoads": [
+        "timber-waterfront-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [],
+      "existingOpenings": [],
+      "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child.",
+      "category": "working-cargo-boats"
+    },
+    {
+      "proxyId": "rainbow-skiff",
+      "region": "R2b",
+      "worldOriginM": [
+        27,
+        0.0114,
+        -9
+      ],
+      "worldYawRadians": 1.7608,
+      "localDimensionsM": [
+        3.16,
+        2.65,
+        7.1
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [],
+      "existingOpenings": [],
+      "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child.",
+      "category": "small-covered-boats"
+    },
+    {
+      "proxyId": "jinming-pool-boat",
+      "region": "R5",
+      "worldOriginM": [
+        449,
+        0,
+        55.1
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2,
+        1.82,
+        6.8
+      ],
+      "adjacentRoads": [
+        "garden-pool-causeway"
+      ],
+      "adjacentWater": [
+        "jinming-pool"
+      ],
+      "nearbyColliderIds": [],
+      "existingOpenings": [],
+      "note": "Waterline origin. Local +Z bow replaces the procedural +X hull axis. Keep animated roll and pitch on the current parent and apply a fixed +π/2 heading correction once on the child.",
+      "category": "small-covered-boats"
+    },
+    {
+      "proxyId": "market-stall-1",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        1.90074,
+        -16
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-2",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        3.10815,
+        -12.35
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-3",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        4.52324,
+        -8.7
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-4",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        5.73514,
+        -5.05
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-5",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        6.38752,
+        -1.4
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-6",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        6.29787,
+        2.25
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-7",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        5.4906,
+        5.9
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-8",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        4.19674,
+        9.55
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-9",
+      "region": "R2b",
+      "worldOriginM": [
+        -2.87,
+        2.79401,
+        13.2
+      ],
+      "worldYawRadians": 1.5708,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-10",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        2.2989,
+        -14.65
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-11",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        3.62883,
+        -11
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-12",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        5.01557,
+        -7.35
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-13",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        6.05439,
+        -3.7
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-14",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        6.44872,
+        -0.05
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-15",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        6.07563,
+        3.6
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-16",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        5.05059,
+        7.25
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-17",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        3.66807,
+        10.9
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-18",
+      "region": "R2b",
+      "worldOriginM": [
+        2.87,
+        2.33049,
+        14.55
+      ],
+      "worldYawRadians": 4.71239,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-19",
+      "region": "R2b",
+      "worldOriginM": [
+        -12,
+        1.2,
+        25.7
+      ],
+      "worldYawRadians": 3.14159,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-20",
+      "region": "R2b",
+      "worldOriginM": [
+        -6.4,
+        1.2,
+        28.6
+      ],
+      "worldYawRadians": 3.14159,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-21",
+      "region": "R2b",
+      "worldOriginM": [
+        7.5,
+        1.2,
+        26.3
+      ],
+      "worldYawRadians": 3.14159,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-22",
+      "region": "R2b",
+      "worldOriginM": [
+        12.2,
+        1.2,
+        29.6
+      ],
+      "worldYawRadians": 3.14159,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-23",
+      "region": "R2b",
+      "worldOriginM": [
+        25,
+        1.2,
+        25.7
+      ],
+      "worldYawRadians": 3.14159,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-24",
+      "region": "R2b",
+      "worldOriginM": [
+        -17,
+        1.2,
+        -19.4
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-25",
+      "region": "R2b",
+      "worldOriginM": [
+        -9,
+        1.2,
+        -24
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-26",
+      "region": "R2b",
+      "worldOriginM": [
+        8,
+        1.2,
+        -21.5
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "market-stall-27",
+      "region": "R2b",
+      "worldOriginM": [
+        21,
+        1.2,
+        -20
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        2.32,
+        2.185,
+        1.76
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "stall-post",
+        "counter-body",
+        "counter-top",
+        "cargo-crate",
+        "cargo-lid",
+        "stall-canopy",
+        "stall-canopy-eave"
+      ],
+      "existingOpenings": [],
+      "note": "Phase 11B bridge/shore slot. Yaw converts the current local +X eave side to a production +Z front.",
+      "category": "market-stalls"
+    },
+    {
+      "proxyId": "rainbow-market-banner-1",
+      "region": "R2b",
+      "worldOriginM": [
+        -3.8,
+        5.13688,
+        -7
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        0.78,
+        3.55,
+        0.2
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "bridge-banner-post"
+      ],
+      "existingOpenings": [],
+      "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint.",
+      "category": "street-props"
+    },
+    {
+      "proxyId": "rainbow-market-banner-2",
+      "region": "R2b",
+      "worldOriginM": [
+        3.8,
+        3.62883,
+        11
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        0.78,
+        3.55,
+        0.2
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "bridge-banner-post"
+      ],
+      "existingOpenings": [],
+      "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint.",
+      "category": "street-props"
+    },
+    {
+      "proxyId": "rainbow-market-banner-3",
+      "region": "R2b",
+      "worldOriginM": [
+        -5.4,
+        1.2,
+        25
+      ],
+      "worldYawRadians": 0,
+      "localDimensionsM": [
+        0.78,
+        3.55,
+        0.2
+      ],
+      "adjacentRoads": [
+        "rainbow-market-route"
+      ],
+      "adjacentWater": [
+        "main-river"
+      ],
+      "nearbyColliderIds": [
+        "bridge-banner-post"
+      ],
+      "existingOpenings": [],
+      "note": "Banner/pole marker for representative flags; .20 m is a local cloth flex allowance, not a solid footprint.",
+      "category": "street-props"
+    }
+  ],
+  "phase13": [
+    "orchard and crop rows",
+    "tree and shrub proxies",
+    "hillside cover",
+    "ambient figures"
+  ]
+}

@@ -169,6 +169,7 @@ function addGate(batch, footprints, north, south) {
 
 function addShop(batch, footprints, groundY, [x, z, width, depth, height, tint], index) {
   const y = groundY(x, z);
+  batch.tag(z===-46 ? 'side-shop-'+x : x===166 ? 'city-inn-proxy' : 'city-shop-'+x);
   const front = z < -24 ? 1 : -1;
   const frontZ = z + front * depth / 2;
   batch.building(x, y, z, width, height, depth, { wall: tint, tile: index % 3 ? 0x53615a : 0x465653 });
@@ -187,6 +188,7 @@ function addShop(batch, footprints, groundY, [x, z, width, depth, height, tint],
   if (index % 3 !== 2) {
     batch.box(x, y + height * .63, frontZ + .045 * front, width * .30, .36, .11, 0xb18d5c);
   }
+  batch.tag(null);
 }
 
 function buildSideStreet(batch, footprints, groundY, minX, maxX) {
@@ -331,9 +333,18 @@ export function createCityReach({ groundY }) {
     if (id === 'city-market') {
       batch.box(145, groundY(145, -29.2) + .018, -29.2, 7.3, .034, 4.4, 0xb19b76);
       batch.box(166, groundY(166, -28.6) + .018, -28.6, 10.8, .034, 3.1, 0xb7a180);
-      extra.push(...createDome(batch, footprints, groundY));
+      batch.tag('city-domed-pavilion');
+      for (const mesh of createDome(batch, footprints, groundY)) {
+        mesh.userData.owner = 'city-domed-pavilion';
+        extra.push(mesh);
+      }
+      batch.tag(null);
     }
-    if (id === 'city-east-street') addCourtyard(batch, footprints, groundY);
+    if (id === 'city-east-street') {
+      batch.tag('city-residential-courtyard');
+      addCourtyard(batch, footprints, groundY);
+      batch.tag(null);
+    }
     const group = batch.finish(id);
     if (extra.length) group.add(...extra);
     cells.push({ id, centerX: (minX + maxX) / 2, group });
