@@ -11,7 +11,7 @@ import { PLAYER } from '../src/player-config.js';
 const { values: options } = parseArgs({ options: {
   root: { type: 'string' }, output: { type: 'string' }, browser: { type: 'string' },
   headed: { type: 'boolean' }, measure: { type: 'boolean' }, traversals: { type: 'string', default: '10' },
-  seconds: { type: 'string', default: '2' }, case: { type: 'string' },
+  seconds: { type: 'string', default: '2' }, case: { type: 'string' }, 'current-anchors': { type: 'boolean' },
 } });
 assert(options.root && options.output, 'Supply the isolated static root and report directory');
 assert(!options.browser || ['chrome', 'msedge'].includes(options.browser));
@@ -248,6 +248,9 @@ async function verify(browser, channel, page) {
   assert.equal(await page.evaluate(() => typeof window.__skyReview), 'undefined');
   assert((await page.goto(entry + '&review=1&environment-motion=off')).ok());
   await ready(page);
+  if (options['current-anchors']) {
+    await page.locator('#stage[data-bridge-state="ready"][data-bridge-lod="0"]').waitFor();
+  }
   await page.waitForFunction(() => window.__skyReview.state().river.reflectionPasses === 1);
   const original = await read(page);
   assert.equal(original.backend, 'WebGL 2');
@@ -257,6 +260,29 @@ async function verify(browser, channel, page) {
   assert.equal(original.supportOverlay, false);
   await shot('canonical');
   await demo(page);
+  async function passQuestion(id) {
+    await openQuestion(page, id);
+    const question = demoAssignments.five.questions.find((item) => item.id === id);
+    const right = question.correctOptions[0];
+    const wrong = question.options.map((_, index) => String.fromCharCode(65 + index))
+      .find((choice) => !question.correctOptions.includes(choice));
+    await submit(page, wrong);
+    assert.equal((await read(page)).learning.passedIds.length, 0);
+    await submit(page, right);
+    assert.deepEqual((await read(page)).learning.passedIds, [id]);
+    await shot(options['current-anchors'] ? 'completed-question-' + id.toLowerCase() : 'completed-deck-question');
+    await closeQuestion(page);
+  }
+  if (options['current-anchors']) {
+    const anchor = (await read(page)).markers.anchors.find(({ id }) => id === 'Q01');
+    await setGrounded(page, anchor.x - 1.75, anchor.z, anchor.supportId, -Math.PI / 2);
+    await page.evaluate(() => {
+      window.__skyReview.stepCamera(.02, 1);
+      window.__skyReview.resumeCamera();
+    });
+    await passQuestion('Q01');
+    await get(page, 'restore').click();
+  }
   await drag(page, 80, 20);
   assert.notEqual((await read(page)).pose.yaw, original.pose.yaw);
   await orient(page);
@@ -271,17 +297,8 @@ async function verify(browser, channel, page) {
     await go(page, 'w', 2, 1.5, 'less');
     await waitForMovementView(page);
     await shot('market-aisle');
-    await openQuestion(page, 'Q03');
-    const question = demoAssignments.five.questions.find(({ id }) => id === 'Q03');
-    const right = question.correctOptions[0];
-    const wrong = question.options.map((_, index) => String.fromCharCode(65 + index))
-      .find((choice) => !question.correctOptions.includes(choice));
-    await submit(page, wrong);
-    assert.equal((await read(page)).learning.passedIds.length, 0);
-    await submit(page, right);
-    assert.deepEqual((await read(page)).learning.passedIds, ['Q03']);
-    await shot('completed-deck-question');
-    await closeQuestion(page);
+    if (options['current-anchors']) assert.deepEqual((await read(page)).learning.passedIds, ['Q01']);
+    else await passQuestion('Q03');
     await shot('bridge-marker');
     await go(page, 'w', 2, 0, 'less');
     await shot('crown');
@@ -293,8 +310,11 @@ async function verify(browser, channel, page) {
     await go(page, 'w', 2, -25.7, 'less');
   }));
   await shot('far-bank-street');
-  await openQuestion(page, 'Q04');
-  await closeQuestion(page);
+  if (options['current-anchors']) assert.deepEqual((await read(page)).learning.passedIds, ['Q01']);
+  else {
+    await openQuestion(page, 'Q04');
+    await closeQuestion(page);
+  }
   await orient(page, Math.PI);
   await shot('looking-back');
   await orient(page);
@@ -417,7 +437,12 @@ try {
         throw error;
       }
       assert(observed.requests.has('src/worlds/qingming-riverside/walking-surfaces.js'));
-      assert(![...observed.requests].some((path) => path === 'src/starry-night.js' || path.startsWith('assets/')));
+      const assets = [...observed.requests].filter((path) => path.startsWith('assets/'));
+      assert(!observed.requests.has('src/starry-night.js'));
+      if (options['current-anchors']) {
+        assert(assets.includes('assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb'));
+        assert(assets.every((path) => /^assets\/worlds\/qingming-riverside\/hero-assets\/rainbow-bridge(?:-lod[12])?\.glb$/.test(path)));
+      } else assert.deepEqual(assets, []);
       assert.deepEqual(observed.errors, []);
       report.errors = observed.errors;
       report.contextLost = (await read(page)).contextLost;

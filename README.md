@@ -7,9 +7,9 @@ Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these com
 
 ```powershell
 npm.cmd ci
-New-Item -ItemType Directory -Path .review-output/phase-11c -Force | Out-Null
-npm.cmd run build -- --output .review-output/phase-11c/web
-npm.cmd run serve -- 8080 / .review-output/phase-11c/web
+New-Item -ItemType Directory -Path .review-output/phase-12a -Force | Out-Null
+npm.cmd run build -- --output .review-output/phase-12a/local-web
+npm.cmd run serve -- 8080 / .review-output/phase-12a/local-web
 ```
 
 The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8080](http://localhost:8080/).
@@ -25,12 +25,12 @@ The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bound
 ## Build and serve separately
 
 ```powershell
-New-Item -ItemType Directory -Path .review-output/phase-11c -Force | Out-Null
-npm.cmd run build -- --output .review-output/phase-11c/web
-npm.cmd run serve -- 8080 /review/phase-11c/ .review-output/phase-11c/web
+New-Item -ItemType Directory -Path .review-output/phase-12a -Force | Out-Null
+npm.cmd run build -- --output .review-output/phase-12a/local-web
+npm.cmd run serve -- 8080 /review/phase-12a/ .review-output/phase-12a/local-web
 ```
 
-The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8080/review/phase-11c/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
+The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Build after editing source and keep temporary coursework in a separate extracted website. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8080/review/phase-12a/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
 
 ## Local verification archives
 
@@ -42,7 +42,17 @@ The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.
 
 ## Review the Phase 12A.1 Rainbow Bridge samples
 
-The separate review gallery compares two stonework, two paving and two railing treatments, plus a bridge-to-bank approach. A second view compares the central masonry under the same C2 Refined camera and Water B. The ordinary site continues to use the accepted greybox. Follow the Blender and static review commands to generate the sample files, then open the gallery. [Workflow](docs/phase-12a-blender-workflow.md) · [Review gallery](http://localhost:8080/review/phase-12a/rainbow-bridge.html) · [Screenshots and checks](docs/evidence/phase-12a/samples/README.md) · [Instructor checklist](docs/phase-12a-sample-instructor-review.md)
+The historical review gallery compares two stonework, two paving and two railing treatments, plus a bridge-to-bank approach. Its isolated C2 Refined comparison substitutes central masonry against the Phase 11C proxy. [Sample workflow](docs/phase-12a-blender-workflow.md) · [Screenshots and checks](docs/evidence/phase-12a/samples/README.md) · [Instructor acceptance](docs/phase-12a-sample-instructor-review.md)
+
+## Review the Phase 12A.2 production Rainbow Bridge
+
+Qingming displays the procedural bridge while the GLB loads and switches to the detailed 42 m model when ready. The proxy also covers asset failures. In Qingming review mode, use **Settings → Rainbow Bridge** to compare the original proxy and three detail levels.
+
+```powershell
+npm.cmd run serve -- 8080 /review/phase-12a/ .review-output/phase-12a/production-final/zip/static
+```
+
+[C2 Refined bridge review](http://localhost:8080/review/phase-12a/?painting=qingming-riverside&review=1&environment-motion=off) · [Build, Blender and verification archive](docs/phase-12a-production.md) · [Comparison images](docs/evidence/phase-12a/production/README.md) · [Gate 12A.2 checklist](docs/phase-12a-production-instructor-review.md)
 
 ## Local geographic research data
 
@@ -56,7 +66,7 @@ With the local server running, open the [architecture inspector](http://localhos
 
 The world starts with the accepted Warm Village lighting and Hybrid C panorama. Compare the three lighting candidates, the Phase 5.4 baseline and the sky study from Settings in the [art review](http://localhost:8080/?review=1&motion=off&environment-motion=off). The [environment inspector](http://localhost:8080/environment-review.html) shows the village lantern, accepted cypress and other landscape assets in neutral or night lighting. Low reduces small-plant density and wind amplitude while retaining the same ground cover, trees, lanterns and obstacles. [Final audio retest](docs/phase-5-instructor-review.md) · [Phase 5 final results](docs/phase-5-final-results.md) · [Accepted Phase 5.4 surfaces](docs/phase-5.4-results.md)
 
-Run `npm.cmd test` for unit tests. For the isolated site above, set `$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-11c/web'` before `npm.cmd run test:geography`, and run `npm.cmd run test:browser -- --root .review-output/phase-11c/web` for Starry Night. [Phase 11C regression guide](docs/phase-11c-regression-results.md) · [Blender preparation](docs/asset-specifications/qingming-riverside/README.md) · [Lighting and lanterns](docs/phase-5.5-lighting-atmosphere.md) · [Environment motion](docs/phase-5.6-environment-animation.md) · [Audio](docs/phase-5.6-audio.md)
+Run `npm.cmd test` for unit tests. For the isolated site above, set `$env:PAINTINGS_BUILD_OUTPUT='.review-output/phase-12a/local-web'` before `npm.cmd run test:geography`, and run `npm.cmd run test:browser -- --root .review-output/phase-12a/local-web` for Starry Night. [Phase 12A.2 regression report](docs/phase-12a-production-performance.md) · [Blender preparation](docs/asset-specifications/qingming-riverside/README.md) · [Lighting and lanterns](docs/phase-5.5-lighting-atmosphere.md) · [Environment motion](docs/phase-5.6-environment-animation.md) · [Audio](docs/phase-5.6-audio.md)
 
 ## Digital Electronics practice
 

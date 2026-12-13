@@ -66,6 +66,18 @@ def make_material(name, variant, directory):
             maps['albedo'].extend(_byte(base + mottling) for base in color)
             maps['roughness'].extend((255, _byte(roughness + value * .10), 0))
 
+    images = {}
+    for use, pixels in maps.items():
+        path = Path(directory) / f'{variant}-{name}-{use}.png'
+        _png(path, pixels)
+        image = bpy.data.images.load(str(path), check_existing=False)
+        image.colorspace_settings.name = 'sRGB' if use == 'albedo' else 'Non-Color'
+        image.pack()
+        images[use] = image
+    return material_nodes(name, color, roughness, .65 if detailed else .48, images)
+
+
+def material_nodes(name, color, roughness, normal_strength, images):
     material = bpy.data.materials.new(name)
     material.diffuse_color = (*(c ** 2.2 for c in color), 1)
     material.use_nodes = True
@@ -74,12 +86,7 @@ def make_material(name, variant, directory):
     shader.inputs['Metallic'].default_value = 0
     shader.inputs['Roughness'].default_value = roughness
     texture_nodes = {}
-    for index, (use, pixels) in enumerate(maps.items()):
-        path = Path(directory) / f'{variant}-{name}-{use}.png'
-        _png(path, pixels)
-        image = bpy.data.images.load(str(path), check_existing=False)
-        image.colorspace_settings.name = 'sRGB' if use == 'albedo' else 'Non-Color'
-        image.pack()
+    for index, (use, image) in enumerate(images.items()):
         node = tree.nodes.new('ShaderNodeTexImage')
         node.location = (-620, 280 - 285 * index)
         node.image = image
@@ -98,7 +105,7 @@ def make_material(name, variant, directory):
     tree.links.new(tinted.outputs['Color'], shader.inputs['Base Color'])
     normal = tree.nodes.new('ShaderNodeNormalMap')
     normal.location = (-190, -40)
-    normal.inputs['Strength'].default_value = .65 if detailed else .48
+    normal.inputs['Strength'].default_value = normal_strength
     tree.links.new(texture_nodes['normal'].outputs['Color'], normal.inputs['Color'])
     tree.links.new(normal.outputs['Normal'], shader.inputs['Normal'])
     channels = tree.nodes.new('ShaderNodeSeparateColor')

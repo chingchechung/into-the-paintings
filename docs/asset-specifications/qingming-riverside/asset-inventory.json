@@ -139,8 +139,12 @@
       },
       "expectedInitialInstanceCount": 1,
       "authoringSource": "blender/worlds/qingming-riverside/hero-assets/rainbow-bridge.blend",
-      "generatorSource": "blender/worlds/qingming-riverside/scripts/rainbow-bridge.py",
+      "generatorSource": "blender/worlds/qingming-riverside/scripts/rainbow_bridge_production.py",
       "runtimeGlb": "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "runtimeLowerLods": [
+        "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod1.glb",
+        "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod2.glb"
+      ],
       "validationRequirements": [
         "Decode self-contained GLB, validate finite mesh data, bounds, local pivot, orientation, materials and texture inventory.",
         "Compare authored asset bounds and near-player geometry with the registered footprint. Walk adjacent approaches at both paces in context.",

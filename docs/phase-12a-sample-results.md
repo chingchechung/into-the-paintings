@@ -1,5 +1,7 @@
 # Phase 12A.1 results
 
+On 2026-12-13 (Asia/Taipei) the instructor passed all seven Gate 12A.1 checks, selected M2 / P1 / R1 / A1 and authorized Phase 12A.2 on the existing branch and draft PR #15. The comparisons below remain the sample-phase record. [Instructor feedback](phase-12a-sample-instructor-review.md#教師驗收紀錄)
+
 The Phase 12A.1 sample branch starts from PR #14 merge `4409a71325ce93ef72e148a60d6d21551e25e552`, which includes accepted head `4700d4692df411517709a2668483ef25f2672437`. The new output consists of seven editable Blender models, seven validated GLBs, seven Blender renders and 27 browser comparison images. The isolated stage and C2 Refined preview are for Gate 12A.1. [PR #14](https://github.com/chingchechung/into-the-paintings/pull/14) · [Evidence gallery](evidence/phase-12a/samples/README.md)
 
 | Decision | Recommendation for instructor review | Rationale |

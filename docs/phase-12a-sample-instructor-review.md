@@ -2,6 +2,20 @@
 
 **狀態（2026-12-12，Asia/Taipei）**　樣品與自動驗證已備妥，等候教師選定。以 Chrome 或 Edge 開啟比較頁。先維持 Review / Water B，把同組兩款切到相同視角，再看固定機位的 C2 Refined 對照。Blender 圖供近看模型與材質。定案以 Three.js 畫面為主。[本機啟動指令](phase-12a-blender-workflow.md) · [圖像索引](evidence/phase-12a/samples/README.md) · [開啟比較頁](http://localhost:8080/review/phase-12a/rainbow-bridge.html)
 
+## 教師驗收紀錄
+
+2026-12-13（Asia/Taipei），教師驗收提交 `d2867d99f5e07375fedde4f991516e18ca9ef236`，選定 **M2 傳統肌理石砌、P1 規整石板、R1 簡潔傳統木欄、A1 橋臺**。教師通過以下七項並授權在草稿 PR #15 開始 Phase 12A.2，無其他意見。
+
+- PASS：拱圈及石砌結構可以接受
+- PASS：橋面石板及坡度設計可以接受
+- PASS：木欄杆及市集配置可以接受
+- PASS：C2 Refined 局部替換效果可以接受
+- PASS：同意改善規律石材細紋及木紋
+- PASS：同意完整虹橋採用共享材質及 LOD 最佳化
+- PASS：同意開始 Phase 12A.2 完整虹橋製作
+
+## 原審查表
+
 | 審查項目 | 請勾選或記錄 |
 | --- | --- |
 | 石砌及拱圈 | ☐ M1 細緻平整石砌　☐ M2 傳統肌理石砌　☐ 需要修正。比較拱圈分層、拱腹及近看砌縫。 |

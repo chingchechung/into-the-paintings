@@ -152,9 +152,10 @@ export function createRainbowBridge(createMarketStalls) {
   const bannerMaterial = new MeshLambertMaterial({ side: DoubleSide });
   const body = new Mesh(bridgeBody(), stone);
   body.name = 'Rainbow Bridge deck and soffit';
-  group.add(body);
   const faces = [-1, 1].map(masonryJoints);
-  group.add(new Mesh(mergeGeometries(faces), grooves));
+  const seams = new Mesh(mergeGeometries(faces), grooves);
+  const structure = [body, seams];
+  group.add(...structure);
   faces.forEach((geometry) => geometry.dispose());
   const bands = [];
   const joints = [];
@@ -197,7 +198,9 @@ export function createRainbowBridge(createMarketStalls) {
     });
   }
   for (const [pieces, material] of [[bands, trim], [joints, recess], [rails, timber]]) {
-    group.add(new Mesh(mergeGeometries(pieces), material));
+    const mesh = new Mesh(mergeGeometries(pieces), material);
+    structure.push(mesh);
+    group.add(mesh);
     pieces.forEach((item) => item.dispose());
   }
 
@@ -229,6 +232,9 @@ export function createRainbowBridge(createMarketStalls) {
 
   return {
     group, footprints,
+    setProceduralVisible(visible) {
+      for (const mesh of structure) mesh.visible = visible;
+    },
     setStyle(id) {
       const rich = id === 'l2';
       stone.color.set(rich ? 0xc8b697 : 0xbfb295);

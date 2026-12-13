@@ -1,0 +1,62 @@
+[
+  {
+    "mount": "/",
+    "checks": [
+      {
+        "relativePath": "",
+        "status": 200,
+        "mime": "text/html; charset=utf-8"
+      },
+      {
+        "relativePath": "src/worlds/qingming-riverside/bridge-asset.js",
+        "status": 200,
+        "mime": "application/javascript; charset=utf-8"
+      },
+      {
+        "relativePath": "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "status": 200,
+        "mime": "model/gltf-binary"
+      },
+      {
+        "relativePath": "assignments/manifest.json",
+        "status": 200,
+        "mime": "application/json; charset=utf-8"
+      },
+      {
+        "relativePath": "missing.glb",
+        "status": 404,
+        "mime": "text/plain; charset=utf-8"
+      }
+    ]
+  },
+  {
+    "mount": "/campus/course/paintings/",
+    "checks": [
+      {
+        "relativePath": "",
+        "status": 200,
+        "mime": "text/html; charset=utf-8"
+      },
+      {
+        "relativePath": "src/worlds/qingming-riverside/bridge-asset.js",
+        "status": 200,
+        "mime": "application/javascript; charset=utf-8"
+      },
+      {
+        "relativePath": "assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+        "status": 200,
+        "mime": "model/gltf-binary"
+      },
+      {
+        "relativePath": "assignments/manifest.json",
+        "status": 200,
+        "mime": "application/json; charset=utf-8"
+      },
+      {
+        "relativePath": "missing.glb",
+        "status": 404,
+        "mime": "text/plain; charset=utf-8"
+      }
+    ]
+  }
+]

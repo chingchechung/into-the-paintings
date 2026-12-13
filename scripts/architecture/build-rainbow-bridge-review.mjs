@@ -42,7 +42,7 @@ const source = await readFile(world, 'utf8');
 const insertion = '  const bridge = createRainbowBridge(architecture.createMarketStalls);';
 assert.equal(source.split(insertion).length, 2, 'Context review hook requires the reviewed bridge initialization.');
 await writeFile(world, 'import { installMasonrySample } from "../../../context-sample.js";\n' + source.replace(insertion,
-  insertion + '\n  void installMasonrySample({ bridge, renderer, params, stage, lifecycle });'));
+  insertion + '\n  params.set("bridge", "proxy");\n  void installMasonrySample({ bridge, renderer, params, stage, lifecycle });'));
 const style = join(context, 'src/style.css');
 await writeFile(style, await readFile(style, 'utf8') + '\n.bridge-sample-label { position: absolute; left: 1.25rem; bottom: 1.25rem; ' +
   'z-index: 8; background: #222c28; color: white; padding: .5rem .75rem; border-radius: .25rem; text-decoration: none; }\n');

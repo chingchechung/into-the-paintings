@@ -25,20 +25,23 @@ async function run(channel) {
   const context = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' });
   const page = await context.newPage();
   const errors = [];
-  const glbRequests = [];
-  page.on('pageerror', (error) => errors.push(error.message));
-  page.on('console', (entry) => {
-    if (entry.type() !== 'error') return;
-    const source = entry.location().url;
-    if (source === new URL('/favicon.ico', site.url).href && /404/.test(entry.text())) return;
-    errors.push(`${source || page.url()} ${entry.text()}`);
-  });
-  page.on('response', (response) => { if (response.status() >= 400) errors.push(response.url() + ' ' + response.status()); });
-  page.on('request', (request) => {
-    const url = new URL(request.url());
-    if (url.pathname.endsWith('.glb')) glbRequests.push(url.pathname);
-    if (url.protocol.startsWith('http') && url.origin !== new URL(site.url).origin) errors.push('External request: ' + url.href);
-  });
+  function watch(activePage) {
+    activePage.on('pageerror', (error) => errors.push(error.message));
+    activePage.on('console', (entry) => {
+      if (entry.type() !== 'error') return;
+      const source = entry.location().url;
+      if (source === new URL('/favicon.ico', site.url).href && /404/.test(entry.text())) return;
+      errors.push(`${source || activePage.url()} ${entry.text()}`);
+    });
+    activePage.on('response', (response) => {
+      if (response.status() >= 400) errors.push(response.url() + ' ' + response.status());
+    });
+    activePage.on('request', (request) => {
+      const url = new URL(request.url());
+      if (url.protocol.startsWith('http') && url.origin !== new URL(site.url).origin) errors.push('External request: ' + url.href);
+    });
+  }
+  watch(page);
   const measurements = [];
   const galleryFrames = [];
   const canonicalFrames = [];
@@ -120,14 +123,24 @@ async function run(channel) {
 
     const ordinary = [];
     for (const painting of ['starry-night', 'qingming-riverside']) {
-      const first = glbRequests.length;
-      assert((await page.goto(site.url + '?painting=' + painting + '&environment-motion=off')).ok());
-      await page.locator('#stage[data-ready="true"]').waitFor();
-      assert.equal(await page.evaluate(() => typeof window.__bridgeSampleReview), 'undefined');
-      assert.equal(await page.evaluate(() => typeof window.__skyReview), 'undefined');
-      const resources = glbRequests.slice(first);
-      assert(!resources.some((url) => url.includes('/samples/')));
-      ordinary.push({ painting, resources });
+      const ordinaryPage = await browser.newPage({ viewport, reducedMotion: 'reduce' });
+      const resources = [];
+      watch(ordinaryPage);
+      ordinaryPage.on('request', (request) => {
+        const { pathname } = new URL(request.url());
+        if (pathname.endsWith('.glb')) resources.push(pathname);
+      });
+      try {
+        assert((await ordinaryPage.goto(site.url + '?painting=' + painting + '&environment-motion=off')).ok());
+        await ordinaryPage.locator('#stage[data-ready="true"]').waitFor();
+        await ordinaryPage.waitForLoadState('networkidle');
+        assert.equal(await ordinaryPage.evaluate(() => typeof window.__bridgeSampleReview), 'undefined');
+        assert.equal(await ordinaryPage.evaluate(() => typeof window.__skyReview), 'undefined');
+        assert(!resources.some((url) => url.includes('/samples/')));
+        ordinary.push({ painting, resources });
+      } finally {
+        await ordinaryPage.close();
+      }
     }
     assert.deepEqual(errors, []);
     return { channel, version: browser.version(), headless: true, cpu: cpus()[0]?.model, os: release(),
