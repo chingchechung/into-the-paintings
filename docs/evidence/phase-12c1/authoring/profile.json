@@ -1,0 +1,434 @@
+[
+  {
+    "id": "stage-village-farmhouse",
+    "family": "rural-houses",
+    "variant": "farmhouse",
+    "bays": 3,
+    "awning": null,
+    "seed": 2038021257,
+    "cell": "R1 · Village and theater clearing",
+    "width": 8.7,
+    "height": 4.57,
+    "depth": 6.6,
+    "envelope": [
+      9.7,
+      4.57,
+      7.74
+    ],
+    "pivot": [
+      -190.3,
+      1.2,
+      45
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": 34,
+    "region": "R1",
+    "category": "rural-houses",
+    "proxyYaw": 0,
+    "roads": [
+      "theater-loop"
+    ],
+    "solid": {
+      "id": "stage-village-farmhouse",
+      "x": -190.3,
+      "z": 45,
+      "halfWidth": 4.475,
+      "halfDepth": 3.425,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.2
+    },
+    "posts": []
+  },
+  {
+    "id": "west-storage-wing",
+    "family": "rural-houses",
+    "variant": "outbuilding",
+    "bays": 2,
+    "awning": null,
+    "seed": 1628037002,
+    "cell": "R2a · Timber landing and storage yards",
+    "width": 8.9,
+    "height": 4.689,
+    "depth": 6.4,
+    "envelope": [
+      9.9,
+      4.689,
+      7.54
+    ],
+    "pivot": [
+      -137,
+      1.2,
+      35.4
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": 24,
+    "region": "R2a",
+    "category": "riverside-shop-modules",
+    "proxyYaw": 0,
+    "roads": [
+      "settlement-road"
+    ],
+    "solid": {
+      "id": "west-storage-wing",
+      "x": -137,
+      "z": 35.4,
+      "halfWidth": 4.575,
+      "halfDepth": 3.325,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.3
+    },
+    "posts": []
+  },
+  {
+    "id": "west-quay-store",
+    "family": "riverside-shop-modules",
+    "variant": "quay",
+    "bays": 5,
+    "awning": "short",
+    "seed": 4058491869,
+    "cell": "R2a · Timber landing and storage yards",
+    "width": 13.2,
+    "height": 5.403,
+    "depth": 6.8,
+    "envelope": [
+      14.2,
+      5.403,
+      7.94
+    ],
+    "pivot": [
+      -121,
+      1.2,
+      33.3
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": 24,
+    "region": "R2a",
+    "category": "riverside-shop-modules",
+    "proxyYaw": 0,
+    "roads": [
+      "settlement-road",
+      "landing-spur"
+    ],
+    "solid": {
+      "id": "west-quay-store",
+      "x": -121,
+      "z": 33.3,
+      "halfWidth": 6.725,
+      "halfDepth": 3.525,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.9
+    },
+    "posts": []
+  },
+  {
+    "id": "quay-side-workshop",
+    "family": "riverside-shop-modules",
+    "variant": "workshop",
+    "bays": 3,
+    "awning": "bare",
+    "seed": 3632261213,
+    "cell": "R2a · Timber landing and storage yards",
+    "width": 9.3,
+    "height": 4.57,
+    "depth": 3.7,
+    "envelope": [
+      10.3,
+      4.57,
+      4.84
+    ],
+    "pivot": [
+      -128,
+      1.2,
+      15.25
+    ],
+    "yaw": 0,
+    "streetZ": 24,
+    "region": "R2a",
+    "category": "riverside-shop-modules",
+    "proxyYaw": 0,
+    "roads": [
+      "settlement-road",
+      "landing-spur"
+    ],
+    "solid": {
+      "id": "quay-side-workshop",
+      "x": -128,
+      "z": 15.25,
+      "halfWidth": 4.775,
+      "halfDepth": 1.975,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.2
+    },
+    "posts": []
+  },
+  {
+    "id": "west-river-dwelling",
+    "family": "rural-houses",
+    "variant": "compact",
+    "bays": 3,
+    "awning": null,
+    "seed": 810356286,
+    "cell": "R2a · Fenced river lane and shop fronts",
+    "width": 8.5,
+    "height": 4.5105,
+    "depth": 5.5,
+    "envelope": [
+      9.5,
+      4.5105,
+      6.64
+    ],
+    "pivot": [
+      -86.4,
+      1.2,
+      36
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": 24,
+    "region": "R2a",
+    "category": "riverside-shop-modules",
+    "proxyYaw": 0,
+    "roads": [
+      "settlement-road"
+    ],
+    "solid": {
+      "id": "west-river-dwelling",
+      "x": -86.4,
+      "z": 36,
+      "halfWidth": 4.375,
+      "halfDepth": 2.875,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.15
+    },
+    "posts": []
+  },
+  {
+    "id": "city-shop-153",
+    "family": "riverside-shop-modules",
+    "variant": "narrow",
+    "bays": 3,
+    "awning": "bare",
+    "seed": 1308252393,
+    "cell": "city-market",
+    "width": 8.3,
+    "height": 5.284,
+    "depth": 6.9,
+    "envelope": [
+      9.3,
+      5.284,
+      8.04
+    ],
+    "pivot": [
+      153,
+      1.2,
+      -34.5
+    ],
+    "yaw": 0,
+    "streetZ": -24,
+    "region": "R3",
+    "category": "commercial-buildings",
+    "proxyYaw": 0,
+    "roads": [
+      "city-street",
+      "city-side-street-loop"
+    ],
+    "solid": {
+      "id": "city-shop",
+      "x": 153,
+      "z": -34.5,
+      "halfWidth": 4.275,
+      "halfDepth": 3.575,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.8
+    },
+    "posts": []
+  },
+  {
+    "id": "city-shop-155",
+    "family": "riverside-shop-modules",
+    "variant": "wide",
+    "bays": 4,
+    "awning": "short",
+    "seed": 1308252395,
+    "cell": "city-market",
+    "width": 10.4,
+    "height": 5.76,
+    "depth": 5.2,
+    "envelope": [
+      11.4,
+      5.76,
+      6.34
+    ],
+    "pivot": [
+      155,
+      1.2,
+      -17.8
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": -24,
+    "region": "R3",
+    "category": "commercial-buildings",
+    "proxyYaw": 0,
+    "roads": [
+      "city-street",
+      "city-side-street-loop"
+    ],
+    "solid": {
+      "id": "city-shop",
+      "x": 155,
+      "z": -17.8,
+      "halfWidth": 5.325,
+      "halfDepth": 2.725,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 5.2
+    },
+    "posts": []
+  },
+  {
+    "id": "city-shop-174",
+    "family": "riverside-shop-modules",
+    "variant": "wide",
+    "bays": 4,
+    "awning": "bare",
+    "seed": 1308252456,
+    "cell": "city-market",
+    "width": 11.6,
+    "height": 6.236,
+    "depth": 5.2,
+    "envelope": [
+      12.6,
+      6.236,
+      6.34
+    ],
+    "pivot": [
+      174,
+      1.2,
+      -17.3
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": -24,
+    "region": "R3",
+    "category": "commercial-buildings",
+    "proxyYaw": 0,
+    "roads": [
+      "city-street"
+    ],
+    "solid": {
+      "id": "city-shop",
+      "x": 174,
+      "z": -17.3,
+      "halfWidth": 5.925,
+      "halfDepth": 2.725,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 5.6000000000000005
+    },
+    "posts": []
+  },
+  {
+    "id": "city-shop-182",
+    "family": "riverside-shop-modules",
+    "variant": "narrow",
+    "bays": 3,
+    "awning": "short",
+    "seed": 1308252485,
+    "cell": "city-market",
+    "width": 10.6,
+    "height": 5.4625,
+    "depth": 6.8,
+    "envelope": [
+      11.6,
+      5.4625,
+      7.94
+    ],
+    "pivot": [
+      182,
+      1.2,
+      -33.9
+    ],
+    "yaw": 0,
+    "streetZ": -24,
+    "region": "R3",
+    "category": "commercial-buildings",
+    "proxyYaw": 0,
+    "roads": [
+      "city-street",
+      "city-side-street-loop"
+    ],
+    "solid": {
+      "id": "city-shop",
+      "x": 182,
+      "z": -33.9,
+      "halfWidth": 5.425,
+      "halfDepth": 3.525,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 4.95
+    },
+    "posts": []
+  },
+  {
+    "id": "city-shop-189",
+    "family": "riverside-shop-modules",
+    "variant": "wide",
+    "bays": 4,
+    "awning": "posted",
+    "seed": 1308252492,
+    "cell": "city-market",
+    "width": 11.8,
+    "height": 7.307,
+    "depth": 5,
+    "envelope": [
+      12.8,
+      7.307,
+      6.14
+    ],
+    "pivot": [
+      189,
+      1.2,
+      -17.7
+    ],
+    "yaw": 3.141592653589793,
+    "streetZ": -24,
+    "region": "R3",
+    "category": "commercial-buildings",
+    "proxyYaw": 0,
+    "roads": [
+      "city-street"
+    ],
+    "solid": {
+      "id": "city-shop",
+      "x": 189,
+      "z": -17.7,
+      "halfWidth": 6.025,
+      "halfDepth": 2.625,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 6.5
+    },
+    "posts": [
+      {
+        "id": "city-awning-post",
+        "x": 184.516,
+        "z": -21.189999999999998,
+        "radius": 0.095,
+        "minY": 1.2,
+        "maxY": 3.5199999999999996
+      },
+      {
+        "id": "city-awning-post",
+        "x": 193.484,
+        "z": -21.189999999999998,
+        "radius": 0.095,
+        "minY": 1.2,
+        "maxY": 3.5199999999999996
+      }
+    ]
+  }
+]

@@ -1,0 +1,2170 @@
+{
+  "three": "187",
+  "blender": "4.5.17 LTS",
+  "sourceMaps": {
+    "grain-albedo.png": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+    "grain-normal.png": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+    "grain-roughness.png": "5129328b0910ebcb83851ad705e1026bc02b1dfa742ca1063a66a860e61dbf01",
+    "mineral-albedo.png": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+    "mineral-normal.png": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+    "mineral-roughness.png": "796d4db94fbb71e41fd2411054941ae2e1f8105abc419a78ef80e10525b71698"
+  },
+  "maps": [
+    {
+      "name": "grain-albedo",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 19640,
+      "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18"
+    },
+    {
+      "name": "grain-normal",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 57383,
+      "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab"
+    },
+    {
+      "name": "grain-roughness",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 23005,
+      "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb"
+    },
+    {
+      "name": "mineral-albedo",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 21103,
+      "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472"
+    },
+    {
+      "name": "mineral-normal",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 73668,
+      "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894"
+    },
+    {
+      "name": "mineral-roughness",
+      "mimeType": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 25112,
+      "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5"
+    }
+  ],
+  "assets": [
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 0,
+      "glb": "stage-village-farmhouse-lod0/stage-village-farmhouse-lod0.glb",
+      "bytes": 550956,
+      "glbSha256": "72c9e27345bab2c469eca7766241e028c6664b5647e5b7ea8fc6735afca9ecf5",
+      "editable": "stage-village-farmhouse-lod0/stage-village-farmhouse-lod0.blend",
+      "blendBytes": 370635,
+      "blendSha256": "8582e9a755c54d72e3efdbb7fa091270a66199689184f4172c921969d10a1ba1",
+      "triangles": 2780,
+      "ceiling": 3500,
+      "meshCount": 12,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 3,
+        "timber_frame": 125,
+        "roof_tile": 5
+      },
+      "textureCount": 12,
+      "vertices": 5620,
+      "stiles": 8,
+      "contacts": 24,
+      "clippedTriangles": 1116,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 2.95
+      },
+      "worldBoundsM": [
+        [
+          -195.14,
+          1.2,
+          41.1394
+        ],
+        [
+          -185.46,
+          5.77,
+          48.8606
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "gapM": 2.66
+      },
+      "routes": [
+        {
+          "id": "theater-loop",
+          "lowCenterM": 7.581,
+          "lowEdgeM": 6.131,
+          "existingSolidEdgeM": 6.125,
+          "fullEdgeM": 5.6894,
+          "proxyFullEdgeM": 5.68
+        }
+      ],
+      "dockGapM": 74.943428,
+      "riverLowGapM": 28.581,
+      "riverFullGapM": 28.1394,
+      "riverProxyGapM": 28.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 1,
+      "glb": "stage-village-farmhouse-lod1/stage-village-farmhouse-lod1.glb",
+      "bytes": 315612,
+      "glbSha256": "bb5a3e6dab062b72438cf5348bb102cfd1e78db0f4d81b858a3b7b4cecfdc3ed",
+      "editable": "stage-village-farmhouse-lod1/stage-village-farmhouse-lod1.blend",
+      "blendBytes": 323070,
+      "blendSha256": "ed9130c27f487dce63f4205e4fe4eabeada6b4b119dcd20f17313e0da20ab6d0",
+      "triangles": 752,
+      "ceiling": 1470,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 53
+      },
+      "textureCount": 12,
+      "vertices": 1504,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 468,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 2.95
+      },
+      "worldBoundsM": [
+        [
+          -195.14,
+          1.2,
+          41.15
+        ],
+        [
+          -185.46,
+          5.77,
+          48.85
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "gapM": 2.66
+      },
+      "routes": [
+        {
+          "id": "theater-loop",
+          "lowCenterM": 7.581,
+          "lowEdgeM": 6.131,
+          "existingSolidEdgeM": 6.125,
+          "fullEdgeM": 5.7,
+          "proxyFullEdgeM": 5.68
+        }
+      ],
+      "dockGapM": 74.947409,
+      "riverLowGapM": 28.581,
+      "riverFullGapM": 28.15,
+      "riverProxyGapM": 28.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 2,
+      "glb": "stage-village-farmhouse-lod2/stage-village-farmhouse-lod2.glb",
+      "bytes": 260388,
+      "glbSha256": "cdf6beeffbfa8b3a8ee270e6e2e64a585f33f80c6a369cd94b2db2a1538f6d57",
+      "editable": "stage-village-farmhouse-lod2/stage-village-farmhouse-lod2.blend",
+      "blendBytes": 308707,
+      "blendSha256": "24ee1ad1d67ef1e26bdc43dae41f65681aafe6427ddf0f24a5900ba2d698d1f1",
+      "triangles": 284,
+      "ceiling": 560,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 15
+      },
+      "textureCount": 12,
+      "vertices": 568,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 144,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 2.95
+      },
+      "worldBoundsM": [
+        [
+          -195.14,
+          1.2,
+          41.15
+        ],
+        [
+          -185.46,
+          5.77,
+          48.85
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "gapM": 2.66
+      },
+      "routes": [
+        {
+          "id": "theater-loop",
+          "lowCenterM": 7.581,
+          "lowEdgeM": 6.131,
+          "existingSolidEdgeM": 6.125,
+          "fullEdgeM": 5.7,
+          "proxyFullEdgeM": 5.68
+        }
+      ],
+      "dockGapM": 74.947409,
+      "riverLowGapM": 28.581,
+      "riverFullGapM": 28.15,
+      "riverProxyGapM": 28.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 0,
+      "glb": "west-storage-wing-lod0/west-storage-wing-lod0.glb",
+      "bytes": 516060,
+      "glbSha256": "7fbe2b318881ffea18a29f8e7110a954cc8eb6b19b9d8bcaf9cc84d94c3801d5",
+      "editable": "west-storage-wing-lod0/west-storage-wing-lod0.blend",
+      "blendBytes": 361603,
+      "blendSha256": "165a7c06b6d24301e05a1ce3b8dba40795aec87933c3f990ab44fede706da0a5",
+      "triangles": 2442,
+      "ceiling": 3500,
+      "meshCount": 8,
+      "components": {
+        "stone_threshold": 9,
+        "lime_wall": 3,
+        "timber_frame": 96,
+        "roof_tile": 5
+      },
+      "textureCount": 12,
+      "vertices": 4946,
+      "stiles": 4,
+      "contacts": 24,
+      "clippedTriangles": 840,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.349
+      },
+      "worldBoundsM": [
+        [
+          -141.94,
+          1.2,
+          31.641219
+        ],
+        [
+          -132.06,
+          5.889,
+          39.158781
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree@-134,42.9",
+        "gapM": 3.500419
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 8.081,
+          "lowEdgeM": 5.581,
+          "existingSolidEdgeM": 5.575,
+          "fullEdgeM": 5.141219,
+          "proxyFullEdgeM": 5.13
+        }
+      ],
+      "dockGapM": 24.605256,
+      "riverLowGapM": 19.081,
+      "riverFullGapM": 18.641219,
+      "riverProxyGapM": 18.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 1,
+      "glb": "west-storage-wing-lod1/west-storage-wing-lod1.glb",
+      "bytes": 298568,
+      "glbSha256": "103a18dbeb4c9e41c4ef1c6184e22285aadb12c1148537825310e8952e3d91ff",
+      "editable": "west-storage-wing-lod1/west-storage-wing-lod1.blend",
+      "blendBytes": 319496,
+      "blendSha256": "d146f8c608aca5557aff1993d44a08adf4e602d847328008c99f1a2f9a73e1fb",
+      "triangles": 608,
+      "ceiling": 1470,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 41
+      },
+      "textureCount": 12,
+      "vertices": 1216,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 368,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.349
+      },
+      "worldBoundsM": [
+        [
+          -141.94,
+          1.2,
+          31.65
+        ],
+        [
+          -132.06,
+          5.889,
+          39.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree@-134,42.9",
+        "gapM": 3.5092
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 8.081,
+          "lowEdgeM": 5.581,
+          "existingSolidEdgeM": 5.575,
+          "fullEdgeM": 5.15,
+          "proxyFullEdgeM": 5.13
+        }
+      ],
+      "dockGapM": 24.61191,
+      "riverLowGapM": 19.081,
+      "riverFullGapM": 18.65,
+      "riverProxyGapM": 18.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 2,
+      "glb": "west-storage-wing-lod2/west-storage-wing-lod2.glb",
+      "bytes": 256080,
+      "glbSha256": "3fa1b31b1bedf7fd1f3f40f65d2d7225a04e134d607839b6a7a747131cdae39e",
+      "editable": "west-storage-wing-lod2/west-storage-wing-lod2.blend",
+      "blendBytes": 307736,
+      "blendSha256": "b9cfb449cb4ecc863cf9472617ef41f8cc92babf9c910603b8da3421cf2ebeea",
+      "triangles": 248,
+      "ceiling": 560,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 3,
+        "roof_tile": 3,
+        "timber_frame": 12
+      },
+      "textureCount": 12,
+      "vertices": 496,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 116,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.349
+      },
+      "worldBoundsM": [
+        [
+          -141.94,
+          1.2,
+          31.65
+        ],
+        [
+          -132.06,
+          5.889,
+          39.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree@-134,42.9",
+        "gapM": 3.5092
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 8.081,
+          "lowEdgeM": 5.581,
+          "existingSolidEdgeM": 5.575,
+          "fullEdgeM": 5.15,
+          "proxyFullEdgeM": 5.13
+        }
+      ],
+      "dockGapM": 24.61191,
+      "riverLowGapM": 19.081,
+      "riverFullGapM": 18.65,
+      "riverProxyGapM": 18.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-quay-store",
+      "lod": 0,
+      "glb": "west-quay-store-lod0/west-quay-store-lod0.glb",
+      "bytes": 669224,
+      "glbSha256": "a2f67a03b8b5aa2af6d103927fde215cbe84b0bfa882266753758176f4ca57f7",
+      "editable": "west-quay-store-lod0/west-quay-store-lod0.blend",
+      "blendBytes": 410805,
+      "blendSha256": "7fdd605f14938e1bbcf1e2531bb14f49efc19c1d7688acecbd16bda52deac7b3",
+      "triangles": 3770,
+      "ceiling": 4200,
+      "meshCount": 20,
+      "components": {
+        "wall_infill": 15,
+        "timber_frame": 203,
+        "awning": 12,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 7802,
+      "stiles": 16,
+      "contacts": 24,
+      "clippedTriangles": 1512,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.7,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          -128.048059,
+          1.2,
+          29.35
+        ],
+        [
+          -113.951941,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "gapM": 4.001941
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 5.7825,
+          "lowEdgeM": 3.2825,
+          "existingSolidEdgeM": 3.275,
+          "fullEdgeM": 2.85,
+          "proxyFullEdgeM": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 5.935055,
+          "lowEdgeM": 3.985055,
+          "existingSolidEdgeM": 3.964072,
+          "fullEdgeM": 3.484031,
+          "proxyFullEdgeM": 3.455451
+        }
+      ],
+      "dockGapM": 16.35,
+      "riverLowGapM": 16.7825,
+      "riverFullGapM": 16.35,
+      "riverProxyGapM": 16.33,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-quay-store",
+      "lod": 1,
+      "glb": "west-quay-store-lod1/west-quay-store-lod1.glb",
+      "bytes": 387620,
+      "glbSha256": "effca6ff0bfb05a2d65f4ed2784291fede10c2e24baaeca215c1baf95881dbc7",
+      "editable": "west-quay-store-lod1/west-quay-store-lod1.blend",
+      "blendBytes": 341092,
+      "blendSha256": "ff2feaebf8806cb39d6174b181f282f8a6083a5c119ce004dc5239cf5379565f",
+      "triangles": 1328,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 96,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 2728,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 710,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.7,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          -128.04,
+          1.2,
+          29.35
+        ],
+        [
+          -113.96,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "gapM": 4.01
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 5.7825,
+          "lowEdgeM": 3.2825,
+          "existingSolidEdgeM": 3.275,
+          "fullEdgeM": 2.85,
+          "proxyFullEdgeM": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 5.935055,
+          "lowEdgeM": 3.985055,
+          "existingSolidEdgeM": 3.964072,
+          "fullEdgeM": 3.485448,
+          "proxyFullEdgeM": 3.455451
+        }
+      ],
+      "dockGapM": 16.35,
+      "riverLowGapM": 16.7825,
+      "riverFullGapM": 16.35,
+      "riverProxyGapM": 16.33,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-quay-store",
+      "lod": 2,
+      "glb": "west-quay-store-lod2/west-quay-store-lod2.glb",
+      "bytes": 284628,
+      "glbSha256": "230bee12511da2729ea5621f5c9f9dbb8712871d79ee4ac3c72c2047b5bcdc07",
+      "editable": "west-quay-store-lod2/west-quay-store-lod2.blend",
+      "blendBytes": 315173,
+      "blendSha256": "6e8992107e48101a8fe275fab788a4a826d8675306952d112e7eef28c57b5d61",
+      "triangles": 480,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 31,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 980,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 228,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.7,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          -128.04,
+          1.2,
+          29.35
+        ],
+        [
+          -113.96,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "gapM": 4.01
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 5.7825,
+          "lowEdgeM": 3.2825,
+          "existingSolidEdgeM": 3.275,
+          "fullEdgeM": 2.85,
+          "proxyFullEdgeM": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 5.937542,
+          "lowEdgeM": 3.987542,
+          "existingSolidEdgeM": 3.964072,
+          "fullEdgeM": 3.485448,
+          "proxyFullEdgeM": 3.455451
+        }
+      ],
+      "dockGapM": 16.35,
+      "riverLowGapM": 16.7825,
+      "riverFullGapM": 16.35,
+      "riverProxyGapM": 16.33,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 0,
+      "glb": "quay-side-workshop-lod0/quay-side-workshop-lod0.glb",
+      "bytes": 512456,
+      "glbSha256": "3888feeb76633eef3e75ec9f7300545059769a382f1c2c4da69bcbd59b4e8d06",
+      "editable": "quay-side-workshop-lod0/quay-side-workshop-lod0.blend",
+      "blendBytes": 371448,
+      "blendSha256": "ee71e86dcfd97112dc675c314445f93b6a339bfa3ef02173e76602f6fe228e55",
+      "triangles": 2362,
+      "ceiling": 4200,
+      "meshCount": 12,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 118,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 4978,
+      "stiles": 8,
+      "contacts": 24,
+      "clippedTriangles": 1040,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          -133.126565,
+          1.2,
+          12.85
+        ],
+        [
+          -122.873435,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate@-120.1,15.1",
+        "gapM": 2.080783
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 6.7825,
+          "lowEdgeM": 4.2825,
+          "existingSolidEdgeM": 4.275,
+          "fullEdgeM": 3.85,
+          "proxyFullEdgeM": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 10.287,
+          "lowEdgeM": 8.337,
+          "existingSolidEdgeM": 8.275,
+          "fullEdgeM": 7.923435,
+          "proxyFullEdgeM": 7.9
+        }
+      ],
+      "dockGapM": 6.873435,
+      "riverLowGapM": 0.36,
+      "riverFullGapM": -0.15,
+      "riverProxyGapM": -0.17,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 1,
+      "glb": "quay-side-workshop-lod1/quay-side-workshop-lod1.glb",
+      "bytes": 326704,
+      "glbSha256": "1561126f35aca6a9fa6c8756af9cbbffff78c70850ce0941389043449e5f0940",
+      "editable": "quay-side-workshop-lod1/quay-side-workshop-lod1.blend",
+      "blendBytes": 326361,
+      "blendSha256": "79ac435d1494bbbdc38d584c00d927d729cbe4feb496dbee064f34e5b7792da4",
+      "triangles": 812,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 54,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 1696,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 508,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          -133.09,
+          1.2,
+          12.85
+        ],
+        [
+          -122.91,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate@-120.1,15.1",
+        "gapM": 2.117348
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 6.7825,
+          "lowEdgeM": 4.2825,
+          "existingSolidEdgeM": 4.275,
+          "fullEdgeM": 3.85,
+          "proxyFullEdgeM": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 10.287,
+          "lowEdgeM": 8.337,
+          "existingSolidEdgeM": 8.275,
+          "fullEdgeM": 7.96,
+          "proxyFullEdgeM": 7.9
+        }
+      ],
+      "dockGapM": 6.91,
+      "riverLowGapM": 0.3775,
+      "riverFullGapM": -0.15,
+      "riverProxyGapM": -0.17,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 2,
+      "glb": "quay-side-workshop-lod2/quay-side-workshop-lod2.glb",
+      "bytes": 266192,
+      "glbSha256": "8274e9ecb0e46aa1f5e2efc8973ac07c40e23af092b9df00349cede713012fbd",
+      "editable": "quay-side-workshop-lod2/quay-side-workshop-lod2.blend",
+      "blendBytes": 310146,
+      "blendSha256": "7e86c05a6a9fe4c872fb360deebe3707cfdccc857f0120d9d7d0e8225664f585",
+      "triangles": 324,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 19,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 668,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 168,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          -133.09,
+          1.2,
+          12.85
+        ],
+        [
+          -122.91,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate@-120.1,15.1",
+        "gapM": 2.117348
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 6.7825,
+          "lowEdgeM": 4.2825,
+          "existingSolidEdgeM": 4.275,
+          "fullEdgeM": 3.85,
+          "proxyFullEdgeM": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "lowCenterM": 10.298,
+          "lowEdgeM": 8.348,
+          "existingSolidEdgeM": 8.275,
+          "fullEdgeM": 7.96,
+          "proxyFullEdgeM": 7.9
+        }
+      ],
+      "dockGapM": 6.91,
+      "riverLowGapM": 0.3775,
+      "riverFullGapM": -0.15,
+      "riverProxyGapM": -0.17,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 0,
+      "glb": "west-river-dwelling-lod0/west-river-dwelling-lod0.glb",
+      "bytes": 532600,
+      "glbSha256": "10199fcff21b4a530847258973ec0213736ab87a15201e8c721ca994d99c89ec",
+      "editable": "west-river-dwelling-lod0/west-river-dwelling-lod0.blend",
+      "blendBytes": 374993,
+      "blendSha256": "e3555ff7fc013ed8eb3b5663585d5fb5cd805f8927c74b3e6dc7f677c9b9d22e",
+      "triangles": 2466,
+      "ceiling": 3500,
+      "meshCount": 12,
+      "components": {
+        "stone_threshold": 11,
+        "lime_wall": 1,
+        "roof_tile": 14,
+        "timber_frame": 105
+      },
+      "textureCount": 12,
+      "vertices": 5326,
+      "stiles": 8,
+      "contacts": 24,
+      "clippedTriangles": 1096,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.0905
+      },
+      "worldBoundsM": [
+        [
+          -91.095,
+          1.2,
+          32.759
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.241
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "gapM": 2.505
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 9.131,
+          "lowEdgeM": 6.631,
+          "existingSolidEdgeM": 6.625,
+          "fullEdgeM": 6.259,
+          "proxyFullEdgeM": 6.18
+        }
+      ],
+      "dockGapM": 27.346245,
+      "riverLowGapM": 20.131,
+      "riverFullGapM": 19.759,
+      "riverProxyGapM": 19.68,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 1,
+      "glb": "west-river-dwelling-lod1/west-river-dwelling-lod1.glb",
+      "bytes": 322484,
+      "glbSha256": "73205737cdf5e020cd7404cf2a2434737ffb29a06a6a53d61b8c70e0d479724a",
+      "editable": "west-river-dwelling-lod1/west-river-dwelling-lod1.blend",
+      "blendBytes": 324842,
+      "blendSha256": "fc3ff1962fe1b333cd906c26ffdfdff11b33956f0f81a2a9a18e96865739dd35",
+      "triangles": 776,
+      "ceiling": 1470,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 3,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 51
+      },
+      "textureCount": 12,
+      "vertices": 1624,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 468,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.0905
+      },
+      "worldBoundsM": [
+        [
+          -91.095,
+          1.2,
+          32.759
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.241
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "gapM": 2.505
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 9.131,
+          "lowEdgeM": 6.631,
+          "existingSolidEdgeM": 6.625,
+          "fullEdgeM": 6.259,
+          "proxyFullEdgeM": 6.18
+        }
+      ],
+      "dockGapM": 27.346245,
+      "riverLowGapM": 20.131,
+      "riverFullGapM": 19.759,
+      "riverProxyGapM": 19.68,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 2,
+      "glb": "west-river-dwelling-lod2/west-river-dwelling-lod2.glb",
+      "bytes": 259116,
+      "glbSha256": "26e83758462c77027d4ee8b91e37af8cd0773b232dcb7a3672af30976b5613af",
+      "editable": "west-river-dwelling-lod2/west-river-dwelling-lod2.blend",
+      "blendBytes": 307945,
+      "blendSha256": "96f29a6b75cf5983c51727dc5e096c5a467d7d0ac4e66ce5f915f8ab5c98b481",
+      "triangles": 264,
+      "ceiling": 560,
+      "meshCount": 4,
+      "components": {
+        "stone_threshold": 2,
+        "lime_wall": 1,
+        "roof_tile": 2,
+        "timber_frame": 15
+      },
+      "textureCount": 12,
+      "vertices": 548,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 144,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.0905
+      },
+      "worldBoundsM": [
+        [
+          -91.095,
+          1.2,
+          32.78
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.22
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "gapM": 2.505
+      },
+      "routes": [
+        {
+          "id": "settlement-road",
+          "lowCenterM": 9.131,
+          "lowEdgeM": 6.631,
+          "existingSolidEdgeM": 6.625,
+          "fullEdgeM": 6.28,
+          "proxyFullEdgeM": 6.18
+        }
+      ],
+      "dockGapM": 27.361422,
+      "riverLowGapM": 20.131,
+      "riverFullGapM": 19.78,
+      "riverProxyGapM": 19.68,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 0,
+      "glb": "city-shop-153-lod0/city-shop-153-lod0.glb",
+      "bytes": 526488,
+      "glbSha256": "d6a3dad9898b6e0cc80e3e1ade509701ecaf8a409e0ad43fceb878cfc02a0fb4",
+      "editable": "city-shop-153-lod0/city-shop-153-lod0.blend",
+      "blendBytes": 375831,
+      "blendSha256": "711499622dbe9459153835c4973714af2168d50edad6b766e48239d8b5c7098b",
+      "triangles": 2502,
+      "ceiling": 4200,
+      "meshCount": 12,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 134,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 5214,
+      "stiles": 8,
+      "contacts": 24,
+      "clippedTriangles": 1020,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.6,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          148.373153,
+          1.2,
+          -38.5
+        ],
+        [
+          157.626847,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 1.873153
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.9325,
+          "lowEdgeM": 4.2325,
+          "existingSolidEdgeM": 4.225,
+          "fullEdgeM": 3.8,
+          "proxyFullEdgeM": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.01,
+          "lowEdgeM": -0.24,
+          "existingSolidEdgeM": -0.325,
+          "fullEdgeM": -0.75,
+          "proxyFullEdgeM": -0.77
+        }
+      ],
+      "dockGapM": 261.225833,
+      "riverLowGapM": 17.9325,
+      "riverFullGapM": 17.5,
+      "riverProxyGapM": 17.48,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 1,
+      "glb": "city-shop-153-lod1/city-shop-153-lod1.glb",
+      "bytes": 343672,
+      "glbSha256": "ef2e1306920dd52bbf936d4baeee778c7e8e67734264cb0861e9c63449e608a4",
+      "editable": "city-shop-153-lod1/city-shop-153-lod1.blend",
+      "blendBytes": 330289,
+      "blendSha256": "566a5b4310cddf9b57787677394d65a7cb4fb42aca56ed5532a586c337e6d011",
+      "triangles": 956,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 66,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 1984,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 508,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.6,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          148.41,
+          1.2,
+          -38.5
+        ],
+        [
+          157.59,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 1.91
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.9325,
+          "lowEdgeM": 4.2325,
+          "existingSolidEdgeM": 4.225,
+          "fullEdgeM": 3.8,
+          "proxyFullEdgeM": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.0275,
+          "lowEdgeM": -0.2225,
+          "existingSolidEdgeM": -0.325,
+          "fullEdgeM": -0.75,
+          "proxyFullEdgeM": -0.77
+        }
+      ],
+      "dockGapM": 261.262278,
+      "riverLowGapM": 17.9325,
+      "riverFullGapM": 17.5,
+      "riverProxyGapM": 17.48,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 2,
+      "glb": "city-shop-153-lod2/city-shop-153-lod2.glb",
+      "bytes": 270392,
+      "glbSha256": "26cc1589589a11611f07761234990ce394bbb5c54616af3412115953d2c23e46",
+      "editable": "city-shop-153-lod2/city-shop-153-lod2.blend",
+      "blendBytes": 311362,
+      "blendSha256": "c931d0448b7c301f6e2af1ff1932585f68881460d46b959a4f4496afc97b4208",
+      "triangles": 360,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 22,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 740,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 168,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.6,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          148.41,
+          1.2,
+          -38.5
+        ],
+        [
+          157.59,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 1.91
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.9325,
+          "lowEdgeM": 4.2325,
+          "existingSolidEdgeM": 4.225,
+          "fullEdgeM": 3.8,
+          "proxyFullEdgeM": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.0275,
+          "lowEdgeM": -0.2225,
+          "existingSolidEdgeM": -0.325,
+          "fullEdgeM": -0.75,
+          "proxyFullEdgeM": -0.77
+        }
+      ],
+      "dockGapM": 261.262278,
+      "riverLowGapM": 17.9325,
+      "riverFullGapM": 17.5,
+      "riverProxyGapM": 17.48,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 0,
+      "glb": "city-shop-155-lod0/city-shop-155-lod0.glb",
+      "bytes": 598000,
+      "glbSha256": "eed1bca5eb1dd349363e6c0b4c626f20946ddeb85712651243dde5e6a80a1469",
+      "editable": "city-shop-155-lod0/city-shop-155-lod0.blend",
+      "blendBytes": 394603,
+      "blendSha256": "57f6774cef4dbd8b817fbf127ee42d17ce3dc47fd229613773627f15dff3ad5a",
+      "triangles": 3134,
+      "ceiling": 4200,
+      "meshCount": 16,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 167,
+        "awning": 10,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 6510,
+      "stiles": 12,
+      "contacts": 24,
+      "clippedTriangles": 1246,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          149.333975,
+          1.2,
+          -20.95
+        ],
+        [
+          160.666025,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 7.033975
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.4825,
+          "lowEdgeM": 0.7825,
+          "existingSolidEdgeM": 0.775,
+          "fullEdgeM": 0.35,
+          "proxyFullEdgeM": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 8.484632,
+          "lowEdgeM": 6.234632,
+          "existingSolidEdgeM": 6.175037,
+          "fullEdgeM": 5.692902,
+          "proxyFullEdgeM": 5.653853
+        }
+      ],
+      "dockGapM": 260.321212,
+      "riverLowGapM": 2.16,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 1,
+      "glb": "city-shop-155-lod1/city-shop-155-lod1.glb",
+      "bytes": 366380,
+      "glbSha256": "45653d71c6157800b3c9ec2f1d198da06b5e538f8f9ebbc956f81f82ec6a0e21",
+      "editable": "city-shop-155-lod1/city-shop-155-lod1.blend",
+      "blendBytes": 336206,
+      "blendSha256": "236c0d1d722f576900af6e7d88f31ab128a744ee2b09227920bcde91c53faf24",
+      "triangles": 1148,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 81,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 2368,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 604,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          149.36,
+          1.2,
+          -20.95
+        ],
+        [
+          160.64,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 7.06
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.4825,
+          "lowEdgeM": 0.7825,
+          "existingSolidEdgeM": 0.775,
+          "fullEdgeM": 0.35,
+          "proxyFullEdgeM": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 8.484632,
+          "lowEdgeM": 6.234632,
+          "existingSolidEdgeM": 6.175037,
+          "fullEdgeM": 5.716938,
+          "proxyFullEdgeM": 5.653853
+        }
+      ],
+      "dockGapM": 260.347138,
+      "riverLowGapM": 2.1775,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 2,
+      "glb": "city-shop-155-lod2/city-shop-155-lod2.glb",
+      "bytes": 278968,
+      "glbSha256": "35a3ad30ca601fd0199e1db9f6b8faba154d99aeb26aabcabc3d241a7fb53bb1",
+      "editable": "city-shop-155-lod2/city-shop-155-lod2.blend",
+      "blendBytes": 313931,
+      "blendSha256": "134bfed18576ab09ba32e15b96087778f4467bc54e9680eb336b99ac1daa0247",
+      "triangles": 432,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 27,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 884,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 198,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          149.36,
+          1.2,
+          -20.95
+        ],
+        [
+          160.64,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 7.06
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.4825,
+          "lowEdgeM": 0.7825,
+          "existingSolidEdgeM": 0.775,
+          "fullEdgeM": 0.35,
+          "proxyFullEdgeM": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 8.494664,
+          "lowEdgeM": 6.244664,
+          "existingSolidEdgeM": 6.175037,
+          "fullEdgeM": 5.716938,
+          "proxyFullEdgeM": 5.653853
+        }
+      ],
+      "dockGapM": 260.347138,
+      "riverLowGapM": 2.1775,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 0,
+      "glb": "city-shop-174-lod0/city-shop-174-lod0.glb",
+      "bytes": 592008,
+      "glbSha256": "292801a6d96a049df9b1aa8cc8b433daa7016e766a3030cf8c8c7a7a624c38f9",
+      "editable": "city-shop-174-lod0/city-shop-174-lod0.blend",
+      "blendBytes": 392404,
+      "blendSha256": "f5910c07168862e71ac3c515048733b795d48e9f06493e68faf6c8744b3e0683",
+      "triangles": 3092,
+      "ceiling": 4200,
+      "meshCount": 16,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 166,
+        "awning": 1,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 6408,
+      "stiles": 12,
+      "contacts": 24,
+      "clippedTriangles": 1246,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4.4,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          167.733827,
+          1.2,
+          -20.45
+        ],
+        [
+          180.266173,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "gapM": 2.333827
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.9825,
+          "lowEdgeM": 1.2825,
+          "existingSolidEdgeM": 1.275,
+          "fullEdgeM": 0.85,
+          "proxyFullEdgeM": 0.83
+        }
+      ],
+      "dockGapM": 278.615687,
+      "riverLowGapM": 1.66,
+      "riverFullGapM": 1.15,
+      "riverProxyGapM": 1.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 1,
+      "glb": "city-shop-174-lod1/city-shop-174-lod1.glb",
+      "bytes": 363548,
+      "glbSha256": "2a0cffeda014b7048a358855de30c5cf5ab9252246d34ed8b8e4ca823b91cd15",
+      "editable": "city-shop-174-lod1/city-shop-174-lod1.blend",
+      "blendBytes": 334898,
+      "blendSha256": "af8c1ffb781987585da0f857980e229009f9ffc4c59136d1850b4e84f4b26618",
+      "triangles": 1124,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 80,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 2320,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 604,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4.4,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          167.76,
+          1.2,
+          -20.45
+        ],
+        [
+          180.24,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "gapM": 2.36
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.9825,
+          "lowEdgeM": 1.2825,
+          "existingSolidEdgeM": 1.275,
+          "fullEdgeM": 0.85,
+          "proxyFullEdgeM": 0.83
+        }
+      ],
+      "dockGapM": 278.641778,
+      "riverLowGapM": 1.6775,
+      "riverFullGapM": 1.15,
+      "riverProxyGapM": 1.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 2,
+      "glb": "city-shop-174-lod2/city-shop-174-lod2.glb",
+      "bytes": 276136,
+      "glbSha256": "ffc88eb22a88e67cf2f6c8099c24b8d558253a0a8c2242440b7a0d59dc845387",
+      "editable": "city-shop-174-lod2/city-shop-174-lod2.blend",
+      "blendBytes": 312874,
+      "blendSha256": "1da41c0eb38b8248e8e109789b263e68c35bbae05e994c0331b8b1fb35ae2a54",
+      "triangles": 408,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 26,
+        "awning": 1,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 836,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 198,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 4.4,
+        "awning": 2.4225
+      },
+      "worldBoundsM": [
+        [
+          167.76,
+          1.2,
+          -20.45
+        ],
+        [
+          180.24,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "gapM": 2.36
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 3.9825,
+          "lowEdgeM": 1.2825,
+          "existingSolidEdgeM": 1.275,
+          "fullEdgeM": 0.85,
+          "proxyFullEdgeM": 0.83
+        }
+      ],
+      "dockGapM": 278.641778,
+      "riverLowGapM": 1.6775,
+      "riverFullGapM": 1.15,
+      "riverProxyGapM": 1.13,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 0,
+      "glb": "city-shop-182-lod0/city-shop-182-lod0.glb",
+      "bytes": 557484,
+      "glbSha256": "26fcd3ddc06b059127af05b708f1e6db687da0d62ee23f435ac4bb798f4f39bb",
+      "editable": "city-shop-182-lod0/city-shop-182-lod0.blend",
+      "blendBytes": 383367,
+      "blendSha256": "07c52300931f0b3871a0ecc83a72518df250eb464b541ce09281d804395847ba",
+      "triangles": 2752,
+      "ceiling": 4200,
+      "meshCount": 12,
+      "components": {
+        "wall_infill": 11,
+        "timber_frame": 135,
+        "awning": 10,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "vertices": 5740,
+      "stiles": 8,
+      "contacts": 24,
+      "clippedTriangles": 1020,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.75,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          176.223244,
+          1.2,
+          -37.85
+        ],
+        [
+          187.776756,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 3.723244
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.3825,
+          "lowEdgeM": 3.6825,
+          "existingSolidEdgeM": 3.675,
+          "fullEdgeM": 3.25,
+          "proxyFullEdgeM": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.66,
+          "lowEdgeM": 0.41,
+          "existingSolidEdgeM": 0.325,
+          "fullEdgeM": -0.1,
+          "proxyFullEdgeM": -0.12
+        }
+      ],
+      "dockGapM": 288.728155,
+      "riverLowGapM": 17.3825,
+      "riverFullGapM": 16.95,
+      "riverProxyGapM": 16.93,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 1,
+      "glb": "city-shop-182-lod1/city-shop-182-lod1.glb",
+      "bytes": 346528,
+      "glbSha256": "d07c7b7da9f3f7fd0b1f74ffa9ad020830ca14127f2ab25448b0b9f56b71ecfd",
+      "editable": "city-shop-182-lod1/city-shop-182-lod1.blend",
+      "blendBytes": 331366,
+      "blendSha256": "6a3ade0732aab39f59c1d59ed6d8d3683c58ee05cad222ee61cabde9547b77be",
+      "triangles": 980,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 67,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 2032,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 508,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.75,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          176.26,
+          1.2,
+          -37.85
+        ],
+        [
+          187.74,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 3.76
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.3825,
+          "lowEdgeM": 3.6825,
+          "existingSolidEdgeM": 3.675,
+          "fullEdgeM": 3.25,
+          "proxyFullEdgeM": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.6775,
+          "lowEdgeM": 0.4275,
+          "existingSolidEdgeM": 0.325,
+          "fullEdgeM": -0.1,
+          "proxyFullEdgeM": -0.12
+        }
+      ],
+      "dockGapM": 288.764593,
+      "riverLowGapM": 17.3825,
+      "riverFullGapM": 16.95,
+      "riverProxyGapM": 16.93,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 2,
+      "glb": "city-shop-182-lod2/city-shop-182-lod2.glb",
+      "bytes": 273272,
+      "glbSha256": "7c4a1ab8de0c3975a5bb483bf6b6a87d14735e733b67f4acb9ef393bafe0f5c9",
+      "editable": "city-shop-182-lod2/city-shop-182-lod2.blend",
+      "blendBytes": 312536,
+      "blendSha256": "eee5f6fecb9f77d0a2761c5cc517b9a9f9970db9e1e6abda65ad94617a674fb2",
+      "triangles": 384,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 23,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "vertices": 788,
+      "stiles": 0,
+      "contacts": 24,
+      "clippedTriangles": 168,
+      "posts": 0,
+      "minimumHeightM": {
+        "roof_tile": 3.75,
+        "awning": 2.368
+      },
+      "worldBoundsM": [
+        [
+          176.26,
+          1.2,
+          -37.85
+        ],
+        [
+          187.74,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "gapM": 3.76
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 6.3825,
+          "lowEdgeM": 3.6825,
+          "existingSolidEdgeM": 3.675,
+          "fullEdgeM": 3.25,
+          "proxyFullEdgeM": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "lowCenterM": 2.6775,
+          "lowEdgeM": 0.4275,
+          "existingSolidEdgeM": 0.325,
+          "fullEdgeM": -0.1,
+          "proxyFullEdgeM": -0.12
+        }
+      ],
+      "dockGapM": 288.764593,
+      "riverLowGapM": 17.3825,
+      "riverFullGapM": 16.95,
+      "riverProxyGapM": 16.93,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 0,
+      "glb": "city-shop-189-lod0/city-shop-189-lod0.glb",
+      "bytes": 618020,
+      "glbSha256": "e65ecab9680cd7e95b124732ac1e4b2c6abf677938cb05e211b4186ad95c3014",
+      "editable": "city-shop-189-lod0/city-shop-189-lod0.blend",
+      "blendBytes": 398785,
+      "blendSha256": "445cd2328a0ee23e677663bc3530090f9146b6e8127d86851014c02244f023e8",
+      "triangles": 3304,
+      "ceiling": 4200,
+      "meshCount": 16,
+      "components": {
+        "wall_infill": 13,
+        "timber_frame": 170,
+        "awning": 12,
+        "roof_tile": 14
+      },
+      "textureCount": 12,
+      "shade": {
+        "front": 3.755,
+        "halfWidth": 4.838,
+        "bottom": 2.26
+      },
+      "vertices": 6850,
+      "stiles": 12,
+      "contacts": 72,
+      "clippedTriangles": 1290,
+      "posts": 2,
+      "minimumHeightM": {
+        "roof_tile": 5.3,
+        "awning": 2.308
+      },
+      "worldBoundsM": [
+        [
+          182.634024,
+          1.2,
+          -21.439
+        ],
+        [
+          195.365976,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 2.334024
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 2.715,
+          "lowEdgeM": 0.015,
+          "existingSolidEdgeM": 0.015,
+          "fullEdgeM": -0.139,
+          "proxyFullEdgeM": -0.155
+        }
+      ],
+      "dockGapM": 293.509275,
+      "riverLowGapM": 2.16,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 1,
+      "glb": "city-shop-189-lod1/city-shop-189-lod1.glb",
+      "bytes": 373488,
+      "glbSha256": "ec5ffcd6ef7ed6620c01aaf143abb9f73fc029e88945d68449bb4c34204f7593",
+      "editable": "city-shop-189-lod1/city-shop-189-lod1.blend",
+      "blendBytes": 337771,
+      "blendSha256": "0aaaeda2bce696e6de3ce9a0d6d537206023c58bc4e9dad3cf01a641533fe3c0",
+      "triangles": 1216,
+      "ceiling": 1764,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 84,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "shade": {
+        "front": 3.755,
+        "halfWidth": 4.838,
+        "bottom": 2.26
+      },
+      "vertices": 2488,
+      "stiles": 0,
+      "contacts": 72,
+      "clippedTriangles": 648,
+      "posts": 2,
+      "minimumHeightM": {
+        "roof_tile": 5.3,
+        "awning": 2.308
+      },
+      "worldBoundsM": [
+        [
+          182.66,
+          1.2,
+          -21.439
+        ],
+        [
+          195.34,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 2.36
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 2.715,
+          "lowEdgeM": 0.015,
+          "existingSolidEdgeM": 0.015,
+          "fullEdgeM": -0.139,
+          "proxyFullEdgeM": -0.155
+        }
+      ],
+      "dockGapM": 293.535173,
+      "riverLowGapM": 2.1775,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 2,
+      "glb": "city-shop-189-lod2/city-shop-189-lod2.glb",
+      "bytes": 286076,
+      "glbSha256": "d27e8df9b265043d6c072a791fe801237abf2f3913fdbf84097c701c9dfe4688",
+      "editable": "city-shop-189-lod2/city-shop-189-lod2.blend",
+      "blendBytes": 315783,
+      "blendSha256": "fcc73a2eb671a866008ab584dc957ccb7f12f4b38524a2c7164ddd49cee370ee",
+      "triangles": 500,
+      "ceiling": 672,
+      "meshCount": 4,
+      "components": {
+        "wall_infill": 3,
+        "timber_frame": 30,
+        "awning": 2,
+        "roof_tile": 2
+      },
+      "textureCount": 12,
+      "shade": {
+        "front": 3.755,
+        "halfWidth": 4.838,
+        "bottom": 2.26
+      },
+      "vertices": 1004,
+      "stiles": 0,
+      "contacts": 72,
+      "clippedTriangles": 242,
+      "posts": 2,
+      "minimumHeightM": {
+        "roof_tile": 5.3,
+        "awning": 2.308
+      },
+      "worldBoundsM": [
+        [
+          182.66,
+          1.2,
+          -21.439
+        ],
+        [
+          195.34,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "gapM": 2.36
+      },
+      "routes": [
+        {
+          "id": "city-street",
+          "lowCenterM": 2.715,
+          "lowEdgeM": 0.015,
+          "existingSolidEdgeM": 0.015,
+          "fullEdgeM": -0.139,
+          "proxyFullEdgeM": -0.155
+        }
+      ],
+      "dockGapM": 293.535173,
+      "riverLowGapM": 2.1775,
+      "riverFullGapM": 1.65,
+      "riverProxyGapM": 1.63,
+      "khronos": {
+        "validatorVersion": "2.0.0-dev.3.10",
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0
+      }
+    }
+  ]
+}

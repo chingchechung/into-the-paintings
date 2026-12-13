@@ -92,7 +92,10 @@ def build(sample, profile, dest, renders, *, production=None):
     else:
         source = production.module
         kit = production(emit, profile['stations'])
-    getattr(import_module(source), sample)(kit)
+    if production is not None and hasattr(production, 'assemble'):
+        production.assemble(kit)
+    else:
+        getattr(import_module(source), sample)(kit)
     FRAMES['l'] = EYES.get(sample, (19,11,19) if sample=='north' else (-9,7,15)), (0,1.33 if sample=='timber' else size[1]*.47,0)
     camera_and_lights(scene,'landmark',0)
     scene.camera.data.lens = {'timber':22,'wall':26,'gate':30}.get(sample,30)
@@ -108,6 +111,12 @@ def build(sample, profile, dest, renders, *, production=None):
     if renders:
         scene.render.filepath = str(folder/('blender-'+sample+'.jpg'))
         bpy.ops.render.render(write_still=True)
+    # Modular exports detach repeated members from the join lists. Record
+    # editable collection sizes while they still match the saved .blend.
+    components = {role:len(objects) for role,objects in batches.items()}
+    linked = production is not None and hasattr(production, 'link_parts')
+    if linked:
+        production.link_parts(batches)
     for role, objects in batches.items():
         bpy.ops.object.select_all(action='DESELECT')
         for obj in objects:
@@ -131,13 +140,15 @@ def build(sample, profile, dest, renders, *, production=None):
     receipt = dict(sampleId=sample, assetId=asset, worldPivotM=pivot, yawRadians=yaw,
                    blender=bpy.app.version_string, editable=label+'/'+blend.name, blendBytes=blend.stat().st_size,
                    blendSha256=digest(blend), glb=label+'/'+glb.name, glbSha256=digest(glb),
-                   components={r:len(v) for r,v in batches.items()},
+                   components=components,
                    maps={p.name:digest(p) for p in sorted(textures.glob('*.png'))},
                    swatches={r:SWATCHES[r] for r in batches}, generator=source+'.py',
                    camera=FRAMES['l'], lens=scene.camera.data.lens)
     if production is not None:
         receipt.pop('sampleId')
         receipt.update(variantId=sample, lod=production.lod)
+    if linked:
+        receipt['componentMetadata'] = 'editable-before-link'
     (folder/'authoring.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf8')
 
 
