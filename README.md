@@ -40,6 +40,18 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## Phase 12B.1 landmark samples
+
+The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. Phase 12B.1 authorizes isolated landmark samples and one local gallery. [Acceptance](docs/phase-12a-production-instructor-review.md)
+
+After generating the separate [review gallery](docs/phase-12b-sample-validation.md), run the following command from the repository root.
+
+```powershell
+npm.cmd run serve -- 8080 /review/phase-12b/ .review-output/phase-12b/gallery
+```
+
+[Local gallery](http://localhost:8080/review/phase-12b/) · [教師審查表](docs/phase-12b-sample-instructor-review.md) · [Results](docs/phase-12b-sample-results.md) · [Blender and Three.js views](docs/evidence/phase-12b/samples/README.md)
+
 ## Review the Phase 12A.1 Rainbow Bridge samples
 
 The historical review gallery compares two stonework, two paving and two railing treatments, plus a bridge-to-bank approach. Its isolated C2 Refined comparison substitutes central masonry against the Phase 11C proxy. [Sample workflow](docs/phase-12a-blender-workflow.md) · [Screenshots and checks](docs/evidence/phase-12a/samples/README.md) · [Instructor acceptance](docs/phase-12a-sample-instructor-review.md)
@@ -52,7 +64,7 @@ Qingming displays the procedural bridge while the GLB loads and switches to the 
 npm.cmd run serve -- 8080 /review/phase-12a/ .review-output/phase-12a/production-final/zip/static
 ```
 
-[C2 Refined bridge review](http://localhost:8080/review/phase-12a/?painting=qingming-riverside&review=1&environment-motion=off) · [Build, Blender and verification archive](docs/phase-12a-production.md) · [Comparison images](docs/evidence/phase-12a/production/README.md) · [Gate 12A.2 checklist](docs/phase-12a-production-instructor-review.md)
+[C2 Refined bridge review](http://localhost:8080/review/phase-12a/?painting=qingming-riverside&review=1&environment-motion=off) · [Build, Blender and verification archive](docs/phase-12a-production.md) · [Comparison images](docs/evidence/phase-12a/production/README.md) · [Gate 12A.2 acceptance](docs/phase-12a-production-instructor-review.md)
 
 ## Local geographic research data
 

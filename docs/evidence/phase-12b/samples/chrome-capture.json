@@ -1,0 +1,4125 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "os": "10.0.26300",
+  "headless": true,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "backend": "WebGL 2",
+  "res": [
+    1920,
+    1080
+  ],
+  "timings": {
+    "timber": {
+      "loadMs": 17.899999991059303,
+      "decoded": 4
+    },
+    "gate": {
+      "loadMs": 16.69999998807907,
+      "decoded": 6
+    },
+    "wall": {
+      "loadMs": 6.100000008940697,
+      "decoded": 3
+    },
+    "gateway": {
+      "loadMs": 11,
+      "decoded": 4
+    },
+    "island": {
+      "loadMs": 11.200000002980232,
+      "decoded": 4
+    },
+    "outlook": {
+      "loadMs": 9.200000002980232,
+      "decoded": 4
+    },
+    "palace": {
+      "loadMs": 12.5,
+      "decoded": 5
+    },
+    "songzhu": {
+      "loadMs": 11.900000005960464,
+      "decoded": 4
+    }
+  },
+  "captures": [
+    {
+      "name": "gallery",
+      "pose": {
+        "position": [
+          288,
+          9.000000000000004,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461514
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 158,
+      "triangles": 89560,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-overview",
+      "pose": {
+        "position": [
+          288,
+          9.000000000000004,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461514
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 158,
+      "triangles": 89560,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-proxy",
+      "pose": {
+        "position": [
+          288,
+          9.000000000000004,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461514
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 149,
+      "triangles": 47120,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-solo",
+      "pose": {
+        "position": [
+          288,
+          9.000000000000004,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461514
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 69,
+      "triangles": 33522,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-side",
+      "pose": {
+        "position": [
+          288,
+          5.0000000000000036,
+          1.959434878635765e-15
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.08107191254516406
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 155,
+      "triangles": 84044,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-bay",
+      "pose": {
+        "position": [
+          304,
+          1.2499999999999984,
+          9.797174393178826e-16
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.04684071291596975
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 182,
+      "triangles": 111462,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-trestle",
+      "pose": {
+        "position": [
+          310,
+          1.2400000000000007,
+          5.999999999999998
+        ],
+        "yaw": -2.0701430484750274,
+        "pitch": 0.08077269311501027
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 172,
+      "triangles": 114176,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-deck",
+      "pose": {
+        "position": [
+          318,
+          5.559999999999999,
+          8
+        ],
+        "yaw": 0,
+        "pitch": -0.1547526906780235
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 85,
+      "triangles": 59522,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "timber-transition",
+      "pose": {
+        "position": [
+          317,
+          4.21,
+          17
+        ],
+        "yaw": 0,
+        "pitch": -0.031989084039315135
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 93,
+      "triangles": 67426,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "timber-rail",
+      "pose": {
+        "position": [
+          318.1,
+          5.15,
+          10
+        ],
+        "yaw": 2.2455372690184494,
+        "pitch": -0.17619194984834738
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 90,
+      "triangles": 54220,
+      "bridgeLod": null,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-overview",
+      "pose": {
+        "position": [
+          87,
+          10.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.06241880999595735
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 133,
+      "triangles": 111872,
+      "bridgeLod": 1,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-proxy",
+      "pose": {
+        "position": [
+          87,
+          10.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.06241880999595735
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 124,
+      "triangles": 85368,
+      "bridgeLod": 1,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-solo",
+      "pose": {
+        "position": [
+          87,
+          10.5,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.06241880999595735
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 56,
+      "triangles": 43942,
+      "bridgeLod": 1,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-street",
+      "pose": {
+        "position": [
+          100,
+          2.8600000000000003,
+          -23.5
+        ],
+        "yaw": -1.5253730473733196,
+        "pitch": 0.15228956323903306
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 125,
+      "triangles": 80108,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-reverse",
+      "pose": {
+        "position": [
+          122,
+          2.8600000000000003,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": 0.11225338901228228
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 219,
+      "triangles": 280524,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-through",
+      "pose": {
+        "position": [
+          108,
+          2.859999999999999,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.06391283278873412
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 116,
+      "triangles": 73588,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 5,
+          "mainTriangles": 15732,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 1,
+          "mainTriangles": 1068,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-leaf",
+      "pose": {
+        "position": [
+          108.25,
+          2.8,
+          -24.6
+        ],
+        "yaw": -0.16670752260558366,
+        "pitch": -0.07099608466416303
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 61,
+      "triangles": 39218,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 4,
+          "mainTriangles": 11480,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 9824
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-eaves",
+      "pose": {
+        "position": [
+          98,
+          13,
+          -15.000000000000002
+        ],
+        "yaw": -0.9652516631899267,
+        "pitch": 0.05370702227039941
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 105,
+      "triangles": 62644,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 2,
+          "mainTriangles": 1200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gate-river",
+      "pose": {
+        "position": [
+          90,
+          9,
+          3
+        ],
+        "yaw": -0.6610431688506869,
+        "pitch": -0.029226942442994338
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 126,
+      "triangles": 108634,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 6,
+          "reflectionTriangles": 17484
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 1452
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "wall-overview",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 121,
+      "triangles": 77236,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "wall-proxy",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 112,
+      "triangles": 50732,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "wall-solo",
+      "pose": {
+        "position": [
+          98,
+          6.5,
+          -10
+        ],
+        "yaw": -1.1383885512243588,
+        "pitch": -0.06972979490944203
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 49,
+      "triangles": 28546,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "wall-coping",
+      "pose": {
+        "position": [
+          102,
+          9.8,
+          -14.5
+        ],
+        "yaw": -1.5291537476963082,
+        "pitch": -0.1972288375793385
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 124,
+      "triangles": 77974,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 1,
+          "reflectionTriangles": 252
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "wall-courses",
+      "pose": {
+        "position": [
+          104,
+          2.8599999999999994,
+          -14.7
+        ],
+        "yaw": -1.545801533175976,
+        "pitch": -0.03497479982441235
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 121,
+      "triangles": 75616,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 11480
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1320
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-overview",
+      "pose": {
+        "position": [
+          370,
+          4.999999999999998,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.03577772564854878
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 155,
+      "triangles": 98912,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-proxy",
+      "pose": {
+        "position": [
+          370,
+          4.999999999999998,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.03577772564854878
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 145,
+      "triangles": 43480,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-solo",
+      "pose": {
+        "position": [
+          370,
+          4.999999999999998,
+          29
+        ],
+        "yaw": -1.2679114584199251,
+        "pitch": -0.03577772564854878
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 76,
+      "triangles": 53370,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-passage",
+      "pose": {
+        "position": [
+          380,
+          2.8599999999999994,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.17970682921564804
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 152,
+      "triangles": 95160,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 2940
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-paint",
+      "pose": {
+        "position": [
+          390.4,
+          5.4,
+          19.7
+        ],
+        "yaw": 2.0068012091529805,
+        "pitch": 0.17335133716477427
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 147,
+      "triangles": 66262,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 1,
+          "reflectionTriangles": 560
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "gateway-braces",
+      "pose": {
+        "position": [
+          381,
+          2.8600000000000003,
+          19
+        ],
+        "yaw": -1.7681918866447774,
+        "pitch": -0.021569429253503882
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 148,
+      "triangles": 99844,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-overview",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 53,
+      "triangles": 23180,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 3132
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-proxy",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 52,
+      "triangles": 17296,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-solo",
+      "pose": {
+        "position": [
+          439,
+          2.86,
+          37.2
+        ],
+        "yaw": -3.141592653589793,
+        "pitch": 0.029284555086928236
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 29,
+      "triangles": 14754,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 3132
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-shore",
+      "pose": {
+        "position": [
+          426,
+          4.699999999999998,
+          34
+        ],
+        "yaw": -2.360025889068933,
+        "pitch": -0.08109778664236106
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 68,
+      "triangles": 47922,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-ceiling",
+      "pose": {
+        "position": [
+          439,
+          2.8599999999999994,
+          45
+        ],
+        "yaw": -2.7985687131690895,
+        "pitch": 0.4483007678507116
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 44,
+      "triangles": 19780,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "island-ridge",
+      "pose": {
+        "position": [
+          444,
+          6.000000000000001,
+          42
+        ],
+        "yaw": 2.3660951567803337,
+        "pitch": -0.166462361681421
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 81,
+      "triangles": 40314,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 1912
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-overview",
+      "pose": {
+        "position": [
+          465,
+          5.500000000000001,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504182
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 49,
+      "triangles": 45030,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 4772
+        },
+        "palace": {
+          "mainDraws": 3,
+          "mainTriangles": 9772,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 7952
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-proxy",
+      "pose": {
+        "position": [
+          465,
+          5.500000000000001,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504182
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 47,
+      "triangles": 17658,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-solo",
+      "pose": {
+        "position": [
+          465,
+          5.500000000000001,
+          23
+        ],
+        "yaw": -1.6836481311317792,
+        "pitch": 0.013247744811504182
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 28,
+      "triangles": 27022,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 4772
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 7952
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-walk",
+      "pose": {
+        "position": [
+          473.5,
+          4.46,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": 0.12468318619891007
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 36,
+      "triangles": 25268,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 3172
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-pool",
+      "pose": {
+        "position": [
+          483,
+          4.459999999999995,
+          24.000000000000004
+        ],
+        "yaw": 2.0344439357957027,
+        "pitch": -0.019512298394767806
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 193,
+      "triangles": 99040,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 1,
+          "reflectionTriangles": 192
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "outlook-roof",
+      "pose": {
+        "position": [
+          472,
+          8.6,
+          17.9
+        ],
+        "yaw": -2.2752903910371143,
+        "pitch": -0.06182866304291123
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 53,
+      "triangles": 50274,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 2,
+          "reflectionTriangles": 3172
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-overview",
+      "pose": {
+        "position": [
+          485,
+          8.299999999999999,
+          66
+        ],
+        "yaw": 0.48689923181126904,
+        "pitch": -0.15978739465712982
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 170,
+      "triangles": 105650,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-proxy",
+      "pose": {
+        "position": [
+          485,
+          8.299999999999999,
+          66
+        ],
+        "yaw": 0.48689923181126904,
+        "pitch": -0.15978739465712982
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 156,
+      "triangles": 38694,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-solo",
+      "pose": {
+        "position": [
+          485,
+          8.299999999999999,
+          66
+        ],
+        "yaw": 0.48689923181126904,
+        "pitch": -0.15978739465712982
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 79,
+      "triangles": 53252,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-podium",
+      "pose": {
+        "position": [
+          476,
+          3.1000000000000005,
+          59.2
+        ],
+        "yaw": 0,
+        "pitch": 0.01428474258739656
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 114,
+      "triangles": 59366,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-bay",
+      "pose": {
+        "position": [
+          478.6,
+          4.2,
+          56.6
+        ],
+        "yaw": -0.12832322768578752,
+        "pitch": 0.03198192577528531
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 88,
+      "triangles": 53364,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-eave",
+      "pose": {
+        "position": [
+          481,
+          6.5,
+          58
+        ],
+        "yaw": 0.3947911196997617,
+        "pitch": -0.038442590021188036
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 131,
+      "triangles": 75792,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "palace-garden",
+      "pose": {
+        "position": [
+          452,
+          5.999999999999999,
+          51
+        ],
+        "yaw": -1.4876550949064553,
+        "pitch": -0.041498900939400306
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 55,
+      "triangles": 53130,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "songzhu-overview",
+      "pose": {
+        "position": [
+          299,
+          7.899999999999999,
+          -20.999999999999996
+        ],
+        "yaw": 0.602287346134964,
+        "pitch": -0.19822255653048879
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 83,
+      "triangles": 54888,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "songzhu-proxy",
+      "pose": {
+        "position": [
+          299,
+          7.899999999999999,
+          -20.999999999999996
+        ],
+        "yaw": 0.602287346134964,
+        "pitch": -0.19822255653048879
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 80,
+      "triangles": 41480,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "songzhu-solo",
+      "pose": {
+        "position": [
+          299,
+          7.899999999999999,
+          -20.999999999999996
+        ],
+        "yaw": 0.602287346134964,
+        "pitch": -0.19822255653048879
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 42,
+      "triangles": 34136,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "songzhu-frame",
+      "pose": {
+        "position": [
+          292.5,
+          3.5000000000000004,
+          -29
+        ],
+        "yaw": 0.5166951387622774,
+        "pitch": -8.775369899352503e-17
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 69,
+      "triangles": 51206,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "songzhu-quay",
+      "pose": {
+        "position": [
+          282,
+          2.8600000000000008,
+          -24
+        ],
+        "yaw": -0.43240777557053783,
+        "pitch": 0.07250940744854546
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 58,
+      "triangles": 39672,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 4,
+          "mainTriangles": 7892,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7892
+        }
+      }
+    },
+    {
+      "name": "songzhu-waterfront",
+      "pose": {
+        "position": [
+          297,
+          6.500000000000002,
+          -25.999999999999996
+        ],
+        "yaw": -2.234842489621581,
+        "pitch": -0.11926894418725394
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 174,
+      "triangles": 115526,
+      "bridgeLod": 2,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6348
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 7612
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 3200
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 4,
+          "reflectionTriangles": 6060
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 5,
+          "reflectionTriangles": 12268
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "reference-overview",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522234,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587992
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 213,
+      "triangles": 342206,
+      "bridgeLod": 0,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 6,
+          "reflectionTriangles": 17484
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 1452
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "reference-stone",
+      "pose": {
+        "position": [
+          -14,
+          4.900000000000001,
+          6
+        ],
+        "yaw": -1.1659045405098132,
+        "pitch": -0.05901927239724275
+      },
+      "fov": 50,
+      "quality": "review",
+      "time": 6,
+      "style": "l2",
+      "water": "b",
+      "drawCalls": 216,
+      "triangles": 326518,
+      "bridgeLod": 0,
+      "submissions": {
+        "timber": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 6,
+          "mainTriangles": 17484,
+          "reflectionDraws": 6,
+          "reflectionTriangles": 17484
+        },
+        "wall": {
+          "mainDraws": 3,
+          "mainTriangles": 1452,
+          "reflectionDraws": 3,
+          "reflectionTriangles": 1452
+        },
+        "gateway": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    },
+    {
+      "name": "timber-low",
+      "pose": {
+        "position": [
+          288,
+          9.000000000000004,
+          17
+        ],
+        "yaw": -1.082462375738491,
+        "pitch": -0.16946263163461514
+      },
+      "fov": 50,
+      "quality": "low",
+      "time": 6,
+      "style": "l2",
+      "water": "a",
+      "drawCalls": 93,
+      "triangles": 58690,
+      "bridgeLod": 0,
+      "submissions": {
+        "timber": {
+          "mainDraws": 4,
+          "mainTriangles": 6348,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gate": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "wall": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "gateway": {
+          "mainDraws": 4,
+          "mainTriangles": 7612,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "island": {
+          "mainDraws": 4,
+          "mainTriangles": 3200,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "outlook": {
+          "mainDraws": 4,
+          "mainTriangles": 6060,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "palace": {
+          "mainDraws": 5,
+          "mainTriangles": 12268,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        },
+        "songzhu": {
+          "mainDraws": 0,
+          "mainTriangles": 0,
+          "reflectionDraws": 0,
+          "reflectionTriangles": 0
+        }
+      }
+    }
+  ],
+  "runs": [],
+  "checks": {
+    "orbit": true,
+    "zoom": true,
+    "reset": true,
+    "matchedProxyPairs": 8,
+    "solo": 8,
+    "low": "a",
+    "restored": "b",
+    "errors": []
+  }
+}

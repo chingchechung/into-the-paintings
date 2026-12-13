@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12A.2 RAINBOW BRIDGE PRODUCTION.** On 2026-12-13 (Asia/Taipei) the instructor passed all seven Gate 12A.1 checks on `d2867d99f5e07375fedde4f991516e18ca9ef236`, selected M2 / P1 / R1 / A1 and explicitly authorized the complete asset and runtime integration in existing draft PR #15 on `feature/phase-12a-rainbow-bridge-hero-asset`. Preserve C2 Refined, the 840.344 m world, bridge supports and cargo passage, L2, Water B / Low Water A, Starry Night and shared coursework. Stop at Gate 12A.2. [Instructor acceptance](docs/phase-12a-sample-instructor-review.md#教師驗收紀錄)
+**CURRENT SCOPE — PHASE 12B.1 LANDMARK SAMPLES.** The instructor accepted Gate 12A.2 (14/14) on 2026-12-13 (Asia/Taipei). PR #15 merged at `f2af0cb4a1babcbf533d5b9c0787507e4dbd9a24`. Preserve M2 / P1 / R1 / A1 and the accepted Blender workflow. Phase 12B.1 authorizes isolated landmark samples and one local gallery. [Acceptance](docs/phase-12a-production-instructor-review.md) Stop at Gate 12B.1.
 
 The instructor explicitly authorized clearing the temporary coursework in this development project's generated `dist/` on 2026-12-08 (Asia/Taipei). Resolve and verify the exact generated path and reject reparse points before removing it. Leave independent backups and research data alone. Use the empty bootstrap manifest in the clean development build and ZIP. Teacher content is placed manually in a separate extracted site.
 
@@ -120,9 +120,8 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12A.2 checklist
+## 10. Gate 12B.1 checklist
 
-- Build the editable full bridge with refined original stone and timber and export three LODs. Retain the earlier samples and protected archives.
-- Verify the full deck and swept clearance, runtime fallback and LOD, matched C2 frames, selected-world requests, both worlds' shared workflows and the new isolated static ZIP.
-- Update existing draft PR #15 and stop for instructor review. Phase 12B requires separate authorization.
-
+- Keep original images, backups, previous archives and all ordinary runtime files intact. Use isolated local Blender and gallery outputs under `.review-output/phase-12b/`.
+- Check the four groups against current colliders, architecture conventions, budgets, r187 and Khronos. Record actual views, timings and both-world regressions.
+- Submit a draft on `feature/phase-12b-major-landmarks`. Production replacement, Phase 12B.2 and Phase 12C need separate authorization.
