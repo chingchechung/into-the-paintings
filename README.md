@@ -40,6 +40,12 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## Phase 12C.1 modular architecture
+
+The instructor accepted Gate 12B.2 **16/16** on 2026-12-13 (Asia/Taipei), without additional comments, at `a8949147b5690fbfe70ee7ded6fef47e6e1f6046`. [PR #16](https://github.com/chingchechung/into-the-paintings/pull/16) merged at `400b0586a9edeaba29dfe5283d68b83770dcfb22`. The instructor authorized only Phase 12C.1 for palace GPU diagnostics, isolated H1 and S1 families, per-cell rendering comparisons and a production proposal. Preserve the ordinary 149-file site. Stop at Gate 12C.1.
+
+Compare the farmhouse, quay store, R2a settlement and R3 commercial street in the engineering gallery. Use the [startup and instructor guide](docs/phase-12c1-instructor-review.md) or browse [actual browser captures](docs/evidence/phase-12c1/gallery/README.md). The ordinary build has no experimental models or gallery UI. [Engineering results](docs/phase-12c1-results.md) · [Palace measurements](docs/phase-12c1-palace-gpu-investigation.md) · [Scaling proposal](docs/phase-12c1-world-scaling-estimate.md)
+
 ## Phase 12B.2 production landmarks
 
 Eleven Qingming placements now load automatically in the ordinary site. The 33 production GLBs share the original mineral and timber maps. A delayed or failed file leaves walking available. The verification build is separate from the released website.

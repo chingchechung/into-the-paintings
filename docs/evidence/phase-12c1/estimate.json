@@ -1,0 +1,1426 @@
+{
+  "type": "Planning estimate only, no frustum or depth culling",
+  "imageBytes": 219911,
+  "stationsPerDirection": 843,
+  "full": {
+    "lodFiles": 102,
+    "embedded": 41972662,
+    "withExternalMaps": 19761651,
+    "geometry": 18673012
+  },
+  "walk": {
+    "lodFiles": 90,
+    "embedded": 35663898,
+    "withExternalMaps": 16091819,
+    "geometry": 15123722
+  },
+  "summary": {
+    "active": {
+      "p50": 3,
+      "p95": 14,
+      "max": 17,
+      "peak": {
+        "x": 205,
+        "z": -24,
+        "counts": [
+          5,
+          4,
+          8
+        ],
+        "active": 17,
+        "ids": {
+          "city-shop-153": 2,
+          "city-shop-155": 2,
+          "city-shop-174": 1,
+          "city-shop-182": 1,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-shop-206": 0,
+          "city-shop-215": 0,
+          "city-shop-220": 0,
+          "city-shop-242": 1,
+          "city-shop-247": 2,
+          "city-shop-255": 2,
+          "city-shop-262": 2,
+          "city-shop-266": 2,
+          "city-inn-proxy": 2,
+          "city-residential-courtyard": 2,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 71,
+        "merged": 19,
+        "inventory": 24,
+        "triangles": 24118,
+        "meshBytes": 2869360
+      }
+    },
+    "individual": {
+      "p50": 12,
+      "p95": 59,
+      "max": 71,
+      "peak": {
+        "x": 205,
+        "z": -24,
+        "counts": [
+          5,
+          4,
+          8
+        ],
+        "active": 17,
+        "ids": {
+          "city-shop-153": 2,
+          "city-shop-155": 2,
+          "city-shop-174": 1,
+          "city-shop-182": 1,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-shop-206": 0,
+          "city-shop-215": 0,
+          "city-shop-220": 0,
+          "city-shop-242": 1,
+          "city-shop-247": 2,
+          "city-shop-255": 2,
+          "city-shop-262": 2,
+          "city-shop-266": 2,
+          "city-inn-proxy": 2,
+          "city-residential-courtyard": 2,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 71,
+        "merged": 19,
+        "inventory": 24,
+        "triangles": 24118,
+        "meshBytes": 2869360
+      }
+    },
+    "merged": {
+      "p50": 8,
+      "p95": 19,
+      "max": 23,
+      "peak": {
+        "x": 219,
+        "z": -24,
+        "counts": [
+          3,
+          7,
+          6
+        ],
+        "active": 16,
+        "ids": {
+          "working-bank-storehouse": 2,
+          "city-shop-174": 2,
+          "city-shop-182": 2,
+          "city-shop-189": 1,
+          "city-shop-198": 1,
+          "city-shop-206": 0,
+          "city-shop-215": 0,
+          "city-shop-220": 0,
+          "city-shop-242": 1,
+          "city-shop-247": 1,
+          "city-shop-255": 1,
+          "city-shop-262": 2,
+          "city-shop-266": 2,
+          "city-inn-proxy": 2,
+          "city-residential-courtyard": 1,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "working-waterfront",
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 67,
+        "merged": 23,
+        "inventory": 28,
+        "triangles": 20938,
+        "meshBytes": 2507411
+      }
+    },
+    "inventory": {
+      "p50": 8,
+      "p95": 24,
+      "max": 28,
+      "peak": {
+        "x": 219,
+        "z": -24,
+        "counts": [
+          3,
+          7,
+          6
+        ],
+        "active": 16,
+        "ids": {
+          "working-bank-storehouse": 2,
+          "city-shop-174": 2,
+          "city-shop-182": 2,
+          "city-shop-189": 1,
+          "city-shop-198": 1,
+          "city-shop-206": 0,
+          "city-shop-215": 0,
+          "city-shop-220": 0,
+          "city-shop-242": 1,
+          "city-shop-247": 1,
+          "city-shop-255": 1,
+          "city-shop-262": 2,
+          "city-shop-266": 2,
+          "city-inn-proxy": 2,
+          "city-residential-courtyard": 1,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "working-waterfront",
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 67,
+        "merged": 23,
+        "inventory": 28,
+        "triangles": 20938,
+        "meshBytes": 2507411
+      }
+    },
+    "triangles": {
+      "p50": 1964,
+      "p95": 21719,
+      "max": 24683,
+      "peak": {
+        "x": 181,
+        "z": -24,
+        "counts": [
+          5,
+          6,
+          2
+        ],
+        "active": 13,
+        "ids": {
+          "city-shop-128": 2,
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-shop-206": 1,
+          "city-shop-215": 1,
+          "city-shop-220": 1,
+          "city-shop-242": 2,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 54,
+        "merged": 15,
+        "inventory": 19,
+        "triangles": 24683,
+        "meshBytes": 2937573
+      }
+    },
+    "meshBytes": {
+      "p50": 237462,
+      "p95": 2590301,
+      "max": 2937573,
+      "peak": {
+        "x": 181,
+        "z": -24,
+        "counts": [
+          5,
+          6,
+          2
+        ],
+        "active": 13,
+        "ids": {
+          "city-shop-128": 2,
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-shop-206": 1,
+          "city-shop-215": 1,
+          "city-shop-220": 1,
+          "city-shop-242": 2,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1
+        },
+        "cells": [
+          "city-market",
+          "city-east-street"
+        ],
+        "individual": 54,
+        "merged": 15,
+        "inventory": 19,
+        "triangles": 24683,
+        "meshBytes": 2937573
+      }
+    },
+    "cells": {
+      "p50": 2,
+      "p95": 3,
+      "max": 3,
+      "peak": {
+        "x": -197,
+        "z": 24,
+        "counts": [
+          0,
+          3,
+          2
+        ],
+        "active": 5,
+        "ids": {
+          "west-storage-wing": 2,
+          "orchard-shed": 2,
+          "stage-village-farmhouse": 1,
+          "stage-village-outbuilding": 1,
+          "rural-river-shelter": 1
+        },
+        "cells": [
+          "R2a · Timber landing and storage yards",
+          "R1 · Opening fields and orchard",
+          "R1 · Village and theater clearing"
+        ],
+        "individual": 20,
+        "merged": 12,
+        "inventory": 12,
+        "triangles": 2690,
+        "meshBytes": 320403
+      }
+    }
+  },
+  "views": {
+    "C2": {
+      "x": -22.6,
+      "z": 23.4,
+      "counts": [
+        0,
+        0,
+        1
+      ],
+      "active": 1,
+      "ids": {
+        "bridgeward-shop-row": 2
+      },
+      "cells": [
+        "R2a · Fenced river lane and shop fronts"
+      ],
+      "individual": 4,
+      "merged": 4,
+      "inventory": 4,
+      "triangles": 413,
+      "meshBytes": 49676
+    },
+    "street": {
+      "x": 151,
+      "z": -24,
+      "counts": [
+        3,
+        4,
+        4
+      ],
+      "active": 11,
+      "ids": {
+        "city-shop-123": 1,
+        "city-shop-128": 1,
+        "city-shop-153": 0,
+        "city-shop-155": 0,
+        "city-shop-174": 1,
+        "city-shop-182": 1,
+        "city-shop-189": 2,
+        "city-shop-198": 2,
+        "city-shop-206": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 2
+      },
+      "cells": [
+        "city-gate-approach",
+        "city-market",
+        "city-east-street"
+      ],
+      "individual": 46,
+      "merged": 19,
+      "inventory": 24,
+      "triangles": 16432,
+      "meshBytes": 1957520
+    },
+    "river": {
+      "x": -143,
+      "z": 24,
+      "counts": [
+        3,
+        1,
+        3
+      ],
+      "active": 7,
+      "ids": {
+        "west-quay-store": 1,
+        "west-storage-wing": 0,
+        "quay-side-workshop": 0,
+        "stage-village-farmhouse": 2,
+        "stage-village-outbuilding": 2,
+        "rural-river-shelter": 0,
+        "west-inn-front": 2
+      },
+      "cells": [
+        "R2a · Timber landing and storage yards",
+        "R1 · Village and theater clearing",
+        "R2a · Fenced river lane and shop fronts"
+      ],
+      "individual": 29,
+      "merged": 15,
+      "inventory": 13,
+      "triangles": 9864,
+      "meshBytes": 1174856
+    },
+    "midpoint": {
+      "x": 178,
+      "z": -24,
+      "counts": [
+        4,
+        5,
+        4
+      ],
+      "active": 13,
+      "ids": {
+        "city-shop-123": 2,
+        "city-shop-128": 2,
+        "city-shop-153": 1,
+        "city-shop-155": 1,
+        "city-shop-174": 0,
+        "city-shop-182": 0,
+        "city-shop-189": 0,
+        "city-shop-198": 1,
+        "city-shop-206": 1,
+        "city-shop-215": 2,
+        "city-shop-220": 2,
+        "city-inn-proxy": 0,
+        "city-domed-pavilion": 1
+      },
+      "cells": [
+        "city-gate-approach",
+        "city-market",
+        "city-east-street"
+      ],
+      "individual": 54,
+      "merged": 19,
+      "inventory": 24,
+      "triangles": 21440,
+      "meshBytes": 2553526
+    },
+    "palace": {
+      "x": 481,
+      "z": 67,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "active": 0,
+      "ids": {},
+      "cells": [],
+      "individual": 0,
+      "merged": 0,
+      "inventory": 0,
+      "triangles": 0,
+      "meshBytes": 0
+    }
+  },
+  "points": [
+    {
+      "id": "west-quay-store",
+      "x": -121,
+      "z": 33.3,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "R2a · Timber landing and storage yards",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 3770,
+          "meshBytes": 438292,
+          "bytes": 669224
+        },
+        {
+          "lod": 1,
+          "triangles": 1328,
+          "meshBytes": 160736,
+          "bytes": 387620
+        },
+        {
+          "lod": 2,
+          "triangles": 480,
+          "meshBytes": 57760,
+          "bytes": 284628
+        }
+      ]
+    },
+    {
+      "id": "west-storage-wing",
+      "x": -137,
+      "z": 35.4,
+      "category": "riverside-shop-modules",
+      "family": "rural-houses",
+      "cell": "R2a · Timber landing and storage yards",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2442,
+          "meshBytes": 287380,
+          "bytes": 516060
+        },
+        {
+          "lod": 1,
+          "triangles": 608,
+          "meshBytes": 71744,
+          "bytes": 298568
+        },
+        {
+          "lod": 2,
+          "triangles": 248,
+          "meshBytes": 29264,
+          "bytes": 256080
+        }
+      ]
+    },
+    {
+      "id": "quay-side-workshop",
+      "x": -128,
+      "z": 15.25,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "R2a · Timber landing and storage yards",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2362,
+          "meshBytes": 283028,
+          "bytes": 512456
+        },
+        {
+          "lod": 1,
+          "triangles": 812,
+          "meshBytes": 99848,
+          "bytes": 326704
+        },
+        {
+          "lod": 2,
+          "triangles": 324,
+          "meshBytes": 39352,
+          "bytes": 266192
+        }
+      ]
+    },
+    {
+      "id": "west-river-dwelling",
+      "x": -86.4,
+      "z": 36,
+      "category": "riverside-shop-modules",
+      "family": "rural-houses",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2466,
+          "meshBytes": 303140,
+          "bytes": 532600
+        },
+        {
+          "lod": 1,
+          "triangles": 776,
+          "meshBytes": 95600,
+          "bytes": 322484
+        },
+        {
+          "lod": 2,
+          "triangles": 264,
+          "meshBytes": 32272,
+          "bytes": 259116
+        }
+      ]
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "x": -72.5,
+      "z": 31.5,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "x": -95,
+      "z": -26.55,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "working-bank-storehouse",
+      "x": 280,
+      "z": -15.9,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "working-waterfront",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "working-bank-shop",
+      "x": 303.4,
+      "z": -15.85,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "working-waterfront",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "eastern-bank-shop",
+      "x": 360,
+      "z": -18,
+      "category": "riverside-shop-modules",
+      "family": "riverside-shop-modules",
+      "cell": "working-waterfront",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "orchard-shed",
+      "x": -235,
+      "z": 47.8,
+      "category": "rural-houses",
+      "family": "rural-houses",
+      "cell": "R1 · Opening fields and orchard",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2563,
+          "meshBytes": 304003,
+          "bytes": 533206
+        },
+        {
+          "lod": 1,
+          "triangles": 712,
+          "meshBytes": 85360,
+          "bytes": 312222
+        },
+        {
+          "lod": 2,
+          "triangles": 266,
+          "meshBytes": 31683,
+          "bytes": 258528
+        }
+      ]
+    },
+    {
+      "id": "far-rural-cottage",
+      "x": -219,
+      "z": -43.5,
+      "category": "rural-houses",
+      "family": "rural-houses",
+      "cell": "R1 · Opening fields and orchard",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2563,
+          "meshBytes": 304003,
+          "bytes": 533206
+        },
+        {
+          "lod": 1,
+          "triangles": 712,
+          "meshBytes": 85360,
+          "bytes": 312222
+        },
+        {
+          "lod": 2,
+          "triangles": 266,
+          "meshBytes": 31683,
+          "bytes": 258528
+        }
+      ]
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "x": -190.3,
+      "z": 45,
+      "category": "rural-houses",
+      "family": "rural-houses",
+      "cell": "R1 · Village and theater clearing",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2780,
+          "meshBytes": 321488,
+          "bytes": 550956
+        },
+        {
+          "lod": 1,
+          "triangles": 752,
+          "meshBytes": 88736,
+          "bytes": 315612
+        },
+        {
+          "lod": 2,
+          "triangles": 284,
+          "meshBytes": 33512,
+          "bytes": 260388
+        }
+      ]
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "x": -179.4,
+      "z": 46.7,
+      "category": "rural-houses",
+      "family": "rural-houses",
+      "cell": "R1 · Village and theater clearing",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2563,
+          "meshBytes": 304003,
+          "bytes": 533206
+        },
+        {
+          "lod": 1,
+          "triangles": 712,
+          "meshBytes": 85360,
+          "bytes": 312222
+        },
+        {
+          "lod": 2,
+          "triangles": 266,
+          "meshBytes": 31683,
+          "bytes": 258528
+        }
+      ]
+    },
+    {
+      "id": "rural-river-shelter",
+      "x": -158.1,
+      "z": 17.25,
+      "category": "rural-houses",
+      "family": "rural-houses",
+      "cell": "R1 · Village and theater clearing",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2563,
+          "meshBytes": 304003,
+          "bytes": 533206
+        },
+        {
+          "lod": 1,
+          "triangles": 712,
+          "meshBytes": 85360,
+          "bytes": 312222
+        },
+        {
+          "lod": 2,
+          "triangles": 266,
+          "meshBytes": 31683,
+          "bytes": 258528
+        }
+      ]
+    },
+    {
+      "id": "city-shop-123",
+      "x": 123,
+      "z": -33,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-gate-approach",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-128",
+      "x": 128,
+      "z": -17.7,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-153",
+      "x": 153,
+      "z": -34.5,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2502,
+          "meshBytes": 297084,
+          "bytes": 526488
+        },
+        {
+          "lod": 1,
+          "triangles": 956,
+          "meshBytes": 116840,
+          "bytes": 343672
+        },
+        {
+          "lod": 2,
+          "triangles": 360,
+          "meshBytes": 43600,
+          "bytes": 270392
+        }
+      ]
+    },
+    {
+      "id": "city-shop-155",
+      "x": 155,
+      "z": -17.8,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 3134,
+          "meshBytes": 367788,
+          "bytes": 598000
+        },
+        {
+          "lod": 1,
+          "triangles": 1148,
+          "meshBytes": 139496,
+          "bytes": 366380
+        },
+        {
+          "lod": 2,
+          "triangles": 432,
+          "meshBytes": 52096,
+          "bytes": 278968
+        }
+      ]
+    },
+    {
+      "id": "city-shop-174",
+      "x": 174,
+      "z": -17.3,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 3092,
+          "meshBytes": 361824,
+          "bytes": 592008
+        },
+        {
+          "lod": 1,
+          "triangles": 1124,
+          "meshBytes": 136664,
+          "bytes": 363548
+        },
+        {
+          "lod": 2,
+          "triangles": 408,
+          "meshBytes": 49264,
+          "bytes": 276136
+        }
+      ]
+    },
+    {
+      "id": "city-shop-182",
+      "x": 182,
+      "z": -33.9,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2752,
+          "meshBytes": 328040,
+          "bytes": 557484
+        },
+        {
+          "lod": 1,
+          "triangles": 980,
+          "meshBytes": 119672,
+          "bytes": 346528
+        },
+        {
+          "lod": 2,
+          "triangles": 384,
+          "meshBytes": 46432,
+          "bytes": 273272
+        }
+      ]
+    },
+    {
+      "id": "city-shop-189",
+      "x": 189,
+      "z": -17.7,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 3304,
+          "meshBytes": 387848,
+          "bytes": 618020
+        },
+        {
+          "lod": 1,
+          "triangles": 1216,
+          "meshBytes": 146624,
+          "bytes": 373488
+        },
+        {
+          "lod": 2,
+          "triangles": 500,
+          "meshBytes": 59224,
+          "bytes": 286076
+        }
+      ]
+    },
+    {
+      "id": "city-shop-198",
+      "x": 198,
+      "z": -33.2,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-206",
+      "x": 206,
+      "z": -17.5,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-215",
+      "x": 215,
+      "z": -33.5,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-220",
+      "x": 220,
+      "z": -17.7,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-242",
+      "x": 242,
+      "z": -33.25,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-247",
+      "x": 247,
+      "z": -17.6,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-255",
+      "x": 255,
+      "z": -34.4,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-262",
+      "x": 262,
+      "z": -17.8,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-shop-266",
+      "x": 266,
+      "z": -34,
+      "category": "commercial-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 2988,
+          "meshBytes": 351987,
+          "bytes": 581955
+        },
+        {
+          "lod": 1,
+          "triangles": 1081,
+          "meshBytes": 131412,
+          "bytes": 358278
+        },
+        {
+          "lod": 2,
+          "triangles": 413,
+          "meshBytes": 49676,
+          "bytes": 276524
+        }
+      ]
+    },
+    {
+      "id": "city-inn-proxy",
+      "x": 166,
+      "z": -33.6,
+      "category": "inns-and-restaurants",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1.5,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 4482,
+          "meshBytes": 527980,
+          "bytes": 762976
+        },
+        {
+          "lod": 1,
+          "triangles": 1621,
+          "meshBytes": 197118,
+          "bytes": 427461
+        },
+        {
+          "lod": 2,
+          "triangles": 619,
+          "meshBytes": 74514,
+          "bytes": 304830
+        }
+      ]
+    },
+    {
+      "id": "west-inn-front",
+      "x": -101,
+      "z": 32.8,
+      "category": "inns-and-restaurants",
+      "family": "riverside-shop-modules",
+      "cell": "R2a · Fenced river lane and shop fronts",
+      "weight": 1.5,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 4482,
+          "meshBytes": 527980,
+          "bytes": 762976
+        },
+        {
+          "lod": 1,
+          "triangles": 1621,
+          "meshBytes": 197118,
+          "bytes": 427461
+        },
+        {
+          "lod": 2,
+          "triangles": 619,
+          "meshBytes": 74514,
+          "bytes": 304830
+        }
+      ]
+    },
+    {
+      "id": "city-residential-courtyard",
+      "x": 243,
+      "z": -46,
+      "category": "courtyard-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-east-street",
+      "weight": 1.75,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 5229,
+          "meshBytes": 615976,
+          "bytes": 853487
+        },
+        {
+          "lod": 1,
+          "triangles": 1892,
+          "meshBytes": 229970,
+          "bytes": 462052
+        },
+        {
+          "lod": 2,
+          "triangles": 722,
+          "meshBytes": 86932,
+          "bytes": 318983
+        }
+      ]
+    },
+    {
+      "id": "city-domed-pavilion",
+      "x": 193,
+      "z": -46,
+      "category": "courtyard-buildings",
+      "family": "riverside-shop-modules",
+      "cell": "city-market",
+      "weight": 1.75,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 5229,
+          "meshBytes": 615976,
+          "bytes": 853487
+        },
+        {
+          "lod": 1,
+          "triangles": 1892,
+          "meshBytes": 229970,
+          "bytes": 462052
+        },
+        {
+          "lod": 2,
+          "triangles": 722,
+          "meshBytes": 86932,
+          "bytes": 318983
+        }
+      ]
+    }
+  ]
+}
