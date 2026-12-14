@@ -1,0 +1,62 @@
+[
+  {
+    "channel": "chrome",
+    "mode": "auto",
+    "delayMs": 150,
+    "requests": 18,
+    "oldDocumentAfterNavigationRequest": 4,
+    "newDocumentRequests": 0,
+    "stopped": {
+      "keys": 0,
+      "images": 0,
+      "refs": 0,
+      "bytes": 0,
+      "batches": 0
+    }
+  },
+  {
+    "channel": "chrome",
+    "mode": "lod0",
+    "delayMs": 150,
+    "requests": 35,
+    "oldDocumentAfterNavigationRequest": 5,
+    "newDocumentRequests": 0,
+    "stopped": {
+      "keys": 0,
+      "images": 0,
+      "refs": 0,
+      "bytes": 0,
+      "batches": 0
+    }
+  },
+  {
+    "channel": "msedge",
+    "mode": "auto",
+    "delayMs": 150,
+    "requests": 18,
+    "oldDocumentAfterNavigationRequest": 5,
+    "newDocumentRequests": 0,
+    "stopped": {
+      "keys": 0,
+      "images": 0,
+      "refs": 0,
+      "bytes": 0,
+      "batches": 0
+    }
+  },
+  {
+    "channel": "msedge",
+    "mode": "lod0",
+    "delayMs": 150,
+    "requests": 32,
+    "oldDocumentAfterNavigationRequest": 3,
+    "newDocumentRequests": 0,
+    "stopped": {
+      "keys": 0,
+      "images": 0,
+      "refs": 0,
+      "bytes": 0,
+      "batches": 0
+    }
+  }
+]

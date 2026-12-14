@@ -1,0 +1,2015 @@
+{
+  "study": "views",
+  "mode": "auto",
+  "display": "headed",
+  "version": "159.0.8154.58",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "devices": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "Microsoft",
+      "driverVersion": "10.0.26100.10248"
+    }
+  ],
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "os": "10.0.26300",
+  "startedUTC": "2026-12-14T01:14:43.412Z",
+  "tests": [
+    {
+      "name": "C2",
+      "quality": "review",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            133,
+            197002
+          ],
+          "cell": [
+            23,
+            1716
+          ],
+          "ordinary": [
+            3,
+            2694
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            85,
+            112886
+          ],
+          "cell": [
+            7,
+            892
+          ],
+          "ordinary": [
+            1,
+            232
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.6000000000001,
+        "samples": 88,
+        "gpuSamples": 88,
+        "gpuMedianMs": 11.89776,
+        "gpuP95Ms": 12.697656,
+        "gpuP99Ms": 13.20901,
+        "cpuSubmitMedianMs": 1.100000023841858,
+        "drawCallMedian": 218,
+        "triangleMedian": 309888,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.700000000000045,
+          "p95Ms": 16.700000000000273,
+          "p99Ms": 16.800000000000182,
+          "maxMs": 16.800000000000182,
+          "samples": 88
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.700000000000045,
+          "p95Ms": 16.700000000000273,
+          "p99Ms": 16.800000000000182,
+          "maxMs": 16.800000000000182,
+          "samples": 88
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.100000023841858,
+          "p95Ms": 2.0999999940395355,
+          "p99Ms": 3.600000023841858,
+          "maxMs": 3.600000023841858,
+          "samples": 89
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 133,
+        "reflectionDrawsMedian": 85,
+        "mainTrianglesMedian": 197002,
+        "reflectionTrianglesMedian": 112886,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 20,
+        "inCells": 20,
+        "batches": 8,
+        "cellBatches": 8,
+        "instances": 0,
+        "triangles": 5508,
+        "started": 0,
+        "busy": 0,
+        "peak": 0,
+        "pending": 0,
+        "hits": 0,
+        "rebuilds": {
+          "count": 5,
+          "lastCallbackMs": 0.30000001192092896,
+          "lastMs": 0.30000001192092896,
+          "maxMs": 0.5999999940395355
+        },
+        "uniqueTextures": 0,
+        "uniqueImages": 0,
+        "refs": 0,
+        "sourceBytes": 0,
+        "mergedBytes": 160404,
+        "instanceBytes": 0,
+        "recentBytes": 0,
+        "mipBytes": 0,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 129,
+          "textures": 14
+        },
+        "levels": {
+          "3": 20,
+          "proxy": 14
+        }
+      }
+    },
+    {
+      "name": "riverside",
+      "quality": "review",
+      "pose": {
+        "position": [
+          -143,
+          2.86,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            137,
+            172907
+          ],
+          "cell": [
+            30,
+            7452
+          ],
+          "ordinary": [
+            12,
+            7382
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            118,
+            111811
+          ],
+          "cell": [
+            31,
+            7454
+          ],
+          "ordinary": [
+            14,
+            9554
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.6000000000004,
+        "samples": 88,
+        "gpuSamples": 88,
+        "gpuMedianMs": 7.085781,
+        "gpuP95Ms": 8.231093,
+        "gpuP99Ms": 8.499843,
+        "cpuSubmitMedianMs": 1.800000011920929,
+        "drawCallMedian": 255,
+        "triangleMedian": 284718,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "maxMs": 16.90000000000009,
+          "samples": 88
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.90000000000009,
+          "maxMs": 16.90000000000009,
+          "samples": 88
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.800000011920929,
+          "p95Ms": 3.800000011920929,
+          "p99Ms": 5.0999999940395355,
+          "maxMs": 5.0999999940395355,
+          "samples": 89
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 137,
+        "reflectionDrawsMedian": 118,
+        "mainTrianglesMedian": 172907,
+        "reflectionTrianglesMedian": 111811,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 12,
+        "inCells": 12,
+        "batches": 18,
+        "cellBatches": 18,
+        "instances": 0,
+        "triangles": 10262,
+        "started": 7,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 0,
+        "rebuilds": {
+          "count": 11,
+          "lastCallbackMs": 0.20000001788139343,
+          "lastMs": 0.20000001788139343,
+          "maxMs": 1.100000023841858
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 7,
+        "sourceBytes": 1563364,
+        "mergedBytes": 1059608,
+        "instanceBytes": 0,
+        "recentBytes": 29388,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 165,
+          "textures": 20
+        },
+        "levels": {
+          "0": 3,
+          "1": 1,
+          "2": 2,
+          "3": 6,
+          "proxy": 22
+        }
+      }
+    },
+    {
+      "name": "gate",
+      "quality": "review",
+      "pose": {
+        "position": [
+          85,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            96,
+            85684
+          ],
+          "cell": [
+            44,
+            2254
+          ],
+          "ordinary": [
+            13,
+            6280
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            64,
+            32846
+          ],
+          "cell": [
+            30,
+            1646
+          ],
+          "ordinary": [
+            11,
+            3520
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1450.0999999999995,
+        "samples": 87,
+        "gpuSamples": 87,
+        "gpuMedianMs": 8.027291,
+        "gpuP95Ms": 8.960937,
+        "gpuP99Ms": 9.487968,
+        "cpuSubmitMedianMs": 1.9000000059604645,
+        "drawCallMedian": 160,
+        "triangleMedian": 118530,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 87
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 87
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.9000000059604645,
+          "p95Ms": 3.5,
+          "p99Ms": 4.4000000059604645,
+          "maxMs": 4.4000000059604645,
+          "samples": 88
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 96,
+        "reflectionDrawsMedian": 64,
+        "mainTrianglesMedian": 85684,
+        "reflectionTrianglesMedian": 32846,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 23,
+        "inCells": 23,
+        "batches": 15,
+        "cellBatches": 15,
+        "instances": 0,
+        "triangles": 7372,
+        "started": 10,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 0,
+        "rebuilds": {
+          "count": 18,
+          "lastCallbackMs": 0.09999999403953552,
+          "lastMs": 0.09999999403953552,
+          "maxMs": 1.100000023841858
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 10,
+        "sourceBytes": 1781612,
+        "mergedBytes": 191280,
+        "instanceBytes": 0,
+        "recentBytes": 283776,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 209,
+          "textures": 20
+        },
+        "levels": {
+          "2": 2,
+          "3": 21,
+          "proxy": 11
+        }
+      }
+    },
+    {
+      "name": "street",
+      "quality": "review",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            78,
+            49168
+          ],
+          "cell": [
+            34,
+            5574
+          ],
+          "ordinary": [
+            17,
+            18920
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            56,
+            26700
+          ],
+          "cell": [
+            31,
+            1440
+          ],
+          "ordinary": [
+            16,
+            18240
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1450.0999999999995,
+        "samples": 87,
+        "gpuSamples": 87,
+        "gpuMedianMs": 10.828125,
+        "gpuP95Ms": 11.160572,
+        "gpuP99Ms": 12.059791,
+        "cpuSubmitMedianMs": 1.800000011920929,
+        "drawCallMedian": 134,
+        "triangleMedian": 75868,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.899999999999636,
+          "maxMs": 16.899999999999636,
+          "samples": 87
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.699999999999818,
+          "p95Ms": 16.800000000000182,
+          "p99Ms": 16.899999999999636,
+          "maxMs": 16.899999999999636,
+          "samples": 87
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.800000011920929,
+          "p95Ms": 2.9000000059604645,
+          "p99Ms": 4.4000000059604645,
+          "maxMs": 4.4000000059604645,
+          "samples": 88
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 78,
+        "reflectionDrawsMedian": 56,
+        "mainTrianglesMedian": 49168,
+        "reflectionTrianglesMedian": 26700,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 21,
+        "cellBatches": 21,
+        "instances": 0,
+        "triangles": 19888,
+        "started": 22,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 1,
+        "rebuilds": {
+          "count": 24,
+          "lastCallbackMs": 1.0999999940395355,
+          "lastMs": 1.0999999940395355,
+          "maxMs": 1.100000023841858
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 22,
+        "sourceBytes": 4255156,
+        "mergedBytes": 1711252,
+        "instanceBytes": 0,
+        "recentBytes": 1550784,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 238,
+          "textures": 20
+        },
+        "levels": {
+          "0": 3,
+          "1": 4,
+          "2": 2,
+          "3": 13,
+          "proxy": 12
+        }
+      }
+    },
+    {
+      "name": "reverse",
+      "quality": "review",
+      "pose": {
+        "position": [
+          189,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            132,
+            185403
+          ],
+          "cell": [
+            32,
+            2176
+          ],
+          "ordinary": [
+            12,
+            18586
+          ],
+          "instanced": [
+            1,
+            480
+          ]
+        },
+        "reflection": {
+          "total": [
+            135,
+            131165
+          ],
+          "cell": [
+            33,
+            2248
+          ],
+          "ordinary": [
+            14,
+            23118
+          ],
+          "instanced": [
+            1,
+            480
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1450.1000000000004,
+        "samples": 87,
+        "gpuSamples": 87,
+        "gpuMedianMs": 12.171197,
+        "gpuP95Ms": 12.665052,
+        "gpuP99Ms": 13.4,
+        "cpuSubmitMedianMs": 2.0999999940395355,
+        "drawCallMedian": 267,
+        "triangleMedian": 316568,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.899999999999636,
+          "maxMs": 16.899999999999636,
+          "samples": 87
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.899999999999636,
+          "maxMs": 16.899999999999636,
+          "samples": 87
+        },
+        "cpuSubmit": {
+          "p50Ms": 2.0999999940395355,
+          "p95Ms": 3.199999988079071,
+          "p99Ms": 4.800000011920929,
+          "maxMs": 4.800000011920929,
+          "samples": 88
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 132,
+        "reflectionDrawsMedian": 135,
+        "mainTrianglesMedian": 185403,
+        "reflectionTrianglesMedian": 131165,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 23,
+        "cellBatches": 23,
+        "instances": 40,
+        "triangles": 28404,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 2,
+        "rebuilds": {
+          "count": 31,
+          "lastCallbackMs": 1,
+          "lastMs": 1,
+          "maxMs": 1.5
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 2736584,
+        "instanceBytes": 3040,
+        "recentBytes": 656040,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 244,
+          "textures": 20
+        },
+        "levels": {
+          "0": 6,
+          "1": 3,
+          "2": 2,
+          "3": 11,
+          "proxy": 12
+        }
+      }
+    },
+    {
+      "name": "side",
+      "quality": "review",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -40
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1920,
+        1079
+      ],
+      "water": "b",
+      "audit": {
+        "main": {
+          "total": [
+            77,
+            43460
+          ],
+          "cell": [
+            33,
+            5572
+          ],
+          "ordinary": [
+            17,
+            16910
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            54,
+            24686
+          ],
+          "cell": [
+            29,
+            1436
+          ],
+          "ordinary": [
+            16,
+            16230
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1450,
+        "samples": 87,
+        "gpuSamples": 87,
+        "gpuMedianMs": 7.879062,
+        "gpuP95Ms": 8.195729,
+        "gpuP99Ms": 8.269739,
+        "cpuSubmitMedianMs": 2,
+        "drawCallMedian": 131,
+        "triangleMedian": 68146,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.80000000000109,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 87
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.80000000000109,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 87
+        },
+        "cpuSubmit": {
+          "p50Ms": 2,
+          "p95Ms": 2.800000011920929,
+          "p99Ms": 3.4000000059604645,
+          "maxMs": 3.4000000059604645,
+          "samples": 88
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 77,
+        "reflectionDrawsMedian": 54,
+        "mainTrianglesMedian": 43460,
+        "reflectionTrianglesMedian": 24686,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 21,
+        "cellBatches": 21,
+        "instances": 0,
+        "triangles": 17878,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 10,
+        "rebuilds": {
+          "count": 34,
+          "lastCallbackMs": 0.6000000238418579,
+          "lastMs": 0.6000000238418579,
+          "maxMs": 1.5
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 1464552,
+        "instanceBytes": 0,
+        "recentBytes": 766016,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 250,
+          "textures": 20
+        },
+        "levels": {
+          "0": 2,
+          "1": 5,
+          "2": 2,
+          "3": 13,
+          "proxy": 12
+        }
+      }
+    },
+    {
+      "name": "C2",
+      "quality": "low",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            133,
+            190014
+          ],
+          "cell": [
+            23,
+            1716
+          ],
+          "ordinary": [
+            3,
+            2694
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.5,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 8.873437,
+        "gpuP95Ms": 10.756354,
+        "gpuP99Ms": 13.808281,
+        "cpuSubmitMedianMs": 2.300000011920929,
+        "drawCallMedian": 133,
+        "triangleMedian": 190014,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.29999999999927,
+          "p95Ms": 33.600000000000364,
+          "p99Ms": 33.70000000000073,
+          "maxMs": 33.70000000000073,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.899999999999636,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 88
+        },
+        "cpuSubmit": {
+          "p50Ms": 2.300000011920929,
+          "p95Ms": 3.2999999821186066,
+          "p99Ms": 3.800000011920929,
+          "maxMs": 3.800000011920929,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 43,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 133,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 190014,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 44,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 20,
+        "inCells": 20,
+        "batches": 8,
+        "cellBatches": 8,
+        "instances": 0,
+        "triangles": 5508,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 10,
+        "rebuilds": {
+          "count": 41,
+          "lastCallbackMs": 0.5999999940395355,
+          "lastMs": 0.5,
+          "maxMs": 1.5
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 160404,
+        "instanceBytes": 0,
+        "recentBytes": 94668,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 244,
+          "textures": 19
+        },
+        "levels": {
+          "3": 20,
+          "proxy": 14
+        }
+      }
+    },
+    {
+      "name": "riverside",
+      "quality": "low",
+      "pose": {
+        "position": [
+          -143,
+          2.86,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            137,
+            171983
+          ],
+          "cell": [
+            30,
+            7452
+          ],
+          "ordinary": [
+            12,
+            7382
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.6000000000004,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 7.674843,
+        "gpuP95Ms": 7.846145,
+        "gpuP99Ms": 7.998802,
+        "cpuSubmitMedianMs": 0.7000000178813934,
+        "drawCallMedian": 137,
+        "triangleMedian": 171983,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.30000000000109,
+          "p95Ms": 33.400000000001455,
+          "p99Ms": 33.5,
+          "maxMs": 33.5,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.80000000000109,
+          "maxMs": 16.80000000000109,
+          "samples": 88
+        },
+        "cpuSubmit": {
+          "p50Ms": 0.7000000178813934,
+          "p95Ms": 1.9000000059604645,
+          "p99Ms": 2.2999999821186066,
+          "maxMs": 2.2999999821186066,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 44,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 137,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 171983,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 44,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 12,
+        "inCells": 12,
+        "batches": 18,
+        "cellBatches": 18,
+        "instances": 0,
+        "triangles": 10262,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 16,
+        "rebuilds": {
+          "count": 47,
+          "lastCallbackMs": 0.20000001788139343,
+          "lastMs": 0.20000001788139343,
+          "maxMs": 1.5
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 1059608,
+        "instanceBytes": 0,
+        "recentBytes": 80904,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 248,
+          "textures": 19
+        },
+        "levels": {
+          "0": 3,
+          "1": 1,
+          "2": 2,
+          "3": 6,
+          "proxy": 22
+        }
+      }
+    },
+    {
+      "name": "gate",
+      "quality": "low",
+      "pose": {
+        "position": [
+          85,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            96,
+            78292
+          ],
+          "cell": [
+            44,
+            2254
+          ],
+          "ordinary": [
+            13,
+            6280
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.7999999999993,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 7.05427,
+        "gpuP95Ms": 7.563385,
+        "gpuP99Ms": 7.570468,
+        "cpuSubmitMedianMs": 1.7000000178813934,
+        "drawCallMedian": 96,
+        "triangleMedian": 78292,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.30000000000109,
+          "p95Ms": 33.5,
+          "p99Ms": 33.70000000000073,
+          "maxMs": 33.70000000000073,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999891,
+          "p95Ms": 16.899999999999636,
+          "p99Ms": 17.100000000000364,
+          "maxMs": 17.100000000000364,
+          "samples": 88
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.7000000178813934,
+          "p95Ms": 2.4000000059604645,
+          "p99Ms": 2.7999999821186066,
+          "maxMs": 2.7999999821186066,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 42,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 96,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 78292,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 44,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 23,
+        "inCells": 23,
+        "batches": 15,
+        "cellBatches": 15,
+        "instances": 0,
+        "triangles": 7372,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 18,
+        "rebuilds": {
+          "count": 54,
+          "lastCallbackMs": 0.30000001192092896,
+          "lastMs": 0.30000001192092896,
+          "maxMs": 1.5
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 191280,
+        "instanceBytes": 0,
+        "recentBytes": 283776,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 244,
+          "textures": 19
+        },
+        "levels": {
+          "2": 2,
+          "3": 21,
+          "proxy": 11
+        }
+      }
+    },
+    {
+      "name": "street",
+      "quality": "low",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            78,
+            43624
+          ],
+          "cell": [
+            34,
+            5574
+          ],
+          "ordinary": [
+            17,
+            18920
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.7000000000007,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 12.114062,
+        "gpuP95Ms": 12.913593,
+        "gpuP99Ms": 12.954531,
+        "cpuSubmitMedianMs": 0.800000011920929,
+        "drawCallMedian": 78,
+        "triangleMedian": 43624,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.30000000000291,
+          "p95Ms": 33.5,
+          "p99Ms": 33.5,
+          "maxMs": 33.5,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999709,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 17,
+          "maxMs": 17,
+          "samples": 89
+        },
+        "cpuSubmit": {
+          "p50Ms": 0.800000011920929,
+          "p95Ms": 1.5999999940395355,
+          "p99Ms": 2.300000011920929,
+          "maxMs": 2.300000011920929,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 43,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 78,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 43624,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 45,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 21,
+        "cellBatches": 21,
+        "instances": 0,
+        "triangles": 19888,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 27,
+        "rebuilds": {
+          "count": 58,
+          "lastCallbackMs": 2.9000000059604645,
+          "lastMs": 2.9000000059604645,
+          "maxMs": 2.9000000059604645
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 1711252,
+        "instanceBytes": 0,
+        "recentBytes": 67224,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 250,
+          "textures": 19
+        },
+        "levels": {
+          "0": 3,
+          "1": 4,
+          "2": 2,
+          "3": 13,
+          "proxy": 12
+        }
+      }
+    },
+    {
+      "name": "reverse",
+      "quality": "low",
+      "pose": {
+        "position": [
+          189,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            132,
+            179859
+          ],
+          "cell": [
+            32,
+            2176
+          ],
+          "ordinary": [
+            12,
+            18586
+          ],
+          "instanced": [
+            1,
+            480
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.6000000000022,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 12.932916,
+        "gpuP95Ms": 14.303802,
+        "gpuP99Ms": 15.101041,
+        "cpuSubmitMedianMs": 1.699999988079071,
+        "drawCallMedian": 132,
+        "triangleMedian": 179859,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.29999999999927,
+          "p95Ms": 33.599999999998545,
+          "p99Ms": 33.60000000000218,
+          "maxMs": 33.60000000000218,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999709,
+          "p95Ms": 16.80000000000291,
+          "p99Ms": 16.900000000001455,
+          "maxMs": 16.900000000001455,
+          "samples": 89
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.699999988079071,
+          "p95Ms": 3,
+          "p99Ms": 3.600000023841858,
+          "maxMs": 3.600000023841858,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 43,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 132,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 179859,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 45,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 23,
+        "cellBatches": 23,
+        "instances": 40,
+        "triangles": 28404,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 37,
+        "rebuilds": {
+          "count": 61,
+          "lastCallbackMs": 0.699999988079071,
+          "lastMs": 0.699999988079071,
+          "maxMs": 2.9000000059604645
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 2736584,
+        "instanceBytes": 3040,
+        "recentBytes": 94668,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 249,
+          "textures": 19
+        },
+        "levels": {
+          "0": 6,
+          "1": 3,
+          "2": 2,
+          "3": 11,
+          "proxy": 12
+        }
+      }
+    },
+    {
+      "name": "side",
+      "quality": "low",
+      "pose": {
+        "position": [
+          151,
+          2.86,
+          -40
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fov": 50,
+      "res": [
+        1383,
+        777
+      ],
+      "water": "a",
+      "audit": {
+        "main": {
+          "total": [
+            77,
+            37916
+          ],
+          "cell": [
+            33,
+            5572
+          ],
+          "ordinary": [
+            17,
+            16910
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "cell": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ],
+          "instanced": [
+            0,
+            0
+          ]
+        }
+      },
+      "timing": {
+        "durationMs": 1466.7999999999993,
+        "samples": 44,
+        "gpuSamples": 44,
+        "gpuMedianMs": 7.567291,
+        "gpuP95Ms": 8.02427,
+        "gpuP99Ms": 8.03526,
+        "cpuSubmitMedianMs": 1.2000000178813934,
+        "drawCallMedian": 77,
+        "triangleMedian": 37916,
+        "walkingSamples": 0,
+        "submittedIntervals": {
+          "p50Ms": 33.30000000000291,
+          "p95Ms": 33.5,
+          "p99Ms": 33.599999999998545,
+          "maxMs": 33.599999999998545,
+          "samples": 44
+        },
+        "callbackIntervals": {
+          "p50Ms": 16.69999999999709,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.900000000001455,
+          "maxMs": 16.900000000001455,
+          "samples": 89
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.2000000178813934,
+          "p95Ms": 2.300000011920929,
+          "p99Ms": 2.5999999940395355,
+          "maxMs": 2.5999999940395355,
+          "samples": 45
+        },
+        "overMs": {
+          "33": 43,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 77,
+        "reflectionDrawsMedian": 0,
+        "mainTrianglesMedian": 37916,
+        "reflectionTrianglesMedian": 0,
+        "intentionalSkips": 45,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "resources": {
+        "selected": "auto",
+        "ready": 34,
+        "settled": true,
+        "activeCount": 22,
+        "inCells": 22,
+        "batches": 21,
+        "cellBatches": 21,
+        "instances": 0,
+        "triangles": 17878,
+        "started": 33,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 45,
+        "rebuilds": {
+          "count": 64,
+          "lastCallbackMs": 0.19999998807907104,
+          "lastMs": 0.19999998807907104,
+          "maxMs": 2.9000000059604645
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 33,
+        "sourceBytes": 6570776,
+        "mergedBytes": 1464552,
+        "instanceBytes": 0,
+        "recentBytes": 766016,
+        "mipBytes": 2097152,
+        "farBytes": 394524,
+        "allocations": {
+          "geometries": 254,
+          "textures": 19
+        },
+        "levels": {
+          "0": 2,
+          "1": 5,
+          "2": 2,
+          "3": 13,
+          "proxy": 12
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "readiness": {
+    "at": 689.7999999821186,
+    "samples": [
+      [
+        511.2999999821186,
+        17,
+        0,
+        1
+      ],
+      [
+        517,
+        21,
+        0,
+        3
+      ],
+      [
+        671.7999999821186,
+        24,
+        0,
+        4
+      ],
+      [
+        675.5,
+        25,
+        0,
+        5
+      ],
+      [
+        689.7999999821186,
+        34,
+        0,
+        8
+      ]
+    ]
+  },
+  "initial": {
+    "selected": "auto",
+    "ready": 34,
+    "settled": true,
+    "activeCount": 20,
+    "inCells": 20,
+    "batches": 8,
+    "cellBatches": 8,
+    "instances": 0,
+    "triangles": 5508,
+    "started": 0,
+    "busy": 0,
+    "peak": 0,
+    "pending": 0,
+    "hits": 0,
+    "rebuilds": {
+      "count": 5,
+      "lastCallbackMs": 0.30000001192092896,
+      "lastMs": 0.30000001192092896,
+      "maxMs": 0.5999999940395355
+    },
+    "uniqueTextures": 0,
+    "uniqueImages": 0,
+    "refs": 0,
+    "sourceBytes": 0,
+    "mergedBytes": 160404,
+    "instanceBytes": 0,
+    "recentBytes": 0,
+    "mipBytes": 0,
+    "farBytes": 394524,
+    "allocations": {
+      "geometries": 129,
+      "textures": 14
+    },
+    "levels": {
+      "3": 20,
+      "proxy": 14
+    },
+    "firstRenderMs": 360.80000001192093,
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "water": "b",
+    "visibleCells": [
+      "land-2",
+      "land-3",
+      "land-4",
+      "land-5",
+      "R1 · Village and theater clearing",
+      "R2a · Timber landing and storage yards",
+      "R2a · Fenced river lane and shop fronts",
+      "city-gate-approach",
+      "city-market"
+    ],
+    "totalCells": 20,
+    "prototype": {
+      "camera": "c2-refined",
+      "fov": 50,
+      "style": "l2",
+      "water": "b",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    }
+  },
+  "startup": {
+    "now": 769.3999999761581,
+    "files": [
+      {
+        "name": "building-far.bin",
+        "bytes": 281556,
+        "wire": 281856
+      }
+    ],
+    "body": 281556,
+    "wire": 281856,
+    "allTransfer": 6420373,
+    "builds": [
+      {
+        "at": 507.2999999821186,
+        "ms": 0.5999999940395355,
+        "count": 1
+      },
+      {
+        "at": 515.2999999821186,
+        "ms": 0.20000001788139343,
+        "count": 1
+      },
+      {
+        "at": 529.5,
+        "ms": 0.19999998807907104,
+        "count": 1
+      },
+      {
+        "at": 672.7999999821186,
+        "ms": 0.09999999403953552,
+        "count": 1
+      },
+      {
+        "at": 687.2999999821186,
+        "ms": 0.30000001192092896,
+        "count": 1
+      }
+    ],
+    "migrations": [
+      {
+        "at": 507.2999999821186,
+        "cell": "R2a · Timber landing and storage yards",
+        "ms": 0.5999999940395355,
+        "queueMs": 0,
+        "signature": "R2a · Timber landing and storage yards/auto/west-quay-store-lod3,west-storage-wing-lod3,quay-side-workshop-lod3",
+        "reuse": false
+      },
+      {
+        "at": 515.2999999821186,
+        "cell": "R2a · Fenced river lane and shop fronts",
+        "ms": 0.20000001788139343,
+        "queueMs": 8,
+        "signature": "R2a · Fenced river lane and shop fronts/auto/west-river-dwelling-lod3,bridgeward-shop-row-lod3,far-bank-outlying-shops-lod3,west-inn-front-lod3",
+        "reuse": false
+      },
+      {
+        "at": 529.5,
+        "cell": "R1 · Village and theater clearing",
+        "ms": 0.19999998807907104,
+        "queueMs": 22.200000017881393,
+        "signature": "R1 · Village and theater clearing/auto/stage-village-farmhouse-lod3,stage-village-outbuilding-lod3,rural-river-shelter-lod3",
+        "reuse": false
+      },
+      {
+        "at": 672.7999999821186,
+        "cell": "city-gate-approach",
+        "ms": 0.09999999403953552,
+        "queueMs": 165.5,
+        "signature": "city-gate-approach/auto/city-shop-123-lod3",
+        "reuse": false
+      },
+      {
+        "at": 687.2999999821186,
+        "cell": "city-market",
+        "ms": 0.30000001192092896,
+        "queueMs": 180,
+        "signature": "city-market/auto/city-shop-128-lod3,city-shop-153-lod3,city-shop-155-lod3,city-shop-174-lod3,city-shop-182-lod3,city-shop-189-lod3,city-shop-198-lod3,city-inn-proxy-lod3,city-domed-pavilion-lod3",
+        "reuse": false
+      }
+    ],
+    "far": {
+      "readyMs": 203.40000000596046,
+      "busy": false,
+      "hosts": 34,
+      "sourceBytes": 394524
+    }
+  },
+  "passed": true,
+  "finishedUTC": "2026-12-14T01:15:04.409Z"
+}

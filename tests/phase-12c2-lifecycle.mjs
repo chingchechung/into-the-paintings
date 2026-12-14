@@ -4,9 +4,13 @@ import { chromium } from 'playwright-core';
 import { serveSite } from '../scripts/serve.mjs';
 import { buildings,maps,directory } from '../src/worlds/qingming-riverside/modular-building-registry.js';
 
-const root = '.review-output/phase-12c2/refinement/verification/static';
+const args = process.argv.slice(2);
+const fixed = args[0]==='--fixed-study';
+if (fixed) args.shift();
+const study = fixed?'fixed-lod-study':'refinement';
+const root = '.review-output/phase-12c2/'+study+'/verification/static';
 const farFile = 'assets/worlds/qingming-riverside/building-far.bin';
-const output = 'docs/evidence/phase-12c2/refinement/lifecycle';
+const output = 'docs/evidence/phase-12c2/'+study+'/lifecycle';
 await mkdir(output,{recursive:true});
 const allow = new Set([...maps,...buildings.flatMap(p=>p.files)].map(f=>directory+f.file));
 const id = 'city-shop-189', other = 'city-shop-182';
@@ -170,7 +174,8 @@ async function run(channel,mount) {
         assert(Object.values(entry.stopped).every(n=>n===0));
         assert(Number.isInteger(start));
         entry.newDocument = paths.slice(start);
-        assert(!paths.slice(start).some(p=>p.includes('/ordinary/') || p===farFile));
+        assert.deepEqual(entry.newDocument.filter(p=>p.includes('/ordinary/') || p===farFile),[],
+          kind+' requested Qingming models after the Starry Night navigation request');
       } else {
         if (kind==='loading' || kind==='migration') {
           await frames(page);
@@ -226,6 +231,6 @@ async function run(channel,mount) {
     site.server.close();
   }
 }
-for (const c of process.argv.length>2 ? process.argv.slice(2) : ['chrome','msedge']) {
+for (const c of args.length ? args : ['chrome','msedge']) {
   await run(c,c==='chrome'?'/nested/worlds/':'/');
 }

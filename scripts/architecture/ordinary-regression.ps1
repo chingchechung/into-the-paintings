@@ -2,11 +2,13 @@
 param(
     [ValidatePattern('^regression(-[a-z0-9]+)*$')][string]$Run = 'regression',
     [string]$Select = '.*',
-    [switch]$Refinement
+    [switch]$Refinement,
+    [switch]$FixedStudy
 )
 $ErrorActionPreference = 'Stop'
 $base = '.review-output/phase-12c2/verification'
 if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
+if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verification' }
 $site = "$base/static"
 $output = "$base/$Run"
 $control = '.review-output/phase-12b/production/verification'

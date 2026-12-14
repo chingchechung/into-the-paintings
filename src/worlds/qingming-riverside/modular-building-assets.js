@@ -2,20 +2,26 @@ import { buildings } from './modular-building-registry.js';
 import { createResources } from './modular-building-resources.js';
 import { assemble, createStock, detail, proxyFilter } from './modular-building-batches.js';
 
+export const buildingPolicies = ['auto','lod0','lod1','lod2','lod3'];
+
 const now = ()=>performance.now();
 function record(log,event) {
   log.push(event);
   if (log.length>2048) log.splice(0,256);
 }
 
-export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources,policy}) {
+export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources,policy,initialPolicy}) {
   const controller = new AbortController(), {signal} = controller;
   const pool = resources(signal), stock = createStock(), cache = new Map(), zones = [];
   const loads = [], callbacks = [], migrations = [], errors = [];
   const rebuilds = {count:0,lastCallbackMs:0,lastMs:0,maxMs:0};
   let busy = 0, peak = 0, hits = 0, started = 0, strategy = 'auto', recent;
-  let far, farError, farReadyMs, farBusy = Boolean(policy?.loadFar);
-  if (farBusy) {
+  let selected = buildingPolicies.includes(initialPolicy) ? initialPolicy : 'auto';
+  let selectionPending = true;
+  let far, farError, farReadyMs, farBusy = false;
+  function ensureFar() {
+    if (!policy?.loadFar || farBusy || far || farError) return;
+    farBusy = true;
     const start = now();
     policy.loadFar(signal).then(result=>{
       if (signal.aborted) result.dispose();
@@ -27,6 +33,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       farBusy = false;
     });
   }
+  if (selected==='auto' || selected==='lod3') ensureFar();
   for (const id of new Set(buildings.map(p=>p.cell))) {
     const specs = buildings.filter(p=>p.cell===id);
     const {group} = reaches.flatMap(r=>r.cells).find(c=>c.id===id);
@@ -89,20 +96,36 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     rebuilds.maxMs = Math.max(ms,rebuilds.maxMs);
   }
 
+  // A fixed level owns all placements, including currently hidden cells.
+  // The handscroll still controls visibility and reflection membership.
+  function setPolicy(value) {
+    if (!buildingPolicies.includes(value)) throw Error('Unknown building policy');
+    selected = value;
+    selectionPending = true;
+    if (value==='auto' || value==='lod3') ensureFar();
+    for (const e of entries) {
+      e.mode = 'auto';
+      e.desired = e.queued = null;
+    }
+  }
+
   function update(position,forward) {
     if (signal.aborted) return;
+    selectionPending = false;
     const wanted = [];
     for (const e of entries) {
       const [x,,z] = e.spec.pivot;
       const dx = x-position.x, dz = z-position.z, previous = e.distance;
       const d = e.distance = Math.hypot(dx,dz);
-      const auto = e.mode==='auto';
+      const mode = selected==='auto' ? e.mode : selected;
+      const auto = mode==='auto';
       const jump = Math.abs(previous-d)>12;
-      let level = auto ? detail(jump ? null : e.desired,d,e.range) : e.mode==='proxy' ? null : Number(e.mode.at(-1));
+      let level = auto ? detail(jump ? null : e.desired,d,e.range) : mode==='proxy' ? null : Number(mode.at(-1));
       const silhouette = far?.entries.get(e.spec.id);
-      if (level===3 && !silhouette) level = null;
+      if (level===3 && !silhouette && !farBusy) level = null;
       if (auto && level===null && silhouette && e.group.visible) level = 3;
       const item = level===3 ? silhouette : level===null ? null : cache.get(key(e,level));
+      e.waiting = level!==null && (!item || item.status==='loading');
       if (level!==e.desired && item?.status==='ready' && level!==3) hits++;
       e.desired = level;
       e.next = level===null || item?.status==='failed' ? null : item?.status==='ready' ? item : e.active;
@@ -131,7 +154,10 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     }
     let first;
     for (const z of zones) {
-      if (!z.built && !z.entries.some(e=>e.next)) {
+      // Do not rebuild a fixed cell for each individual download. Keep the
+      // old batch and its matching proxy mask until all outcomes are known.
+      if ((selected!=='auto' && z.entries.some(e=>e.waiting)) ||
+          (!z.built && !z.entries.some(e=>e.next))) {
         // A fast move can leave a newly queued cell before its first commit.
         z.queued = null;
         continue;
@@ -151,12 +177,22 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     }
   }
 
+  // Diagnostic estimate for single placements inside a merged draw.
+  // Frustum-test prepared world-space parts, without changing submission.
+  function inView(frustum) {
+    return entries.filter(e=>e.group.visible && e.active &&
+      e.active.source.parts.some(p=>frustum.intersectsSphere(p.g.boundingSphere))).length;
+  }
+
   function state() {
     const placements = {};
+    let ready = 0, activeCount = 0, inCells = 0, cellBatches = 0;
+    const fixed = selected!=='auto', target = fixed ? Number(selected.at(-1)) : null;
     let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, instanceBytes = 0, pending = Number(farBusy);
     for (const z of zones) {
       const b = z.built;
       if (b) {
+        if (z.group.visible) cellBatches += b.batches;
         batches += b.batches;
         instances += b.instances;
         triangles += b.triangles;
@@ -168,11 +204,17 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
         const item = desired===3 ? far?.entries.get(spec.id) : desired!==null && cache.get(spec.id+'-lod'+desired);
         const status = desired===null ? 'proxy' : item?.status??'queued';
         if (status==='queued' || status==='loading' || (status==='ready' && item!==active)) pending++;
+        if (active) {
+          activeCount++;
+          if (z.group.visible) inCells++;
+        }
+        if (fixed ? active?.lod===target : status==='proxy' || (status==='ready' && item===active)) ready++;
         placements[spec.id] = {mode,status,activeLod:active?.lod??null,desiredLod:desired,
           proxyVisible:!active,visibleModels:active?1:0,reflective:!!active && b.group.children[0].layers.isEnabled(2)};
       }
     }
-    return {strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
+    const settled = !selectionPending && !pending && !busy && ready===entries.length;
+    return {selected,ready,settled,activeCount,inCells,cellBatches,strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
       far:{readyMs:farReadyMs,busy:farBusy,error:farError,hosts:far?.entries.size??0,sourceBytes:far?.sourceBytes??0},
       cache:{...stock.state(),...pool.state(),keys:[...cache.keys()],mergedBytes,instanceBytes,
         recentBytes:recent ? recent.mergedBytes+recent.instanceBytes : 0}};
@@ -195,8 +237,9 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     for (const item of cache.values()) item.release?.();
     cache.clear();
   });
-  return {update,state,report:()=>({...state(),loads,callbacks,migrations}),
+  return {update,state,inView,setPolicy,report:()=>({...state(),loads,callbacks,migrations}),
     setMode(id,mode) {
+      if (selected!=='auto') throw Error('Individual detail requires the Automatic policy');
       const e = entries.find(row=>row.spec.id===id);
       if (!e || !['auto','proxy','lod0','lod1','lod2','lod3'].includes(mode)) throw Error('Unknown building or level');
       e.mode = mode;
