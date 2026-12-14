@@ -1,10 +1,12 @@
 # Run from the repository root. Use a new -Run for every attempt.
 param(
     [ValidatePattern('^regression(-[a-z0-9]+)*$')][string]$Run = 'regression',
-    [string]$Select = '.*'
+    [string]$Select = '.*',
+    [switch]$Refinement
 )
 $ErrorActionPreference = 'Stop'
 $base = '.review-output/phase-12c2/verification'
+if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
 $site = "$base/static"
 $output = "$base/$Run"
 $control = '.review-output/phase-12b/production/verification'

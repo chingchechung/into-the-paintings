@@ -12,6 +12,7 @@ const mediaTypes = {
   '.webp': 'image/webp',
   '.png': 'image/png',
   '.glb': 'model/gltf-binary',
+  '.bin': 'application/octet-stream',
 };
 
 const builtSite = fileURLToPath(new URL('../dist/', import.meta.url));

@@ -408,6 +408,7 @@ async function requestsFor({ page, requests }, url, expected) {
   const blobRequests = requestPaths.filter(({ protocol }) => protocol === 'blob:').length;
   assert(paths.includes('/assignments/manifest.json'));
   const starOnly = paths.filter((path) => path !== '/src/world/walking.js'
+    && path !== '/assets/worlds/qingming-riverside/building-far.bin'
     && !bridgeAsset.test(path) && !isLandmarkFile(path)
     && /^\/(assets\/|src\/(?:world\/|sky\/|architecture\.js$|scene\.js$|environment-audio\.js$|viewpoints\.js$|starry-night\.js$))/.test(path));
   const qingmingOnly = paths.filter((path) => path.includes('/qingming-riverside/'));

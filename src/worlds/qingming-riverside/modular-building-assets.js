@@ -8,22 +8,35 @@ function record(log,event) {
   if (log.length>2048) log.splice(0,256);
 }
 
-export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources}) {
+export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources,policy}) {
   const controller = new AbortController(), {signal} = controller;
   const pool = resources(signal), stock = createStock(), cache = new Map(), zones = [];
   const loads = [], callbacks = [], migrations = [], errors = [];
   const rebuilds = {count:0,lastCallbackMs:0,lastMs:0,maxMs:0};
   let busy = 0, peak = 0, hits = 0, started = 0, strategy = 'auto', recent;
+  let far, farError, farReadyMs, farBusy = Boolean(policy?.loadFar);
+  if (farBusy) {
+    const start = now();
+    policy.loadFar(signal).then(result=>{
+      if (signal.aborted) result.dispose();
+      else far = result;
+    }).catch(error=>{
+      if (!signal.aborted) farError = error.message;
+    }).finally(()=>{
+      farReadyMs = now()-start;
+      farBusy = false;
+    });
+  }
   for (const id of new Set(buildings.map(p=>p.cell))) {
     const specs = buildings.filter(p=>p.cell===id);
     const {group} = reaches.flatMap(r=>r.cells).find(c=>c.id===id);
-    zones.push({id,filter:proxyFilter(group,specs),built:null,queued:null,signature:'',
-      entries:specs.map(spec=>({spec,mode:'auto',desired:null,active:null,next:null}))});
+    zones.push({id,group,filter:proxyFilter(group,specs),built:null,queued:null,signature:'',
+      entries:specs.map(spec=>({spec,group,range:policy?.bands(spec),mode:'auto',desired:null,active:null,next:null}))});
   }
   const entries = zones.flatMap(z=>z.entries);
   const key = (e,lod)=>e.spec.id+'-lod'+lod;
-  async function request(e) {
-    const lod = e.desired, id = key(e,lod), start = now();
+  async function request({e,lod,prefetch,since}) {
+    const id = key(e,lod), start = now(), requestDistance = e.distance;
     const item = {id,lod,status:'loading'};
     cache.set(id,item);
     started++;
@@ -36,7 +49,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       item.source = stock.prepare(job.scene,e.spec);
       item.status = 'ready';
       item.release = job.release;
-      record(loads,{id,at:now(),bytes:job.bytes,readyMs:now()-start,decodeMs:job.decodeMs,bakeMs:now()-bake});
+      record(loads,{id,at:now(),requestAt:start,requestDistance,readyDistance:e.distance,
+        prefetch,queueMs:start-since,bytes:job.bytes,readyMs:now()-start,decodeMs:job.decodeMs,bakeMs:now()-bake});
     } catch (err) {
       item.status = 'failed';
       if (!signal.aborted) errors.push({id,error:err.message});
@@ -75,21 +89,41 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     rebuilds.maxMs = Math.max(ms,rebuilds.maxMs);
   }
 
-  function update(position) {
+  function update(position,forward) {
     if (signal.aborted) return;
     const wanted = [];
     for (const e of entries) {
       const [x,,z] = e.spec.pivot;
-      e.distance = Math.hypot(position.x-x,position.z-z);
-      const level = e.mode==='auto' ? detail(e.desired,e.distance) : e.mode==='proxy' ? null : Number(e.mode.at(-1));
-      const item = level===null ? null : cache.get(key(e,level));
-      if (level!==e.desired && item?.status==='ready') hits++;
+      const dx = x-position.x, dz = z-position.z, previous = e.distance;
+      const d = e.distance = Math.hypot(dx,dz);
+      const auto = e.mode==='auto';
+      const jump = Math.abs(previous-d)>12;
+      let level = auto ? detail(jump ? null : e.desired,d,e.range) : e.mode==='proxy' ? null : Number(e.mode.at(-1));
+      const silhouette = far?.entries.get(e.spec.id);
+      if (level===3 && !silhouette) level = null;
+      if (auto && level===null && silhouette && e.group.visible) level = 3;
+      const item = level===3 ? silhouette : level===null ? null : cache.get(key(e,level));
+      if (level!==e.desired && item?.status==='ready' && level!==3) hits++;
       e.desired = level;
-      if (level!==null && !item) wanted.push(e);
       e.next = level===null || item?.status==='failed' ? null : item?.status==='ready' ? item : e.active;
+
+      // Visible work takes precedence. A speculative completion enters
+      // the finite source cache only, never the visible set by itself.
+      let job = level!==null && level!==3 && !item ? level : null;
+      const prefetch = job===null;
+      if (prefetch && auto && policy?.anticipation && e.group.visible && item?.status!=='failed') {
+        const facing = forward && d>0 ? (dx*forward.x+dz*forward.z)/d : 0;
+        job = policy.anticipation(level,e.range,d,facing,!jump && previous-d>.001);
+        if (job!==null && cache.has(key(e,job))) job = null;
+      }
+      if (job===null) e.queued = null;
+      else {
+        if (e.queued?.lod!==job) e.queued = {lod:job,since:now()};
+        wanted.push({e,...e.queued,prefetch});
+      }
     }
     if (wanted.length && busy<2) {
-      wanted.sort((a,b)=>a.distance-b.distance);
+      wanted.sort((a,b)=>a.prefetch-b.prefetch || a.e.distance-b.e.distance);
       for (const e of wanted) {
         if (busy>=2) break;
         request(e);
@@ -97,7 +131,11 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     }
     let first;
     for (const z of zones) {
-      if (!z.built && !z.entries.some(e=>e.next)) continue;
+      if (!z.built && !z.entries.some(e=>e.next)) {
+        // A fast move can leave a newly queued cell before its first commit.
+        z.queued = null;
+        continue;
+      }
       z.signature = z.id+'/'+strategy+'/'+z.entries.map(e=>e.next?.id??'-').join(',');
       if (z.signature===z.built?.signature) z.queued = null;
       else {
@@ -115,7 +153,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
 
   function state() {
     const placements = {};
-    let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, instanceBytes = 0, pending = 0;
+    let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, instanceBytes = 0, pending = Number(farBusy);
     for (const z of zones) {
       const b = z.built;
       if (b) {
@@ -127,7 +165,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       }
       if (z.queued!==null) pending++;
       for (const {spec,active,desired,mode} of z.entries) {
-        const item = desired!==null && cache.get(spec.id+'-lod'+desired);
+        const item = desired===3 ? far?.entries.get(spec.id) : desired!==null && cache.get(spec.id+'-lod'+desired);
         const status = desired===null ? 'proxy' : item?.status??'queued';
         if (status==='queued' || status==='loading' || (status==='ready' && item!==active)) pending++;
         placements[spec.id] = {mode,status,activeLod:active?.lod??null,desiredLod:desired,
@@ -135,6 +173,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       }
     }
     return {strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
+      far:{readyMs:farReadyMs,busy:farBusy,error:farError,hosts:far?.entries.size??0,sourceBytes:far?.sourceBytes??0},
       cache:{...stock.state(),...pool.state(),keys:[...cache.keys()],mergedBytes,instanceBytes,
         recentBytes:recent ? recent.mergedBytes+recent.instanceBytes : 0}};
   }
@@ -149,6 +188,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     }
     recent?.dispose();
     recent = null;
+    far?.dispose();
+    far = null;
     stock.dispose();
     pool.close();
     for (const item of cache.values()) item.release?.();
@@ -157,7 +198,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
   return {update,state,report:()=>({...state(),loads,callbacks,migrations}),
     setMode(id,mode) {
       const e = entries.find(row=>row.spec.id===id);
-      if (!e || !['auto','proxy','lod0','lod1','lod2'].includes(mode)) throw Error('Unknown building or level');
+      if (!e || !['auto','proxy','lod0','lod1','lod2','lod3'].includes(mode)) throw Error('Unknown building or level');
       e.mode = mode;
     },
     setStrategy(value) {

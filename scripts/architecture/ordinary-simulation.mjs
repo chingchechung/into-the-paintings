@@ -13,7 +13,7 @@ import { buildings,directory,maps } from '../../src/worlds/qingming-riverside/mo
 import { examine,checkShape } from '../../src/worlds/qingming-riverside/modular-building-resources.js';
 
 const hash = bytes=>createHash('sha256').update(bytes).digest('hex');
-export async function simulate() {
+export async function simulate(policy) {
   const bitmap = new Map(), stock = new Set(), requests = new Set();
   for (const map of maps) {
     const bytes = await readFile(directory+map.file);
@@ -66,7 +66,7 @@ export async function simulate() {
       refs++;
       return {scene,bytes:b.byteLength,release(){refs--;}};
     }});
-  const manager = createBuildingAssets({reaches,lifecycle,cells,resources});
+  const manager = createBuildingAssets({reaches,lifecycle,cells,resources,policy});
   function tick(x,z) {
     cells.update(x);
     manager.update({x,z});
@@ -82,6 +82,9 @@ export async function simulate() {
     for (const p of buildings) {
       const row = s.placements[p.id];
       assert.equal(row.activeLod,row.desiredLod);
+      if (policy && row.mode==='auto' && cells.state().visibleCells.includes(p.cell)) {
+        assert.notEqual(row.activeLod,null,p.id);
+      }
       if (row.activeLod!==null) hidden.add(p.id);
       assert.equal(row.reflective,hidden.has(p.id)&&reflectiveCells.includes(p.cell));
       assert.equal(row.visibleModels+Number(row.proxyVisible),1);
@@ -150,6 +153,7 @@ export async function simulate() {
   assert(callbacks.every(r=>r.count===1) && callbacks.length===migrations.length);
   assert.equal(started,102);
   exit();
+  assert.equal(manager.state().far.sourceBytes,0);
   assert(closed && refs===0 && !manager.state().cache.geometries);
   for (const {n,m,c} of proxies) {
     assert.deepEqual(n.instanceMatrix.array,m);

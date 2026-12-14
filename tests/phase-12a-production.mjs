@@ -136,6 +136,25 @@ async function failedOrSlow(browser, kind) {
   }
 }
 
+// The bridge can already have the requested level before the new camera
+// position has rendered. Include every scripted pose in the allocation test.
+async function stablePose(page, lod) {
+  await frames(page);
+  await readyLod(page, lod);
+  await page.waitForFunction(() => {
+    const { buildings, landmarks } = window.__skyReview.state();
+    return !buildings?.pending && !buildings?.busy && !landmarks?.pending;
+  });
+  await frames(page);
+  const s = await state(page);
+  assert.equal(s.bridge.activeLod, lod);
+  if (s.buildings) {
+    assert.equal(s.buildings.busy + s.buildings.pending, 0);
+    assert.deepEqual(s.buildings.errors, []);
+  }
+  return s;
+}
+
 async function stability(browser) {
   const page = await browser.newPage({ viewport, reducedMotion: 'reduce' });
   const started = performance.now();
@@ -162,8 +181,7 @@ async function stability(browser) {
       const transitions = [];
       for (const [distance, lod] of script) {
         await view(page, [-distance, 9, 0], [0, 3, 0]);
-        await readyLod(page, lod);
-        const s = await state(page);
+        const s = await stablePose(page, lod);
         assert.equal(s.bridge.proxyVisible, false);
         assert.equal(s.contextLost, false);
         maxima.geometries = Math.max(maxima.geometries, s.allocations.geometries);
@@ -195,12 +213,14 @@ async function stability(browser) {
       await page.locator('#quality').selectOption('review');
       await page.locator('#settings > summary').click();
       await page.locator('#restore').click();
-      await readyLod(page, 0);
-      const s = await state(page);
+      const s = await stablePose(page, 0);
       assert.deepEqual(s.pose.position, [-22.6, 4.521078860522236, 23.4]);
-      repeats.push({ transitions, crossing: { startBank, endBank, accelerated }, allocations: s.allocations });
+      const { started: requests, busy, pending, batches, cache } = s.buildings ?? {};
+      repeats.push({ transitions, crossing: { startBank, endBank, accelerated }, allocations: s.allocations,
+        ordinary: { started: requests, busy, pending, batches, keys: cache?.keys } });
     }
-    assert(repeats.every((item) => JSON.stringify(item.allocations) === JSON.stringify(repeats[0].allocations)));
+    assert(repeats.every((item) => JSON.stringify(item.allocations) === JSON.stringify(repeats[0].allocations)),
+      JSON.stringify(repeats.map(({ allocations, ordinary }) => ({ allocations, ordinary }))));
     for (let i = 0; i < 2; i += 1) {
       await worldOption(page, starry);
       await worldOption(page, qingming);

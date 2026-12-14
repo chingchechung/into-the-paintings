@@ -9,6 +9,9 @@ import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewpo
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
 import { createLandmarkAssets, modes } from './landmark-assets.js';
+import { Vector3 } from 'three';
+import { bands, anticipation } from './modular-building-policy.js';
+import { loadFar } from './modular-building-far.js';
 import { createBuildingAssets } from './modular-building-assets.js';
 import { addBuildingReview } from './modular-building-review.js';
 import { landmarks } from './landmark-registry.js';
@@ -176,7 +179,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   });
   const models = createLandmarkAssets({ lifecycle, cells,
     proxies: Object.assign({}, ...reaches.map(reach => reach.proxies)) });
-  const buildings = createBuildingAssets({lifecycle,cells,reaches});
+  const forward = new Vector3();
+  const buildings = createBuildingAssets({lifecycle,cells,reaches,policy:{bands,anticipation,loadFar}});
   let refreshLandmarks, lastInspection = -Infinity;
   const assetReady = performance.now() - started;
   let composition = params.get('frame') === 'painting';
@@ -379,7 +383,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     cells.update(camera.position.x);
     models.update(camera.position);
-    buildings.update(camera.position);
+    buildings.update(camera.position,camera.getWorldDirection(forward));
     const actorStart = performance.now();
     population.update(time, camera, quality);
     const actorElapsed = performance.now() - actorStart;

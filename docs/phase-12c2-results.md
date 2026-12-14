@@ -1,6 +1,14 @@
 # Gate 12C.2 · Modular architecture delivery
 
-2026-12-13 (Asia/Taipei) · `feature/phase-12c2-modular-architecture-production` · **Instructor review pending**
+2026-12-13 (Asia/Taipei) · `feature/phase-12c2-modular-architecture-production` · **Original gate accepted 19/19**
+
+The instructor accepted Gate 12C.2 **19/19** on 2026-12-14 (Asia/Taipei) at `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`. The additional report of conspicuous distant proxy swaps during approach requires a focused LOD refinement on [draft PR #18](https://github.com/chingchechung/into-the-paintings/pull/18). Visual acceptance of that correction is pending. Priority for 12C.3A is the remaining 21 buildings and rural theater, with two C2 backdrop roofs reviewed separately. Planning only.
+
+[Transition refinement report](phase-12c2-lod-transition-refinement.md) · [Matched walking sequences](evidence/phase-12c2/refinement/index.html) · [Refinement inventory](evidence/phase-12c2/refinement/verification/runtime-inventory.json)
+
+The focused candidate adds an early 281,556-byte far library, directional prefetch and facade-dependent ranges. The seven Chrome paths recorded zero swaps to or from the original procedural building during motion. C2 submits 218 draws and 309,888 triangles. The historical Low stalls remain open. See the report for remaining detail changes and the increased geometry and transfer costs.
+
+The following preserves the original submission and its measurements.
 
 [教師驗收與啟動指令](phase-12c2-instructor-review.md) · [Local comparison viewer](evidence/phase-12c2/views/index.html) · [Camera and LOD records](evidence/phase-12c2/views/captures.json)
 

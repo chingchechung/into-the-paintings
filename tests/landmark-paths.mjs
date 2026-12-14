@@ -14,6 +14,8 @@ export function isLandmarkFile(path) {
 export function ordinaryBuildingFiles(root) {
   const files = new Set([...maps, ...buildings.flatMap(host => host.files)]
     .map(({ file }) => directory + file).filter(path => existsSync(join(root, path))));
+  const far = 'assets/worlds/qingming-riverside/building-far.bin';
+  if (existsSync(join(root, far))) files.add(far);
   return path => {
     const start = path.lastIndexOf('/assets/');
     return files.has(start === -1 ? path : path.slice(start + 1));

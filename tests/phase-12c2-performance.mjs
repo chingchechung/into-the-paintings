@@ -9,9 +9,13 @@ import { serveSite } from '../scripts/serve.mjs';
 import { percentile } from '../src/measure.js';
 
 const [display='headless',folder='.review-output/phase-12c2/benchmarks/performance']=process.argv.slice(2);
-assert(['smoke','headed','headless'].includes(display));
+assert(['smoke','headed','headless','lod'].includes(display));
+const lod=display==='lod';
+const work='.review-output/phase-12c2/refinement/';
+const variants=['prefetch','extended60','extended80','extended100','silhouette'];
 const headed=display==='headed', smoke=display==='smoke';
-const roots={baseline:'.review-output/phase-12b/production/verification/static',
+const roots=lod?{baseline:'.review-output/phase-12c2/verification/static',
+  ...Object.fromEntries(variants.map(k=>[k,work+k])),production:work+'verification/static'}:{baseline:'.review-output/phase-12b/production/verification/static',
   production:'.review-output/phase-12c2/verification/static'};
 const viewport={width:1920,height:1080};
 const views=[
@@ -30,8 +34,14 @@ const views=[
   ['pool',[426,8.4,34],[449,2,48]],
   ['palace',[481,9,67],[476,5,49]],
   ['outlook',[487,4.46,26.2],[458,2.3,56]],
+  ...(lod?[
+    ['approach',[-172,2.86,24],[-160,2.86,24]],
+    ['across',[-113,2.86,22],[-113,2.86,10]],
+    ['junction',[142,2.86,-40],[155,2.86,-40]],
+    ['working',[252,2.86,-24],[265,2.86,-24]],
+  ]:[]),
   ['return'],
-].filter(([key])=>!headed && !smoke || ['C2','bridgeward','street','river','palace','return'].includes(key));
+].filter(([key])=>lod?['C2','approach','across','bridgeward','street','junction','working','return'].includes(key):!headed && !smoke || ['C2','bridgeward','street','river','palace','return'].includes(key));
 const report={display,viewport,dpr:1,roots,views,cpu:cpus()[0].model,os:release(),
   startedUTC:new Date().toISOString(),errors:[],snapshots:{},runs:[],comparisons:[]};
 const pick=(obj,keys)=>Object.fromEntries(keys.split(' ').map(key=>[key,obj[key]]));
@@ -39,13 +49,27 @@ const stats=v=>({n:v.length,p50:percentile(v,.5),p95:percentile(v,.95),p99:perce
 const save=()=>writeFile(join(folder,display+'.json'),JSON.stringify(report,null,2)+'\n');
 const frames=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
 async function verifySnapshot(root,id) {
-  const record=id==='production'?'phase-12c2/verification':'phase-12b/production';
+  const record=lod?'phase-12c2/'+(id==='baseline'?'':'refinement/')+'verification':id==='production'?'phase-12c2/verification':'phase-12b/production';
   const {files,zipSha256}=JSON.parse(await readFile('docs/evidence/'+record+'/runtime-inventory.json'));
   const paths=(await readdir(root,{recursive:true,withFileTypes:true})).filter(e=>e.isFile());
   assert.equal(paths.length,files.length);
-  for (const {path,sha256} of files)
-    assert.equal(createHash('sha256').update(await readFile(join(root,path))).digest('hex'),sha256,path);
-  report.snapshots[id]={zipSha256,verifiedFiles:paths.length};
+  for (const {path,sha256} of files) {
+    const bytes=await readFile(join(root,path));
+    if (lod && variants.includes(id) && path.endsWith('/visual-prototype.js')) {
+      const range=id.startsWith('extended')?Number(id.slice(8)):44;
+      const variant='policy:{bands:()=>[18,34,'+range+'],anticipation'+(id==='silhouette'?',loadFar':'')+'}';
+      assert.equal(bytes.toString().replace(variant,'policy:{bands,anticipation,loadFar}').replaceAll('\r\n','\n'),
+        (await readFile(join(roots.production,path),'utf8')).replaceAll('\r\n','\n'));
+      continue;
+    }
+    if (lod && variants.includes(id) && path.endsWith('.js')) {
+      assert.equal(bytes.toString().replaceAll('\r\n','\n'),
+        (await readFile(join(roots.production,path),'utf8')).replaceAll('\r\n','\n'),path);
+      continue;
+    }
+    assert.equal(createHash('sha256').update(bytes).digest('hex'),sha256,path);
+  }
+  report.snapshots[id]={zipSha256,verifiedFiles:paths.length,variant:variants.includes(id)};
 }
 
 // For one *additional* frame, observe Three's actual draw counters before and
@@ -119,7 +143,7 @@ function ordinary(b) {
   assert(!b.pending && !b.busy && b.peak<=2);
   assert.deepEqual(b.errors,[]);
   const active={};
-  const distribution=[0,0,0];
+  const distribution=b.far?[0,0,0,0]:[0,0,0];
   for (const [id,row] of Object.entries(b.placements)) {
     assert.equal(row.activeLod,row.desiredLod);
     assert.equal(row.visibleModels+Number(row.proxyVisible),1);
@@ -130,7 +154,7 @@ function ordinary(b) {
   }
   const {keys,...cache}=b.cache;
   return {...pick(b,'strategy batches instances triangles started peak hits'),cache,
-    keys:keys.length,distribution,active,count:Object.keys(active).length,
+    far:b.far,keys:keys.length,distribution,active,count:Object.keys(active).length,
     row:b.placements['bridgeward-shop-row']};
 }
 
@@ -180,17 +204,17 @@ async function trial(page,run,quality,pose,strategy='auto') {
   await settle(page);
   const ready=await page.evaluate(()=>performance.now());
   const focus=quality==='review' && ['street','river'].includes(name) && strategy==='auto';
-  const ms=smoke?520:headed?1500:focus?30000:850;
+  const ms=lod?1150:smoke?520:headed?1500:focus?30000:850;
   const trials=[];
   let s;
-  for (let i=0;i<(headed || smoke?1:2);i++) {
+  for (let i=0;i<(headed || smoke || lod?1:2);i++) {
     s=await page.evaluate(duration=>window.__skyReview.measure(duration),ms);
     assert.equal(s.quality,quality);
     trials.push(metrics(s));
   }
   const audit=await page.evaluate(auditFrame);
   const b=ordinary(s.buildings);
-  assert.equal(b?.strategy,run.id==='production'?strategy:undefined);
+  assert.equal(b?.strategy,lod || run.id==='production'?strategy:undefined);
   const result={name,quality,strategy,start,ready,readyMs:ready-start,trials,audit,building:b,
     ...pick(s,'gpu res fov pose prototype firstRenderMs firstSubmitMs'),water:s.river.actualMode,
     cells:s.handscroll.visibleCells,reflect:s.handscroll.reflectiveCells,bridge:s.bridge.activeLod,
@@ -265,7 +289,7 @@ async function runSite(browser,id) {
             .buildings.placements['bridgeward-shop-row'].activeLod!==null));
         }
         await trial(page,run,quality,pose);
-        if (id==='production' && pose[0]==='street') await trial(page,run,quality,pose,'individual');
+        if (!lod && id==='production' && pose[0]==='street') await trial(page,run,quality,pose,'individual');
       }
     }
     run.resources=await page.evaluate(()=>{
@@ -273,7 +297,7 @@ async function runSite(browser,id) {
       return {transfer:rows.reduce((n,r)=>n+r.transferSize,0),files:rows.filter(r=>r.name.includes('/ordinary/'))
         .map(r=>({file:r.name.split('/').at(-1),transfer:r.transferSize,body:r.encodedBodySize,duration:r.duration}))};
     });
-    if (id==='production') {
+    if (lod || id==='production') {
       const b=await page.evaluate(()=>window.__skyReview.buildingReport());
       assert.equal(b.loads.length,b.started);
       assert.equal(new Set(b.loads.map(e=>e.id)).size,b.started);

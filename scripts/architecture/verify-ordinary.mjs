@@ -15,13 +15,13 @@ import { splitGlb } from './inspect-glb.mjs';
 import { verifyQingmingAsset } from './verify-qingming-asset.mjs';
 
 const {values} = parseArgs({options:{
-  receipts:{type:'boolean'}, embedded:{type:'boolean'}, only:{type:'string'},
+  refinement:{type:'boolean'}, receipts:{type:'boolean'}, embedded:{type:'boolean'}, only:{type:'string'},
   folder:{type:'string',default:'.review-output/phase-12c2/authoring'},
   validator:{type:'string',default:'.review-output/phase-4-validator/package/index.js'},
 }});
 const folder=values.folder, first=join(folder,'first');
 const production='assets/worlds/qingming-riverside/ordinary';
-const evidence='docs/evidence/phase-12c2/validation';
+const evidence='docs/evidence/phase-12c2/'+(values.refinement?'refinement/':'')+'validation';
 const json=async path=>JSON.parse(await readFile(path,'utf8'));
 const save=(dir,file,obj)=>writeFile(join(dir,file),JSON.stringify(obj,null,2)+'\n');
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');

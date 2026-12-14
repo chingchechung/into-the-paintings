@@ -1,10 +1,10 @@
 import { BufferAttribute, BufferGeometry, Color, Group, InstancedMesh, Matrix4, Mesh, Sphere } from 'three';
 
-export function detail(previous, distance) {
-  if (distance <= 18 || (previous === 0 && distance <= 22)) return 0;
-  if (distance <= 34 || (previous === 1 && distance <= 38)) return 1;
-  if (distance <= 44 || (previous !== null && distance <= 48)) return 2;
-  return null; // use the accepted silhouette in the distance
+export function detail(previous, distance, [near,middle,outer]=[18,34,44]) {
+  if (distance <= near || (previous === 0 && distance <= near+4)) return 0;
+  if (distance <= middle || (previous === 1 && distance <= middle+4)) return 1;
+  if (distance <= outer || (previous !== null && previous!==3 && distance <= outer+4)) return 2;
+  return null; // the manager chooses a far silhouette or its fallback
 }
 
 export function bytesOf(g) {

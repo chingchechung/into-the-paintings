@@ -5,8 +5,8 @@ import { maps, directory } from './modular-building-registry.js';
 const root = new URL('../../../'+directory,import.meta.url);
 const requireMatch = (test,label)=>{ if (!test) throw new Error('Ordinary asset mismatch: '+label); };
 
-async function read(entry,signal) {
-  const response = await fetch(new URL(entry.file,root),{signal,redirect:'error'});
+export async function read(entry,signal,base=root) {
+  const response = await fetch(new URL(entry.file,base),{signal,redirect:'error'});
   if (!response.ok) throw new Error(entry.file+' HTTP '+response.status);
   const bytes = await response.arrayBuffer();
   signal.throwIfAborted();

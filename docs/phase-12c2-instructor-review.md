@@ -1,8 +1,36 @@
 # Gate 12C.2 教師驗收
 
-**待教師審查**　2026-12-13（臺北時間）　[工程結果](phase-12c2-results.md) · [建築實景對照](evidence/phase-12c2/views/index.html) · [完整清單](phase-12c2-building-inventory.md)
+**教師已確認原 19 項全數通過，另列遠景切換問題待複驗。**
 
-## 本機啟動
+2026-12-14（臺北時間）　驗收版本 `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`。教師確認 34 棟建物、H1/S1 風格、兩棟客棧、院落、圓頂建物、空白招牌、配置與碰撞、合批及實例化、共用貼圖、原有 LOD 功能、C2、兩種水面與畫質下的操作體驗、效能及資源結果、原畫返回、教學、切畫、《星夜》與原有控制均通過。以下保留原送審清單。
+
+> 會觀察到明顯的靠近建物附近後，遠處幾棟正在切換成建模的模型的現象，我覺得太過明顯。
+
+教師另授權在原 PR #18 改善此現象。此修正仍待教師目視確認。下一階段優先處理未登記的 21 棟建物與鄉村戲臺，另檢視兩棟構圖背景屋，本次只提規劃。
+
+## 本次複驗 · 只看遠近景銜接
+
+請使用新的驗證站。從專案根目錄執行以下 PowerShell 指令，保留原始網站與驗證檔。
+
+```powershell
+Set-Location -LiteralPath 'C:\Codex_program\into-the-paintings'
+node scripts/serve.mjs 8123 /paintings/ .review-output/phase-12c2/refinement/verification/static
+```
+
+[一般入口](http://localhost:8123/paintings/?painting=qingming-riverside) · [工程檢視](http://localhost:8123/paintings/?painting=qingming-riverside&review=1&environment-motion=off) · [量測與限制](phase-12c2-lod-transition-refinement.md)
+
+建議先用瀏覽器直接開啟本機 [連續畫面對照](evidence/phase-12c2/refinement/index.html)。先看隔河右側店面，再選「只預載」與「只加遠景與預載」。商街與作業碼頭另有「正式版 · 實際切換帶」，左右距離各自標示。工程檢視可固定 `lod3` 查核輪廓，實際步行請使用一般入口。
+
+- [ ] 河岸聚落往虹橋方向走，再退回，檢查遠處屋頂、木柱與主色有無整棟跳換。
+- [ ] 雙向走商街，穿過側街口並轉身。用 Shift 反覆進退，留意客棧樓廊、圓頂與院門。
+- [ ] 到作業碼頭和對岸觀察整排房屋，確認 Review 倒影同步，Low 仍可順暢辨識。
+- [ ] 返回原畫視角，確認構圖、已答題進度與切畫正常。請判斷本次銜接是否可接受，若仍突兀請記錄路段、朝向與畫質。
+
+以下為已通過的 19 項歷史驗收，原啟動指令保留供比較。
+
+**原始驗收資料**　2026-12-13（臺北時間）　[工程結果](phase-12c2-results.md) · [建築實景對照](evidence/phase-12c2/views/index.html) · [完整清單](phase-12c2-building-inventory.md)
+
+## 原始版本本機啟動
 
 在專案根目錄使用 PowerShell。下列方式直接讀取已驗證的解壓網站，不會重建 `dist`。
 
@@ -51,4 +79,4 @@ node scripts/serve.mjs 8122 /paintings/ $site
 
 仍有 21 棟未登記建物，包括西岸長屋、虹橋兩岸 11 棟店面、城內五棟次要店面及東岸四棟附屬建物。另有兩棟構圖背景屋與戲臺。這些項目均保留原狀。[後續範圍提案](phase-12c2-results.md#next-scope) 仍待另外授權。
 
-請記錄驗收結論、需修正的建築 ID 與視角，以及是否接受目前街景的畫質和執行成本。Gate 12C.2 尚未簽核。
+請記錄驗收結論、需修正的建築 ID 與視角，以及是否接受目前街景的畫質和執行成本。原始 19 項已通過。

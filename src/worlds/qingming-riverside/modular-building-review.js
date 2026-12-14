@@ -9,7 +9,7 @@ export function addBuildingReview(panel,manager,setPose) {
     return menu;
   }
   const target = select('id','Building',buildings.map(p=>p.id));
-  const lod = select('lod','Building detail',['auto','proxy','lod0','lod1','lod2']);
+  const lod = select('lod','Building detail',['auto','proxy','lod0','lod1','lod2','lod3']);
   const strategy = select('strategy','Building strategy',['auto','individual','static']);
   const inspect = document.createElement('button'), info = document.createElement('output');
   info.style.gridColumn = '1 / -1';
@@ -25,7 +25,7 @@ export function addBuildingReview(panel,manager,setPose) {
     strategy.value = s.strategy;
     const label = [p.status,p.proxyVisible?'proxy':'LOD'+p.activeLod,s.batches+' batches',
       s.instances+' instances',c.uniqueTextures+'/6 maps',c.keys.length+' keys',
-      ((c.sourceBytes+c.mergedBytes)/1048576).toFixed(1)+' MiB',s.rebuilds.lastMs.toFixed(2)+' ms'].join(' · ');
+      ((c.sourceBytes+c.mergedBytes+s.far.sourceBytes)/1048576).toFixed(1)+' MiB',s.rebuilds.lastMs.toFixed(2)+' ms'].join(' · ');
     if (info.textContent!==label) info.textContent = label;
   }
   target.onchange = refresh;

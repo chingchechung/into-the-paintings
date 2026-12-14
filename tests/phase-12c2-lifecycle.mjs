@@ -4,8 +4,9 @@ import { chromium } from 'playwright-core';
 import { serveSite } from '../scripts/serve.mjs';
 import { buildings,maps,directory } from '../src/worlds/qingming-riverside/modular-building-registry.js';
 
-const root = '.review-output/phase-12c2/verification/static';
-const output = 'docs/evidence/phase-12c2/lifecycle';
+const root = '.review-output/phase-12c2/refinement/verification/static';
+const farFile = 'assets/worlds/qingming-riverside/building-far.bin';
+const output = 'docs/evidence/phase-12c2/refinement/lifecycle';
 await mkdir(output,{recursive:true});
 const allow = new Set([...maps,...buildings.flatMap(p=>p.files)].map(f=>directory+f.file));
 const id = 'city-shop-189', other = 'city-shop-182';
@@ -67,15 +68,50 @@ async function run(channel,mount) {
         assert(!paths.some(p=>p.includes('qingming')));
       } else {
         assert(paths.some(p=>p.endsWith('rainbow-bridge.glb')));
+        assert(paths.includes(farFile));
         assert(!paths.some(p=>/starry-night|assets\/(sky|models)\//.test(p)));
       }
       report.cases.push({world,entries:2,paths:[...new Set(paths)]});
       await page.close();
     }
-    for (const kind of ['loading','missing-model','corrupt-model','missing-map','corrupt-map','cancel-model','cancel-map','migration']) {
+    for (const kind of ['missing-library','corrupt-library','delayed-library']) {
+      const {page,paths} = await observe(kind);
+      const release = Promise.withResolvers();
+      await page.route('**/building-far.bin',async route=>{
+        if (kind==='missing-library') return route.fulfill({status:404,body:'absent'});
+        if (kind==='corrupt-library') {
+          const bytes = await readFile(root+'/'+farFile);
+          bytes[3] ^= 1;
+          return route.fulfill({status:200,body:bytes});
+        }
+        await release.promise;
+        await route.continue();
+      });
+      await visit(page,review);
+      const entry = {kind};
+      if (kind==='delayed-library') {
+        const b = await snap(page);
+        assert(b.far.busy && !b.started && Object.values(b.placements).every(p=>p.proxyVisible));
+        release.resolve();
+      }
+      const b = await stable(page);
+      assert.equal(paths.filter(p=>p===farFile).length,1);
+      entry.far = b.far;
+      if (kind==='delayed-library') {
+        assert(!b.far.error && b.far.hosts===34 && b.placements[id].activeLod===3);
+      } else {
+        assert(b.far.error && !b.far.hosts && Object.values(b.placements).every(p=>p.proxyVisible));
+        await page.evaluate(()=>window.__skyReview.setPose({position:[189,3.7,-26],yaw:Math.PI,pitch:.04}));
+        entry.near = (await stable(page)).placements[id];
+        assert.equal(entry.near.activeLod,0);
+      }
+      report.cases.push(entry);
+      await page.close();
+    }
+    for (const kind of ['loading','missing-model','corrupt-model','missing-map','corrupt-map','cancel-model','cancel-map','cancel-prefetch','migration']) {
       const {page,paths} = await observe(kind);
       const map = kind.endsWith('-map');
-      const file = map ? 'mineral-albedo.png' : id+(kind==='migration'?'-lod1.glb':'-lod0.glb');
+      const file = map ? 'mineral-albedo.png' : id+(kind==='cancel-prefetch'?'-lod2.glb':kind==='migration'?'-lod1.glb':'-lod0.glb');
       const delayed = Promise.withResolvers(), release = Promise.withResolvers();
       await page.route('**/ordinary/'+file,async route=>{
         delayed.resolve();
@@ -90,11 +126,12 @@ async function run(channel,mount) {
       });
       await visit(page,review);
       assert.equal((await stable(page)).started,0);
-      await page.evaluate(()=>{
+      await page.evaluate(kind=>{
         const api = window.__skyReview;
         api.setTime(6);
-        api.setPose({position:[189,3.7,-26],yaw:Math.PI,pitch:.04});
-      });
+        if (kind==='cancel-prefetch') api.setGroundedPose({position:[138,2.86,-24],yaw:-Math.PI/2,pitch:0});
+        else api.setPose({position:[189,3.7,-26],yaw:Math.PI,pitch:.04});
+      },kind);
       if (kind==='migration') {
         assert.equal((await stable(page)).placements[id].activeLod,0);
         await page.evaluate(id=>window.__skyReview.setBuildingMode(id,'lod1'),id);
@@ -102,12 +139,18 @@ async function run(channel,mount) {
       await Promise.race([delayed.promise,page.waitForTimeout(12000).then(()=>{throw Error('No request '+file);})]);
       const entry = {kind,file};
       if (kind.startsWith('cancel')) {
-        assert((await snap(page)).busy>0);
+        const b = await snap(page);
+        assert(b.busy>0);
+        if (kind==='cancel-prefetch') {
+          entry.held = b.placements[id];
+          assert.equal(entry.held.desiredLod,3);
+          assert.equal(entry.held.activeLod,3);
+        }
         await page.evaluate(()=>{
           window.addEventListener('pagehide',()=>{
             const b = window.__skyReview.buildingReport();
             sessionStorage.setItem('stopped',JSON.stringify({keys:b.cache.keys.length,images:b.cache.uniqueImages,
-              refs:b.cache.refs,bytes:b.cache.sourceBytes+b.cache.mergedBytes,batches:b.batches}));
+              refs:b.cache.refs,bytes:b.cache.sourceBytes+b.cache.mergedBytes+b.far.sourceBytes,batches:b.batches}));
           },{once:true});
         });
         // The old painting continues to stream while its picker is open.
@@ -127,13 +170,13 @@ async function run(channel,mount) {
         assert(Object.values(entry.stopped).every(n=>n===0));
         assert(Number.isInteger(start));
         entry.newDocument = paths.slice(start);
-        assert(!paths.slice(start).some(p=>p.includes('/ordinary/')));
+        assert(!paths.slice(start).some(p=>p.includes('/ordinary/') || p===farFile));
       } else {
         if (kind==='loading' || kind==='migration') {
           await frames(page);
           entry.held = (await snap(page)).placements[id];
-          assert.equal(entry.held.activeLod,kind==='loading'?null:0);
-          assert.equal(entry.held.proxyVisible,kind==='loading');
+          assert.equal(entry.held.activeLod,kind==='loading'?3:0);
+          assert.equal(entry.held.proxyVisible,false);
           if (channel==='chrome' && kind==='loading') {
             await page.evaluate(()=>window.__skyReview.setCapture(true));
             await page.screenshot({path:output+'/waiting.jpg',quality:90});
@@ -147,7 +190,12 @@ async function run(channel,mount) {
         entry.cache = s.cache;
         if (map) {
           assert(s.errors.length && s.cache.mapError && !s.cache.uniqueImages && !s.cache.refs);
-          assert(Object.values(s.placements).every(p=>p.proxyVisible));
+          assert(entry.target.proxyVisible && entry.neighbor.proxyVisible);
+          for (const p of Object.values(s.placements)) {
+            // The independent, map-free silhouette has no failed dependency.
+            if (p.desiredLod===3) assert.equal(p.activeLod,3);
+            else assert(p.proxyVisible && (p.desiredLod===null || p.status==='failed'));
+          }
         } else {
           assert.equal(entry.neighbor.activeLod,0);
           assert.equal(s.cache.uniqueImages,6);
