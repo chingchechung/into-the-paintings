@@ -86,7 +86,7 @@ test('Size-dependent hysteresis and directional prefetch are bounded and indepen
 test('Leaving a cell before its first queued commit clears pending work',async()=>{
   const cells = createHandscrollCells(reaches.flatMap(r=>r.cells),[]);
   let close;
-  const manager = createBuildingAssets({cells,reaches,lifecycle:{onStop(fn){close=fn;}},
+  const manager = createBuildingAssets({cells,reaches,initialPolicy:'auto',lifecycle:{onStop(fn){close=fn;}},
     policy:{bands,loadFar:async()=>decodeFar(bytes)}});
   try {
     await new Promise(done=>setImmediate(done));

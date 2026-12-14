@@ -4,9 +4,14 @@ import {mkdir, writeFile} from 'node:fs/promises';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../scripts/serve.mjs';
 import {demoAssignments} from '../src/education/demo.js';
+import {ordinaryEntryFiles} from './landmark-paths.mjs';
 
-const root='.review-output/phase-12c2/fixed-lod-study/verification/static';
-const output='docs/evidence/phase-12c2/fixed-lod-study';
+const args=process.argv.slice(2);
+const final=args[0]==='--final';
+if (final) args.shift();
+const folder=final?'final':'fixed-lod-study';
+const root='.review-output/phase-12c2/'+folder+'/verification/static';
+const output='docs/evidence/phase-12c2/'+folder;
 const counts=[103460,36196,13930,9270];
 const frames=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
 const state=page=>page.evaluate(()=>window.__skyReview.state());
@@ -47,20 +52,31 @@ async function run(channel) {
   };
   try {
     const page=await open();
-    await page.goto(base+'&building-lod=lod0');
+    await page.goto(base+'&building-lod='+(final?'lod3':'lod0'));
+    // An idle network can occur between the two-worker queue's waves.
+    if(final) await page.waitForFunction(()=>performance.getEntriesByType('resource')
+      .filter(r=>r.name.includes('/ordinary/')).length>=40);
     await page.waitForLoadState('networkidle');
     assert.equal(await page.locator(policy).count(),0);
     assert.equal(await page.evaluate(()=>typeof window.__skyReview),'undefined');
     report.production=await page.evaluate(()=>performance.getEntriesByType('resource')
       .map(r=>r.name).filter(s=>s.includes('/ordinary/') || s.endsWith('building-far.bin')).map(s=>s.split('/').at(-1)));
-    assert.deepEqual(report.production,['building-far.bin']);
+    const expected=final?ordinaryEntryFiles(root).map(f=>f.split('/').at(-1)):['building-far.bin'];
+    assert.deepEqual(report.production.slice().sort(),expected);
     await page.goto(base+'&review=1&building-lod=invalid');
     await page.locator('#stage[data-ready=true]').waitFor();
-    await settle(page,'auto');
+    await settle(page,final?'lod0':'auto');
     const settings=page.locator('#settings > summary');
     await settings.click();
     assert.deepEqual(await page.locator(policy+' option').allTextContents(),
       ['Automatic','Fixed LOD0','Fixed LOD1','Fixed LOD2','Fixed LOD3']);
+    if(final){
+      assert.equal(await page.inputValue(policy),'lod0');
+      assert(await page.isDisabled(individual));
+      await page.selectOption(policy,'auto');
+      await settle(page,'auto');
+      await page.waitForFunction(()=>!document.getElementById('qingming-building-lod').disabled);
+    }
     await page.selectOption(individual,'lod1');
     const override=await settle(page,'auto');
     assert(Object.values(override.placements).some(p=>p.mode==='lod1' && p.activeLod===1));
@@ -165,4 +181,4 @@ async function run(channel) {
   }
 }
 await mkdir(output,{recursive:true});
-for (const channel of process.argv.length>2?process.argv.slice(2):['chrome','msedge']) await run(channel);
+for (const channel of args.length?args:['chrome','msedge']) await run(channel);

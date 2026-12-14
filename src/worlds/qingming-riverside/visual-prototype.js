@@ -181,7 +181,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     proxies: Object.assign({}, ...reaches.map(reach => reach.proxies)) });
   const forward = new Vector3();
   const buildings = createBuildingAssets({lifecycle,cells,reaches,policy:{bands,anticipation,loadFar},
-    initialPolicy:review ? params.get('building-lod') : 'auto'});
+    initialPolicy:review ? params.get('building-lod') : undefined});
   let buildingReview, diagnosticTimer;
   let refreshLandmarks, lastInspection = -Infinity;
   const assetReady = performance.now() - started;

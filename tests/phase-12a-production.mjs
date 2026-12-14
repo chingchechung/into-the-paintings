@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryEntryFiles } from './landmark-paths.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -16,6 +16,8 @@ assert(['functional', 'evidence', 'measure'].includes(values.mode));
 const channels = values.browser ? [values.browser] : ['chrome', 'msedge'];
 const duration = 1000 * Number(values.seconds);
 const site = await serveSite({ root: values.root, port: 0, mount: '/course/paintings/', quiet: true });
+const ordinaryEntry = ordinaryEntryFiles(values.root).filter(p=>p.endsWith('.glb'))
+  .map(p=>new URL(p,site.url).pathname);
 const viewport = { width: 1920, height: 1080 };
 const qingming = 'qingming-riverside';
 const starry = 'starry-night';
@@ -61,13 +63,17 @@ async function isolated(browser, painting) {
       if (pass === 'cold') assert((await page.goto(entry(painting))).ok());
       else assert((await page.reload()).ok());
       await ready(page);
-      if (painting === qingming) await readyLod(page, 0);
+      if (painting === qingming) {
+        await readyLod(page, 0);
+        await page.waitForLoadState('networkidle');
+      }
       else await page.waitForFunction(() => performance.getEntriesByType('resource').some((item) => /\/assets\/models\/church\.glb$/.test(new URL(item.name).pathname)));
       await frames(page);
       const paths = urls.slice(firstRequest).filter((item) => item.endsWith('.glb'));
       assert(!paths.some((item) => /\/samples\/|rainbow-bridge-(m[12]|p[12]|r[12]|approach)\.glb$/.test(item)));
       if (painting === qingming) {
-        const bridgePaths = paths.filter(path => !isLandmarkFile(path));
+        assert.deepEqual(paths.filter(p=>p.includes('/ordinary/')).sort(), ordinaryEntry);
+        const bridgePaths = paths.filter(path => !isLandmarkFile(path) && !ordinaryEntry.includes(path));
         assert(bridgePaths.length === 1 && asset0.test(bridgePaths[0]), paths.join(','));
         assert(paths.filter(isLandmarkFile).every(p => /\/(gate|wall|north)-lod2\.glb$/.test(p)));
       }

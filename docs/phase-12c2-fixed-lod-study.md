@@ -2,7 +2,9 @@
 
 2026-12-14 (Asia/Taipei) · [Draft PR #18](https://github.com/chingchechung/into-the-paintings/pull/18) · [Side-by-side walking frames](evidence/phase-12c2/fixed-lod-study/index.html) · [Measured runs](evidence/phase-12c2/fixed-lod-study/measurements.md)
 
-**Decision pending.** The instructor reported that changing window frames, lattice, timber posts, beams and eave supports still distracted from walking through the gate and shopping street at `bcd0547da7d9deaafa6c5474030ea8e2ebfd39e4`. This records the instructor's description of the recording. All measurements and images here come from new browser runs. The original 19/19 acceptance stands. No production policy has been selected from this experiment.
+**Decision recorded.** The instructor passed all seven checks on `b4837572e62d06cc3139b259fff415bed602c92e` and selected [Fixed LOD0 for production](phase-12c2-final.md). This document preserves the original experiment, its Automatic production baseline and its local site on port 8124.
+
+**Background.** The instructor reported that changing window frames, lattice, timber posts, beams and eave supports still distracted from walking through the gate and shopping street at `bcd0547da7d9deaafa6c5474030ea8e2ebfd39e4`. This records the instructor's description of the recording. All measurements and images here come from new browser runs. The original 19/19 acceptance stands.
 
 ## Instructor setup
 
@@ -134,4 +136,4 @@ node tests/phase-12c2-fixed-viewer.mjs
 
 </details>
 
-**Instructor review.** Compare the ease of turning and passing the shopfronts against the extra initial transfer. Check whether a lower fixed level preserves enough detail. If another change catches the eye, note the location and direction for comparison with the landmark and visibility logs. The instructor will choose the next production policy. Cross-fade, replacement assets and Phase 12C.3A remain outside this study.
+**Original review brief.** Compare the ease of turning and passing the shopfronts against the extra initial transfer. Check whether a lower fixed level preserves enough detail. If another change catches the eye, note the location and direction for comparison with the landmark and visibility logs. The decision is recorded above. Cross-fade, replacement assets and Phase 12C.3A remain outside this study.

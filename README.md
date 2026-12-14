@@ -42,9 +42,11 @@ The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.
 
 ## Phase 12C.2 production architecture
 
+The instructor accepted all 19 original checks and all seven Fixed LOD0 checks. Review and Low use the same full-detail models for the 34 ordinary buildings. The twelve major landmarks retain independent detail selection. [Final verification and ZIP](docs/phase-12c2-final.md)
+
 [Engineering results](docs/phase-12c2-results.md) · [教師審查與啟動指令](docs/phase-12c2-instructor-review.md) · [Local before/after browser views](docs/evidence/phase-12c2/views/index.html)
 
-Ordinary Qingming entries now use 34 registered building exteriors. Keep the 102 GLBs and six local PNGs together under `assets/worlds/qingming-riverside/ordinary/`. The independent landmark files are unchanged. Open Settings with `?painting=qingming-riverside&review=1` for per-building comparison. The review evidence and earlier experimental gallery are excluded from the website.
+Ordinary Qingming entries now use 34 registered building exteriors. Keep the 102 GLBs and six local PNGs together under `assets/worlds/qingming-riverside/ordinary/`. The independent landmark files are unchanged. Open Settings with `?painting=qingming-riverside&review=1` to compare policies under **Building LOD Policy**. Choose Automatic to inspect an individual override. The review evidence and earlier experimental gallery are excluded from the website.
 
 The instructor accepted Gate 12C.1 **15/15** on 2026-12-13 (Asia/Taipei) at `1bfba15d2217910dc2daa90e7ee86caabdfd1646`. [PR #17](https://github.com/chingchechung/into-the-paintings/pull/17) merged at `1ca472f9a4006fb9adc78ecaf7cf05f8e7e2943e`. Phase 12C.2 authorizes the 34 registered hosts, approved H1/S1, both inns, court and dome, blank shop signs, local map sharing, cell batching with individual exceptions and selective instancing. Preserve the production palace, navigation, coursework and Starry Night. Stop at Gate 12C.2.
 

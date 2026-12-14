@@ -16,7 +16,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
   const loads = [], callbacks = [], migrations = [], errors = [];
   const rebuilds = {count:0,lastCallbackMs:0,lastMs:0,maxMs:0};
   let busy = 0, peak = 0, hits = 0, started = 0, strategy = 'auto', recent;
-  let selected = buildingPolicies.includes(initialPolicy) ? initialPolicy : 'auto';
+  // The accepted ordinary detail is independent of water and render quality.
+  let selected = buildingPolicies.includes(initialPolicy) ? initialPolicy : 'lod0';
   let selectionPending = true;
   let far, farError, farReadyMs, farBusy = false;
   function ensureFar() {

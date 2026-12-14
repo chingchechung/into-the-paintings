@@ -2,6 +2,8 @@
 
 2026-12-14 (Asia/Taipei) · [Draft PR #18](https://github.com/chingchechung/into-the-paintings/pull/18) · [Focused instructor check and launch commands](phase-12c2-instructor-review.md) · [Offline frame viewer](evidence/phase-12c2/refinement/index.html)
 
+**Historical comparison.** The [final decision](phase-12c2-final.md) retains the automatic transition logic for engineering review only.
+
 The instructor accepted the original **19/19** checks at `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`. [D82](decision-log.md) records the additional report before implementation.
 
 > 會觀察到明顯的靠近建物附近後，遠處幾棟正在切換成建模的模型的現象，我覺得太過明顯。

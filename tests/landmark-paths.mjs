@@ -9,6 +9,13 @@ export function isLandmarkFile(path) {
   return paths.has(start === -1 ? path : path.slice(start + 1));
 }
 
+// Cold Qingming entries use exactly the 34 accepted LOD0 files and six maps.
+// Releases predating ordinary buildings have no such registry.
+export function ordinaryEntryFiles(root) {
+  if (!existsSync(join(root,'src/worlds/qingming-riverside/modular-building-registry.js'))) return [];
+  return [...maps,...buildings.map(host=>host.files[0])].map(({file})=>directory+file).sort();
+}
+
 // Traversal can enter ordinary-building cells. Keep landmark-only counts and
 // the cold-entry allowlist independent of the architecture registry.
 export function ordinaryBuildingFiles(root) {

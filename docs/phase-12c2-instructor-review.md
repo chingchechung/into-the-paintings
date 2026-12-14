@@ -1,16 +1,39 @@
 # Gate 12C.2 教師驗收
 
-**教師已確認原 19 項全數通過，另列遠景切換問題待複驗。**
+**教師已選定 Fixed LOD0 為正式預設。原 Gate 12C.2 的 19/19 通過紀錄仍有效。**
+
+2026-12-14（臺北時間），教師完成 `b4837572e62d06cc3139b259fff415bed602c92e` 的手動實驗，以下七項均通過，無其他意見。
+
+| 教師驗收項目 | 結果 |
+|---|---|
+| 正常速度行走反應 | 通過 |
+| Shift 加速行走反應 | 通過 |
+| 快速旋轉鏡頭 | 通過 |
+| 窗框、窗格、橫樑與立柱沒有突然變化 | 通過 |
+| Review 畫質與 Water B 效能 | 通過 |
+| Low 畫質與 Water A 效能 | 通過 |
+| 初始資源載入時間 | 通過 |
+
+[最終驗證紀錄與封裝雜湊](phase-12c2-final.md) · [清明一般入口](http://localhost:8125/paintings/?painting=qingming-riverside) · [選畫入口](http://localhost:8125/paintings/) · [工程模式](http://localhost:8125/paintings/?painting=qingming-riverside&review=1)
+
+一般入口使用 Fixed LOD0，兩種畫質均套用至 34 棟一般建物。12 個主要地標保留各自的切換機制。工程模式的 **Settings → Building LOD Policy** 可比較 Automatic 和其他等級。出現 `Fixed LOD0 · 34/34 ready` 代表全部完成載入與組裝。重新啟動最終驗證站可使用以下指令。
+
+```powershell
+Set-Location -LiteralPath 'C:\Codex_program\into-the-paintings'
+node scripts/serve.mjs 8125 /paintings/ .review-output/phase-12c2/final/verification/static
+```
+
+## 原始驗收與後續回饋
 
 2026-12-14（臺北時間）　驗收版本 `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`。教師確認 34 棟建物、H1/S1 風格、兩棟客棧、院落、圓頂建物、空白招牌、配置與碰撞、合批及實例化、共用貼圖、原有 LOD 功能、C2、兩種水面與畫質下的操作體驗、效能及資源結果、原畫返回、教學、切畫、《星夜》與原有控制均通過。以下保留原送審清單。
 
 > 會觀察到明顯的靠近建物附近後，遠處幾棟正在切換成建模的模型的現象，我覺得太過明顯。
 
-教師另授權在原 PR #18 改善此現象。此修正仍待教師目視確認。下一階段優先處理未登記的 21 棟建物與鄉村戲臺，另檢視兩棟構圖背景屋，本次只提規劃。
+教師另授權在原 PR #18 改善此現象，後續採用上方已通過的 Fixed LOD0。下一階段優先處理未登記的 21 棟建物與鄉村戲臺，另檢視兩棟構圖背景屋，本次只提規劃。
 
-## 本次複驗 · 只看遠近景銜接
+## 歷史紀錄 · 舊版遠近景銜接比較（已由 Fixed LOD0 決策取代）
 
-請使用新的驗證站。從專案根目錄執行以下 PowerShell 指令，保留原始網站與驗證檔。
+以下為當時的測試指令與清單，僅供回溯。
 
 ```powershell
 Set-Location -LiteralPath 'C:\Codex_program\into-the-paintings'

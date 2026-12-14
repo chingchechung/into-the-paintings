@@ -2,7 +2,7 @@
 
 2026-12-13 (Asia/Taipei) · `feature/phase-12c2-modular-architecture-production` · **Original gate accepted 19/19**
 
-The instructor accepted Gate 12C.2 **19/19** on 2026-12-14 (Asia/Taipei) at `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`. The additional report of conspicuous distant proxy swaps during approach requires a focused LOD refinement on [draft PR #18](https://github.com/chingchechung/into-the-paintings/pull/18). Visual acceptance of that correction is pending. Priority for 12C.3A is the remaining 21 buildings and rural theater, with two C2 backdrop roofs reviewed separately. Planning only.
+The instructor accepted **7/7** Fixed LOD0 checks on 2026-12-14 (Asia/Taipei) at `b4837572e62d06cc3139b259fff415bed602c92e` and selected it for all 34 ordinary buildings in both Review and Low. The original Gate 12C.2 **19/19** stands. [Final policy, verification ZIP and results](phase-12c2-final.md) · [Teacher acceptance](phase-12c2-instructor-review.md). The earlier results below describe the original and transition builds.
 
 [Transition refinement report](phase-12c2-lod-transition-refinement.md) · [Matched walking sequences](evidence/phase-12c2/refinement/index.html) · [Refinement inventory](evidence/phase-12c2/refinement/verification/runtime-inventory.json)
 

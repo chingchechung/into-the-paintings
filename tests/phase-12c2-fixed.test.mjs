@@ -33,6 +33,22 @@ function setup(initialPolicy) {
   return {manager,requests,close,tick,release:deferred.resolve,farCount:()=>farCount};
 }
 
+test('A missing or invalid comparison defaults to LOD0 without starting the far library',()=>{
+  for (const mode of [undefined,null,'invalid']) {
+    const {tick,requests,close,farCount}=setup(mode);
+    try {
+      const state=tick();
+      assert.equal(state.selected,'lod0');
+      assert.equal(farCount(),0);
+      assert.deepEqual(requests.map(r=>r.level),[0,0]);
+      const hosts=Object.values(state.placements);
+      assert.equal(hosts.length,34);
+      assert(hosts.every(p=>p.desiredLod===0 && p.proxyVisible));
+      assert(!state.settled);
+    } finally { close(); }
+  }
+});
+
 test('One fixed silhouette assembly per occupied cell survives culling and the round trip',async()=>{
   const {manager,close,tick,farCount}=setup('lod3');
   try{

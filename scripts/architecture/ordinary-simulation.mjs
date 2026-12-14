@@ -66,7 +66,7 @@ export async function simulate(policy) {
       refs++;
       return {scene,bytes:b.byteLength,release(){refs--;}};
     }});
-  const manager = createBuildingAssets({reaches,lifecycle,cells,resources,policy});
+  const manager = createBuildingAssets({reaches,lifecycle,cells,resources,policy,initialPolicy:'auto'});
   function tick(x,z) {
     cells.update(x);
     manager.update({x,z});
