@@ -1,0 +1,1286 @@
+{
+  "three": "187",
+  "validator": "2.0.0-dev.3.10",
+  "errors": 0,
+  "warnings": 0,
+  "uriInfo": 132,
+  "triangles": 72440,
+  "records": [
+    {
+      "id": "far-bank-long-house",
+      "triangles": 4780,
+      "materials": 4,
+      "stiles": 36,
+      "contacts": 24,
+      "world": [
+        -141.69,
+        1.2,
+        -29.95761,
+        -125.71,
+        6.841,
+        -21.24239
+      ],
+      "low": [
+        -141.275,
+        1.2,
+        -29.475,
+        -126.125,
+        3.3,
+        -21.681
+      ],
+      "roof": [
+        -141.69,
+        5.501,
+        -29.95,
+        -125.71,
+        6.841,
+        -21.25
+      ],
+      "infill": [
+        -141.125,
+        1.39,
+        -29.301,
+        -126.275,
+        6.616,
+        -21.899
+      ],
+      "shadeMin": null,
+      "clearance": {
+        "inset": 0.006,
+        "river": 8.681,
+        "dockAndBoat": 30.81236,
+        "street": {
+          "id": "landing-spur",
+          "low": 36.16228,
+          "collider": 36.13945
+        },
+        "adjacent": {
+          "id": "west-tree",
+          "m": 3.88918
+        },
+        "stalls": 107.97435,
+        "stallEaves": 107.55449,
+        "track": 39.381,
+        "vendor": null
+      }
+    },
+    {
+      "id": "rainbow-near-west-34",
+      "triangles": 2470,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        -38.97497,
+        1.2,
+        30.45,
+        -29.02503,
+        4.92,
+        37.55
+      ],
+      "low": [
+        -38.563,
+        1.2,
+        30.8825,
+        -29.437,
+        3.3,
+        37.04
+      ],
+      "roof": [
+        -38.97497,
+        3.84,
+        30.45,
+        -29.02503,
+        4.92,
+        37.55
+      ],
+      "infill": [
+        -38.552,
+        1.2,
+        30.8825,
+        -29.448,
+        3.88,
+        37.04
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.08,
+        "river": 17.8825,
+        "dockAndBoat": 40.75369,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 5.0825,
+          "collider": 4.68
+        },
+        "adjacent": {
+          "id": "shopfront-tree",
+          "m": 6.41172
+        },
+        "stalls": 16.84116,
+        "stallEaves": 16.33497,
+        "track": 10.4025,
+        "vendor": null
+      }
+    },
+    {
+      "id": "rainbow-near-west-17",
+      "triangles": 2504,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        -21.66661,
+        1.2,
+        30.05,
+        -12.33339,
+        5.75,
+        36.95
+      ],
+      "low": [
+        -21.263,
+        1.2,
+        30.4825,
+        -12.737,
+        3.3,
+        36.44
+      ],
+      "roof": [
+        -21.66661,
+        4.24,
+        30.05,
+        -12.33339,
+        5.75,
+        36.95
+      ],
+      "infill": [
+        -21.252,
+        1.2,
+        30.4825,
+        -12.748,
+        4.28,
+        36.44
+      ],
+      "shadeMin": 2.368,
+      "clearance": {
+        "inset": 0.08,
+        "river": 17.4825,
+        "dockAndBoat": 33.21793,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 4.6825,
+          "collider": 4.28
+        },
+        "adjacent": {
+          "id": "stall-canopy",
+          "m": 3.9225
+        },
+        "stalls": 3.9225,
+        "stallEaves": 3.49,
+        "track": 10.0025,
+        "vendor": 6.12699
+      }
+    },
+    {
+      "id": "rainbow-near-east-17",
+      "triangles": 5268,
+      "materials": 4,
+      "stiles": 36,
+      "contacts": 24,
+      "world": [
+        11.69439,
+        1.2,
+        30.62,
+        22.30561,
+        8.78,
+        38.9
+      ],
+      "low": [
+        12.07,
+        1.2,
+        31.2055,
+        21.93,
+        3.3,
+        38.41
+      ],
+      "roof": [
+        11.69439,
+        3.69,
+        30.62,
+        22.30561,
+        8.78,
+        38.9
+      ],
+      "infill": [
+        12.07,
+        1.2,
+        31.2055,
+        21.93,
+        6.615,
+        38.41
+      ],
+      "shadeMin": 2.4115,
+      "clearance": {
+        "inset": 0.06,
+        "river": 18.2055,
+        "dockAndBoat": 17.62,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 12.25717,
+          "collider": 12.167
+        },
+        "adjacent": {
+          "id": "stall-canopy",
+          "m": 0.7455
+        },
+        "stalls": 0.7455,
+        "stallEaves": 0.16,
+        "track": 9.7055,
+        "vendor": 2.9055
+      }
+    },
+    {
+      "id": "rainbow-near-east-30",
+      "triangles": 2392,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        25.67626,
+        1.2,
+        30.8,
+        34.32374,
+        4.92,
+        37.2
+      ],
+      "low": [
+        26.087,
+        1.2,
+        31.2325,
+        33.913,
+        3.3,
+        36.69
+      ],
+      "roof": [
+        25.67626,
+        3.84,
+        30.8,
+        34.32374,
+        4.92,
+        37.2
+      ],
+      "infill": [
+        26.098,
+        1.2,
+        31.2325,
+        33.902,
+        3.88,
+        36.69
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.08,
+        "river": 18.2325,
+        "dockAndBoat": 19.14576,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 25.27103,
+          "collider": 25.04344
+        },
+        "adjacent": {
+          "id": "shop-wall",
+          "m": 4.097
+        },
+        "stalls": 4.6725,
+        "stallEaves": 4.24,
+        "track": 10.5175,
+        "vendor": 6.91843
+      }
+    },
+    {
+      "id": "rainbow-far-west-36",
+      "triangles": 3170,
+      "materials": 4,
+      "stiles": 16,
+      "contacts": 24,
+      "world": [
+        -41.62598,
+        1.2,
+        -32.9,
+        -30.37402,
+        4.92,
+        -25.1
+      ],
+      "low": [
+        -41.213,
+        1.2,
+        -32.39,
+        -30.787,
+        3.3,
+        -25.5325
+      ],
+      "roof": [
+        -41.62598,
+        3.84,
+        -32.9,
+        -30.37402,
+        4.92,
+        -25.1
+      ],
+      "infill": [
+        -41.202,
+        1.2,
+        -32.39,
+        -30.798,
+        3.88,
+        -25.5325
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.08,
+        "river": 12.5325,
+        "dockAndBoat": 15.85725,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 29.02512,
+          "collider": 28.88082
+        },
+        "adjacent": {
+          "id": "shopfront-tree",
+          "m": 3.2359
+        },
+        "stalls": 13.68358,
+        "stallEaves": 13.13803,
+        "track": 8.3125,
+        "vendor": null
+      }
+    },
+    {
+      "id": "rainbow-far-west-22",
+      "triangles": 3290,
+      "materials": 4,
+      "stiles": 16,
+      "contacts": 24,
+      "world": [
+        -27.51921,
+        1.2,
+        -32,
+        -16.48079,
+        5.75,
+        -24
+      ],
+      "low": [
+        -27.113,
+        1.2,
+        -31.49,
+        -16.887,
+        3.3,
+        -24.4325
+      ],
+      "roof": [
+        -27.51921,
+        4.24,
+        -32,
+        -16.48079,
+        5.75,
+        -24
+      ],
+      "infill": [
+        -27.102,
+        1.2,
+        -31.49,
+        -16.898,
+        4.28,
+        -24.4325
+      ],
+      "shadeMin": 2.368,
+      "clearance": {
+        "inset": 0.08,
+        "river": 11.4325,
+        "dockAndBoat": 11,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 15.09254,
+          "collider": 14.96003
+        },
+        "adjacent": {
+          "id": "shop-wall",
+          "m": 3.547
+        },
+        "stalls": 4.1725,
+        "stallEaves": 3.74,
+        "track": 7.2125,
+        "vendor": 6.2325
+      }
+    },
+    {
+      "id": "rainbow-far-west-8p6",
+      "triangles": 2552,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        -13.26688,
+        1.2,
+        -35.5,
+        -3.93312,
+        5.75,
+        -28.5
+      ],
+      "low": [
+        -12.863,
+        1.2,
+        -34.99,
+        -4.337,
+        3.3,
+        -28.9325
+      ],
+      "roof": [
+        -13.26688,
+        4.24,
+        -35.5,
+        -3.93312,
+        5.75,
+        -28.5
+      ],
+      "infill": [
+        -12.852,
+        1.2,
+        -34.99,
+        -4.348,
+        4.28,
+        -28.9325
+      ],
+      "shadeMin": 2.368,
+      "clearance": {
+        "inset": 0.08,
+        "river": 15.9325,
+        "dockAndBoat": 16.11464,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 4.76804,
+          "collider": 4.38425
+        },
+        "adjacent": {
+          "id": "shop-wall",
+          "m": 3.897
+        },
+        "stalls": 4.0725,
+        "stallEaves": 3.64,
+        "track": 11.7125,
+        "vendor": 6.1825
+      }
+    },
+    {
+      "id": "rainbow-far-east-10",
+      "triangles": 5424,
+      "materials": 4,
+      "stiles": 36,
+      "contacts": 24,
+      "world": [
+        3.59367,
+        1.2,
+        -33.05,
+        16.40633,
+        8.78,
+        -24.47
+      ],
+      "low": [
+        3.97,
+        1.2,
+        -32.56,
+        16.03,
+        3.3,
+        -25.0555
+      ],
+      "roof": [
+        3.59367,
+        3.69,
+        -33.05,
+        16.40633,
+        8.78,
+        -24.47
+      ],
+      "infill": [
+        3.97,
+        1.2,
+        -32.56,
+        16.03,
+        6.615,
+        -25.0555
+      ],
+      "shadeMin": 2.4115,
+      "clearance": {
+        "inset": 0.06,
+        "river": 12.0555,
+        "dockAndBoat": 24.16438,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": -0.7445,
+          "collider": -0.82
+        },
+        "adjacent": {
+          "id": "stall-canopy",
+          "m": 2.6955
+        },
+        "stalls": 2.6955,
+        "stallEaves": 2.11,
+        "track": 7.2055,
+        "vendor": 4.8055
+      }
+    },
+    {
+      "id": "rainbow-far-east-26p8",
+      "triangles": 2578,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        21.63286,
+        1.2,
+        -31.55,
+        31.96714,
+        5.75,
+        -24.45
+      ],
+      "low": [
+        22.037,
+        1.2,
+        -31.04,
+        31.563,
+        3.3,
+        -24.8825
+      ],
+      "roof": [
+        21.63286,
+        4.24,
+        -31.55,
+        31.96714,
+        5.75,
+        -24.45
+      ],
+      "infill": [
+        22.048,
+        1.2,
+        -31.04,
+        31.552,
+        4.28,
+        -24.8825
+      ],
+      "shadeMin": 2.368,
+      "clearance": {
+        "inset": 0.08,
+        "river": 11.8825,
+        "dockAndBoat": 33.90369,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": -0.9175,
+          "collider": -1.32
+        },
+        "adjacent": {
+          "id": "shopfront-tree",
+          "m": 0.4463
+        },
+        "stalls": 4.0225,
+        "stallEaves": 3.59,
+        "track": 7.0325,
+        "vendor": 6.17027
+      }
+    },
+    {
+      "id": "rainbow-far-east-42",
+      "triangles": 2470,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        36.97503,
+        1.2,
+        -32.55,
+        47.02497,
+        4.92,
+        -25.45
+      ],
+      "low": [
+        37.387,
+        1.2,
+        -32.04,
+        46.613,
+        3.3,
+        -25.8825
+      ],
+      "roof": [
+        36.97503,
+        3.84,
+        -32.55,
+        47.02497,
+        4.92,
+        -25.45
+      ],
+      "infill": [
+        37.398,
+        1.2,
+        -32.04,
+        46.602,
+        3.88,
+        -25.8825
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.08,
+        "river": 12.8825,
+        "dockAndBoat": 39.31509,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 0.0825,
+          "collider": -0.32
+        },
+        "adjacent": {
+          "id": "shopfront-tree",
+          "m": 3.2489
+        },
+        "stalls": 16.03393,
+        "stallEaves": 15.50978,
+        "track": 10.91278,
+        "vendor": null
+      }
+    },
+    {
+      "id": "rainbow-far-east-28",
+      "triangles": 5242,
+      "materials": 4,
+      "stiles": 36,
+      "contacts": 24,
+      "world": [
+        22.8439,
+        1.2,
+        -45,
+        33.1561,
+        8.78,
+        -36.52
+      ],
+      "low": [
+        23.22,
+        1.2,
+        -44.51,
+        32.78,
+        3.3,
+        -37.1055
+      ],
+      "roof": [
+        22.8439,
+        3.69,
+        -45,
+        33.1561,
+        8.78,
+        -36.52
+      ],
+      "infill": [
+        23.22,
+        1.2,
+        -44.51,
+        32.78,
+        6.615,
+        -37.1055
+      ],
+      "shadeMin": 2.4115,
+      "clearance": {
+        "inset": 0.06,
+        "river": 24.1055,
+        "dockAndBoat": 46.03373,
+        "street": {
+          "id": "rainbow-market-route",
+          "low": 11.3055,
+          "collider": 11.23
+        },
+        "adjacent": {
+          "id": "shopfront-tree",
+          "m": 5.593
+        },
+        "stalls": 16.28005,
+        "stallEaves": 15.67493,
+        "track": 19.2555,
+        "vendor": null
+      }
+    },
+    {
+      "id": "side-shop-151",
+      "triangles": 2590,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        146.00419,
+        1.2,
+        -49.57,
+        155.99581,
+        6.484,
+        -42.43
+      ],
+      "low": [
+        146.437,
+        1.2,
+        -49.04,
+        155.563,
+        3.3,
+        -42.8825
+      ],
+      "roof": [
+        146.00419,
+        4.8,
+        -49.57,
+        155.99581,
+        6.484,
+        -42.43
+      ],
+      "infill": [
+        146.448,
+        1.2,
+        -49.04,
+        155.552,
+        4.84,
+        -42.8825
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.0075,
+        "river": 29.8825,
+        "dockAndBoat": 137.49007,
+        "street": {
+          "id": "city-side-street-loop",
+          "low": 0.6325,
+          "collider": 0.625
+        },
+        "adjacent": {
+          "id": "city-shop",
+          "m": 4.8075
+        },
+        "stalls": 126.21317,
+        "stallEaves": 125.70858,
+        "track": 17.0325,
+        "vendor": null
+      }
+    },
+    {
+      "id": "side-shop-166",
+      "triangles": 2998,
+      "materials": 4,
+      "stiles": 12,
+      "contacts": 24,
+      "world": [
+        160.96067,
+        1.2,
+        -49.82,
+        171.03933,
+        7.555,
+        -42.18
+      ],
+      "low": [
+        161.387,
+        1.2,
+        -49.29,
+        170.613,
+        3.3,
+        -42.6325
+      ],
+      "roof": [
+        160.96067,
+        5.7,
+        -49.82,
+        171.03933,
+        7.555,
+        -42.18
+      ],
+      "infill": [
+        161.398,
+        1.2,
+        -49.29,
+        170.602,
+        5.74,
+        -42.6325
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.0075,
+        "river": 29.6325,
+        "dockAndBoat": 137.03835,
+        "street": {
+          "id": "city-side-street-loop",
+          "low": 0.3825,
+          "collider": 0.375
+        },
+        "adjacent": {
+          "id": "city-shop",
+          "m": 5.3075
+        },
+        "stalls": 140.91912,
+        "stallEaves": 140.42852,
+        "track": 16.7825,
+        "vendor": null
+      }
+    },
+    {
+      "id": "side-shop-181",
+      "triangles": 2614,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        176.00014,
+        1.2,
+        -49.77,
+        185.99986,
+        6.722,
+        -42.23
+      ],
+      "low": [
+        176.437,
+        1.2,
+        -49.24,
+        185.563,
+        3.3,
+        -42.6825
+      ],
+      "roof": [
+        176.00014,
+        5,
+        -49.77,
+        185.99986,
+        6.722,
+        -42.23
+      ],
+      "infill": [
+        176.448,
+        1.2,
+        -49.24,
+        185.552,
+        5.04,
+        -42.6825
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.0075,
+        "river": 29.6825,
+        "dockAndBoat": 123.32756,
+        "street": {
+          "id": "city-side-street-loop",
+          "low": 0.4325,
+          "collider": 0.425
+        },
+        "adjacent": {
+          "id": "city-domed-pavilion",
+          "m": 3.537
+        },
+        "stalls": 155.81275,
+        "stallEaves": 155.3173,
+        "track": 16.7825,
+        "vendor": null
+      }
+    },
+    {
+      "id": "side-shop-207",
+      "triangles": 3050,
+      "materials": 4,
+      "stiles": 12,
+      "contacts": 24,
+      "world": [
+        201.51107,
+        1.2,
+        -49.77,
+        212.48893,
+        6.603,
+        -42.23
+      ],
+      "low": [
+        201.937,
+        1.2,
+        -49.24,
+        212.063,
+        3.3,
+        -42.6825
+      ],
+      "roof": [
+        201.51107,
+        4.9,
+        -49.77,
+        212.48893,
+        6.603,
+        -42.23
+      ],
+      "infill": [
+        201.948,
+        1.2,
+        -49.24,
+        212.052,
+        4.94,
+        -42.6825
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.0075,
+        "river": 29.6825,
+        "dockAndBoat": 99.88894,
+        "street": {
+          "id": "city-side-street-loop",
+          "low": 0.4325,
+          "collider": 0.425
+        },
+        "adjacent": {
+          "id": "city-domed-pavilion",
+          "m": 5.037
+        },
+        "stalls": 181.09664,
+        "stallEaves": 180.61972,
+        "track": 16.7825,
+        "vendor": null
+      }
+    },
+    {
+      "id": "side-shop-222",
+      "triangles": 2612,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        217.25505,
+        1.2,
+        -49.27,
+        226.74495,
+        6.484,
+        -42.73
+      ],
+      "low": [
+        217.687,
+        1.2,
+        -48.74,
+        226.313,
+        3.3,
+        -43.1825
+      ],
+      "roof": [
+        217.25505,
+        4.8,
+        -49.27,
+        226.74495,
+        6.484,
+        -42.73
+      ],
+      "infill": [
+        217.698,
+        1.2,
+        -48.74,
+        226.302,
+        4.84,
+        -43.1825
+      ],
+      "shadeMin": 2.4225,
+      "clearance": {
+        "inset": 0.0075,
+        "river": 30.1825,
+        "dockAndBoat": 88.28827,
+        "street": {
+          "id": "city-side-street-loop",
+          "low": 0.9325,
+          "collider": 0.925
+        },
+        "adjacent": {
+          "id": "city-shop",
+          "m": 5.562
+        },
+        "stalls": 196.79711,
+        "stallEaves": 196.31703,
+        "track": 17.2825,
+        "vendor": null
+      }
+    },
+    {
+      "id": "waterside-school-candidate",
+      "triangles": 3786,
+      "materials": 4,
+      "stiles": 28,
+      "contacts": 24,
+      "world": [
+        327.725,
+        1.2,
+        -42.541,
+        340.275,
+        7.3765,
+        -33.459
+      ],
+      "low": [
+        327.925,
+        1.2,
+        -42.125,
+        340.075,
+        3.3,
+        -33.831
+      ],
+      "roof": [
+        327.725,
+        5.9565,
+        -42.52,
+        340.275,
+        7.3765,
+        -33.48
+      ],
+      "infill": [
+        328.075,
+        1.39,
+        -41.951,
+        339.925,
+        5.9365,
+        -34.049
+      ],
+      "shadeMin": null,
+      "clearance": {
+        "inset": 0.061,
+        "river": 20.831,
+        "dockAndBoat": 49.98669,
+        "street": {
+          "id": "timber-waterfront-route",
+          "low": 10.42752,
+          "collider": 10.3142
+        },
+        "adjacent": {
+          "id": "overbank-timber-house",
+          "m": 0.445
+        },
+        "stalls": 306.04,
+        "stallEaves": 305.82463,
+        "track": 56.981,
+        "vendor": null
+      }
+    },
+    {
+      "id": "bank-bathhouse-candidate",
+      "triangles": 2570,
+      "materials": 4,
+      "stiles": 8,
+      "contacts": 24,
+      "world": [
+        331.805,
+        1.2,
+        30.409,
+        342.195,
+        6.484,
+        40.191
+      ],
+      "low": [
+        332.175,
+        1.2,
+        30.781,
+        341.825,
+        3.3,
+        39.775
+      ],
+      "roof": [
+        331.805,
+        5.064,
+        30.43,
+        342.195,
+        6.484,
+        40.17
+      ],
+      "infill": [
+        332.325,
+        1.39,
+        30.999,
+        341.675,
+        5.044,
+        39.601
+      ],
+      "shadeMin": null,
+      "clearance": {
+        "inset": 0.061,
+        "river": 17.781,
+        "dockAndBoat": 34.51683,
+        "street": {
+          "id": "timber-waterfront-route",
+          "low": 4.581,
+          "collider": 4.52
+        },
+        "adjacent": {
+          "id": "waterfront-tree",
+          "m": 2.8986
+        },
+        "stalls": 306.04411,
+        "stallEaves": 305.66923,
+        "track": 5.331,
+        "vendor": null
+      }
+    },
+    {
+      "id": "waterfront-yard",
+      "triangles": 3328,
+      "materials": 4,
+      "stiles": 12,
+      "contacts": 24,
+      "world": [
+        350.96,
+        1.2,
+        31.84204,
+        363.04,
+        6.365,
+        40.15796
+      ],
+      "low": [
+        351.375,
+        1.2,
+        32.281,
+        362.625,
+        3.3,
+        39.675
+      ],
+      "roof": [
+        350.96,
+        5.025,
+        31.85,
+        363.04,
+        6.365,
+        40.15
+      ],
+      "infill": [
+        351.525,
+        1.39,
+        32.499,
+        362.475,
+        6.14,
+        39.501
+      ],
+      "shadeMin": null,
+      "clearance": {
+        "inset": 0.061,
+        "river": 19.281,
+        "dockAndBoat": 52.4605,
+        "street": {
+          "id": "timber-waterfront-route",
+          "low": 6.081,
+          "collider": 6.02
+        },
+        "adjacent": {
+          "id": "waterfront-tree",
+          "m": 0.039
+        },
+        "stalls": 325.26532,
+        "stallEaves": 324.84295,
+        "track": 11.59971,
+        "vendor": null
+      }
+    },
+    {
+      "id": "overbank-timber-house",
+      "triangles": 3172,
+      "materials": 4,
+      "stiles": 12,
+      "contacts": 24,
+      "world": [
+        340.38422,
+        1.2,
+        -41.85,
+        351.61578,
+        6.603,
+        -32.95
+      ],
+      "low": [
+        340.637,
+        1.2,
+        -41.34,
+        351.363,
+        3.3,
+        -33.3825
+      ],
+      "roof": [
+        340.38422,
+        4.9,
+        -41.85,
+        351.61578,
+        6.603,
+        -32.95
+      ],
+      "infill": [
+        340.648,
+        1.2,
+        -41.34,
+        351.352,
+        4.94,
+        -33.3825
+      ],
+      "shadeMin": 2.368,
+      "clearance": {
+        "inset": 0.0625,
+        "river": 20.3825,
+        "dockAndBoat": 57.15655,
+        "street": {
+          "id": "timber-waterfront-route",
+          "low": 20.46974,
+          "collider": 20.33736
+        },
+        "adjacent": {
+          "id": "waterside-school-candidate",
+          "m": 0.457
+        },
+        "stalls": 318.7231,
+        "stallEaves": 318.4538,
+        "track": 56.5325,
+        "vendor": null
+      }
+    },
+    {
+      "id": "rural-theater",
+      "triangles": 3580,
+      "materials": 4,
+      "stiles": 12,
+      "contacts": 96,
+      "world": [
+        -174.95717,
+        1.2,
+        39.32,
+        -161.04283,
+        7.28,
+        47.88
+      ],
+      "low": [
+        -174.5,
+        1.2,
+        39.7,
+        -161.5,
+        3.3,
+        47.5
+      ],
+      "roof": [
+        -174.95717,
+        5.385,
+        39.32,
+        -161.04283,
+        7.28,
+        47.88
+      ],
+      "infill": [
+        -174.2115,
+        2.349,
+        44.25,
+        -161.7885,
+        5.339,
+        47.2
+      ],
+      "shadeMin": null,
+      "clearance": {
+        "inset": 0,
+        "river": 26.7,
+        "dockAndBoat": 52.16894,
+        "street": {
+          "id": "theater-loop",
+          "low": 4.25,
+          "collider": 4.25
+        },
+        "adjacent": {
+          "id": "stage-village-outbuilding",
+          "m": 1.875
+        },
+        "stalls": 148.92084,
+        "stallEaves": 148.4323,
+        "track": 12.2,
+        "vendor": null
+      }
+    }
+  ]
+}

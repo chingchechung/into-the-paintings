@@ -3,6 +3,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
+import { ordinaryEntryFiles, awaitOrdinaryEntry } from './landmark-paths.mjs';
 import { serveSite } from '../scripts/serve.mjs';
 
 const { values } = parseArgs({ options: {
@@ -19,6 +20,10 @@ const settle = (page) => page.evaluate(() => new Promise((done) => requestAnimat
 async function open(page, site, query = '') {
   assert((await page.goto(site.url + '?painting=qingming-riverside' + query)).ok());
   await page.locator('#stage[data-ready="true"]:not([inert])').waitFor();
+  if(site.root) {
+    await awaitOrdinaryEntry(page,site.root);
+    if(query.includes('review=1'))await page.waitForFunction(()=>window.__skyReview.state().buildings.settled);
+  }
   await settle(page);
 }
 
@@ -130,16 +135,45 @@ async function run(channel, site, baseline) {
       const reference = await state(page);
       const explicit = await canvas(page);
       if (width === 1920) await image('review-explicit-1920x1080', { canvasOnly: true });
+      // Recreate the historical shells for the historical pixel check. Only
+      // the 22 new exteriors may change. Keep every prior ordinary host at LOD0.
+      let comparable=ordinary;
+      if(site.root){
+        await page.evaluate(()=>{
+          const api=window.__skyReview;
+          api.setBuildingPolicy('auto');
+          for(const [id,p] of Object.entries(api.state().buildings.placements))
+            api.setBuildingMode(id,p.levels?'proxy':'lod0');
+        });
+        await page.waitForFunction(()=>{
+          const b=window.__skyReview.state().buildings;
+          return b.settled && b.activeCount===34 && Object.values(b.placements)
+            .every(p=>p.levels?p.proxyVisible:p.activeLod===0);
+        });
+        await settle(page);
+        const control=await state(page);
+        assert.deepEqual(control.pose,reference.pose);
+        assert.deepEqual(control.prototype,reference.prototype);
+        comparable=await canvas(page);
+      }
       await open(page, baseline, frame + '&review=1');
       await page.evaluate(() => window.__skyReview.setPrototype({ camera: 'c2-refined' }));
       await settle(page);
       const historical = await state(page);
       assert.deepEqual(historical.pose, reference.pose);
       const ordinaryToExplicit = await pixelDifference(page, ordinary, explicit);
-      const ordinaryToReviewed = await pixelDifference(page, ordinary, await canvas(page));
-      assert(ordinaryToExplicit.meanRgb < .1 && ordinaryToReviewed.meanRgb < .1, 'Ordinary, explicit and previously reviewed renders agree.');
+      const previous=await canvas(page);
+      const ordinaryToReviewed = await pixelDifference(page, ordinary, previous);
+      const shellsToReviewed = await pixelDifference(page, comparable, previous);
+      console.log({width,ordinaryToExplicit,ordinaryToReviewed,shellsToReviewed});
+      assert(ordinaryToExplicit.meanRgb < .1 && shellsToReviewed.meanRgb < .1,
+        'Ordinary and explicit must agree, as must the reviewed and restored historical shells.');
+      if(site.root){
+        // Bound the new silhouettes and check that the authorized change is visible.
+        assert(ordinaryToReviewed.changedPixels>0 && ordinaryToReviewed.changedPixels<width*height*.05);
+      }
       matches.push({ width, height, pose: reference.pose, support: reference.support.supportId, settings: reference.prototype,
-        ordinaryToExplicit, ordinaryToReviewed });
+        ordinaryToExplicit, ordinaryToReviewed, shellsToReviewed });
     }
 
     await open(page, site);
@@ -220,6 +254,7 @@ async function run(channel, site, baseline) {
 
 await mkdir(values.output, { recursive: true });
 const site = await serveSite({ port: 0, root: values.root, mount, quiet: true });
+if(ordinaryEntryFiles(values.root).length===62)site.root=values.root;
 const baseline = await serveSite({ port: 0, root: values.baseline, mount, quiet: true });
 try {
   for (const channel of values.browser ? [values.browser] : ['chrome', 'msedge']) {

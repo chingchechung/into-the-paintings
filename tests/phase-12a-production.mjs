@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile, ordinaryEntryFiles } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryEntryFiles, awaitOrdinaryEntry } from './landmark-paths.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -65,6 +65,7 @@ async function isolated(browser, painting) {
       await ready(page);
       if (painting === qingming) {
         await readyLod(page, 0);
+        await awaitOrdinaryEntry(page,values.root);
         await page.waitForLoadState('networkidle');
       }
       else await page.waitForFunction(() => performance.getEntriesByType('resource').some((item) => /\/assets\/models\/church\.glb$/.test(new URL(item.name).pathname)));

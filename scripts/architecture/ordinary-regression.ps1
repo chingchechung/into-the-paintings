@@ -4,6 +4,7 @@ param(
     [string]$Select = '.*',
     [switch]$Refinement,
     [switch]$FixedStudy,
+    [switch]$Remaining,
     [switch]$Final
 )
 $ErrorActionPreference = 'Stop'
@@ -11,6 +12,7 @@ $base = '.review-output/phase-12c2/verification'
 if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
 if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verification' }
 if ($Final) { $base = '.review-output/phase-12c2/final/verification' }
+if ($Remaining) { $base = '.review-output/phase-12c3a/verification' }
 $site = "$base/static"
 $output = "$base/$Run"
 $control = '.review-output/phase-12b/production/verification'

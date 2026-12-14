@@ -65,7 +65,7 @@ def build(k, c, lod):
     w, d, h = c['width'], c['depth'], c['height']
     bays, variant, seed = c['bays'], c['variant'], c['seed']
     front = d / 2 - .10
-    eave = (h - 1) / 1.19
+    eave = c.get('eave', (h - 1) / 1.19)
     span = (w - .22) / bays
     # Keep the human-scale door independent of shop width or the taller loft.
     door = 0 if variant == 'workshop' else (bays - 1) // 2
@@ -88,7 +88,7 @@ def build(k, c, lod):
         k.box('Transom rail', WOOD, (0, 2.339, z), (w + .032, .15, .194), .72)
         for x in xs:
             k.box('Bay upright', WOOD, (x, (eave + .17) / 2, z),
-                  (.17, eave - .19, .187), stain)
+                  (.17, eave - .19, .187), c.get('upright', stain))
             if lod == 0:
                 k.box('Purlin seat', WOOD, (x, eave - .209, z + .096 * side), (.255, .153, .425), .87)
                 k.box('Stud foot', WALL, (x, .31, z), (.228, .26, .234), STONE)
@@ -132,6 +132,6 @@ def build(k, c, lod):
     _canopy(k, c['awning'], w, d, cloth, door_x, lod)
     # Small hip returns on the quay, a near-gable at the work and street fronts.
     setback = {'quay': 1.25, 'workshop': .21, 'narrow': .32, 'wide': .55}[variant]
-    k.roof('Ash tile', ROOF, (0, eave, 0), w + .88, d + 1.10, h - eave,
-           w + .88 - 2 * setback, lift=.083 if variant == 'quay' else .053,
+    k.roof('Ash tile', ROOF, (0, eave, 0), w + c.get('roof_pad', .88), d + c.get('roof_run', 1.10), h - eave,
+           w + c.get('roof_pad', .88) - 2 * setback, lift=c.get('lift', .083 if variant == 'quay' else .053),
            ribs=round(w * 1.86), tone=(1.16, 1, .95))

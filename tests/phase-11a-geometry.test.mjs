@@ -134,7 +134,8 @@ test('actual animated cargo, skiff, rigging and oars clear the triangulated arch
   const docks = architecture.dockSupports.map((dock) => {
     const envelope = new Box3();
     const side = dock.id === 'near-dock' ? 1 : -1;
-    for (const mesh of architecture.group.children) {
+    architecture.group.traverse(mesh=>{
+      if(!mesh.isMesh)return;
       const positions = mesh.geometry.attributes.position;
       for (let i = 0; i < positions.count; i += 1) {
         point.fromBufferAttribute(positions, i);
@@ -143,7 +144,7 @@ test('actual animated cargo, skiff, rigging and oars clear the triangulated arch
           envelope.expandByPoint(point);
         }
       }
-    }
+    });
     const outerTip = (side === 1 ? envelope.min.z : envelope.max.z) * side;
     assert(Math.abs(outerTip - 9.215) < .001, 'Include the exposed joist tips beyond the playable boards');
     return envelope;

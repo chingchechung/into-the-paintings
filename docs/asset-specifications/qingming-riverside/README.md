@@ -22,3 +22,7 @@ node scripts/architecture/prepare-qingming-assets.mjs `
 ```
 
 Artwork identifiers in the inventory refer to local research-only files. Record rights and provenance for any external source proposed for production. Model original geometry and create new, rights-cleared materials. [Artwork analysis](../../research/qingming-riverside/12-direct-artwork-image-analysis.md)
+
+## Active architecture registry · 12C.3A
+
+[Inventory](asset-inventory.json) keeps `ordinaryProduction` as the accepted 34-host receipt. `remainingProduction` adds 21 regular exteriors and a separate theater. [Catalog](../../../src/worlds/qingming-riverside/architecture-catalog.js) exports `ordinaryBuildings` (55), `structures` (56 including the specialist) and `additions` (22). Each addition specifies `levels: [0]`, a single file with SHA-256, byte count and FNV, world transform, envelope, allowed material roles, cell and policy. Use [placement specifications](../../phase-12c3a-building-inventory.md) and [export instructions](../../phase-12c3a-production-validation.md). The 12 major landmark placements retain a separate registry.

@@ -1,0 +1,4980 @@
+{
+  "ordinary": [
+    {
+      "id": "far-bank-long-house",
+      "region": "R2a",
+      "cell": "R2a · Timber landing and storage yards",
+      "rows": [
+        [
+          "BoxGeometry",
+          83,
+          -133.7,
+          1.34,
+          -25.6,
+          15.25,
+          0.28,
+          7.85
+        ],
+        [
+          "BoxGeometry",
+          84,
+          -133.7,
+          3.15,
+          -25.6,
+          15,
+          3.9,
+          7.6
+        ],
+        [
+          "BoxGeometry",
+          85,
+          -133.7,
+          3.072,
+          -29.42,
+          12,
+          1.755,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          86,
+          -133.7,
+          4.866,
+          -29.42,
+          15.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          87,
+          -140.89999,
+          3.228,
+          -29.42,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          88,
+          -137.89999,
+          3.228,
+          -29.42,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          89,
+          -133.7,
+          3.228,
+          -29.42,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          90,
+          -129.5,
+          3.228,
+          -29.42,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          91,
+          -126.5,
+          3.228,
+          -29.42,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          92,
+          -133.7,
+          3.072,
+          -21.78,
+          12,
+          1.755,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          93,
+          -133.7,
+          4.866,
+          -21.78,
+          15.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          94,
+          -140.89999,
+          3.228,
+          -21.78,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          95,
+          -137.89999,
+          3.228,
+          -21.78,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          96,
+          -133.7,
+          3.228,
+          -21.78,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          97,
+          -129.5,
+          3.228,
+          -21.78,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          98,
+          -126.5,
+          3.228,
+          -21.78,
+          0.15,
+          3.51,
+          0.17
+        ],
+        [
+          "BufferGeometry",
+          3,
+          -133.7,
+          5.1,
+          -25.6,
+          16,
+          1.741,
+          8.74
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        -141.7,
+        1.2,
+        -29.97,
+        -125.7,
+        6.841,
+        -21.23
+      ],
+      "pivot": [
+        -133.7,
+        1.2,
+        -25.6
+      ],
+      "width": 15,
+      "depth": 7.6,
+      "height": 5.641,
+      "envelope": [
+        16,
+        5.641,
+        8.74
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "far-bank-long-house",
+        "x": -133.7,
+        "z": -25.6,
+        "halfWidth": 7.625,
+        "halfDepth": 3.925,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.1
+      },
+      "streetZ": 0,
+      "axisGap": 21.675,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "west-tree",
+          -122.5,
+          -19.5
+        ]
+      ],
+      "trackBounds": [
+        [
+          -137,
+          -93,
+          17.700000000000003,
+          19.5
+        ]
+      ],
+      "actors": [],
+      "reference": "04–07",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "H1",
+      "variant": "outbuilding",
+      "bays": 5,
+      "seed": 3535599193,
+      "sign": null,
+      "awning": null,
+      "family": "rural-houses",
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "variantId": "H1-outbuilding-5-15-7.6-5.641-3535599193"
+    },
+    {
+      "id": "rainbow-near-west-34",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          160
+        ],
+        [
+          "timber",
+          216
+        ],
+        [
+          "lattice",
+          360
+        ],
+        [
+          "inset",
+          36
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          792
+        ],
+        [
+          "tile",
+          792
+        ],
+        [
+          "eave",
+          1116
+        ]
+      ],
+      "proxyBounds": [
+        -39.12455,
+        1.18,
+        30.355,
+        -28.92026,
+        4.92143,
+        37.61
+      ],
+      "pivot": [
+        -34,
+        1.2,
+        34
+      ],
+      "width": 9,
+      "depth": 6,
+      "height": 3.72,
+      "envelope": [
+        10.02,
+        3.72,
+        7.13
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "shop-wall",
+        "x": -34,
+        "z": 33.8,
+        "halfWidth": 4.69,
+        "halfDepth": 3.32,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": 20,
+      "axisGap": 10.48,
+      "facade": "-Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          -40,
+          24
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ]
+      ],
+      "actors": [],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 3,
+      "seed": 2635173602,
+      "sign": "rainbow-near-west-34-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-3-9-6-3.72-2635173602"
+    },
+    {
+      "id": "rainbow-near-west-17",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          160
+        ],
+        [
+          "timber",
+          168
+        ],
+        [
+          "lattice",
+          360
+        ],
+        [
+          "inset",
+          36
+        ],
+        [
+          "jade",
+          48
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          744
+        ],
+        [
+          "tile",
+          744
+        ],
+        [
+          "eave",
+          1068
+        ]
+      ],
+      "proxyBounds": [
+        -21.82455,
+        1.18,
+        29.955,
+        -12.22026,
+        5.75143,
+        37.01
+      ],
+      "pivot": [
+        -17,
+        1.2,
+        33.5
+      ],
+      "width": 8.4,
+      "depth": 5.8,
+      "height": 4.55,
+      "envelope": [
+        9.42,
+        4.55,
+        6.93
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "shop-wall",
+        "x": -17,
+        "z": 33.3,
+        "halfWidth": 4.390000000000001,
+        "halfDepth": 3.2199999999999998,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": 20,
+      "axisGap": 10.08,
+      "facade": "-Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "counter-body",
+          -12,
+          25.95
+        ],
+        [
+          "counter-top",
+          -12,
+          25.919999999999998
+        ],
+        [
+          "cargo-crate",
+          -13.03,
+          26.24
+        ],
+        [
+          "cargo-lid",
+          -13.03,
+          26.279999999999998
+        ],
+        [
+          "stall-post",
+          -12.96,
+          26.38
+        ],
+        [
+          "stall-post",
+          -11.04,
+          26.38
+        ],
+        [
+          "stall-post",
+          -12.96,
+          25.02
+        ],
+        [
+          "stall-post",
+          -11.04,
+          25.02
+        ],
+        [
+          "stall-canopy",
+          -12,
+          26.38
+        ],
+        [
+          "stall-canopy",
+          -12,
+          25.95
+        ],
+        [
+          "stall-canopy",
+          -12,
+          25.445
+        ],
+        [
+          "stall-canopy",
+          -12,
+          24.994999999999997
+        ],
+        [
+          "stall-canopy-eave",
+          -12,
+          24.84
+        ],
+        [
+          "cargo-crate",
+          -7.430000000000001,
+          29.14
+        ],
+        [
+          "cargo-lid",
+          -7.430000000000001,
+          29.18
+        ],
+        [
+          "stall-post",
+          -7.36,
+          29.28
+        ],
+        [
+          "stall-post",
+          -7.36,
+          27.92
+        ],
+        [
+          "market-banner-post",
+          -12.9,
+          25.3
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          -12,
+          24.4
+        ],
+        [
+          -6.4,
+          27.3
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 3,
+      "seed": 2635173543,
+      "sign": "rainbow-near-west-17-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-3-8.4-5.8-4.55-2635173543"
+    },
+    {
+      "id": "rainbow-near-east-17",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          292
+        ],
+        [
+          "timber",
+          252
+        ],
+        [
+          "lattice",
+          1344
+        ],
+        [
+          "inset",
+          120
+        ],
+        [
+          "rust",
+          96
+        ],
+        [
+          "jade",
+          24
+        ],
+        [
+          "eave",
+          3132
+        ],
+        [
+          "tile",
+          1656
+        ],
+        [
+          "roof",
+          840
+        ]
+      ],
+      "proxyBounds": [
+        11.57545,
+        1.18,
+        30.505,
+        22.37974,
+        8.78143,
+        38.96
+      ],
+      "pivot": [
+        17,
+        1.2,
+        35
+      ],
+      "width": 9.6,
+      "depth": 6.7,
+      "height": 7.58,
+      "envelope": [
+        10.62,
+        7.58,
+        8.9
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "shop-wall",
+        "x": 17,
+        "z": 34.8,
+        "halfWidth": 4.99,
+        "halfDepth": 3.67,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 6.65
+      },
+      "streetZ": 20,
+      "axisGap": 11.13,
+      "facade": "-Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "counter-body",
+          7.5,
+          26.55
+        ],
+        [
+          "counter-top",
+          7.5,
+          26.52
+        ],
+        [
+          "cargo-crate",
+          6.47,
+          26.84
+        ],
+        [
+          "cargo-lid",
+          6.47,
+          26.88
+        ],
+        [
+          "stall-post",
+          6.54,
+          26.98
+        ],
+        [
+          "stall-post",
+          8.46,
+          26.98
+        ],
+        [
+          "stall-post",
+          6.54,
+          25.62
+        ],
+        [
+          "stall-post",
+          8.46,
+          25.62
+        ],
+        [
+          "stall-canopy",
+          7.5,
+          26.98
+        ],
+        [
+          "stall-canopy",
+          7.5,
+          26.55
+        ],
+        [
+          "stall-canopy",
+          7.5,
+          26.045
+        ],
+        [
+          "stall-canopy",
+          7.5,
+          25.595
+        ],
+        [
+          "stall-canopy-eave",
+          7.5,
+          25.44
+        ],
+        [
+          "counter-body",
+          12.2,
+          29.85
+        ],
+        [
+          "counter-top",
+          12.2,
+          29.82
+        ],
+        [
+          "cargo-crate",
+          11.17,
+          30.14
+        ],
+        [
+          "cargo-lid",
+          11.17,
+          30.18
+        ],
+        [
+          "stall-post",
+          11.239999999999998,
+          30.28
+        ],
+        [
+          "stall-post",
+          13.16,
+          30.28
+        ],
+        [
+          "stall-post",
+          11.239999999999998,
+          28.92
+        ],
+        [
+          "stall-post",
+          13.16,
+          28.92
+        ],
+        [
+          "stall-canopy",
+          12.2,
+          30.28
+        ],
+        [
+          "stall-canopy",
+          12.2,
+          29.85
+        ],
+        [
+          "stall-canopy",
+          12.2,
+          29.345000000000002
+        ],
+        [
+          "stall-canopy",
+          12.2,
+          28.895000000000003
+        ],
+        [
+          "stall-canopy-eave",
+          12.2,
+          28.740000000000002
+        ],
+        [
+          "counter-body",
+          25,
+          25.95
+        ],
+        [
+          "counter-top",
+          25,
+          25.919999999999998
+        ],
+        [
+          "cargo-crate",
+          23.97,
+          26.24
+        ],
+        [
+          "cargo-lid",
+          23.97,
+          26.279999999999998
+        ],
+        [
+          "stall-post",
+          24.04,
+          26.38
+        ],
+        [
+          "stall-post",
+          25.96,
+          26.38
+        ],
+        [
+          "stall-post",
+          24.04,
+          25.02
+        ],
+        [
+          "stall-post",
+          25.96,
+          25.02
+        ],
+        [
+          "stall-canopy",
+          25,
+          26.38
+        ],
+        [
+          "stall-canopy",
+          25,
+          25.95
+        ],
+        [
+          "stall-canopy",
+          25,
+          25.445
+        ],
+        [
+          "stall-canopy",
+          25,
+          24.994999999999997
+        ],
+        [
+          "stall-canopy-eave",
+          25,
+          24.84
+        ],
+        [
+          "market-banner-post",
+          11.03,
+          29.5
+        ]
+      ],
+      "trackBounds": [
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          7.5,
+          25
+        ],
+        [
+          12.2,
+          28.3
+        ],
+        [
+          25,
+          24.4
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "gallery",
+      "bays": 5,
+      "seed": 3725459865,
+      "sign": "rainbow-near-east-17-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-gallery-5-9.6-6.7-7.58-3725459865"
+    },
+    {
+      "id": "rainbow-near-east-30",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          160
+        ],
+        [
+          "timber",
+          216
+        ],
+        [
+          "lattice",
+          360
+        ],
+        [
+          "inset",
+          36
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          696
+        ],
+        [
+          "tile",
+          696
+        ],
+        [
+          "eave",
+          1020
+        ]
+      ],
+      "proxyBounds": [
+        25.52545,
+        1.18,
+        30.705,
+        34.42974,
+        4.92143,
+        37.26
+      ],
+      "pivot": [
+        30,
+        1.2,
+        34
+      ],
+      "width": 7.7,
+      "depth": 5.3,
+      "height": 3.72,
+      "envelope": [
+        8.72,
+        3.72,
+        6.43
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "shop-wall",
+        "x": 30,
+        "z": 33.8,
+        "halfWidth": 4.04,
+        "halfDepth": 2.9699999999999998,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": 20,
+      "axisGap": 10.83,
+      "facade": "-Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "counter-body",
+          25,
+          25.95
+        ],
+        [
+          "counter-top",
+          25,
+          25.919999999999998
+        ],
+        [
+          "cargo-crate",
+          23.97,
+          26.24
+        ],
+        [
+          "cargo-lid",
+          23.97,
+          26.279999999999998
+        ],
+        [
+          "stall-post",
+          24.04,
+          26.38
+        ],
+        [
+          "stall-post",
+          25.96,
+          26.38
+        ],
+        [
+          "stall-post",
+          24.04,
+          25.02
+        ],
+        [
+          "stall-post",
+          25.96,
+          25.02
+        ],
+        [
+          "stall-canopy",
+          25,
+          26.38
+        ],
+        [
+          "stall-canopy",
+          25,
+          25.95
+        ],
+        [
+          "stall-canopy",
+          25,
+          25.445
+        ],
+        [
+          "stall-canopy",
+          25,
+          24.994999999999997
+        ],
+        [
+          "stall-canopy-eave",
+          25,
+          24.84
+        ]
+      ],
+      "trackBounds": [
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ]
+      ],
+      "actors": [
+        [
+          25,
+          24.4
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 3,
+      "seed": 3725459920,
+      "sign": "rainbow-near-east-30-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-3-7.7-5.3-3.72-3725459920"
+    },
+    {
+      "id": "rainbow-far-west-36",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          232
+        ],
+        [
+          "timber",
+          240
+        ],
+        [
+          "lattice",
+          624
+        ],
+        [
+          "inset",
+          60
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          888
+        ],
+        [
+          "tile",
+          888
+        ],
+        [
+          "eave",
+          1212
+        ]
+      ],
+      "proxyBounds": [
+        -41.77456,
+        1.18,
+        -32.96,
+        -30.27026,
+        4.92143,
+        -25.005
+      ],
+      "pivot": [
+        -36,
+        1.2,
+        -29
+      ],
+      "width": 10.3,
+      "depth": 6.7,
+      "height": 3.72,
+      "envelope": [
+        11.32,
+        3.72,
+        7.83
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": -36,
+        "z": -28.8,
+        "halfWidth": 5.340000000000001,
+        "halfDepth": 3.67,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": -20,
+      "axisGap": 5.13,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          -45,
+          -27
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ]
+      ],
+      "actors": [],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 5,
+      "seed": 2037672259,
+      "sign": "rainbow-far-west-36-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-5-10.3-6.7-3.72-2037672259"
+    },
+    {
+      "id": "rainbow-far-west-22",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          232
+        ],
+        [
+          "timber",
+          168
+        ],
+        [
+          "lattice",
+          624
+        ],
+        [
+          "inset",
+          60
+        ],
+        [
+          "jade",
+          72
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          864
+        ],
+        [
+          "tile",
+          864
+        ],
+        [
+          "eave",
+          1188
+        ]
+      ],
+      "proxyBounds": [
+        -27.67455,
+        1.18,
+        -32.06,
+        -16.37026,
+        5.75143,
+        -23.905
+      ],
+      "pivot": [
+        -22,
+        1.2,
+        -28
+      ],
+      "width": 10.1,
+      "depth": 6.9,
+      "height": 4.55,
+      "envelope": [
+        11.12,
+        4.55,
+        8.03
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": -22,
+        "z": -27.8,
+        "halfWidth": 5.24,
+        "halfDepth": 3.77,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": -20,
+      "axisGap": 4.03,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          -16,
+          -40
+        ],
+        [
+          "counter-body",
+          -17,
+          -19.65
+        ],
+        [
+          "counter-top",
+          -17,
+          -19.619999999999997
+        ],
+        [
+          "cargo-crate",
+          -15.97,
+          -19.939999999999998
+        ],
+        [
+          "cargo-lid",
+          -15.97,
+          -19.979999999999997
+        ],
+        [
+          "stall-post",
+          -16.04,
+          -20.08
+        ],
+        [
+          "stall-post",
+          -17.96,
+          -20.08
+        ],
+        [
+          "stall-post",
+          -16.04,
+          -18.72
+        ],
+        [
+          "stall-post",
+          -17.96,
+          -18.72
+        ],
+        [
+          "stall-canopy",
+          -17,
+          -20.08
+        ],
+        [
+          "stall-canopy",
+          -17,
+          -19.65
+        ],
+        [
+          "stall-canopy",
+          -17,
+          -19.145
+        ],
+        [
+          "stall-canopy",
+          -17,
+          -18.695
+        ],
+        [
+          "stall-canopy-eave",
+          -17,
+          -18.54
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          -9,
+          -22.75
+        ],
+        [
+          -17,
+          -18.2
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 5,
+      "seed": 2037672224,
+      "sign": "rainbow-far-west-22-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-5-10.1-6.9-4.55-2037672224"
+    },
+    {
+      "id": "rainbow-far-west-8p6",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          160
+        ],
+        [
+          "timber",
+          216
+        ],
+        [
+          "lattice",
+          360
+        ],
+        [
+          "inset",
+          36
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          744
+        ],
+        [
+          "tile",
+          744
+        ],
+        [
+          "eave",
+          1068
+        ]
+      ],
+      "proxyBounds": [
+        -13.42455,
+        1.18,
+        -35.56,
+        -3.82026,
+        5.75143,
+        -28.405
+      ],
+      "pivot": [
+        -8.6,
+        1.2,
+        -32
+      ],
+      "width": 8.4,
+      "depth": 5.9,
+      "height": 4.55,
+      "envelope": [
+        9.42,
+        4.55,
+        7.03
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": -8.6,
+        "z": -31.8,
+        "halfWidth": 4.390000000000001,
+        "halfDepth": 3.27,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": -20,
+      "axisGap": 8.53,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          -16,
+          -40
+        ],
+        [
+          "stall-post",
+          -16.04,
+          -20.08
+        ],
+        [
+          "stall-post",
+          -17.96,
+          -20.08
+        ],
+        [
+          "stall-canopy",
+          -17,
+          -20.08
+        ],
+        [
+          "counter-body",
+          -9,
+          -24.25
+        ],
+        [
+          "counter-top",
+          -9,
+          -24.22
+        ],
+        [
+          "cargo-crate",
+          -7.97,
+          -24.54
+        ],
+        [
+          "cargo-lid",
+          -7.97,
+          -24.58
+        ],
+        [
+          "stall-post",
+          -8.04,
+          -24.68
+        ],
+        [
+          "stall-post",
+          -9.96,
+          -24.68
+        ],
+        [
+          "stall-post",
+          -8.04,
+          -23.32
+        ],
+        [
+          "stall-post",
+          -9.96,
+          -23.32
+        ],
+        [
+          "stall-canopy",
+          -9,
+          -24.68
+        ],
+        [
+          "stall-canopy",
+          -9,
+          -24.25
+        ],
+        [
+          "stall-canopy",
+          -9,
+          -23.745
+        ],
+        [
+          "stall-canopy",
+          -9,
+          -23.295
+        ],
+        [
+          "stall-canopy-eave",
+          -9,
+          -23.14
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          -9,
+          -22.75
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 3,
+      "seed": 3038304542,
+      "sign": "rainbow-far-west-8p6-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-3-8.4-5.9-4.55-3038304542"
+    },
+    {
+      "id": "rainbow-far-east-10",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          292
+        ],
+        [
+          "timber",
+          252
+        ],
+        [
+          "lattice",
+          1344
+        ],
+        [
+          "inset",
+          120
+        ],
+        [
+          "rust",
+          96
+        ],
+        [
+          "jade",
+          24
+        ],
+        [
+          "eave",
+          3636
+        ],
+        [
+          "tile",
+          1992
+        ],
+        [
+          "roof",
+          1008
+        ]
+      ],
+      "proxyBounds": [
+        3.47545,
+        1.18,
+        -33.11,
+        16.47974,
+        8.78143,
+        -24.355
+      ],
+      "pivot": [
+        10,
+        1.2,
+        -29
+      ],
+      "width": 11.8,
+      "depth": 7,
+      "height": 7.58,
+      "envelope": [
+        12.82,
+        7.58,
+        9.2
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": 10,
+        "z": -28.8,
+        "halfWidth": 6.090000000000001,
+        "halfDepth": 3.82,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 6.65
+      },
+      "streetZ": -20,
+      "axisGap": 4.98,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          2,
+          -38
+        ],
+        [
+          "shopfront-tree",
+          21,
+          -31
+        ],
+        [
+          "counter-body",
+          8,
+          -21.75
+        ],
+        [
+          "counter-top",
+          8,
+          -21.72
+        ],
+        [
+          "cargo-crate",
+          9.03,
+          -22.04
+        ],
+        [
+          "cargo-lid",
+          9.03,
+          -22.08
+        ],
+        [
+          "stall-post",
+          8.96,
+          -22.18
+        ],
+        [
+          "stall-post",
+          7.04,
+          -22.18
+        ],
+        [
+          "stall-post",
+          8.96,
+          -20.82
+        ],
+        [
+          "stall-post",
+          7.04,
+          -20.82
+        ],
+        [
+          "stall-canopy",
+          8,
+          -22.18
+        ],
+        [
+          "stall-canopy",
+          8,
+          -21.75
+        ],
+        [
+          "stall-canopy",
+          8,
+          -21.245
+        ],
+        [
+          "stall-canopy",
+          8,
+          -20.795
+        ],
+        [
+          "stall-canopy-eave",
+          8,
+          -20.64
+        ],
+        [
+          "counter-body",
+          21,
+          -20.25
+        ],
+        [
+          "counter-top",
+          21,
+          -20.22
+        ],
+        [
+          "stall-post",
+          20.04,
+          -20.68
+        ],
+        [
+          "stall-post",
+          20.04,
+          -19.32
+        ],
+        [
+          "stall-canopy",
+          21,
+          -20.68
+        ],
+        [
+          "stall-canopy",
+          21,
+          -20.25
+        ],
+        [
+          "stall-canopy",
+          21,
+          -19.745
+        ],
+        [
+          "stall-canopy",
+          21,
+          -19.295
+        ],
+        [
+          "stall-canopy-eave",
+          21,
+          -19.14
+        ],
+        [
+          "market-banner-post",
+          8.4,
+          -22.2
+        ],
+        [
+          "market-banner-post",
+          21.2,
+          -20.5
+        ]
+      ],
+      "trackBounds": [
+        [
+          -30.6,
+          -5.6,
+          17.12,
+          20.48
+        ],
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          -31,
+          -5.6,
+          -17.22,
+          -15.78
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          8,
+          -20.25
+        ],
+        [
+          21,
+          -18.8
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "gallery",
+      "bays": 5,
+      "seed": 3127958513,
+      "sign": "rainbow-far-east-10-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-gallery-5-11.8-7-7.58-3127958513"
+    },
+    {
+      "id": "rainbow-far-east-26p8",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          232
+        ],
+        [
+          "timber",
+          240
+        ],
+        [
+          "lattice",
+          624
+        ],
+        [
+          "inset",
+          60
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          816
+        ],
+        [
+          "tile",
+          816
+        ],
+        [
+          "eave",
+          1140
+        ]
+      ],
+      "proxyBounds": [
+        21.47544,
+        1.18,
+        -31.61,
+        32.07974,
+        5.75143,
+        -24.355
+      ],
+      "pivot": [
+        26.8,
+        1.2,
+        -28
+      ],
+      "width": 9.4,
+      "depth": 6,
+      "height": 4.55,
+      "envelope": [
+        10.42,
+        4.55,
+        7.13
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": 26.8,
+        "z": -27.8,
+        "halfWidth": 4.890000000000001,
+        "halfDepth": 3.32,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": -20,
+      "axisGap": 4.48,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          21,
+          -31
+        ],
+        [
+          "counter-body",
+          21,
+          -20.25
+        ],
+        [
+          "counter-top",
+          21,
+          -20.22
+        ],
+        [
+          "cargo-crate",
+          22.03,
+          -20.54
+        ],
+        [
+          "cargo-lid",
+          22.03,
+          -20.58
+        ],
+        [
+          "stall-post",
+          21.96,
+          -20.68
+        ],
+        [
+          "stall-post",
+          20.04,
+          -20.68
+        ],
+        [
+          "stall-post",
+          21.96,
+          -19.32
+        ],
+        [
+          "stall-post",
+          20.04,
+          -19.32
+        ],
+        [
+          "stall-canopy",
+          21,
+          -20.68
+        ],
+        [
+          "stall-canopy",
+          21,
+          -20.25
+        ],
+        [
+          "stall-canopy",
+          21,
+          -19.745
+        ],
+        [
+          "stall-canopy",
+          21,
+          -19.295
+        ],
+        [
+          "stall-canopy-eave",
+          21,
+          -19.14
+        ],
+        [
+          "market-banner-post",
+          21.2,
+          -20.5
+        ]
+      ],
+      "trackBounds": [
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ],
+        [
+          -13,
+          13,
+          -1.24,
+          1.24
+        ]
+      ],
+      "actors": [
+        [
+          21,
+          -18.8
+        ]
+      ],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 3,
+      "seed": 3786030174,
+      "sign": "rainbow-far-east-26p8-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-3-9.4-6-4.55-3786030174"
+    },
+    {
+      "id": "rainbow-far-east-42",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          232
+        ],
+        [
+          "timber",
+          168
+        ],
+        [
+          "lattice",
+          624
+        ],
+        [
+          "inset",
+          60
+        ],
+        [
+          "jade",
+          72
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "roof",
+          792
+        ],
+        [
+          "tile",
+          792
+        ],
+        [
+          "eave",
+          1116
+        ]
+      ],
+      "proxyBounds": [
+        36.82545,
+        1.18,
+        -32.61,
+        47.12975,
+        4.92143,
+        -25.355
+      ],
+      "pivot": [
+        42,
+        1.2,
+        -29
+      ],
+      "width": 9.1,
+      "depth": 6,
+      "height": 3.72,
+      "envelope": [
+        10.12,
+        3.72,
+        7.13
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": 42,
+        "z": -28.8,
+        "halfWidth": 4.74,
+        "halfDepth": 3.32,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.25
+      },
+      "streetZ": -20,
+      "axisGap": 5.48,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          46,
+          -22
+        ]
+      ],
+      "trackBounds": [
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ]
+      ],
+      "actors": [],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 3,
+      "seed": 3127958608,
+      "sign": "rainbow-far-east-42-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-3-9.1-6-3.72-3127958608"
+    },
+    {
+      "id": "rainbow-far-east-28",
+      "region": "R2b",
+      "cell": "land-4",
+      "rows": [],
+      "meshes": [
+        [
+          "stoneDark",
+          12
+        ],
+        [
+          "stoneLight",
+          24
+        ],
+        [
+          "plaster",
+          292
+        ],
+        [
+          "timber",
+          252
+        ],
+        [
+          "lattice",
+          1344
+        ],
+        [
+          "inset",
+          120
+        ],
+        [
+          "jade",
+          96
+        ],
+        [
+          "rust",
+          24
+        ],
+        [
+          "eave",
+          3060
+        ],
+        [
+          "tile",
+          1608
+        ],
+        [
+          "roof",
+          816
+        ]
+      ],
+      "proxyBounds": [
+        22.72544,
+        1.18,
+        -45.06,
+        33.22974,
+        8.78143,
+        -36.405
+      ],
+      "pivot": [
+        28,
+        1.2,
+        -41
+      ],
+      "width": 9.3,
+      "depth": 6.9,
+      "height": 7.58,
+      "envelope": [
+        10.32,
+        7.58,
+        9.1
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "shop-wall",
+        "x": 28,
+        "z": -40.8,
+        "halfWidth": 4.840000000000001,
+        "halfDepth": 3.77,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 6.65
+      },
+      "streetZ": -20,
+      "axisGap": 17.03,
+      "facade": "+Z",
+      "opening": "closed entry and screens",
+      "neighbors": [
+        [
+          "shopfront-tree",
+          21,
+          -31
+        ]
+      ],
+      "trackBounds": [
+        [
+          5.6,
+          22.1,
+          17.700000000000003,
+          21.5
+        ],
+        [
+          5.6,
+          30,
+          -17.849999999999998,
+          -15.95
+        ]
+      ],
+      "actors": [],
+      "reference": "08–09",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "gallery",
+      "bays": 5,
+      "seed": 3127958552,
+      "sign": "rainbow-far-east-28-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-gallery-5-9.3-6.9-7.58-3127958552"
+    },
+    {
+      "id": "side-shop-151",
+      "region": "R3",
+      "cell": "city-market",
+      "rows": [
+        [
+          "BoxGeometry",
+          146,
+          151,
+          1.34,
+          -46,
+          9.25,
+          0.28,
+          6.25
+        ],
+        [
+          "BoxGeometry",
+          147,
+          151,
+          3,
+          -46,
+          9,
+          3.6,
+          6
+        ],
+        [
+          "BoxGeometry",
+          148,
+          151,
+          2.928,
+          -49.02,
+          7.2,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          149,
+          151,
+          4.584,
+          -49.02,
+          9.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          150,
+          146.67999,
+          3.072,
+          -49.02,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          151,
+          148.48,
+          3.072,
+          -49.02,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          152,
+          151,
+          3.072,
+          -49.02,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          153,
+          153.52,
+          3.072,
+          -49.02,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          154,
+          155.32001,
+          3.072,
+          -49.02,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          155,
+          151,
+          2.928,
+          -42.98,
+          7.2,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          156,
+          151,
+          4.584,
+          -42.98,
+          9.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          157,
+          146.67999,
+          3.072,
+          -42.98,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          158,
+          148.48,
+          3.072,
+          -42.98,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          159,
+          151,
+          3.072,
+          -42.98,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          160,
+          153.52,
+          3.072,
+          -42.98,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          161,
+          155.32001,
+          3.072,
+          -42.98,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          162,
+          151,
+          1.32,
+          -42.77,
+          7.38,
+          0.24,
+          0.62
+        ],
+        [
+          "BufferGeometry",
+          8,
+          151,
+          4.8,
+          -46,
+          10,
+          1.684,
+          7.14
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        146,
+        1.2,
+        -49.57,
+        156,
+        6.484,
+        -42.43
+      ],
+      "pivot": [
+        151,
+        1.2,
+        -46
+      ],
+      "width": 9,
+      "depth": 6,
+      "height": 5.284,
+      "envelope": [
+        10,
+        5.284,
+        7.14
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "city-shop",
+        "x": 151,
+        "z": -46,
+        "halfWidth": 4.625,
+        "halfDepth": 3.125,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.8
+      },
+      "streetZ": -40,
+      "axisGap": 2.875,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "city-shop",
+          153,
+          -34.5
+        ]
+      ],
+      "trackBounds": [
+        [
+          122,
+          181,
+          -25.849999999999998,
+          -22.95
+        ]
+      ],
+      "actors": [],
+      "reference": "12–14",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 3,
+      "seed": 3525492347,
+      "sign": "side-shop-151-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-3-9-6-5.284-3525492347"
+    },
+    {
+      "id": "side-shop-166",
+      "region": "R3",
+      "cell": "city-market",
+      "rows": [
+        [
+          "BoxGeometry",
+          163,
+          166,
+          1.34,
+          -46,
+          9.35,
+          0.28,
+          6.75
+        ],
+        [
+          "BoxGeometry",
+          164,
+          166,
+          3.45,
+          -46,
+          9.1,
+          4.5,
+          6.5
+        ],
+        [
+          "BoxGeometry",
+          165,
+          166,
+          3.36,
+          -49.27,
+          7.28,
+          2.025,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          166,
+          166,
+          5.43,
+          -49.27,
+          9.43,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          167,
+          161.632,
+          3.54,
+          -49.27,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          168,
+          163.452,
+          3.54,
+          -49.27,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          169,
+          166,
+          3.54,
+          -49.27,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          170,
+          168.548,
+          3.54,
+          -49.27,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          171,
+          170.368,
+          3.54,
+          -49.27,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          172,
+          166,
+          3.36,
+          -42.73,
+          7.28,
+          2.025,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          173,
+          166,
+          5.43,
+          -42.73,
+          9.43,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          174,
+          161.632,
+          3.54,
+          -42.73,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          175,
+          163.452,
+          3.54,
+          -42.73,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          176,
+          166,
+          3.54,
+          -42.73,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          177,
+          168.548,
+          3.54,
+          -42.73,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          178,
+          170.368,
+          3.54,
+          -42.73,
+          0.15,
+          4.05,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          179,
+          166,
+          1.32,
+          -42.52,
+          7.462,
+          0.24,
+          0.62
+        ],
+        [
+          "BufferGeometry",
+          9,
+          166,
+          5.7,
+          -46,
+          10.1,
+          1.855,
+          7.64
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        160.95,
+        1.2,
+        -49.82,
+        171.05,
+        7.555,
+        -42.18
+      ],
+      "pivot": [
+        166,
+        1.2,
+        -46
+      ],
+      "width": 9.1,
+      "depth": 6.5,
+      "height": 6.355,
+      "envelope": [
+        10.1,
+        6.355,
+        7.64
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "city-shop",
+        "x": 166,
+        "z": -46,
+        "halfWidth": 4.675,
+        "halfDepth": 3.375,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5.7
+      },
+      "streetZ": -40,
+      "axisGap": 2.625,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [],
+      "trackBounds": [
+        [
+          122,
+          181,
+          -25.849999999999998,
+          -22.95
+        ]
+      ],
+      "actors": [],
+      "reference": "12–14",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 4,
+      "seed": 3525492383,
+      "sign": "side-shop-166-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-4-9.1-6.5-6.355-3525492383"
+    },
+    {
+      "id": "side-shop-181",
+      "region": "R3",
+      "cell": "city-market",
+      "rows": [
+        [
+          "BoxGeometry",
+          180,
+          181,
+          1.34,
+          -46,
+          9.25,
+          0.28,
+          6.65
+        ],
+        [
+          "BoxGeometry",
+          181,
+          181,
+          3.1,
+          -46,
+          9,
+          3.8,
+          6.4
+        ],
+        [
+          "BoxGeometry",
+          182,
+          181,
+          3.024,
+          -49.22,
+          7.2,
+          1.71,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          183,
+          181,
+          4.772,
+          -49.22,
+          9.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          184,
+          176.67999,
+          3.176,
+          -49.22,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          185,
+          178.48,
+          3.176,
+          -49.22,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          186,
+          181,
+          3.176,
+          -49.22,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          187,
+          183.52,
+          3.176,
+          -49.22,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          188,
+          185.32001,
+          3.176,
+          -49.22,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          189,
+          181,
+          3.024,
+          -42.78,
+          7.2,
+          1.71,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          190,
+          181,
+          4.772,
+          -42.78,
+          9.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          191,
+          176.67999,
+          3.176,
+          -42.78,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          192,
+          178.48,
+          3.176,
+          -42.78,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          193,
+          181,
+          3.176,
+          -42.78,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          194,
+          183.52,
+          3.176,
+          -42.78,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          195,
+          185.32001,
+          3.176,
+          -42.78,
+          0.15,
+          3.42,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          196,
+          181,
+          1.32,
+          -42.57,
+          7.38,
+          0.24,
+          0.62
+        ],
+        [
+          "BufferGeometry",
+          10,
+          181,
+          5,
+          -46,
+          10,
+          1.722,
+          7.54
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        176,
+        1.2,
+        -49.77,
+        186,
+        6.722,
+        -42.23
+      ],
+      "pivot": [
+        181,
+        1.2,
+        -46
+      ],
+      "width": 9,
+      "depth": 6.4,
+      "height": 5.522,
+      "envelope": [
+        10,
+        5.522,
+        7.54
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "city-shop",
+        "x": 181,
+        "z": -46,
+        "halfWidth": 4.625,
+        "halfDepth": 3.325,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 5
+      },
+      "streetZ": -40,
+      "axisGap": 2.675,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "city-shop",
+          182,
+          -33.9
+        ]
+      ],
+      "trackBounds": [
+        [
+          122,
+          181,
+          -25.849999999999998,
+          -22.95
+        ],
+        [
+          184,
+          248,
+          -25.9,
+          -22.9
+        ]
+      ],
+      "actors": [],
+      "reference": "12–14",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "workshop",
+      "bays": 3,
+      "seed": 3525492440,
+      "sign": "side-shop-181-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-workshop-3-9-6.4-5.522-3525492440"
+    },
+    {
+      "id": "side-shop-207",
+      "region": "R3",
+      "cell": "city-east-street",
+      "rows": [
+        [
+          "BoxGeometry",
+          148,
+          207,
+          1.34,
+          -46,
+          10.25,
+          0.28,
+          6.65
+        ],
+        [
+          "BoxGeometry",
+          149,
+          207,
+          3.05,
+          -46,
+          10,
+          3.7,
+          6.4
+        ],
+        [
+          "BoxGeometry",
+          150,
+          207,
+          2.976,
+          -49.22,
+          8,
+          1.665,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          151,
+          207,
+          4.678,
+          -49.22,
+          10.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          152,
+          202.2,
+          3.124,
+          -49.22,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          153,
+          204.2,
+          3.124,
+          -49.22,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          154,
+          207,
+          3.124,
+          -49.22,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          155,
+          209.8,
+          3.124,
+          -49.22,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          156,
+          211.8,
+          3.124,
+          -49.22,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          157,
+          207,
+          2.976,
+          -42.78,
+          8,
+          1.665,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          158,
+          207,
+          4.678,
+          -42.78,
+          10.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          159,
+          202.2,
+          3.124,
+          -42.78,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          160,
+          204.2,
+          3.124,
+          -42.78,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          161,
+          207,
+          3.124,
+          -42.78,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          162,
+          209.8,
+          3.124,
+          -42.78,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          163,
+          211.8,
+          3.124,
+          -42.78,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          164,
+          207,
+          1.32,
+          -42.57,
+          8.2,
+          0.24,
+          0.62
+        ],
+        [
+          "BufferGeometry",
+          8,
+          207,
+          4.9,
+          -46,
+          11,
+          1.703,
+          7.54
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        201.5,
+        1.2,
+        -49.77,
+        212.5,
+        6.603,
+        -42.23
+      ],
+      "pivot": [
+        207,
+        1.2,
+        -46
+      ],
+      "width": 10,
+      "depth": 6.4,
+      "height": 5.403,
+      "envelope": [
+        11,
+        5.403,
+        7.54
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "city-shop",
+        "x": 207,
+        "z": -46,
+        "halfWidth": 5.125,
+        "halfDepth": 3.325,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.9
+      },
+      "streetZ": -40,
+      "axisGap": 2.675,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [],
+      "trackBounds": [
+        [
+          184,
+          248,
+          -25.9,
+          -22.9
+        ]
+      ],
+      "actors": [],
+      "reference": "12–14",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "wide",
+      "bays": 4,
+      "seed": 3525493159,
+      "sign": "side-shop-207-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-wide-4-10-6.4-5.403-3525493159"
+    },
+    {
+      "id": "side-shop-222",
+      "region": "R3",
+      "cell": "city-east-street",
+      "rows": [
+        [
+          "BoxGeometry",
+          165,
+          222,
+          1.34,
+          -46,
+          8.75,
+          0.28,
+          5.65
+        ],
+        [
+          "BoxGeometry",
+          166,
+          222,
+          3,
+          -46,
+          8.5,
+          3.6,
+          5.4
+        ],
+        [
+          "BoxGeometry",
+          167,
+          222,
+          2.928,
+          -48.72,
+          6.8,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          168,
+          222,
+          4.584,
+          -48.72,
+          8.83,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          169,
+          217.92,
+          3.072,
+          -48.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          170,
+          219.62,
+          3.072,
+          -48.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          171,
+          222,
+          3.072,
+          -48.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          172,
+          224.38,
+          3.072,
+          -48.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          173,
+          226.08,
+          3.072,
+          -48.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          174,
+          222,
+          2.928,
+          -43.28,
+          6.8,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          175,
+          222,
+          4.584,
+          -43.28,
+          8.83,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          176,
+          217.92,
+          3.072,
+          -43.28,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          177,
+          219.62,
+          3.072,
+          -43.28,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          178,
+          222,
+          3.072,
+          -43.28,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          179,
+          224.38,
+          3.072,
+          -43.28,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          180,
+          226.08,
+          3.072,
+          -43.28,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          181,
+          222,
+          1.32,
+          -43.07,
+          6.97,
+          0.24,
+          0.62
+        ],
+        [
+          "BufferGeometry",
+          9,
+          222,
+          4.8,
+          -46,
+          9.5,
+          1.684,
+          6.54
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        217.25,
+        1.2,
+        -49.27,
+        226.75,
+        6.484,
+        -42.73
+      ],
+      "pivot": [
+        222,
+        1.2,
+        -46
+      ],
+      "width": 8.5,
+      "depth": 5.4,
+      "height": 5.284,
+      "envelope": [
+        9.5,
+        5.284,
+        6.54
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "city-shop",
+        "x": 222,
+        "z": -46,
+        "halfWidth": 4.375,
+        "halfDepth": 2.825,
+        "yaw": 0,
+        "minY": 1.2,
+        "maxY": 4.8
+      },
+      "streetZ": -40,
+      "axisGap": 3.175,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [],
+      "trackBounds": [
+        [
+          184,
+          248,
+          -25.9,
+          -22.9
+        ]
+      ],
+      "actors": [],
+      "reference": "12–14",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "narrow",
+      "bays": 3,
+      "seed": 3525493216,
+      "sign": "side-shop-222-sign",
+      "awning": "bare",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-narrow-3-8.5-5.4-5.284-3525493216"
+    },
+    {
+      "id": "waterside-school-candidate",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "rows": [
+        [
+          "BoxGeometry",
+          32,
+          334,
+          1.34,
+          -38,
+          12.25,
+          0.28,
+          8.35
+        ],
+        [
+          "BoxGeometry",
+          33,
+          334,
+          3.375,
+          -38,
+          12,
+          4.35,
+          8.1
+        ],
+        [
+          "BoxGeometry",
+          34,
+          334,
+          3.288,
+          -42.07,
+          9.6,
+          1.9575,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          35,
+          334,
+          5.289,
+          -42.07,
+          12.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          36,
+          328.23999,
+          3.462,
+          -42.07,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          37,
+          330.64001,
+          3.462,
+          -42.07,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          38,
+          334,
+          3.462,
+          -42.07,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          39,
+          337.35999,
+          3.462,
+          -42.07,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          40,
+          339.76001,
+          3.462,
+          -42.07,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          41,
+          334,
+          3.288,
+          -33.93,
+          9.6,
+          1.9575,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          42,
+          334,
+          5.289,
+          -33.93,
+          12.33,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          43,
+          328.23999,
+          3.462,
+          -33.93,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          44,
+          330.64001,
+          3.462,
+          -33.93,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          45,
+          334,
+          3.462,
+          -33.93,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          46,
+          337.35999,
+          3.462,
+          -33.93,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          47,
+          339.76001,
+          3.462,
+          -33.93,
+          0.15,
+          3.915,
+          0.17
+        ],
+        [
+          "BufferGeometry",
+          2,
+          334,
+          5.55,
+          -38,
+          13,
+          1.8265,
+          9.24
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        327.5,
+        1.2,
+        -42.62,
+        340.5,
+        7.3765,
+        -33.38
+      ],
+      "pivot": [
+        334,
+        1.2,
+        -38
+      ],
+      "width": 12,
+      "depth": 8.1,
+      "height": 6.1765,
+      "envelope": [
+        13,
+        6.1765,
+        9.24
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "waterside-school-candidate",
+        "x": 334,
+        "z": -38,
+        "halfWidth": 6.18,
+        "halfDepth": 4.2299999999999995,
+        "minY": 1.2,
+        "maxY": 5.55,
+        "yaw": 0
+      },
+      "streetZ": -24,
+      "axisGap": 9.77,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "waterfront-tree",
+          324.5,
+          -46
+        ],
+        [
+          "waterfront-tree",
+          341,
+          -48
+        ]
+      ],
+      "trackBounds": [
+        [
+          326,
+          342,
+          23.150000000000002,
+          25.45
+        ]
+      ],
+      "actors": [],
+      "reference": "15–16",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "H1",
+      "variant": "compact",
+      "bays": 5,
+      "seed": 1369370682,
+      "sign": null,
+      "awning": null,
+      "family": "rural-houses",
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "variantId": "H1-compact-5-12-8.1-6.1765-1369370682"
+    },
+    {
+      "id": "bank-bathhouse-candidate",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "rows": [
+        [
+          "BoxGeometry",
+          48,
+          337,
+          1.34,
+          35.3,
+          9.75,
+          0.28,
+          9.05
+        ],
+        [
+          "BoxGeometry",
+          49,
+          337,
+          3,
+          35.3,
+          9.5,
+          3.6,
+          8.8
+        ],
+        [
+          "BoxGeometry",
+          50,
+          337,
+          2.928,
+          30.88,
+          7.6,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          51,
+          337,
+          4.584,
+          30.88,
+          9.83,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          52,
+          332.44,
+          3.072,
+          30.88,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          53,
+          334.34,
+          3.072,
+          30.88,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          54,
+          337,
+          3.072,
+          30.88,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          55,
+          339.66,
+          3.072,
+          30.88,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          56,
+          341.56,
+          3.072,
+          30.88,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          57,
+          337,
+          2.928,
+          39.72,
+          7.6,
+          1.62,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          58,
+          337,
+          4.584,
+          39.72,
+          9.83,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          59,
+          332.44,
+          3.072,
+          39.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          60,
+          334.34,
+          3.072,
+          39.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          61,
+          337,
+          3.072,
+          39.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          62,
+          339.66,
+          3.072,
+          39.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          63,
+          341.56,
+          3.072,
+          39.72,
+          0.15,
+          3.24,
+          0.17
+        ],
+        [
+          "BufferGeometry",
+          3,
+          337,
+          4.8,
+          35.3,
+          10.5,
+          1.684,
+          9.94
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        331.75,
+        1.2,
+        30.33,
+        342.25,
+        6.484,
+        40.27
+      ],
+      "pivot": [
+        337,
+        1.2,
+        35.3
+      ],
+      "width": 9.5,
+      "depth": 8.8,
+      "height": 5.284,
+      "envelope": [
+        10.5,
+        5.284,
+        9.94
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "bank-bathhouse-candidate",
+        "x": 337,
+        "z": 35.3,
+        "halfWidth": 4.93,
+        "halfDepth": 4.58,
+        "minY": 1.2,
+        "maxY": 4.8,
+        "yaw": 0
+      },
+      "streetZ": 24,
+      "axisGap": 6.72,
+      "facade": "-Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "waterfront-tree",
+          333,
+          43
+        ],
+        [
+          "low-arch-parapet",
+          346,
+          27.86
+        ]
+      ],
+      "trackBounds": [
+        [
+          326,
+          342,
+          23.150000000000002,
+          25.45
+        ]
+      ],
+      "actors": [],
+      "reference": "15–16",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "H1",
+      "variant": "compact",
+      "bays": 3,
+      "seed": 1084032963,
+      "sign": null,
+      "awning": null,
+      "family": "rural-houses",
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "variantId": "H1-compact-3-9.5-8.8-5.284-1084032963"
+    },
+    {
+      "id": "waterfront-yard",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "rows": [
+        [
+          "BoxGeometry",
+          64,
+          357,
+          1.34,
+          36,
+          11.35,
+          0.28,
+          7.45
+        ],
+        [
+          "BoxGeometry",
+          65,
+          357,
+          2.95,
+          36,
+          11.1,
+          3.5,
+          7.2
+        ],
+        [
+          "BoxGeometry",
+          66,
+          357,
+          2.88,
+          32.38,
+          8.88,
+          1.575,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          67,
+          357,
+          4.49,
+          32.38,
+          11.43,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          68,
+          351.672,
+          3.02,
+          32.38,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          69,
+          353.892,
+          3.02,
+          32.38,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          70,
+          357,
+          3.02,
+          32.38,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          71,
+          360.108,
+          3.02,
+          32.38,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          72,
+          362.328,
+          3.02,
+          32.38,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          73,
+          357,
+          2.88,
+          39.62,
+          8.88,
+          1.575,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          74,
+          357,
+          4.49,
+          39.62,
+          11.43,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          75,
+          351.672,
+          3.02,
+          39.62,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          76,
+          353.892,
+          3.02,
+          39.62,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          77,
+          357,
+          3.02,
+          39.62,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          78,
+          360.108,
+          3.02,
+          39.62,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          79,
+          362.328,
+          3.02,
+          39.62,
+          0.15,
+          3.15,
+          0.17
+        ],
+        [
+          "BufferGeometry",
+          4,
+          357,
+          4.7,
+          36,
+          12.1,
+          1.665,
+          8.34
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        350.95,
+        1.2,
+        31.83,
+        363.05,
+        6.365,
+        40.17
+      ],
+      "pivot": [
+        357,
+        1.2,
+        36
+      ],
+      "width": 11.1,
+      "depth": 7.2,
+      "height": 5.165,
+      "envelope": [
+        12.1,
+        5.165,
+        8.34
+      ],
+      "yaw": 3.141592653589793,
+      "solid": {
+        "id": "waterfront-yard",
+        "x": 357,
+        "z": 36,
+        "halfWidth": 5.7299999999999995,
+        "halfDepth": 3.7800000000000002,
+        "minY": 1.2,
+        "maxY": 4.7,
+        "yaw": 0
+      },
+      "streetZ": 24,
+      "axisGap": 8.22,
+      "facade": "-Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "waterfront-tree",
+          354,
+          44
+        ],
+        [
+          "waterfront-tree",
+          363,
+          33
+        ],
+        [
+          "low-arch-parapet",
+          346,
+          27.86
+        ]
+      ],
+      "trackBounds": [
+        [
+          326,
+          342,
+          23.150000000000002,
+          25.45
+        ]
+      ],
+      "actors": [],
+      "reference": "15–16",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "H1",
+      "variant": "outbuilding",
+      "bays": 4,
+      "seed": 2834661508,
+      "sign": null,
+      "awning": null,
+      "family": "rural-houses",
+      "roles": [
+        "lime_wall",
+        "roof_tile",
+        "stone_threshold",
+        "timber_frame"
+      ],
+      "policy": "static",
+      "variantId": "H1-outbuilding-4-11.1-7.2-5.165-2834661508"
+    },
+    {
+      "id": "overbank-timber-house",
+      "region": "R4",
+      "cell": "working-waterfront",
+      "rows": [
+        [
+          "BoxGeometry",
+          96,
+          346,
+          1.34,
+          -37.4,
+          10.85,
+          0.28,
+          8.05
+        ],
+        [
+          "BoxGeometry",
+          97,
+          346,
+          3.05,
+          -37.4,
+          10.6,
+          3.7,
+          7.8
+        ],
+        [
+          "BoxGeometry",
+          98,
+          346,
+          2.976,
+          -41.32,
+          8.48,
+          1.665,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          99,
+          346,
+          4.678,
+          -41.32,
+          10.93,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          100,
+          340.91199,
+          3.124,
+          -41.32,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          101,
+          343.03201,
+          3.124,
+          -41.32,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          102,
+          346,
+          3.124,
+          -41.32,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          103,
+          348.96799,
+          3.124,
+          -41.32,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          104,
+          351.08801,
+          3.124,
+          -41.32,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          105,
+          346,
+          2.976,
+          -33.48,
+          8.48,
+          1.665,
+          0.08
+        ],
+        [
+          "BoxGeometry",
+          106,
+          346,
+          4.678,
+          -33.48,
+          10.93,
+          0.15,
+          0.22
+        ],
+        [
+          "BoxGeometry",
+          107,
+          340.91199,
+          3.124,
+          -33.48,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          108,
+          343.03201,
+          3.124,
+          -33.48,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          109,
+          346,
+          3.124,
+          -33.48,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          110,
+          348.96799,
+          3.124,
+          -33.48,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BoxGeometry",
+          111,
+          351.08801,
+          3.124,
+          -33.48,
+          0.15,
+          3.33,
+          0.17
+        ],
+        [
+          "BufferGeometry",
+          6,
+          346,
+          4.9,
+          -37.4,
+          11.6,
+          1.703,
+          8.94
+        ]
+      ],
+      "meshes": [],
+      "proxyBounds": [
+        340.2,
+        1.2,
+        -41.87,
+        351.8,
+        6.603,
+        -32.93
+      ],
+      "pivot": [
+        346,
+        1.2,
+        -37.4
+      ],
+      "width": 10.6,
+      "depth": 7.8,
+      "height": 5.403,
+      "envelope": [
+        11.6,
+        5.403,
+        8.94
+      ],
+      "yaw": 0,
+      "solid": {
+        "id": "overbank-timber-house",
+        "x": 346,
+        "z": -37.4,
+        "halfWidth": 5.4799999999999995,
+        "halfDepth": 4.08,
+        "minY": 1.2,
+        "maxY": 4.9,
+        "yaw": 0
+      },
+      "streetZ": -24,
+      "axisGap": 9.32,
+      "facade": "+Z",
+      "opening": "solid exterior",
+      "neighbors": [
+        [
+          "waterfront-tree",
+          341,
+          -48
+        ]
+      ],
+      "trackBounds": [
+        [
+          326,
+          342,
+          23.150000000000002,
+          25.45
+        ]
+      ],
+      "actors": [],
+      "reference": "15–16",
+      "confidence": "group evidence, individual use uncertain",
+      "type": "S1",
+      "variant": "workshop",
+      "bays": 4,
+      "seed": 1378084086,
+      "sign": "overbank-timber-house-sign",
+      "awning": "short",
+      "family": "riverside-shop-modules",
+      "roles": [
+        "awning",
+        "roof_tile",
+        "timber_frame",
+        "wall_infill"
+      ],
+      "policy": "static",
+      "variantId": "S1-workshop-4-10.6-7.8-5.403-1378084086"
+    }
+  ],
+  "theater": {
+    "id": "rural-theater",
+    "region": "R1",
+    "cell": "R1 · Village and theater clearing",
+    "rows": [
+      [
+        "BoxGeometry",
+        5,
+        -168,
+        2.24,
+        43.6,
+        13,
+        0.28,
+        7.8
+      ],
+      [
+        "BoxGeometry",
+        6,
+        -174.14999,
+        3.38,
+        40.05,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        7,
+        -174.14999,
+        3.38,
+        47.15,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        8,
+        -170.13,
+        3.38,
+        40.05,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        9,
+        -170.13,
+        3.38,
+        47.15,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        10,
+        -165.87,
+        3.38,
+        40.05,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        11,
+        -165.87,
+        3.38,
+        47.15,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        12,
+        -161.85001,
+        3.38,
+        40.05,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        13,
+        -161.85001,
+        3.38,
+        47.15,
+        0.22,
+        4.36,
+        0.22
+      ],
+      [
+        "BoxGeometry",
+        14,
+        -168,
+        3.82,
+        47.1,
+        12.56,
+        2.89,
+        0.29
+      ],
+      [
+        "BoxGeometry",
+        15,
+        -168,
+        5.48,
+        39.59,
+        13.7,
+        0.29,
+        0.15
+      ],
+      [
+        "BoxGeometry",
+        16,
+        -172.32001,
+        3.14,
+        39.67,
+        4.13,
+        0.11,
+        0.13
+      ],
+      [
+        "BoxGeometry",
+        17,
+        -172.32001,
+        2.69,
+        39.67,
+        4.13,
+        0.12,
+        0.13
+      ],
+      [
+        "BoxGeometry",
+        18,
+        -171.11,
+        4.31,
+        40.16,
+        0.22,
+        2.01,
+        0.15
+      ],
+      [
+        "BoxGeometry",
+        19,
+        -163.67999,
+        3.14,
+        39.67,
+        4.13,
+        0.11,
+        0.13
+      ],
+      [
+        "BoxGeometry",
+        20,
+        -163.67999,
+        2.69,
+        39.67,
+        4.13,
+        0.12,
+        0.13
+      ],
+      [
+        "BoxGeometry",
+        21,
+        -164.89,
+        4.31,
+        40.16,
+        0.22,
+        2.01,
+        0.15
+      ],
+      [
+        "BufferGeometry",
+        0,
+        -167.96001,
+        5.53,
+        43.65,
+        13.91,
+        1.75,
+        8.63
+      ]
+    ],
+    "meshes": [],
+    "proxyBounds": [
+      -174.91501,
+      1.2,
+      39.335,
+      -161.00501,
+      7.28,
+      47.965
+    ],
+    "pivot": [
+      -168,
+      1.2,
+      43.6
+    ],
+    "width": 13,
+    "depth": 7.8,
+    "height": 6.08,
+    "envelope": [
+      13.91,
+      6.08,
+      8.63
+    ],
+    "yaw": 3.141592653589793,
+    "solid": {
+      "id": "rural-stage-deck",
+      "x": -168,
+      "z": 43.6,
+      "halfWidth": 6.5,
+      "halfDepth": 3.9,
+      "yaw": 0,
+      "minY": 1.2,
+      "maxY": 3.46
+    },
+    "streetZ": 34,
+    "axisGap": 5.7,
+    "facade": "-Z",
+    "opening": "open raised apron, solid stage",
+    "neighbors": [
+      [
+        "stage-village-outbuilding",
+        -179.4,
+        46.7
+      ],
+      [
+        "west-tree",
+        -157,
+        44.1
+      ]
+    ],
+    "trackBounds": [
+      [
+        -184,
+        -154,
+        25.299999999999997,
+        27.5
+      ]
+    ],
+    "actors": [],
+    "reference": "04",
+    "confidence": "stage visible, joinery interpreted",
+    "type": "stage",
+    "variant": "open-pavilion",
+    "bays": 3,
+    "seed": 384500685,
+    "sign": null,
+    "awning": null,
+    "family": "rural-theaters",
+    "roles": [
+      "lime_wall",
+      "roof_tile",
+      "stone_threshold",
+      "timber_frame"
+    ],
+    "policy": "individual",
+    "variantId": "stage-open-pavilion-3-13-7.8-6.08-384500685"
+  },
+  "backdrop": [
+    [
+      16,
+      1.2,
+      -54
+    ],
+    [
+      28,
+      1.2,
+      -57
+    ]
+  ],
+  "samples": [
+    "far-bank-long-house",
+    "rainbow-near-west-17",
+    "rainbow-far-east-10",
+    "side-shop-166",
+    "waterside-school-candidate",
+    "rural-theater"
+  ]
+}

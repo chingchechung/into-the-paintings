@@ -4,7 +4,8 @@ import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { buildingMaterialIds } from '../src/world/building-materials.js';
-import { buildings, maps, directory } from '../src/worlds/qingming-riverside/modular-building-registry.js';
+import { structures as buildings } from '../src/worlds/qingming-riverside/architecture-catalog.js';
+import { maps, directory } from '../src/worlds/qingming-riverside/modular-building-registry.js';
 import { landmarks } from '../src/worlds/qingming-riverside/landmark-registry.js';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -86,6 +87,7 @@ const authoredFiles = [
   'src/world/walking.js',
   'src/worlds/qingming-riverside/architecture-prototype.js',
   'src/worlds/qingming-riverside/bridge-asset.js',
+  'src/worlds/qingming-riverside/architecture-catalog.js',
   ...['assets','batches','far','far-index','policy','registry','resources','review'].map(name=>'src/worlds/qingming-riverside/modular-building-'+name+'.js'),
   'src/worlds/qingming-riverside/bridge-prototype.js',
   'src/worlds/qingming-riverside/greybox-parts.js',

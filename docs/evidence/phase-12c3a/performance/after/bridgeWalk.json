@@ -1,0 +1,1193 @@
+{
+  "study": "bridgeWalk",
+  "mode": "lod0",
+  "display": "headed",
+  "version": "159.0.8154.58",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "devices": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "Microsoft",
+      "driverVersion": "10.0.26100.10248"
+    }
+  ],
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "os": "10.0.26300",
+  "startedUTC": "2026-12-14T13:37:57.876Z",
+  "tests": [
+    {
+      "name": "outbound",
+      "quality": "review",
+      "water": "b",
+      "res": [
+        1920,
+        1079
+      ],
+      "fast": false,
+      "speed": 3.8,
+      "start": {
+        "position": [
+          -46,
+          2.86,
+          22.5
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "end": {
+        "position": [
+          29.78651624714834,
+          2.86,
+          -23.998433989435284
+        ],
+        "yaw": -1.5634609560422874,
+        "pitch": -0.03
+      },
+      "waypoints": [
+        [
+          -34,
+          22.5
+        ],
+        [
+          -27,
+          24
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          -24
+        ],
+        [
+          30,
+          -24
+        ]
+      ],
+      "regions": [
+        "R2b"
+      ],
+      "supports": [
+        "near-bank",
+        "near-approach",
+        "bridge-deck",
+        "far-approach",
+        "far-bank"
+      ],
+      "seconds": 32.5069999999996,
+      "distance": 123.52659999999972,
+      "rejections": 0,
+      "timing": {
+        "durationMs": 30017,
+        "samples": 1587,
+        "gpuSamples": 1587,
+        "gpuMedianMs": 12.031197,
+        "gpuP95Ms": 17.405208,
+        "gpuP99Ms": 18.984739,
+        "cpuSubmitMedianMs": 1.9000000059604645,
+        "drawCallMedian": 198,
+        "triangleMedian": 254744,
+        "walkingSamples": 1588,
+        "submittedIntervals": {
+          "p50Ms": 18.80000000000109,
+          "p95Ms": 20.299999999999272,
+          "p99Ms": 21.200000000000728,
+          "maxMs": 37.39999999999782,
+          "samples": 1587
+        },
+        "callbackIntervals": {
+          "p50Ms": 18.80000000000109,
+          "p95Ms": 20.299999999999272,
+          "p99Ms": 21.200000000000728,
+          "maxMs": 37.39999999999782,
+          "samples": 1587
+        },
+        "cpuSubmit": {
+          "p50Ms": 1.9000000059604645,
+          "p95Ms": 2.9000000059604645,
+          "p99Ms": 3.5,
+          "maxMs": 5.300000011920929,
+          "samples": 1588
+        },
+        "overMs": {
+          "33": 7,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 122,
+        "reflectionDrawsMedian": 78,
+        "mainTrianglesMedian": 165476,
+        "reflectionTrianglesMedian": 91808,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "events": {
+        "ordinary": [],
+        "landmarks": [
+          [
+            4243.7,
+            -29.9,
+            23.4,
+            "Rainbow Bridge",
+            1,
+            0
+          ]
+        ],
+        "cells": [
+          [
+            2894.7,
+            -34.93,
+            22.5,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach"
+            ]
+          ],
+          [
+            4224.6,
+            -29.97,
+            23.38,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            11867.6,
+            -0.99,
+            24,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "land-6",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            28608.4,
+            15.04,
+            -23.89,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "land-6",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            29403.3,
+            18.06,
+            -23.91,
+            [
+              "land-3",
+              "land-4",
+              "land-5",
+              "land-6",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ]
+        ]
+      },
+      "log": {
+        "peak": {
+          "draws": 235,
+          "triangles": 305696,
+          "geometries": 233,
+          "textures": 20,
+          "mergedBytes": 19287188,
+          "sourceBytes": 21668848,
+          "activeBatches": 70,
+          "inCellBatches": 50,
+          "instances": 576
+        },
+        "visibleMin": 24,
+        "visibleMax": 36,
+        "frames": 1715,
+        "start": 1551.7000000178814,
+        "end": 34041.2
+      },
+      "builds": [],
+      "ordinaryChanges": 0,
+      "resources": {
+        "selected": "lod0",
+        "ready": 56,
+        "settled": true,
+        "activeCount": 56,
+        "inCells": 32,
+        "batches": 70,
+        "cellBatches": 42,
+        "instances": 576,
+        "triangles": 175900,
+        "started": 56,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 0,
+        "rebuilds": {
+          "count": 9,
+          "lastCallbackMs": 1,
+          "lastMs": 1,
+          "maxMs": 2.7999999821186066
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 56,
+        "sourceBytes": 21668848,
+        "mergedBytes": 19287188,
+        "instanceBytes": 43776,
+        "recentBytes": 0,
+        "mipBytes": 2097152,
+        "farBytes": 0,
+        "allocations": {
+          "geometries": 233,
+          "textures": 20
+        },
+        "levels": {
+          "0": 56
+        }
+      }
+    },
+    {
+      "name": "return",
+      "quality": "review",
+      "water": "b",
+      "res": [
+        1920,
+        1079
+      ],
+      "fast": false,
+      "speed": 3.8,
+      "start": {
+        "position": [
+          29.78651624714834,
+          2.86,
+          -23.998433989435284
+        ],
+        "yaw": -1.5634609560422874,
+        "pitch": -0.03
+      },
+      "end": {
+        "position": [
+          -45.775152273929045,
+          2.86,
+          22.500795264248875
+        ],
+        "yaw": 1.567259440091027,
+        "pitch": -0.03
+      },
+      "waypoints": [
+        [
+          0,
+          -24
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          -27,
+          24
+        ],
+        [
+          -34,
+          22.5
+        ],
+        [
+          -46,
+          22.5
+        ]
+      ],
+      "regions": [
+        "R2b"
+      ],
+      "supports": [
+        "far-bank",
+        "far-approach",
+        "bridge-deck",
+        "near-approach",
+        "near-bank"
+      ],
+      "seconds": 32.431299999999666,
+      "distance": 123.23894,
+      "rejections": 0,
+      "timing": {
+        "durationMs": 30016.1,
+        "samples": 1578,
+        "gpuSamples": 1578,
+        "gpuMedianMs": 11.335989,
+        "gpuP95Ms": 13.927864,
+        "gpuP99Ms": 14.710676,
+        "cpuSubmitMedianMs": 2.199999988079071,
+        "drawCallMedian": 179,
+        "triangleMedian": 255482,
+        "walkingSamples": 1579,
+        "submittedIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.30000000000291,
+          "p99Ms": 21.10000000000582,
+          "maxMs": 22.400000000001455,
+          "samples": 1578
+        },
+        "callbackIntervals": {
+          "p50Ms": 19,
+          "p95Ms": 20.30000000000291,
+          "p99Ms": 21.10000000000582,
+          "maxMs": 22.400000000001455,
+          "samples": 1578
+        },
+        "cpuSubmit": {
+          "p50Ms": 2.199999988079071,
+          "p95Ms": 3,
+          "p99Ms": 3.7000000178813934,
+          "maxMs": 6.9000000059604645,
+          "samples": 1579
+        },
+        "overMs": {
+          "33": 0,
+          "50": 0,
+          "100": 0,
+          "250": 0
+        },
+        "mainDrawsMedian": 109,
+        "reflectionDrawsMedian": 71,
+        "mainTrianglesMedian": 160176,
+        "reflectionTrianglesMedian": 92984,
+        "intentionalSkips": 0,
+        "hiddenCallbacks": 0,
+        "callbackOverMs": {
+          "50": 0,
+          "100": 0,
+          "250": 0
+        }
+      },
+      "events": {
+        "ordinary": [],
+        "landmarks": [
+          [
+            30921.1,
+            -40.11,
+            22.52,
+            "Rainbow Bridge",
+            0,
+            1
+          ]
+        ],
+        "cells": [
+          [
+            3094.2,
+            17.95,
+            -24,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "land-6",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            3873.5,
+            14.99,
+            -24,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "land-6",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            20606.2,
+            -1.07,
+            23.77,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach",
+              "city-market"
+            ]
+          ],
+          [
+            28247.7,
+            -30.03,
+            23.32,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach"
+            ]
+          ],
+          [
+            29586.9,
+            -35.04,
+            22.54,
+            [
+              "land-2",
+              "land-3",
+              "land-4",
+              "land-5",
+              "R1 · Opening fields and orchard",
+              "R1 · Village and theater clearing",
+              "R2a · Timber landing and storage yards",
+              "R2a · Fenced river lane and shop fronts",
+              "city-gate-approach"
+            ]
+          ]
+        ]
+      },
+      "log": {
+        "peak": {
+          "draws": 242,
+          "triangles": 322136,
+          "geometries": 285,
+          "textures": 20,
+          "mergedBytes": 19287188,
+          "sourceBytes": 21668848,
+          "activeBatches": 70,
+          "inCellBatches": 50,
+          "instances": 576
+        },
+        "visibleMin": 24,
+        "visibleMax": 36,
+        "frames": 1705,
+        "start": 34518.70000001788,
+        "end": 66930.1
+      },
+      "builds": [],
+      "ordinaryChanges": 0,
+      "resources": {
+        "selected": "lod0",
+        "ready": 56,
+        "settled": true,
+        "activeCount": 56,
+        "inCells": 26,
+        "batches": 70,
+        "cellBatches": 40,
+        "instances": 576,
+        "triangles": 175900,
+        "started": 56,
+        "busy": 0,
+        "peak": 2,
+        "pending": 0,
+        "hits": 0,
+        "rebuilds": {
+          "count": 9,
+          "lastCallbackMs": 1,
+          "lastMs": 1,
+          "maxMs": 2.7999999821186066
+        },
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "refs": 56,
+        "sourceBytes": 21668848,
+        "mergedBytes": 19287188,
+        "instanceBytes": 43776,
+        "recentBytes": 0,
+        "mipBytes": 2097152,
+        "farBytes": 0,
+        "allocations": {
+          "geometries": 285,
+          "textures": 20
+        },
+        "levels": {
+          "0": 56
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "readiness": {
+    "at": 1229,
+    "samples": [
+      [
+        498.7000000178814,
+        0,
+        2,
+        0
+      ],
+      [
+        835.3000000119209,
+        11,
+        2,
+        5
+      ],
+      [
+        850,
+        15,
+        2,
+        17
+      ],
+      [
+        886.3000000119209,
+        19,
+        2,
+        24
+      ],
+      [
+        923,
+        20,
+        2,
+        28
+      ],
+      [
+        941.2000000178814,
+        24,
+        2,
+        36
+      ],
+      [
+        1012.1000000238419,
+        26,
+        2,
+        40
+      ],
+      [
+        1069.4000000059605,
+        38,
+        2,
+        54
+      ],
+      [
+        1176.4000000059605,
+        49,
+        2,
+        63
+      ],
+      [
+        1228.9000000059605,
+        56,
+        0,
+        70
+      ]
+    ]
+  },
+  "initial": {
+    "selected": "lod0",
+    "ready": 56,
+    "settled": true,
+    "activeCount": 56,
+    "inCells": 36,
+    "batches": 70,
+    "cellBatches": 50,
+    "instances": 576,
+    "triangles": 175900,
+    "started": 56,
+    "busy": 0,
+    "peak": 2,
+    "pending": 0,
+    "hits": 0,
+    "rebuilds": {
+      "count": 9,
+      "lastCallbackMs": 1,
+      "lastMs": 1,
+      "maxMs": 2.7999999821186066
+    },
+    "uniqueTextures": 6,
+    "uniqueImages": 6,
+    "refs": 56,
+    "sourceBytes": 21668848,
+    "mergedBytes": 19287188,
+    "instanceBytes": 43776,
+    "recentBytes": 0,
+    "mipBytes": 2097152,
+    "farBytes": 0,
+    "allocations": {
+      "geometries": 203,
+      "textures": 20
+    },
+    "levels": {
+      "0": 56
+    },
+    "firstRenderMs": 352.7999999821186,
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "water": "b",
+    "visibleCells": [
+      "land-2",
+      "land-3",
+      "land-4",
+      "land-5",
+      "R1 · Village and theater clearing",
+      "R2a · Timber landing and storage yards",
+      "R2a · Fenced river lane and shop fronts",
+      "city-gate-approach",
+      "city-market"
+    ],
+    "totalCells": 20,
+    "prototype": {
+      "camera": "c2-refined",
+      "fov": 50,
+      "style": "l2",
+      "water": "b",
+      "population": "medium",
+      "technique": "batched",
+      "time": 6,
+      "motion": false
+    }
+  },
+  "startup": {
+    "now": 1314.300000011921,
+    "files": [
+      {
+        "name": "rainbow-near-west-17-lod0.glb",
+        "bytes": 308732,
+        "wire": 309032
+      },
+      {
+        "name": "rainbow-near-west-34-lod0.glb",
+        "bytes": 304912,
+        "wire": 305212
+      },
+      {
+        "name": "grain-albedo.png",
+        "bytes": 19640,
+        "wire": 19940
+      },
+      {
+        "name": "grain-normal.png",
+        "bytes": 57383,
+        "wire": 57683
+      },
+      {
+        "name": "grain-roughness.png",
+        "bytes": 23005,
+        "wire": 23305
+      },
+      {
+        "name": "mineral-albedo.png",
+        "bytes": 21103,
+        "wire": 21403
+      },
+      {
+        "name": "mineral-normal.png",
+        "bytes": 73668,
+        "wire": 73968
+      },
+      {
+        "name": "mineral-roughness.png",
+        "bytes": 25112,
+        "wire": 25412
+      },
+      {
+        "name": "rainbow-near-east-17-lod0.glb",
+        "bytes": 617416,
+        "wire": 617716
+      },
+      {
+        "name": "bridgeward-shop-row-lod0.glb",
+        "bytes": 422588,
+        "wire": 422888
+      },
+      {
+        "name": "rainbow-far-west-22-lod0.glb",
+        "bytes": 394708,
+        "wire": 395008
+      },
+      {
+        "name": "rainbow-near-east-30-lod0.glb",
+        "bytes": 294376,
+        "wire": 294676
+      },
+      {
+        "name": "rainbow-far-west-36-lod0.glb",
+        "bytes": 378436,
+        "wire": 378736
+      },
+      {
+        "name": "rainbow-far-west-8p6-lod0.glb",
+        "bytes": 317932,
+        "wire": 318232
+      },
+      {
+        "name": "rainbow-far-east-10-lod0.glb",
+        "bytes": 634892,
+        "wire": 635192
+      },
+      {
+        "name": "west-river-dwelling-lod0.glb",
+        "bytes": 312492,
+        "wire": 312792
+      },
+      {
+        "name": "rainbow-far-east-26p8-lod0.glb",
+        "bytes": 320348,
+        "wire": 320648
+      },
+      {
+        "name": "west-inn-front-lod0.glb",
+        "bytes": 441456,
+        "wire": 441756
+      },
+      {
+        "name": "rainbow-far-east-28-lod0.glb",
+        "bytes": 613440,
+        "wire": 613740
+      },
+      {
+        "name": "rainbow-far-east-42-lod0.glb",
+        "bytes": 305792,
+        "wire": 306092
+      },
+      {
+        "name": "far-bank-outlying-shops-lod0.glb",
+        "bytes": 467336,
+        "wire": 467636
+      },
+      {
+        "name": "west-quay-store-lod0.glb",
+        "bytes": 453396,
+        "wire": 453696
+      },
+      {
+        "name": "quay-side-workshop-lod0.glb",
+        "bytes": 296632,
+        "wire": 296932
+      },
+      {
+        "name": "west-storage-wing-lod0.glb",
+        "bytes": 295956,
+        "wire": 296256
+      },
+      {
+        "name": "far-bank-long-house-lod0.glb",
+        "bytes": 543088,
+        "wire": 543388
+      },
+      {
+        "name": "rural-river-shelter-lod0.glb",
+        "bytes": 258892,
+        "wire": 259192
+      },
+      {
+        "name": "rural-theater-lod0.glb",
+        "bytes": 427832,
+        "wire": 428132
+      },
+      {
+        "name": "city-shop-128-lod0.glb",
+        "bytes": 328968,
+        "wire": 329268
+      },
+      {
+        "name": "city-shop-123-lod0.glb",
+        "bytes": 321896,
+        "wire": 322196
+      },
+      {
+        "name": "stage-village-outbuilding-lod0.glb",
+        "bytes": 257012,
+        "wire": 257312
+      },
+      {
+        "name": "stage-village-farmhouse-lod0.glb",
+        "bytes": 330848,
+        "wire": 331148
+      },
+      {
+        "name": "city-shop-155-lod0.glb",
+        "bytes": 382168,
+        "wire": 382468
+      },
+      {
+        "name": "city-shop-153-lod0.glb",
+        "bytes": 310656,
+        "wire": 310956
+      },
+      {
+        "name": "side-shop-151-lod0.glb",
+        "bytes": 318144,
+        "wire": 318444
+      },
+      {
+        "name": "city-inn-proxy-lod0.glb",
+        "bytes": 605608,
+        "wire": 605908
+      },
+      {
+        "name": "city-shop-174-lod0.glb",
+        "bytes": 376180,
+        "wire": 376480
+      },
+      {
+        "name": "side-shop-166-lod0.glb",
+        "bytes": 367176,
+        "wire": 367476
+      },
+      {
+        "name": "far-rural-cottage-lod0.glb",
+        "bytes": 306380,
+        "wire": 306680
+      },
+      {
+        "name": "city-shop-182-lod0.glb",
+        "bytes": 341656,
+        "wire": 341956
+      },
+      {
+        "name": "orchard-shed-lod0.glb",
+        "bytes": 258364,
+        "wire": 258664
+      },
+      {
+        "name": "side-shop-181-lod0.glb",
+        "bytes": 325252,
+        "wire": 325552
+      },
+      {
+        "name": "city-shop-189-lod0.glb",
+        "bytes": 402188,
+        "wire": 402488
+      },
+      {
+        "name": "city-domed-pavilion-lod0.glb",
+        "bytes": 574080,
+        "wire": 574380
+      },
+      {
+        "name": "city-shop-198-lod0.glb",
+        "bytes": 326888,
+        "wire": 327188
+      },
+      {
+        "name": "city-shop-206-lod0.glb",
+        "bytes": 427708,
+        "wire": 428008
+      },
+      {
+        "name": "side-shop-207-lod0.glb",
+        "bytes": 370204,
+        "wire": 370504
+      },
+      {
+        "name": "city-shop-215-lod0.glb",
+        "bytes": 390884,
+        "wire": 391184
+      },
+      {
+        "name": "city-shop-220-lod0.glb",
+        "bytes": 339900,
+        "wire": 340200
+      },
+      {
+        "name": "side-shop-222-lod0.glb",
+        "bytes": 323332,
+        "wire": 323632
+      },
+      {
+        "name": "city-shop-242-lod0.glb",
+        "bytes": 326312,
+        "wire": 326612
+      },
+      {
+        "name": "city-shop-247-lod0.glb",
+        "bytes": 394960,
+        "wire": 395260
+      },
+      {
+        "name": "city-residential-courtyard-lod0.glb",
+        "bytes": 605256,
+        "wire": 605556
+      },
+      {
+        "name": "city-shop-255-lod0.glb",
+        "bytes": 325440,
+        "wire": 325740
+      },
+      {
+        "name": "city-shop-262-lod0.glb",
+        "bytes": 330372,
+        "wire": 330672
+      },
+      {
+        "name": "city-shop-266-lod0.glb",
+        "bytes": 308264,
+        "wire": 308564
+      },
+      {
+        "name": "working-bank-storehouse-lod0.glb",
+        "bytes": 377328,
+        "wire": 377628
+      },
+      {
+        "name": "working-bank-shop-lod0.glb",
+        "bytes": 314348,
+        "wire": 314648
+      },
+      {
+        "name": "bank-bathhouse-candidate-lod0.glb",
+        "bytes": 321624,
+        "wire": 321924
+      },
+      {
+        "name": "waterside-school-candidate-lod0.glb",
+        "bytes": 443048,
+        "wire": 443348
+      },
+      {
+        "name": "overbank-timber-house-lod0.glb",
+        "bytes": 382732,
+        "wire": 383032
+      },
+      {
+        "name": "waterfront-yard-lod0.glb",
+        "bytes": 443420,
+        "wire": 443720
+      },
+      {
+        "name": "eastern-bank-shop-lod0.glb",
+        "bytes": 344304,
+        "wire": 344604
+      }
+    ],
+    "body": 21533463,
+    "wire": 21552063,
+    "allTransfer": 27703062,
+    "builds": [
+      {
+        "at": 739.6000000238419,
+        "ms": 2.899999976158142,
+        "count": 1
+      },
+      {
+        "at": 847.5,
+        "ms": 0.800000011920929,
+        "count": 1
+      },
+      {
+        "at": 883.7000000178814,
+        "ms": 1.0999999940395355,
+        "count": 1
+      },
+      {
+        "at": 920.7000000178814,
+        "ms": 0.19999998807907104,
+        "count": 1
+      },
+      {
+        "at": 938.6000000238419,
+        "ms": 0.699999988079071,
+        "count": 1
+      },
+      {
+        "at": 1009.5,
+        "ms": 0.5,
+        "count": 1
+      },
+      {
+        "at": 1064.6000000238419,
+        "ms": 2,
+        "count": 1
+      },
+      {
+        "at": 1173.2000000178814,
+        "ms": 1.699999988079071,
+        "count": 1
+      },
+      {
+        "at": 1226.2000000178814,
+        "ms": 1,
+        "count": 1
+      }
+    ],
+    "migrations": [
+      {
+        "at": 739.7000000178814,
+        "cell": "land-4",
+        "ms": 2.7999999821186066,
+        "queueMs": 0.09999999403953552,
+        "signature": "land-4/auto/rainbow-near-west-34-lod0,rainbow-near-west-17-lod0,rainbow-near-east-17-lod0,rainbow-near-east-30-lod0,rainbow-far-west-36-lod0,rainbow-far-west-22-lod0,rainbow-far-west-8p6-lod0,rainbow-far-east-10-lod0,rainbow-far-east-26p8-lod0,rainbow-far-east-42-lod0,rainbow-far-east-28-lod0",
+        "reuse": false
+      },
+      {
+        "at": 847.5,
+        "cell": "R2a · Fenced river lane and shop fronts",
+        "ms": 0.800000011920929,
+        "queueMs": 0,
+        "signature": "R2a · Fenced river lane and shop fronts/auto/west-river-dwelling-lod0,bridgeward-shop-row-lod0,far-bank-outlying-shops-lod0,west-inn-front-lod0",
+        "reuse": false
+      },
+      {
+        "at": 883.7000000178814,
+        "cell": "R2a · Timber landing and storage yards",
+        "ms": 1.0999999940395355,
+        "queueMs": 0,
+        "signature": "R2a · Timber landing and storage yards/auto/west-quay-store-lod0,west-storage-wing-lod0,quay-side-workshop-lod0,far-bank-long-house-lod0",
+        "reuse": false
+      },
+      {
+        "at": 920.7000000178814,
+        "cell": "city-gate-approach",
+        "ms": 0.19999998807907104,
+        "queueMs": 0,
+        "signature": "city-gate-approach/auto/city-shop-123-lod0",
+        "reuse": false
+      },
+      {
+        "at": 938.6000000238419,
+        "cell": "R1 · Village and theater clearing",
+        "ms": 0.699999988079071,
+        "queueMs": 0,
+        "signature": "R1 · Village and theater clearing/auto/stage-village-farmhouse-lod0,stage-village-outbuilding-lod0,rural-river-shelter-lod0,rural-theater-lod0",
+        "reuse": false
+      },
+      {
+        "at": 1009.5,
+        "cell": "R1 · Opening fields and orchard",
+        "ms": 0.5,
+        "queueMs": 0,
+        "signature": "R1 · Opening fields and orchard/auto/orchard-shed-lod0,far-rural-cottage-lod0",
+        "reuse": false
+      },
+      {
+        "at": 1064.6000000238419,
+        "cell": "city-market",
+        "ms": 2,
+        "queueMs": 0,
+        "signature": "city-market/auto/city-shop-128-lod0,city-shop-153-lod0,city-shop-155-lod0,city-shop-174-lod0,city-shop-182-lod0,city-shop-189-lod0,city-shop-198-lod0,city-inn-proxy-lod0,city-domed-pavilion-lod0,side-shop-151-lod0,side-shop-166-lod0,side-shop-181-lod0",
+        "reuse": false
+      },
+      {
+        "at": 1173.2000000178814,
+        "cell": "city-east-street",
+        "ms": 1.699999988079071,
+        "queueMs": 0,
+        "signature": "city-east-street/auto/city-shop-206-lod0,city-shop-215-lod0,city-shop-220-lod0,city-shop-242-lod0,city-shop-247-lod0,city-shop-255-lod0,city-shop-262-lod0,city-shop-266-lod0,city-residential-courtyard-lod0,side-shop-207-lod0,side-shop-222-lod0",
+        "reuse": false
+      },
+      {
+        "at": 1226.2000000178814,
+        "cell": "working-waterfront",
+        "ms": 1,
+        "queueMs": 0,
+        "signature": "working-waterfront/auto/working-bank-storehouse-lod0,working-bank-shop-lod0,eastern-bank-shop-lod0,waterside-school-candidate-lod0,bank-bathhouse-candidate-lod0,waterfront-yard-lod0,overbank-timber-house-lod0",
+        "reuse": false
+      }
+    ],
+    "far": {
+      "busy": false,
+      "hosts": 0,
+      "sourceBytes": 0
+    }
+  },
+  "warmReturn": {
+    "selected": "lod0",
+    "ready": 56,
+    "settled": true,
+    "activeCount": 56,
+    "inCells": 36,
+    "batches": 70,
+    "cellBatches": 50,
+    "instances": 576,
+    "triangles": 175900,
+    "started": 56,
+    "busy": 0,
+    "peak": 2,
+    "pending": 0,
+    "hits": 0,
+    "rebuilds": {
+      "count": 9,
+      "lastCallbackMs": 1,
+      "lastMs": 1,
+      "maxMs": 2.7999999821186066
+    },
+    "uniqueTextures": 6,
+    "uniqueImages": 6,
+    "refs": 56,
+    "sourceBytes": 21668848,
+    "mergedBytes": 19287188,
+    "instanceBytes": 43776,
+    "recentBytes": 0,
+    "mipBytes": 2097152,
+    "farBytes": 0,
+    "allocations": {
+      "geometries": 285,
+      "textures": 20
+    },
+    "levels": {
+      "0": 56
+    }
+  },
+  "passed": true,
+  "finishedUTC": "2026-12-14T13:39:05.422Z"
+}

@@ -468,9 +468,17 @@ export function createRiversideArchitecture() {
   }
 
   const batch = createBatches(materials);
+  // These fallback meshes have no shared rows with the stalls or quay.
+  const shopsBySite = [];
   for (const [shops, front] of [[nearShops, -1], [farShops, 1]]) {
     for (const [x, z, w, d, options] of shops) {
-      shop(batch, x, z, w, d, front, options);
+      const owner = 'rainbow-' + (front < 0 ? 'near-' : 'far-') +
+        (x < 0 ? 'west-' : 'east-') + String(Math.abs(x)).replace('.', 'p');
+      const shell = createBatches(materials);
+      shop(shell, x, z, w, d, front, options);
+      const proxy = shell.finish(owner);
+      proxy.userData.owner = owner;
+      shopsBySite.push({owner, x, z, w, d, front, ...options, proxy});
       footprints.push({ id: 'shop-wall', x, z: z + front * .2, halfWidth: w / 2 + .19, halfDepth: d / 2 + .32,
         yaw: 0, minY: bankHeight, maxY: bankHeight + (options.upper ? 5.45 : 3.05) });
     }
@@ -490,11 +498,11 @@ export function createRiversideArchitecture() {
   }
   const flags = createFlags(materials, batch, footprints);
   const group = batch.finish('Riverside shopfronts, stalls, trees and working quays');
-  group.add(flags.mesh);
+  group.add(flags.mesh, ...shopsBySite.map(s=>s.proxy));
 
   return {
     group,
-    footprints, dockSupports,
+    footprints, dockSupports, shopsBySite,
     setStyle(style) {
       if (style !== 'L1' && style !== 'L2') return false;
       const slot = style === 'L1' ? 0 : 1;

@@ -6,8 +6,9 @@ import {setTimeout as delay} from 'node:timers/promises';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../scripts/serve.mjs';
 
-const root='.review-output/phase-12c2/fixed-lod-study/verification/static';
-const output='docs/evidence/phase-12c2/fixed-lod-study/cancellation.json';
+const remaining=process.argv.includes('--remaining');
+const root=remaining?'.review-output/phase-12c3a/verification/static':'.review-output/phase-12c2/fixed-lod-study/verification/static';
+const output=remaining?'docs/evidence/phase-12c3a/cancellation.json':'docs/evidence/phase-12c2/fixed-lod-study/cancellation.json';
 const site=await serveSite({root,port:0,mount:'/probe/',quiet:true});
 const results=[];
 async function probe(browser,channel,mode){
@@ -24,7 +25,7 @@ async function probe(browser,channel,mode){
   });
   // Keep a model outstanding while the other worker can continue streaming.
   const held=Promise.withResolvers(),release=Promise.withResolvers();
-  await page.route('**/ordinary/city-shop-189-lod0.glb',async route=>{
+  await page.route(remaining?'**/ordinary/rainbow-far-east-10-lod0.glb':'**/ordinary/city-shop-189-lod0.glb',async route=>{
     held.resolve();
     await release.promise;
     await route.continue().catch(()=>{});

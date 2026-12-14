@@ -1,0 +1,190 @@
+{
+  "channel": "msedge",
+  "version": "159.0.4402.55",
+  "modes": [
+    {
+      "mode": "lod0",
+      "active": 56,
+      "inCells": 36,
+      "batches": 70,
+      "triangles": 175900,
+      "started": 57,
+      "peak": 2,
+      "textures": 6,
+      "refs": 57,
+      "ready": 56
+    },
+    {
+      "mode": "lod3",
+      "active": 56,
+      "inCells": 36,
+      "batches": 41,
+      "triangles": 81710,
+      "started": 57,
+      "peak": 2,
+      "textures": 6,
+      "refs": 57,
+      "ready": 56
+    },
+    {
+      "mode": "lod2",
+      "active": 56,
+      "inCells": 36,
+      "batches": 67,
+      "triangles": 86370,
+      "started": 91,
+      "peak": 2,
+      "textures": 6,
+      "refs": 91,
+      "ready": 56
+    },
+    {
+      "mode": "lod1",
+      "active": 56,
+      "inCells": 36,
+      "batches": 67,
+      "triangles": 108636,
+      "started": 124,
+      "peak": 2,
+      "textures": 6,
+      "refs": 124,
+      "ready": 56
+    },
+    {
+      "mode": "lod0",
+      "active": 56,
+      "inCells": 36,
+      "batches": 70,
+      "triangles": 175900,
+      "started": 124,
+      "peak": 2,
+      "textures": 6,
+      "refs": 124,
+      "ready": 56
+    },
+    {
+      "mode": "auto",
+      "active": 42,
+      "inCells": 36,
+      "batches": 37,
+      "triangles": 77948,
+      "started": 124,
+      "peak": 2,
+      "textures": 6,
+      "refs": 124,
+      "ready": 56
+    }
+  ],
+  "errors": [],
+  "production": [
+    "rainbow-near-west-17-lod0.glb",
+    "rainbow-near-west-34-lod0.glb",
+    "grain-albedo.png",
+    "grain-normal.png",
+    "grain-roughness.png",
+    "mineral-albedo.png",
+    "mineral-normal.png",
+    "mineral-roughness.png",
+    "rainbow-near-east-17-lod0.glb",
+    "bridgeward-shop-row-lod0.glb",
+    "rainbow-far-west-22-lod0.glb",
+    "rainbow-near-east-30-lod0.glb",
+    "rainbow-far-west-36-lod0.glb",
+    "rainbow-far-west-8p6-lod0.glb",
+    "rainbow-far-east-10-lod0.glb",
+    "west-river-dwelling-lod0.glb",
+    "rainbow-far-east-26p8-lod0.glb",
+    "west-inn-front-lod0.glb",
+    "rainbow-far-east-42-lod0.glb",
+    "rainbow-far-east-28-lod0.glb",
+    "far-bank-outlying-shops-lod0.glb",
+    "west-quay-store-lod0.glb",
+    "quay-side-workshop-lod0.glb",
+    "west-storage-wing-lod0.glb",
+    "far-bank-long-house-lod0.glb",
+    "rural-river-shelter-lod0.glb",
+    "rural-theater-lod0.glb",
+    "city-shop-128-lod0.glb",
+    "city-shop-123-lod0.glb",
+    "stage-village-outbuilding-lod0.glb",
+    "stage-village-farmhouse-lod0.glb",
+    "city-shop-155-lod0.glb",
+    "city-shop-153-lod0.glb",
+    "side-shop-151-lod0.glb",
+    "city-inn-proxy-lod0.glb",
+    "city-shop-174-lod0.glb",
+    "side-shop-166-lod0.glb",
+    "far-rural-cottage-lod0.glb",
+    "city-shop-182-lod0.glb",
+    "orchard-shed-lod0.glb",
+    "side-shop-181-lod0.glb",
+    "city-shop-189-lod0.glb",
+    "city-domed-pavilion-lod0.glb",
+    "city-shop-198-lod0.glb",
+    "city-shop-206-lod0.glb",
+    "side-shop-207-lod0.glb",
+    "city-shop-215-lod0.glb",
+    "city-shop-220-lod0.glb",
+    "side-shop-222-lod0.glb",
+    "city-shop-242-lod0.glb",
+    "city-shop-247-lod0.glb",
+    "city-residential-courtyard-lod0.glb",
+    "city-shop-255-lod0.glb",
+    "city-shop-262-lod0.glb",
+    "city-shop-266-lod0.glb",
+    "working-bank-storehouse-lod0.glb",
+    "working-bank-shop-lod0.glb",
+    "bank-bathhouse-candidate-lod0.glb",
+    "overbank-timber-house-lod0.glb",
+    "waterside-school-candidate-lod0.glb",
+    "waterfront-yard-lod0.glb",
+    "eastern-bank-shop-lod0.glb"
+  ],
+  "diagnostics": "WebGL 2 · 1440 × 900\n232 draws · 307,248 tris\nRiver B · 1 reflection passes\nFixed LOD0 · 55/55 ordinary · theater ready · 56/56 ready · 0 jobs · 0 errors\n56 active · 36 in cells · 15 in frustum\n70 batches · 50 in cells · 6 shared maps\n28,104,464 source B · 19,287,188 merged B\nGPU 9.51 ms · frame 37.0 ms\nRegion R2b · route 234.7 m\nCells 9/20 · reflection 5\nSupport near-bank · -22.60, 4.52, 23.40\nFoot 2.86 · eye 4.52 · grade 0.271\nNearby transitions –\nEligible marker –\nLast rejection –",
+  "afterReturn": {
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "policy": "lod0",
+    "passed": [
+      "Q03"
+    ]
+  },
+  "stopped": {
+    "images": 0,
+    "refs": 0,
+    "batches": 0,
+    "keys": 0,
+    "bytes": 0
+  },
+  "held": {
+    "mode": "auto",
+    "status": "loading",
+    "activeLod": 3,
+    "desiredLod": 0,
+    "proxyVisible": false,
+    "visibleModels": 1,
+    "reflective": false
+  },
+  "failure": {
+    "ready": 55,
+    "error": {
+      "id": "city-shop-189-lod0",
+      "error": "city-shop-189-lod0.glb HTTP 404"
+    },
+    "message": "1 resource error(s) · city-shop-189-lod0 city-shop-189-lod0.glb HTTP 404"
+  },
+  "textureFailure": {
+    "errors": 56,
+    "proxies": 56,
+    "leases": 0,
+    "images": 0
+  },
+  "passed": true
+}

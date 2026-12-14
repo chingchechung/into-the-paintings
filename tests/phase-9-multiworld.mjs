@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile, ordinaryEntryFiles } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryEntryFiles, awaitOrdinaryEntry } from './landmark-paths.mjs';
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { createServer, get } from 'node:http';
 import { join } from 'node:path';
@@ -399,6 +399,7 @@ async function requestsFor({ page, requests }, url, expected) {
     await page.waitForFunction(() => performance.getEntriesByType('resource').some(({ name }) =>
       new URL(name).pathname.endsWith('/assets/models/church.glb')));
   } else if (hasProductionBridge) {
+    await awaitOrdinaryEntry(page,options.root);
     await page.locator('#stage[data-bridge-state="ready"][data-bridge-lod="0"]').waitFor();
   }
   await page.waitForLoadState('networkidle');

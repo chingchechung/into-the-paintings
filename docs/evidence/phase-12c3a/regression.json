@@ -1,0 +1,1488 @@
+{
+  "regression-chrome": [
+    {
+      "name": "education-chrome",
+      "startedUtc": "2026-12-14T13:44:07.8302726+00:00",
+      "seconds": 47.82,
+      "command": "node tests/phase-6-review.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/education --painting-baseline .review-output/phase-12b/production/verification/static --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "entry",
+      "startedUtc": "2026-12-14T13:44:55.7889747+00:00",
+      "seconds": 45.05,
+      "command": "node tests/phase-12b-entry.mjs .review-output/phase-12c3a/verification/static .review-output/phase-12c3a/verification/regression-chrome/entry",
+      "exit": 0
+    },
+    {
+      "name": "worlds-chrome",
+      "startedUtc": "2026-12-14T13:45:40.8577851+00:00",
+      "seconds": 166.18,
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/worlds --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "visual-chrome",
+      "startedUtc": "2026-12-14T13:48:27.0422517+00:00",
+      "seconds": 43.3,
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-12c3a/verification/regression-chrome/visual --baseline-archive .review-output/phase-12b/production/verification/into-the-paintings-phase-12b2-verification-web.zip --baseline-sha256 9f601c3b95229c44409b9153d5d3b4b40549842229bc8643266f0d912e7bb29b --baseline-label 12B.2 --candidate-label 12C.2 --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "lifecycle-chrome",
+      "startedUtc": "2026-12-14T13:49:10.3475117+00:00",
+      "seconds": 23.64,
+      "command": "node tests/phase-12b-lifecycle.mjs .review-output/phase-12c3a/verification/static .review-output/phase-12c3a/verification/regression-chrome/life chrome",
+      "exit": 0
+    },
+    {
+      "name": "walk-chrome",
+      "startedUtc": "2026-12-14T13:49:33.9916407+00:00",
+      "seconds": 65.7,
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/walk --current-anchors --traversals 4 --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "bridge-chrome",
+      "startedUtc": "2026-12-14T13:50:39.6992038+00:00",
+      "seconds": 65.84,
+      "command": "node tests/phase-12a-production.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/bridge --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "smoke-chrome",
+      "startedUtc": "2026-12-14T13:51:45.5448252+00:00",
+      "seconds": 37.99,
+      "command": "node tests/phase-11b-browser.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/smoke --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "canonical-chrome",
+      "startedUtc": "2026-12-14T13:52:23.5378130+00:00",
+      "seconds": 6.63,
+      "command": "node tests/phase-11c-refinement.mjs --root .review-output/phase-12c3a/verification/static --baseline .review-output/phase-12b/production/verification/static --output .review-output/phase-12c3a/verification/regression-chrome/canonical --browser chrome",
+      "exit": 1
+    },
+    {
+      "name": "gallery-chrome",
+      "startedUtc": "2026-12-14T13:52:30.1669938+00:00",
+      "seconds": 31.96,
+      "command": "node tests/phase-12c1-gallery.mjs chrome .review-output/phase-12c3a/verification/regression-chrome/gallery check",
+      "exit": 0
+    }
+  ],
+  "regression-composition": [
+    {
+      "name": "canonical-chrome",
+      "startedUtc": "2026-12-14T13:52:41.3178539+00:00",
+      "seconds": 35.15,
+      "command": "node tests/phase-11c-refinement.mjs --root .review-output/phase-12c3a/verification/static --baseline .review-output/phase-12b/production/verification/static --output .review-output/phase-12c3a/verification/regression-composition/canonical --browser chrome",
+      "exit": 0
+    },
+    {
+      "name": "canonical-msedge",
+      "startedUtc": "2026-12-14T13:53:16.5037221+00:00",
+      "seconds": 34.52,
+      "command": "node tests/phase-11c-refinement.mjs --root .review-output/phase-12c3a/verification/static --baseline .review-output/phase-12b/production/verification/static --output .review-output/phase-12c3a/verification/regression-composition/canonical --browser msedge",
+      "exit": 0
+    }
+  ],
+  "regression-edge": [
+    {
+      "name": "education-msedge",
+      "startedUtc": "2026-12-14T13:44:11.7860479+00:00",
+      "seconds": 45.41,
+      "command": "node tests/phase-6-review.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-edge/education --painting-baseline .review-output/phase-12b/production/verification/static --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "worlds-msedge",
+      "startedUtc": "2026-12-14T13:44:57.2798527+00:00",
+      "seconds": 176.41,
+      "command": "node tests/phase-9-multiworld.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-edge/worlds --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "visual-msedge",
+      "startedUtc": "2026-12-14T13:47:53.7035067+00:00",
+      "seconds": 46.1,
+      "command": "node tests/phase-9-visual.mjs --work-dir .review-output/phase-12c3a/verification/regression-edge/visual --baseline-archive .review-output/phase-12b/production/verification/into-the-paintings-phase-12b2-verification-web.zip --baseline-sha256 9f601c3b95229c44409b9153d5d3b4b40549842229bc8643266f0d912e7bb29b --baseline-label 12B.2 --candidate-label 12C.2 --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "lifecycle-msedge",
+      "startedUtc": "2026-12-14T13:48:39.8079950+00:00",
+      "seconds": 25.85,
+      "command": "node tests/phase-12b-lifecycle.mjs .review-output/phase-12c3a/verification/static .review-output/phase-12c3a/verification/regression-edge/life msedge",
+      "exit": 0
+    },
+    {
+      "name": "walk-msedge",
+      "startedUtc": "2026-12-14T13:49:05.6611784+00:00",
+      "seconds": 60.54,
+      "command": "node tests/phase-11a-traversal.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-edge/walk --current-anchors --traversals 4 --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "bridge-msedge",
+      "startedUtc": "2026-12-14T13:50:06.1999335+00:00",
+      "seconds": 67.14,
+      "command": "node tests/phase-12a-production.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-edge/bridge --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "smoke-msedge",
+      "startedUtc": "2026-12-14T13:51:13.3414605+00:00",
+      "seconds": 38.14,
+      "command": "node tests/phase-11b-browser.mjs --root .review-output/phase-12c3a/verification/static --output .review-output/phase-12c3a/verification/regression-edge/smoke --browser msedge",
+      "exit": 0
+    },
+    {
+      "name": "canonical-msedge",
+      "startedUtc": "2026-12-14T13:51:51.4825993+00:00",
+      "seconds": 5.84,
+      "command": "node tests/phase-11c-refinement.mjs --root .review-output/phase-12c3a/verification/static --baseline .review-output/phase-12b/production/verification/static --output .review-output/phase-12c3a/verification/regression-edge/canonical --browser msedge",
+      "exit": 1
+    }
+  ],
+  "c2-chrome": [
+    {
+      "width": 1250,
+      "height": 1000,
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "support": "near-bank",
+      "settings": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "ordinaryToExplicit": {
+        "identicalPng": true,
+        "changedPixels": 0,
+        "meanRgb": 0
+      },
+      "ordinaryToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 25150,
+        "meanRgb": 0.5072501333333334
+      },
+      "shellsToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 864,
+        "meanRgb": 0.0007328
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "support": "near-bank",
+      "settings": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "ordinaryToExplicit": {
+        "identicalPng": false,
+        "changedPixels": 1,
+        "meanRgb": 1.6075102880658437e-07
+      },
+      "ordinaryToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 49919,
+        "meanRgb": 0.5944692001028806
+      },
+      "shellsToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 1014,
+        "meanRgb": 0.0005198688271604938
+      }
+    }
+  ],
+  "c2-msedge": [
+    {
+      "width": 1250,
+      "height": 1000,
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "support": "near-bank",
+      "settings": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "ordinaryToExplicit": {
+        "identicalPng": true,
+        "changedPixels": 0,
+        "meanRgb": 0
+      },
+      "ordinaryToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 25150,
+        "meanRgb": 0.5072501333333334
+      },
+      "shellsToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 864,
+        "meanRgb": 0.0007328
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "support": "near-bank",
+      "settings": {
+        "camera": "c2-refined",
+        "fov": 50,
+        "style": "l2",
+        "water": "b",
+        "population": "medium",
+        "technique": "batched",
+        "time": 6,
+        "motion": false
+      },
+      "ordinaryToExplicit": {
+        "identicalPng": false,
+        "changedPixels": 5,
+        "meanRgb": 2.604166666666667e-05
+      },
+      "ordinaryToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 49913,
+        "meanRgb": 0.5944925090020576
+      },
+      "shellsToReviewed": {
+        "identicalPng": false,
+        "changedPixels": 1004,
+        "meanRgb": 0.0005172968106995885
+      }
+    }
+  ],
+  "starry-chrome": {
+    "painting-1250": {
+      "width": 1250,
+      "height": 1000,
+      "changed": 2,
+      "above8": 0,
+      "maximum": 3,
+      "meanChannelDifference": 2.666666666666667e-06
+    },
+    "painting-1920": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 10,
+      "above8": 2,
+      "maximum": 10,
+      "meanChannelDifference": 1.4467592592592593e-05
+    },
+    "downhill": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 1,
+      "above8": 0,
+      "maximum": 4,
+      "meanChannelDifference": 9.645061728395062e-07
+    },
+    "village-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 64,
+      "above8": 19,
+      "maximum": 13,
+      "meanChannelDifference": 0.00011043595679012346
+    },
+    "left-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "right-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 962,
+      "above8": 332,
+      "maximum": 23,
+      "meanChannelDifference": 0.001436792695473251
+    },
+    "first-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 1351,
+      "above8": 568,
+      "maximum": 23,
+      "meanChannelDifference": 0.0027782600308641973
+    },
+    "second-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "zenith": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "church-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "church-entrance-low": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "q01-pending": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "q01-completed": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "clean-view": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    }
+  },
+  "starry-msedge": {
+    "painting-1250": {
+      "width": 1250,
+      "height": 1000,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "painting-1920": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "downhill": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 1,
+      "above8": 0,
+      "maximum": 3,
+      "meanChannelDifference": 8.037551440329218e-07
+    },
+    "village-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "left-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "right-road": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "first-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "second-cross-street": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 1,
+      "above8": 1,
+      "maximum": 17,
+      "meanChannelDifference": 7.39454732510288e-06
+    },
+    "zenith": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "church-entrance": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "church-entrance-low": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "q01-pending": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "q01-completed": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    },
+    "clean-view": {
+      "width": 1920,
+      "height": 1080,
+      "changed": 0,
+      "above8": 0,
+      "maximum": 0,
+      "meanChannelDifference": 0
+    }
+  },
+  "regression-chrome-chrome-bridge": {
+    "repeats": [
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "orchard-shed-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "orchard-shed-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "orchard-shed-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "orchard-shed-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      }
+    ],
+    "paintingSwitches": 4,
+    "reviewModesChecked": 5,
+    "maxima": {
+      "geometries": 230,
+      "textures": 20
+    },
+    "durationMs": 52065.9608
+  },
+  "regression-edge-msedge-bridge": {
+    "repeats": [
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "orchard-shed-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": false
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "orchard-shed-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "near-bank",
+          "endBank": "far-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "orchard-shed-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      },
+      {
+        "transitions": [
+          {
+            "distance": 25,
+            "lod": 0
+          },
+          {
+            "distance": 42,
+            "lod": 0
+          },
+          {
+            "distance": 49,
+            "lod": 1
+          },
+          {
+            "distance": 83,
+            "lod": 1
+          },
+          {
+            "distance": 97,
+            "lod": 2
+          },
+          {
+            "distance": 85,
+            "lod": 2
+          },
+          {
+            "distance": 75,
+            "lod": 1
+          },
+          {
+            "distance": 36,
+            "lod": 0
+          }
+        ],
+        "crossing": {
+          "startBank": "far-bank",
+          "endBank": "near-bank",
+          "accelerated": true
+        },
+        "allocations": {
+          "geometries": 230,
+          "textures": 20
+        },
+        "ordinary": {
+          "started": 56,
+          "busy": 0,
+          "pending": 0,
+          "batches": 70,
+          "keys": [
+            "rainbow-near-west-17-lod0",
+            "rainbow-near-west-34-lod0",
+            "rainbow-near-east-17-lod0",
+            "bridgeward-shop-row-lod0",
+            "rainbow-far-west-22-lod0",
+            "rainbow-near-east-30-lod0",
+            "rainbow-far-west-36-lod0",
+            "rainbow-far-west-8p6-lod0",
+            "rainbow-far-east-10-lod0",
+            "west-river-dwelling-lod0",
+            "rainbow-far-east-26p8-lod0",
+            "west-inn-front-lod0",
+            "rainbow-far-east-28-lod0",
+            "rainbow-far-east-42-lod0",
+            "far-bank-outlying-shops-lod0",
+            "west-quay-store-lod0",
+            "quay-side-workshop-lod0",
+            "west-storage-wing-lod0",
+            "far-bank-long-house-lod0",
+            "rural-river-shelter-lod0",
+            "rural-theater-lod0",
+            "city-shop-128-lod0",
+            "city-shop-123-lod0",
+            "stage-village-outbuilding-lod0",
+            "stage-village-farmhouse-lod0",
+            "city-shop-155-lod0",
+            "city-shop-153-lod0",
+            "side-shop-151-lod0",
+            "city-inn-proxy-lod0",
+            "city-shop-174-lod0",
+            "side-shop-166-lod0",
+            "far-rural-cottage-lod0",
+            "city-shop-182-lod0",
+            "side-shop-181-lod0",
+            "city-shop-189-lod0",
+            "orchard-shed-lod0",
+            "city-domed-pavilion-lod0",
+            "city-shop-198-lod0",
+            "city-shop-206-lod0",
+            "side-shop-207-lod0",
+            "city-shop-215-lod0",
+            "city-shop-220-lod0",
+            "side-shop-222-lod0",
+            "city-shop-242-lod0",
+            "city-residential-courtyard-lod0",
+            "city-shop-247-lod0",
+            "city-shop-255-lod0",
+            "city-shop-262-lod0",
+            "city-shop-266-lod0",
+            "working-bank-storehouse-lod0",
+            "working-bank-shop-lod0",
+            "waterside-school-candidate-lod0",
+            "bank-bathhouse-candidate-lod0",
+            "overbank-timber-house-lod0",
+            "waterfront-yard-lod0",
+            "eastern-bank-shop-lod0"
+          ]
+        }
+      }
+    ],
+    "paintingSwitches": 4,
+    "reviewModesChecked": 5,
+    "maxima": {
+      "geometries": 230,
+      "textures": 20
+    },
+    "durationMs": 52142.730500000005
+  },
+  "worlds-chrome": {
+    "cases": 11,
+    "history": 8,
+    "paintingRestorations": 16,
+    "stress": 20,
+    "controls": {
+      "starry-night": {
+        "backend": "WebGL 2",
+        "normalSpeed": 3.8,
+        "shiftSpeed": 5.7,
+        "mouseDrag": true,
+        "cameraReturn": true,
+        "promptClickableWithLearningPanelOpen": true
+      },
+      "qingming-riverside": {
+        "backend": "WebGL 2",
+        "normalSpeed": 3.8,
+        "shiftSpeed": 5.7,
+        "mouseDrag": true,
+        "cameraReturn": true,
+        "promptClickableWithLearningPanelOpen": true
+      }
+    }
+  },
+  "worlds-msedge": {
+    "cases": 11,
+    "history": 8,
+    "paintingRestorations": 16,
+    "stress": 20,
+    "controls": {
+      "starry-night": {
+        "backend": "WebGL 2",
+        "normalSpeed": 3.8,
+        "shiftSpeed": 5.7,
+        "mouseDrag": true,
+        "cameraReturn": true,
+        "promptClickableWithLearningPanelOpen": true
+      },
+      "qingming-riverside": {
+        "backend": "WebGL 2",
+        "normalSpeed": 3.8,
+        "shiftSpeed": 5.7,
+        "mouseDrag": true,
+        "cameraReturn": true,
+        "promptClickableWithLearningPanelOpen": true
+      }
+    }
+  },
+  "notes": {
+    "initial": [
+      "canonical-chrome",
+      "canonical-msedge"
+    ],
+    "reason": "The 12B.2 reference contains the original shop shells. Changed exteriors are now compared separately. Both historic shell controls and ordinary versus explicit renders keep the original threshold.",
+    "unit": "First pass 148/150. Updated the dock mesh traversal and mapped source image paths. Final 150/150.",
+    "geography": "4/4",
+    "baseline": "148/148"
+  }
+}
