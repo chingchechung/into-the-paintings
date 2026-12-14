@@ -1,0 +1,123 @@
+{
+  "channel": "msedge",
+  "version": "159.0.4402.55",
+  "modes": [
+    {
+      "mode": "lod0",
+      "active": 34,
+      "inCells": 20,
+      "batches": 59,
+      "triangles": 103460,
+      "started": 35,
+      "peak": 2,
+      "textures": 6,
+      "refs": 35,
+      "ready": 34
+    },
+    {
+      "mode": "lod3",
+      "active": 34,
+      "inCells": 20,
+      "batches": 12,
+      "triangles": 9270,
+      "started": 35,
+      "peak": 2,
+      "textures": 6,
+      "refs": 35,
+      "ready": 34
+    },
+    {
+      "mode": "lod2",
+      "active": 34,
+      "inCells": 20,
+      "batches": 56,
+      "triangles": 13930,
+      "started": 69,
+      "peak": 2,
+      "textures": 6,
+      "refs": 69,
+      "ready": 34
+    },
+    {
+      "mode": "lod1",
+      "active": 34,
+      "inCells": 20,
+      "batches": 56,
+      "triangles": 36196,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    },
+    {
+      "mode": "lod0",
+      "active": 34,
+      "inCells": 20,
+      "batches": 59,
+      "triangles": 103460,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    },
+    {
+      "mode": "auto",
+      "active": 20,
+      "inCells": 20,
+      "batches": 8,
+      "triangles": 5508,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    }
+  ],
+  "errors": [],
+  "production": [
+    "building-far.bin"
+  ],
+  "diagnostics": "WebGL 2 · 1440 × 900\n231 draws · 333,110 tris\nRiver B · 1 reflection passes\nFixed LOD0 · 34/34 ready · 0 jobs · 0 errors\n34 active · 20 in cells · 8 in frustum\n59 batches · 40 in cells · 6 shared maps\n19,128,144 source B · 10,974,692 merged B\nGPU 9.64 ms · frame 16.7 ms\nRegion R2b · route 234.7 m\nCells 9/20 · reflection 5\nSupport near-bank · -22.60, 4.52, 23.40\nFoot 2.86 · eye 4.52 · grade 0.271\nNearby transitions –\nEligible marker –\nLast rejection –",
+  "afterReturn": {
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "policy": "lod0",
+    "passed": [
+      "Q03"
+    ]
+  },
+  "stopped": {
+    "images": 0,
+    "refs": 0,
+    "batches": 0,
+    "keys": 0,
+    "bytes": 0
+  },
+  "held": {
+    "mode": "auto",
+    "status": "loading",
+    "activeLod": 3,
+    "desiredLod": 0,
+    "proxyVisible": false,
+    "visibleModels": 1,
+    "reflective": false
+  },
+  "failure": {
+    "ready": 33,
+    "error": {
+      "id": "city-shop-189-lod0",
+      "error": "city-shop-189-lod0.glb HTTP 404"
+    },
+    "message": "1 resource error(s) · city-shop-189-lod0 city-shop-189-lod0.glb HTTP 404"
+  },
+  "passed": true
+}

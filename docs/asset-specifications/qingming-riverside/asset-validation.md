@@ -32,3 +32,11 @@ node scripts/architecture/verify-qingming-asset.mjs $calibration `
   --spec tests/fixtures/phase-11c-calibration.json --asset qingming-coordinate-fixture
 node --test tests/phase-11c-assets.test.mjs
 ```
+
+## Gate 12C.2 ordinary assets
+
+The [inventory](asset-inventory.json) keeps the historical class proposals. Its `ordinaryProduction` section is authoritative for the 34 listed hosts only. A host selects a closed semantic mapping and its deduplicated values must equal the exact physical slot set. A commercial `painted_sign` is blank timber with a named attachment. See the [role table](../../phase-12c2-commercial-architecture.md) and [portal and court checks](../../phase-12c2-production-validation.md). The residential court and dome have distinct requirements within one earlier class. H1 storage on the waterfront uses the H1 vocabulary.
+
+First check the embedded export under the existing strict validator. Apply the stricter of class and kit ceilings, recompute world triangles, and check separate attachment and body clearances. The delivery conversion permits only the six [allowlisted local PNGs](../../phase-12c2-local-shared-textures.md). Validate URI membership, sampler, content hash, identity, bounds, decoded streams and material bindings again. The bridge, landmarks and historical fixtures retain the embedded-only rule.
+
+Use `node scripts/architecture/verify-ordinary.mjs` after both authoring passes and packaging of the local dependencies. Then run `node scripts/architecture/ordinary-inventory.mjs` to refresh the additive section, `node scripts/architecture/ordinary-simulation.mjs` to check prepared geometry, and `node --test tests/phase-12c2.test.mjs` against the retained receipts. [Reproduction](../../phase-12c2-inns-and-special-buildings.md#reproduction)

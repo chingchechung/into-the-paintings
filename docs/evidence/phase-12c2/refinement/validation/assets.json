@@ -1,0 +1,6127 @@
+{
+  "three": "187",
+  "blender": "4.5.17 LTS",
+  "khronos": "2.0.0-dev.3.10",
+  "errors": 0,
+  "warnings": 0,
+  "placements": 34,
+  "files": 102,
+  "maps": [
+    {
+      "file": "grain-albedo.png",
+      "bytes": 19640,
+      "sha256": "7b55d8b620c814e6525862bdc601db7f21e79e07f79d3473806c1c175b5d7a18",
+      "fnv": 3276502853
+    },
+    {
+      "file": "grain-normal.png",
+      "bytes": 57383,
+      "sha256": "a6957f0bca8ace0fbbfd369f4e72784444c49eb5ced31806fec21786fd3ef3ab",
+      "fnv": 3861930775
+    },
+    {
+      "file": "grain-roughness.png",
+      "bytes": 23005,
+      "sha256": "5140d7721f382049a7793d59a1853edb040e20ce486c1e976cf8bb42fa36cafb",
+      "fnv": 1755273450
+    },
+    {
+      "file": "mineral-albedo.png",
+      "bytes": 21103,
+      "sha256": "3870040b36576e4de92e0d0d28cf93a72141b1c69d465c4eed268658a52bc472",
+      "fnv": 2127481960
+    },
+    {
+      "file": "mineral-normal.png",
+      "bytes": 73668,
+      "sha256": "73d1606cf5ea40f32b6ed3a50af240ff867d9e4d822fb977dd5f5e512de11894",
+      "fnv": 4174067797
+    },
+    {
+      "file": "mineral-roughness.png",
+      "bytes": 25112,
+      "sha256": "dbb450b3cddae7e911d2edbe8238984173b6b4db190bf36d2ae261d3b7b3a8c5",
+      "fnv": 72967611
+    }
+  ],
+  "totals": {
+    "bytes": 19062108,
+    "embeddedBytes": 41511824,
+    "blendBytes": 35252898,
+    "triangles": 153586,
+    "vertices": 318048,
+    "sourceBytes": 18258972,
+    "contacts": 3744,
+    "lowTriangles": 64070,
+    "objects": 10044,
+    "stiles": 368,
+    "meshes": 782,
+    "uriInfos": 612,
+    "imageBytes": 219911
+  },
+  "levels": [
+    {
+      "id": "west-quay-store",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 453396,
+      "sha256": "7fdbad5382fb88493f6e1ca7efde8a658de74c1607212b42a2d59ca9af827177",
+      "meshSha256": "58a6d732898b81fb464690a8b52aa0bfb218dedc56799c1eaca4d9f0b729f898",
+      "sourceBytes": 442540,
+      "meshes": 20,
+      "embeddedBytes": 673472,
+      "embeddedSha256": "9819ebf023af7f6862f2d00e31b6ec54fcedc229ff20f718ceb800c9911a082e",
+      "blendBytes": 409480,
+      "blendSha256": "fc61248b0ab2ec733d7010e48a436cc7b866e56779fbd62c242b08eda60206b6",
+      "objects": 247,
+      "uriInfos": 6,
+      "triangles": 3806,
+      "vertices": 7874,
+      "stiles": 16,
+      "contacts": 24,
+      "lowTriangles": 1512,
+      "minimumArea": 0.000111999,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-quay-store-sign",
+      "world": [
+        [
+          -128.048059,
+          1.2,
+          29.35
+        ],
+        [
+          -113.951941,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "m": 4.001941
+      },
+      "dock": 16.35,
+      "riverLow": 16.7825,
+      "riverFull": 16.35,
+      "riverProxy": 16.33,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.7825,
+          "low": 3.2825,
+          "solid": 3.275,
+          "full": 2.85,
+          "proxy": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 6.001936,
+          "low": 4.051936,
+          "solid": 3.964072,
+          "full": 3.484031,
+          "proxy": 3.455451
+        }
+      ]
+    },
+    {
+      "id": "west-quay-store",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 168952,
+      "sha256": "61a600fa440da88bc53b14c87355a7f48679b8ac848d1c8566b538718fdb4ab2",
+      "meshSha256": "ce8eb66ed0af9f12fc07c49c61340afb7a37765e5af9eeeaccd574a794c2acd8",
+      "sourceBytes": 162152,
+      "meshes": 4,
+      "embeddedBytes": 389036,
+      "embeddedSha256": "8e9885158f16c7f884ec1513267ba28aa7cec2b719bfbe5ec1141e260668c154",
+      "blendBytes": 340805,
+      "blendSha256": "0b59948ccd0e5bb22d22b411afc1b39547f1423da20b5f32a1cf11c0a6a8e3ce",
+      "objects": 104,
+      "uriInfos": 6,
+      "triangles": 1340,
+      "vertices": 2752,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 710,
+      "minimumArea": 0.000360003,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-quay-store-sign",
+      "world": [
+        [
+          -128.04,
+          1.2,
+          29.35
+        ],
+        [
+          -113.96,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "m": 4.01
+      },
+      "dock": 16.35,
+      "riverLow": 16.7825,
+      "riverFull": 16.35,
+      "riverProxy": 16.33,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.7825,
+          "low": 3.2825,
+          "solid": 3.275,
+          "full": 2.85,
+          "proxy": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 6.001936,
+          "low": 4.051936,
+          "solid": 3.964072,
+          "full": 3.485448,
+          "proxy": 3.455451
+        }
+      ]
+    },
+    {
+      "id": "west-quay-store",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 65948,
+      "sha256": "56026dab8d9ed01f707086cea43d0e5603de560705d815a2e83883026e213716",
+      "meshSha256": "dd49bb4ecafc95108109ca357b810aa2eaae2e18c5381101e53ed9119050366b",
+      "sourceBytes": 59176,
+      "meshes": 4,
+      "embeddedBytes": 286044,
+      "embeddedSha256": "5e15c3c4f43f8d7176c80ce769cfda5f72ac10d424f0f01e411275ea2cf34cb7",
+      "blendBytes": 315076,
+      "blendSha256": "33ab31bbc4e86280eaab0b4be3a35476d5d82204f4a47bf4597f8b38f53e669f",
+      "objects": 39,
+      "uriInfos": 6,
+      "triangles": 492,
+      "vertices": 1004,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 228,
+      "minimumArea": 0.00359999,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-quay-store-sign",
+      "world": [
+        [
+          -128.04,
+          1.2,
+          29.35
+        ],
+        [
+          -113.96,
+          6.603,
+          37.25
+        ]
+      ],
+      "nearest": {
+        "id": "west-storage-wing",
+        "m": 4.01
+      },
+      "dock": 16.35,
+      "riverLow": 16.7825,
+      "riverFull": 16.35,
+      "riverProxy": 16.33,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.7825,
+          "low": 3.2825,
+          "solid": 3.275,
+          "full": 2.85,
+          "proxy": 2.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 6.0301,
+          "low": 4.0801,
+          "solid": 3.964072,
+          "full": 3.485448,
+          "proxy": 3.455451
+        }
+      ]
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 295956,
+      "sha256": "3975b179db8c0a83eca85e191ec8bb91699af65da9284dc2358c910bfefe685f",
+      "meshSha256": "763e9a4157fa5d9b74bc800008306c20681f04d9f54e3eb2cb15939712e1879b",
+      "sourceBytes": 287380,
+      "meshes": 8,
+      "embeddedBytes": 516060,
+      "embeddedSha256": "7fbe2b318881ffea18a29f8e7110a954cc8eb6b19b9d8bcaf9cc84d94c3801d5",
+      "blendBytes": 362126,
+      "blendSha256": "4dee801086b57b2505779a86912263d73e19733fde7ba7ec2230225e9b60667f",
+      "objects": 113,
+      "uriInfos": 6,
+      "triangles": 2442,
+      "vertices": 4946,
+      "stiles": 4,
+      "contacts": 24,
+      "lowTriangles": 840,
+      "minimumArea": 0.000111998,
+      "roof": 3.349,
+      "doorX": 2.1875,
+      "world": [
+        [
+          -141.94,
+          1.2,
+          31.641219
+        ],
+        [
+          -132.06,
+          5.889,
+          39.158781
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.500419
+      },
+      "dock": 24.605256,
+      "riverLow": 19.081,
+      "riverFull": 18.641219,
+      "riverProxy": 18.63,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 8.081,
+          "low": 5.581,
+          "solid": 5.575,
+          "full": 5.141219,
+          "proxy": 5.13
+        }
+      ]
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 78444,
+      "sha256": "e8762fde2e71265a1a4e9a41eb7d6af124f02236bef515856b3a11739d37f263",
+      "meshSha256": "c3663e6dff4fc5bce95d4b9c3adb0b447b54125f87d7191460e10184aa83ee6f",
+      "sourceBytes": 71744,
+      "meshes": 4,
+      "embeddedBytes": 298568,
+      "embeddedSha256": "103a18dbeb4c9e41c4ef1c6184e22285aadb12c1148537825310e8952e3d91ff",
+      "blendBytes": 319738,
+      "blendSha256": "25d287b243fb882035698baa23ea3e213bb23ffed28f4c982982d8caff22270e",
+      "objects": 50,
+      "uriInfos": 6,
+      "triangles": 608,
+      "vertices": 1216,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 368,
+      "minimumArea": 0.000360002,
+      "roof": 3.349,
+      "doorX": 2.1875,
+      "world": [
+        [
+          -141.94,
+          1.2,
+          31.65
+        ],
+        [
+          -132.06,
+          5.889,
+          39.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.5092
+      },
+      "dock": 24.61191,
+      "riverLow": 19.081,
+      "riverFull": 18.65,
+      "riverProxy": 18.63,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 8.081,
+          "low": 5.581,
+          "solid": 5.575,
+          "full": 5.15,
+          "proxy": 5.13
+        }
+      ]
+    },
+    {
+      "id": "west-storage-wing",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 35956,
+      "sha256": "822a205d02acada2b2f337fbee33db4823fb93344ffa9b8497f602e6f11b580e",
+      "meshSha256": "07f5c0fc060f842b24e04547abd303deab66181824e7485d4957f753fe9549ae",
+      "sourceBytes": 29264,
+      "meshes": 4,
+      "embeddedBytes": 256080,
+      "embeddedSha256": "3fa1b31b1bedf7fd1f3f40f65d2d7225a04e134d607839b6a7a747131cdae39e",
+      "blendBytes": 308200,
+      "blendSha256": "7835d8a3232294439818f95baf04510b5cb05ad65de8b93c30c4a347da1989c8",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 248,
+      "vertices": 496,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 116,
+      "minimumArea": 0.00984007,
+      "roof": 3.349,
+      "doorX": 2.1875,
+      "world": [
+        [
+          -141.94,
+          1.2,
+          31.65
+        ],
+        [
+          -132.06,
+          5.889,
+          39.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.5092
+      },
+      "dock": 24.61191,
+      "riverLow": 19.081,
+      "riverFull": 18.65,
+      "riverProxy": 18.63,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 8.081,
+          "low": 5.581,
+          "solid": 5.575,
+          "full": 5.15,
+          "proxy": 5.13
+        }
+      ]
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 296632,
+      "sha256": "8de1504de0c4cdd1461010e2a7686b88b3f942058acfcbef80a3277bf1fbc225",
+      "meshSha256": "ac5023934d59e151b6a26dee6d9b26482182bd4639bf3fb73345c24602f4eac0",
+      "sourceBytes": 287276,
+      "meshes": 12,
+      "embeddedBytes": 516704,
+      "embeddedSha256": "eed5f919c6bc1cc674f1e294c900c1db2ca391d13ca7cb66a5a62c3af06ccb7d",
+      "blendBytes": 372267,
+      "blendSha256": "6a8a6afa42d4f5ee0859ceb0c7eb5ffd04bae62cff60af11e6d5fb1707d2716c",
+      "objects": 147,
+      "uriInfos": 6,
+      "triangles": 2398,
+      "vertices": 5050,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1040,
+      "minimumArea": 0.000111998,
+      "roof": 3,
+      "doorX": -3.026667,
+      "awning": 2.4225,
+      "sign": "quay-side-workshop-sign",
+      "world": [
+        [
+          -133.126565,
+          1.2,
+          12.85
+        ],
+        [
+          -122.873435,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate",
+        "m": 2.080783
+      },
+      "dock": 6.873435,
+      "riverLow": 0.36,
+      "riverFull": -0.15,
+      "riverProxy": -0.17,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 6.7825,
+          "low": 4.2825,
+          "solid": 4.275,
+          "full": 3.85,
+          "proxy": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 10.287,
+          "low": 8.337,
+          "solid": 8.275,
+          "full": 7.923435,
+          "proxy": 7.9
+        }
+      ]
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 108036,
+      "sha256": "749af4da22e698391ec020707c77a4bf550add41da2f7801d065045231b7bda9",
+      "meshSha256": "0a02d074a3f9fcc9675472060c683b4f2e406ef156589b7b5a640fbedf814f3d",
+      "sourceBytes": 101264,
+      "meshes": 4,
+      "embeddedBytes": 328120,
+      "embeddedSha256": "9f098e60091bd1a7c0217ae565ec3e0f3dd601de2842862226540e4580821c22",
+      "blendBytes": 326668,
+      "blendSha256": "2b1f88a3aa2cd25981bb7d4ba804b141634b6728c1bc792aa1d38525e2d3db05",
+      "objects": 61,
+      "uriInfos": 6,
+      "triangles": 824,
+      "vertices": 1720,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000359997,
+      "roof": 3,
+      "doorX": -3.026667,
+      "awning": 2.4225,
+      "sign": "quay-side-workshop-sign",
+      "world": [
+        [
+          -133.09,
+          1.2,
+          12.85
+        ],
+        [
+          -122.91,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate",
+        "m": 2.117348
+      },
+      "dock": 6.91,
+      "riverLow": 0.3775,
+      "riverFull": -0.15,
+      "riverProxy": -0.17,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 6.7825,
+          "low": 4.2825,
+          "solid": 4.275,
+          "full": 3.85,
+          "proxy": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 10.287,
+          "low": 8.337,
+          "solid": 8.275,
+          "full": 7.96,
+          "proxy": 7.9
+        }
+      ]
+    },
+    {
+      "id": "quay-side-workshop",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 47520,
+      "sha256": "61ef12abdbbcc67af6c11a59e6a641cfcf47cea96392b689ee801240c2b0d199",
+      "meshSha256": "ae92a8e7b826f51d33be2462ce7ec357d906189275dd1bb4d1c70806835b6855",
+      "sourceBytes": 40768,
+      "meshes": 4,
+      "embeddedBytes": 267612,
+      "embeddedSha256": "922f69381bc27af331de201e159990c4c85856409f2218382fa77d9556d9eb0f",
+      "blendBytes": 310919,
+      "blendSha256": "0d1ab7677de1be24de9123706266a3c4e38dd7913844948cb861ec0051eddbde",
+      "objects": 26,
+      "uriInfos": 6,
+      "triangles": 336,
+      "vertices": 692,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 3,
+      "doorX": -3.026667,
+      "awning": 2.4225,
+      "sign": "quay-side-workshop-sign",
+      "world": [
+        [
+          -133.09,
+          1.2,
+          12.85
+        ],
+        [
+          -122.91,
+          5.77,
+          17.65
+        ]
+      ],
+      "nearest": {
+        "id": "west-cargo-crate",
+        "m": 2.117348
+      },
+      "dock": 6.91,
+      "riverLow": 0.3775,
+      "riverFull": -0.15,
+      "riverProxy": -0.17,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 6.7825,
+          "low": 4.2825,
+          "solid": 4.275,
+          "full": 3.85,
+          "proxy": 3.83
+        },
+        {
+          "id": "landing-spur",
+          "center": 10.298,
+          "low": 8.348,
+          "solid": 8.275,
+          "full": 7.96,
+          "proxy": 7.9
+        }
+      ]
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 312492,
+      "sha256": "a7e9de077a8fdec121b3205e555a0d3bc32291bb431549464f79ae0d36bdee60",
+      "meshSha256": "57107ae3e5c5b75e89a5778cf4579512901c49cacfabab0cca4e39f4532712c7",
+      "sourceBytes": 303140,
+      "meshes": 12,
+      "embeddedBytes": 532600,
+      "embeddedSha256": "10199fcff21b4a530847258973ec0213736ab87a15201e8c721ca994d99c89ec",
+      "blendBytes": 374500,
+      "blendSha256": "383666e09d72658a2deff9d5f47ec8841c8e183a85c0fca52ea3c157cf7510a4",
+      "objects": 131,
+      "uriInfos": 6,
+      "triangles": 2466,
+      "vertices": 5326,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1096,
+      "minimumArea": 0.000111998,
+      "roof": 3.0905,
+      "doorX": -2.783333,
+      "world": [
+        [
+          -91.095,
+          1.2,
+          32.759
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.241
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "m": 2.505
+      },
+      "dock": 27.346245,
+      "riverLow": 20.131,
+      "riverFull": 19.759,
+      "riverProxy": 19.68,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 9.131,
+          "low": 6.631,
+          "solid": 6.625,
+          "full": 6.259,
+          "proxy": 6.18
+        }
+      ]
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 102360,
+      "sha256": "c581b5505079358ed31e993c0671e73cf77ee5b089e2a426c75608d1b5f1bbc8",
+      "meshSha256": "c6254bfa8145185b47780cbb20f185a902ade72967aed12aa247359072acedf3",
+      "sourceBytes": 95600,
+      "meshes": 4,
+      "embeddedBytes": 322484,
+      "embeddedSha256": "73205737cdf5e020cd7404cf2a2434737ffb29a06a6a53d61b8c70e0d479724a",
+      "blendBytes": 325147,
+      "blendSha256": "39225c45ebe3dd084944c2ec56c7c7fa3642dd4cd25ef7b4906f42729a6f5b0f",
+      "objects": 57,
+      "uriInfos": 6,
+      "triangles": 776,
+      "vertices": 1624,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 468,
+      "minimumArea": 0.000360002,
+      "roof": 3.0905,
+      "doorX": -2.783333,
+      "world": [
+        [
+          -91.095,
+          1.2,
+          32.759
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.241
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "m": 2.505
+      },
+      "dock": 27.346245,
+      "riverLow": 20.131,
+      "riverFull": 19.759,
+      "riverProxy": 19.68,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 9.131,
+          "low": 6.631,
+          "solid": 6.625,
+          "full": 6.259,
+          "proxy": 6.18
+        }
+      ]
+    },
+    {
+      "id": "west-river-dwelling",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 38988,
+      "sha256": "331ac4528f55d765048e1f389de18c5ede68d876f8f50420b05cb5480fb59f22",
+      "meshSha256": "3c851975a784f51621206b2557c08593f72b33f17b2943ace6840da69d89329a",
+      "sourceBytes": 32272,
+      "meshes": 4,
+      "embeddedBytes": 259116,
+      "embeddedSha256": "26e83758462c77027d4ee8b91e37af8cd0773b232dcb7a3672af30976b5613af",
+      "blendBytes": 308414,
+      "blendSha256": "ce144313bea5ff991b9f83685b156e4a1fd135c4a94dc1d38eecba67e2cb4793",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 264,
+      "vertices": 548,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 144,
+      "minimumArea": 0.012166,
+      "roof": 3.0905,
+      "doorX": -2.783333,
+      "world": [
+        [
+          -91.095,
+          1.2,
+          32.78
+        ],
+        [
+          -81.705,
+          5.7105,
+          39.22
+        ]
+      ],
+      "nearest": {
+        "id": "bridgeward-shop-row",
+        "m": 2.505
+      },
+      "dock": 27.361422,
+      "riverLow": 20.131,
+      "riverFull": 19.78,
+      "riverProxy": 19.68,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 9.131,
+          "low": 6.631,
+          "solid": 6.625,
+          "full": 6.28,
+          "proxy": 6.18
+        }
+      ]
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 422588,
+      "sha256": "78b38b040eb2f0ef3a640b55cbd73c5ffc41793383beef526dc6071f23d74b6f",
+      "meshSha256": "555a725e81c4966479819b25859d3ef0770746966df0337d3286812091f9420b",
+      "sourceBytes": 411732,
+      "meshes": 20,
+      "embeddedBytes": 642656,
+      "embeddedSha256": "ecbc4f593769be2525455be2bd2719f20aec8474ca95d391959eea9cb02c4dfc",
+      "blendBytes": 405425,
+      "blendSha256": "6efb178db96029802fc5881ad86619a68a3e32ebc74c318432d310d343587374",
+      "objects": 231,
+      "uriInfos": 6,
+      "triangles": 3562,
+      "vertices": 7350,
+      "stiles": 16,
+      "contacts": 24,
+      "lowTriangles": 1472,
+      "minimumArea": 0.000111999,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "bridgeward-shop-row-sign",
+      "world": [
+        [
+          -79.168685,
+          1.2,
+          27.8
+        ],
+        [
+          -65.831315,
+          6.841,
+          35.2
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 2.481315
+      },
+      "dock": 34.199561,
+      "riverLow": 15.2325,
+      "riverFull": 14.8,
+      "riverProxy": 14.78,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 4.2325,
+          "low": 1.7325,
+          "solid": 1.725,
+          "full": 1.3,
+          "proxy": 1.28
+        }
+      ]
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 166128,
+      "sha256": "f240f6fa93d6d027a4b1a3e99770c0d55e874902b01961c39b78956ffeab1745",
+      "meshSha256": "e7f875feeeb18f101dfebdc840013bbfc9f4bf5b3714fa084c409ebc05a0148b",
+      "sourceBytes": 159320,
+      "meshes": 4,
+      "embeddedBytes": 386204,
+      "embeddedSha256": "92935059e447b5eb48992b6b19708c2908f13cf31da339587d7273f13d97b148",
+      "blendBytes": 340789,
+      "blendSha256": "a9be73a4550bcb0b0d098b746530e71a2c17856ea1ae67c2bc7bf501622e8a9b",
+      "objects": 102,
+      "uriInfos": 6,
+      "triangles": 1316,
+      "vertices": 2704,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 710,
+      "minimumArea": 0.000360003,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "bridgeward-shop-row-sign",
+      "world": [
+        [
+          -79.14,
+          1.2,
+          27.8
+        ],
+        [
+          -65.86,
+          6.841,
+          35.2
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 2.51
+      },
+      "dock": 34.225423,
+      "riverLow": 15.2325,
+      "riverFull": 14.8,
+      "riverProxy": 14.78,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 4.2325,
+          "low": 1.7325,
+          "solid": 1.725,
+          "full": 1.3,
+          "proxy": 1.28
+        }
+      ]
+    },
+    {
+      "id": "bridgeward-shop-row",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 63128,
+      "sha256": "7703a9222fcce641526e21785b895f3cd472a786546817330bcedbc64539054e",
+      "meshSha256": "f5a64e1a96aaffb16d30b23524d2450a8815233bba12401fa3f447015caa236e",
+      "sourceBytes": 56344,
+      "meshes": 4,
+      "embeddedBytes": 283216,
+      "embeddedSha256": "8ef2d7b989c71129e20f9ca3bb8aece8c6e1dc58ff81e012465291cf2a9bb4c8",
+      "blendBytes": 314427,
+      "blendSha256": "2ab9f631dad64d297e5aea8490a50767a206698f240f760d4ac8647860b17234",
+      "objects": 37,
+      "uriInfos": 6,
+      "triangles": 468,
+      "vertices": 956,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 228,
+      "minimumArea": 0.00552501,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "bridgeward-shop-row-sign",
+      "world": [
+        [
+          -79.14,
+          1.2,
+          27.8
+        ],
+        [
+          -65.86,
+          6.841,
+          35.2
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 2.51
+      },
+      "dock": 34.225423,
+      "riverLow": 15.2325,
+      "riverFull": 14.8,
+      "riverProxy": 14.78,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 4.2325,
+          "low": 1.7325,
+          "solid": 1.725,
+          "full": 1.3,
+          "proxy": 1.28
+        }
+      ]
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 467336,
+      "sha256": "e3df1c6615d71b4b6ac4cc02d21095897741076a0bd89659e0b49d36b89e0428",
+      "meshSha256": "3495fa789b047c1f2e543a72e495b28146179bf1d92be79d736a43d0dee3234f",
+      "sourceBytes": 456520,
+      "meshes": 20,
+      "embeddedBytes": 687400,
+      "embeddedSha256": "def6bc731986f30e1a031bfcfb7fdf97c4bb4d0acf10e97798dc9887888cc6b3",
+      "blendBytes": 416364,
+      "blendSha256": "dd12eca9c593f6a5cb47f38b70a471dcf004ec73c91d998875085211449fa646",
+      "objects": 248,
+      "uriInfos": 6,
+      "triangles": 3896,
+      "vertices": 8114,
+      "stiles": 16,
+      "contacts": 24,
+      "lowTriangles": 1512,
+      "minimumArea": 0.000111999,
+      "roof": 4.25,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "far-bank-outlying-shops-sign",
+      "world": [
+        [
+          -102.998732,
+          1.2,
+          -30.55
+        ],
+        [
+          -87.001268,
+          7.2575,
+          -22.55
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 4.8264
+      },
+      "dock": 31.341989,
+      "riverLow": 9.9825,
+      "riverFull": 9.55,
+      "riverProxy": 9.53,
+      "adjacent": []
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 168904,
+      "sha256": "7242cf254fcc42cd78782f41407c0ce239055ec508666412444221a8cbd91717",
+      "meshSha256": "5ce5ae4ef51e93d5e97525c6c15e64d014beacbbdcdbb4b1145a283f5b44bc23",
+      "sourceBytes": 162152,
+      "meshes": 4,
+      "embeddedBytes": 388976,
+      "embeddedSha256": "c5f6fe3820d2ee6648a43c53905e6db59d4438730348668cfcbd394b2e3b9e18",
+      "blendBytes": 341589,
+      "blendSha256": "239e39d808a63fef184e951a71e182a3d4a88463981ad49fa9219d61627532ef",
+      "objects": 104,
+      "uriInfos": 6,
+      "triangles": 1340,
+      "vertices": 2752,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 710,
+      "minimumArea": 0.000360003,
+      "roof": 4.25,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "far-bank-outlying-shops-sign",
+      "world": [
+        [
+          -102.99,
+          1.2,
+          -30.55
+        ],
+        [
+          -87.01,
+          7.2575,
+          -22.55
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 4.8264
+      },
+      "dock": 31.34394,
+      "riverLow": 9.9825,
+      "riverFull": 9.55,
+      "riverProxy": 9.53,
+      "adjacent": []
+    },
+    {
+      "id": "far-bank-outlying-shops",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 65892,
+      "sha256": "37b05274a869c3e8ee54fec9779cf9cf229d429f519bbbe6297052aae344d5f5",
+      "meshSha256": "6d0ab8d6dc6286150ce5c9d48a01af48e4464dc7e5a868f9f45b6a5dd83bdd3f",
+      "sourceBytes": 59176,
+      "meshes": 4,
+      "embeddedBytes": 285976,
+      "embeddedSha256": "5d9415fcff5057c186a4eed424477199731e8af69de2e4d7e95cf2ea8216b501",
+      "blendBytes": 315400,
+      "blendSha256": "e944e8f5c5d8c7e2957fdaa4d64a555b2095c9178b74ad4fd0789a968c1e677a",
+      "objects": 39,
+      "uriInfos": 6,
+      "triangles": 492,
+      "vertices": 1004,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 228,
+      "minimumArea": 0.00359999,
+      "roof": 4.25,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "far-bank-outlying-shops-sign",
+      "world": [
+        [
+          -102.99,
+          1.2,
+          -30.55
+        ],
+        [
+          -87.01,
+          7.2575,
+          -22.55
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 4.8264
+      },
+      "dock": 31.34394,
+      "riverLow": 9.9825,
+      "riverFull": 9.55,
+      "riverProxy": 9.53,
+      "adjacent": []
+    },
+    {
+      "id": "working-bank-storehouse",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 377328,
+      "sha256": "718acef2329105795531c82f49bf11deafbabab58bcd7d3b0f31ee14f8681168",
+      "meshSha256": "489d49add816459a54ffc45740f89d2aa11545e69f0eb1fbb59e8f47f70ccaac",
+      "sourceBytes": 368008,
+      "meshes": 12,
+      "embeddedBytes": 597428,
+      "embeddedSha256": "db4bf376265f2de7639e1c358340034cf396fbe98ac3331678f8bd6710156e75",
+      "blendBytes": 375864,
+      "blendSha256": "b4c9e862fc572b4764e7de526ed257b5629b535e2e556cb1c91e6bba9ed63d33",
+      "objects": 140,
+      "uriInfos": 6,
+      "triangles": 2936,
+      "vertices": 6434,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1112,
+      "minimumArea": 0.000111999,
+      "roof": 3.4085,
+      "doorX": 0,
+      "world": [
+        [
+          274.31,
+          1.2,
+          -18.661775
+        ],
+        [
+          285.69,
+          5.9485,
+          -13.138225
+        ]
+      ],
+      "nearest": {
+        "id": "working-waterfront-moored-junk",
+        "m": 2.913225
+      },
+      "dock": 25.680882,
+      "riverLow": 0.625,
+      "riverFull": 0.138225,
+      "riverProxy": 0.13,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.781,
+          "low": 3.581,
+          "solid": 3.52,
+          "full": 3.138225,
+          "proxy": 3.13
+        }
+      ]
+    },
+    {
+      "id": "working-bank-storehouse",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 95452,
+      "sha256": "f1103be770b2ab928d22677e5e2606117000c9698fd3b9cd0d5b165b3a9856b7",
+      "meshSha256": "f3b1a4c13ceb8e197107324cd6b4811294bb780e60070d3fbb254387631735b4",
+      "sourceBytes": 88736,
+      "meshes": 4,
+      "embeddedBytes": 315572,
+      "embeddedSha256": "cd7f8e573f65def23aeeeae7a0cf57b86caa4752632c9c17fe9f4c7556fcb052",
+      "blendBytes": 324594,
+      "blendSha256": "71d05a3f1a48df618def392c89b404958c4449c5b3ada38470b7c39fca3c174f",
+      "objects": 62,
+      "uriInfos": 6,
+      "triangles": 752,
+      "vertices": 1504,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 484,
+      "minimumArea": 0.000360003,
+      "roof": 3.4085,
+      "doorX": 0,
+      "world": [
+        [
+          274.31,
+          1.2,
+          -18.65
+        ],
+        [
+          285.69,
+          5.9485,
+          -13.15
+        ]
+      ],
+      "nearest": {
+        "id": "working-waterfront-moored-junk",
+        "m": 2.925
+      },
+      "dock": 25.691216,
+      "riverLow": 0.625,
+      "riverFull": 0.15,
+      "riverProxy": 0.13,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.781,
+          "low": 3.581,
+          "solid": 3.52,
+          "full": 3.15,
+          "proxy": 3.13
+        }
+      ]
+    },
+    {
+      "id": "working-bank-storehouse",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 40212,
+      "sha256": "c62ac54425dd103fae011440bba2bdbcb3093cfdceeca2ff162b9db07e43ab94",
+      "meshSha256": "57633822d1ba379958c060abe36418ffe69aea9e46a58f8ade00ab629ca00167",
+      "sourceBytes": 33512,
+      "meshes": 4,
+      "embeddedBytes": 260336,
+      "embeddedSha256": "6e96f5701be5c15237cfa355e7ddf6ba5d10a5596360d2e8bf65fbf676838ccb",
+      "blendBytes": 309319,
+      "blendSha256": "7394aea792b5eee8f25fd1790514f9cf1bd38c904e2272a37e5be2bd66f0a2ad",
+      "objects": 23,
+      "uriInfos": 6,
+      "triangles": 284,
+      "vertices": 568,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 148,
+      "minimumArea": 0.00984007,
+      "roof": 3.4085,
+      "doorX": 0,
+      "world": [
+        [
+          274.31,
+          1.2,
+          -18.65
+        ],
+        [
+          285.69,
+          5.9485,
+          -13.15
+        ]
+      ],
+      "nearest": {
+        "id": "working-waterfront-moored-junk",
+        "m": 2.925
+      },
+      "dock": 25.691216,
+      "riverLow": 0.645,
+      "riverFull": 0.15,
+      "riverProxy": 0.13,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.781,
+          "low": 3.581,
+          "solid": 3.52,
+          "full": 3.15,
+          "proxy": 3.13
+        }
+      ]
+    },
+    {
+      "id": "working-bank-shop",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 314348,
+      "sha256": "3a9144d0d7e937026ee0f432921b927e94f0253110a9c719856503288dd4f0fc",
+      "meshSha256": "eb56474ca79eb317661896622aa719c208ed1b86072569efa4bbb862276a1bda",
+      "sourceBytes": 304980,
+      "meshes": 12,
+      "embeddedBytes": 534420,
+      "embeddedSha256": "d0ca2109ad66006a199516be5d061597ec3aefeda003a61fdb2226019dc28d7d",
+      "blendBytes": 378044,
+      "blendSha256": "ec64169767ced4bbeaacc14ef8eb459fddd2053c022465f7fa3b877a7a6d9478",
+      "objects": 158,
+      "uriInfos": 6,
+      "triangles": 2530,
+      "vertices": 5352,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 2.85,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "working-bank-shop-sign",
+      "world": [
+        [
+          298.427441,
+          1.2,
+          -18.525
+        ],
+        [
+          308.372559,
+          5.5915,
+          -13.175
+        ]
+      ],
+      "nearest": {
+        "id": "large-wooden-bridge",
+        "m": 7.127441
+      },
+      "dock": 22.575,
+      "riverLow": 0.685,
+      "riverFull": 0.175,
+      "riverProxy": 0.155,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.9075,
+          "low": 3.7075,
+          "solid": 3.645,
+          "full": 3.275,
+          "proxy": 3.255
+        }
+      ]
+    },
+    {
+      "id": "working-bank-shop",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 110876,
+      "sha256": "4d121629babd5d3f0f66a08fdd01eeb08904d35b052c45ba93f9b5f2fddd6880",
+      "meshSha256": "c611cdad0338d258bc381a67d127094d2d198748818df6ffc2b22eb141709bc7",
+      "sourceBytes": 104096,
+      "meshes": 4,
+      "embeddedBytes": 330956,
+      "embeddedSha256": "d8c42edf6ebac2f056b60466e844cc63a91d8b3eaf63fb459193ddd8208a3454",
+      "blendBytes": 327703,
+      "blendSha256": "c561becc702c9653d686b4b41ee0ed1727d938c514d8c90e8c2dd994caf370cd",
+      "objects": 63,
+      "uriInfos": 6,
+      "triangles": 848,
+      "vertices": 1768,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 2.85,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "working-bank-shop-sign",
+      "world": [
+        [
+          298.46,
+          1.2,
+          -18.525
+        ],
+        [
+          308.34,
+          5.5915,
+          -13.175
+        ]
+      ],
+      "nearest": {
+        "id": "large-wooden-bridge",
+        "m": 7.16
+      },
+      "dock": 22.575,
+      "riverLow": 0.7025,
+      "riverFull": 0.175,
+      "riverProxy": 0.155,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.9075,
+          "low": 3.7075,
+          "solid": 3.645,
+          "full": 3.275,
+          "proxy": 3.255
+        }
+      ]
+    },
+    {
+      "id": "working-bank-shop",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 50360,
+      "sha256": "85704ee1dfadf39908c8fd54e8fdc2bc2021c068ddf1daed14ea2afeb7bd4693",
+      "meshSha256": "1794e087aea437f1111af6053bb16715e55aeb88d258d35bb4488d8cb6b81b3d",
+      "sourceBytes": 43600,
+      "meshes": 4,
+      "embeddedBytes": 270448,
+      "embeddedSha256": "2a702abb1bada90f8837452859641813a8b6937a0afe8c1f9ff735320171b834",
+      "blendBytes": 311909,
+      "blendSha256": "de9a45de564537ac3a69d9d8c1b6b66652a7de316605d6520f3d6dd0cc2ee537",
+      "objects": 28,
+      "uriInfos": 6,
+      "triangles": 360,
+      "vertices": 740,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00359999,
+      "roof": 2.85,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "working-bank-shop-sign",
+      "world": [
+        [
+          298.46,
+          1.2,
+          -18.525
+        ],
+        [
+          308.34,
+          5.5915,
+          -13.175
+        ]
+      ],
+      "nearest": {
+        "id": "large-wooden-bridge",
+        "m": 7.16
+      },
+      "dock": 22.575,
+      "riverLow": 0.7025,
+      "riverFull": 0.175,
+      "riverProxy": 0.155,
+      "adjacent": [
+        {
+          "id": "timber-waterfront-route",
+          "center": 5.9075,
+          "low": 3.7075,
+          "solid": 3.645,
+          "full": 3.275,
+          "proxy": 3.255
+        }
+      ]
+    },
+    {
+      "id": "eastern-bank-shop",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 344304,
+      "sha256": "99e96139c38948b25511d7a77c5935ec65271e3773494284d4ecd709d46817e4",
+      "meshSha256": "ab40fdbcd94a76a69df1647443e4ea03de7bb7bcfdb3ee8a3bb2b0820c62f78a",
+      "sourceBytes": 334200,
+      "meshes": 16,
+      "embeddedBytes": 564380,
+      "embeddedSha256": "065ed71a782dcb36370d41d3f3f75ef4f55d2544e0ddc39f66a94846138c20f5",
+      "blendBytes": 386866,
+      "blendSha256": "8ea8877832d57913691ffe3fef1098eaeac81c2a1dbafed1a464f62738b490da",
+      "objects": 183,
+      "uriInfos": 6,
+      "triangles": 2856,
+      "vertices": 5940,
+      "stiles": 12,
+      "contacts": 24,
+      "lowTriangles": 1246,
+      "minimumArea": 0.000112,
+      "roof": 3.25,
+      "doorX": 1.21,
+      "awning": 2.368,
+      "sign": "eastern-bank-shop-sign",
+      "world": [
+        [
+          354.580448,
+          1.2,
+          -21.95
+        ],
+        [
+          365.419552,
+          6.0675,
+          -14.05
+        ]
+      ],
+      "nearest": {
+        "id": "overbank-timber-house",
+        "m": 11.326575
+      },
+      "dock": 57.572615,
+      "riverLow": 1.4825,
+      "riverFull": 1.05,
+      "riverProxy": 1.03,
+      "adjacent": []
+    },
+    {
+      "id": "eastern-bank-shop",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125028,
+      "sha256": "2abc14bcfbbe0b1769c55d5b08ad32a969c95abd01c1f7cd4085672f96acc6f9",
+      "meshSha256": "c2a96623fbb385a20788c3c1af67963acd7ffd72bcf13bc9a5f89da79b366e1b",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345112,
+      "embeddedSha256": "92892cb9e2dfff93f328941b272582ef3a684d538ddcf065ae3b658b98f94d5d",
+      "blendBytes": 330568,
+      "blendSha256": "6f8f2dc8a97254a9ba5e3e86a91b81bb5e9029522274b0e2146aa9d203e6c863",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 604,
+      "minimumArea": 0.000360002,
+      "roof": 3.25,
+      "doorX": 1.21,
+      "awning": 2.368,
+      "sign": "eastern-bank-shop-sign",
+      "world": [
+        [
+          354.61,
+          1.2,
+          -21.95
+        ],
+        [
+          365.39,
+          6.0675,
+          -14.05
+        ]
+      ],
+      "nearest": {
+        "id": "overbank-timber-house",
+        "m": 11.333865
+      },
+      "dock": 57.599606,
+      "riverLow": 1.4825,
+      "riverFull": 1.05,
+      "riverProxy": 1.03,
+      "adjacent": []
+    },
+    {
+      "id": "eastern-bank-shop",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 54592,
+      "sha256": "32128bc8b7745cfb383e680ade69c32c83c3c0eb173c845012a874bfd5445fab",
+      "meshSha256": "36f8ff10081e2a4eab4afd5fbf857ae79e364695bb32497431895bafaab5481b",
+      "sourceBytes": 47848,
+      "meshes": 4,
+      "embeddedBytes": 274688,
+      "embeddedSha256": "a3b93fa28ae9e35275aec058ac39bd92ffd8ac9a316e8858040dc250769e1b10",
+      "blendBytes": 313078,
+      "blendSha256": "90a98ff71e207ca9791bb4ff4f837606476608d0ad9b57fac109b7a5e5625c1a",
+      "objects": 31,
+      "uriInfos": 6,
+      "triangles": 396,
+      "vertices": 812,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 198,
+      "minimumArea": 0.00359999,
+      "roof": 3.25,
+      "doorX": 1.21,
+      "awning": 2.368,
+      "sign": "eastern-bank-shop-sign",
+      "world": [
+        [
+          354.61,
+          1.2,
+          -21.95
+        ],
+        [
+          365.39,
+          6.0675,
+          -14.05
+        ]
+      ],
+      "nearest": {
+        "id": "overbank-timber-house",
+        "m": 11.333865
+      },
+      "dock": 57.599606,
+      "riverLow": 1.4825,
+      "riverFull": 1.05,
+      "riverProxy": 1.03,
+      "adjacent": []
+    },
+    {
+      "id": "orchard-shed",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 258364,
+      "sha256": "b18909ba7147910508cd93ca997b5b6d0a446a81c2b6ebaaec7f5f4e7ac70072",
+      "meshSha256": "216bb28a2c77aa88748b7bc1c2c1f50fb0b4a9c78d075918e823326cf06ef9ba",
+      "sourceBytes": 249768,
+      "meshes": 8,
+      "embeddedBytes": 478472,
+      "embeddedSha256": "28f2a17786b4683f8c16da787cad0bf2127158ab20fa08193f7fff7553b4e478",
+      "blendBytes": 358316,
+      "blendSha256": "45f27e9f264b59561a52d62da032c8695b8d730d3b3866294ae7b2798ef383d5",
+      "objects": 113,
+      "uriInfos": 6,
+      "triangles": 2128,
+      "vertices": 4308,
+      "stiles": 4,
+      "contacts": 24,
+      "lowTriangles": 840,
+      "minimumArea": 0.000111998,
+      "roof": 2.516,
+      "doorX": 1.4875,
+      "world": [
+        [
+          -238.840696,
+          1.2,
+          44.800872
+        ],
+        [
+          -231.159304,
+          5.056,
+          50.799128
+        ]
+      ],
+      "nearest": {
+        "id": "field-divider",
+        "m": 0.130872
+      },
+      "dock": 119.469497,
+      "riverLow": 32.337402,
+      "riverFull": 31.800872,
+      "riverProxy": 31.791485,
+      "adjacent": [
+        {
+          "id": "field-loop",
+          "center": 11.337402,
+          "low": 10.087402,
+          "solid": 10.031343,
+          "full": 9.550872,
+          "proxy": 9.541485
+        }
+      ]
+    },
+    {
+      "id": "orchard-shed",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 78468,
+      "sha256": "2a76cd2f6d6c1356d00c9a20a345d5eba7fcd92ecc098ef517139463ab55ed56",
+      "meshSha256": "fe7ad5797e78a346e50de46fc247a4dd0a7bc1d47a6e49e91e3226f47b0edce1",
+      "sourceBytes": 71744,
+      "meshes": 4,
+      "embeddedBytes": 298592,
+      "embeddedSha256": "b757c050ba00c36aadab65352bb785db50298db7b4a1eca87d0f2f21c1bfba70",
+      "blendBytes": 319866,
+      "blendSha256": "05eee1ee2a1eb691767af9c61e464d8d8ab524d869a6e1b7cf86410d98ff9425",
+      "objects": 50,
+      "uriInfos": 6,
+      "triangles": 608,
+      "vertices": 1216,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 368,
+      "minimumArea": 0.000359997,
+      "roof": 2.516,
+      "doorX": 1.4875,
+      "world": [
+        [
+          -238.840696,
+          1.2,
+          44.812612
+        ],
+        [
+          -231.159304,
+          5.056,
+          50.787388
+        ]
+      ],
+      "nearest": {
+        "id": "field-divider",
+        "m": 0.142612
+      },
+      "dock": 119.472623,
+      "riverLow": 32.337402,
+      "riverFull": 31.812612,
+      "riverProxy": 31.791485,
+      "adjacent": [
+        {
+          "id": "field-loop",
+          "center": 11.337402,
+          "low": 10.087402,
+          "solid": 10.031343,
+          "full": 9.562612,
+          "proxy": 9.541485
+        }
+      ]
+    },
+    {
+      "id": "orchard-shed",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 35972,
+      "sha256": "a839b9b6669e9f135862d599d60ffb5f05d10f7411241f4c294c48b9eb8a18b1",
+      "meshSha256": "3eb17cf6a587da8032c07b30d8b780de27bcd598f64071c658f8c316583090c3",
+      "sourceBytes": 29264,
+      "meshes": 4,
+      "embeddedBytes": 256096,
+      "embeddedSha256": "a54e64de36e64e9d388bfbb4231dd40d9d486107744eb2195e0cb0b122cc977a",
+      "blendBytes": 308425,
+      "blendSha256": "0830d4a049124e64cd7de1f7138b2d93d3d782a8d4dfdd577a9f1cedaa60c3ea",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 248,
+      "vertices": 496,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 116,
+      "minimumArea": 0.00983997,
+      "roof": 2.516,
+      "doorX": 1.4875,
+      "world": [
+        [
+          -238.840696,
+          1.2,
+          44.812612
+        ],
+        [
+          -231.159304,
+          5.056,
+          50.787388
+        ]
+      ],
+      "nearest": {
+        "id": "field-divider",
+        "m": 0.142612
+      },
+      "dock": 119.472623,
+      "riverLow": 32.358915,
+      "riverFull": 31.812612,
+      "riverProxy": 31.791485,
+      "adjacent": [
+        {
+          "id": "field-loop",
+          "center": 11.358915,
+          "low": 10.108915,
+          "solid": 10.031343,
+          "full": 9.562612,
+          "proxy": 9.541485
+        }
+      ]
+    },
+    {
+      "id": "far-rural-cottage",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 306380,
+      "sha256": "5c9b7e8540e6cad0057cd74b780b3498b6bec322c026638c7b404e5fef4174b1",
+      "meshSha256": "0bc0421eb3dd5e384436f2dc282486b36383b22c988cfa4d2e63f217d33672f1",
+      "sourceBytes": 297048,
+      "meshes": 12,
+      "embeddedBytes": 526488,
+      "embeddedSha256": "c0dad8b7f55259bf2c5a95163a117ca14063c6975fafdc335faed7e99b98ea45",
+      "blendBytes": 374520,
+      "blendSha256": "f53899573068a485eb9b32bb72a019d1da092e92c07c14564b0bc76528db2362",
+      "objects": 131,
+      "uriInfos": 6,
+      "triangles": 2440,
+      "vertices": 5220,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1096,
+      "minimumArea": 0.000111998,
+      "roof": 2.912,
+      "doorX": -2.683333,
+      "world": [
+        [
+          -223.545,
+          1.2,
+          -46.791
+        ],
+        [
+          -214.455,
+          5.532,
+          -40.209
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.227193
+      },
+      "dock": 109.624334,
+      "riverLow": 27.581,
+      "riverFull": 27.209,
+      "riverProxy": 27.13,
+      "adjacent": []
+    },
+    {
+      "id": "far-rural-cottage",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 102336,
+      "sha256": "30d31753e2cd93cd90eba067691632f9b4fd3a6a82572fc4d0ceb4c86fa922b6",
+      "meshSha256": "f6e86476efc3c94e11e62abfa27f01088a17a74981b39c280322591399a1e245",
+      "sourceBytes": 95600,
+      "meshes": 4,
+      "embeddedBytes": 322460,
+      "embeddedSha256": "14ccf1ef7d72ec0d18442584b1d50b16ad28db23aa8b72561acecfba8c9f91c2",
+      "blendBytes": 324993,
+      "blendSha256": "3549dde86c1e2ff5b4ffa8765ab9c04e47292802756b6ac66b6a59972697f1d4",
+      "objects": 57,
+      "uriInfos": 6,
+      "triangles": 776,
+      "vertices": 1624,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 468,
+      "minimumArea": 0.000360002,
+      "roof": 2.912,
+      "doorX": -2.683333,
+      "world": [
+        [
+          -223.545,
+          1.2,
+          -46.791
+        ],
+        [
+          -214.455,
+          5.532,
+          -40.209
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.227193
+      },
+      "dock": 109.624334,
+      "riverLow": 27.581,
+      "riverFull": 27.209,
+      "riverProxy": 27.13,
+      "adjacent": []
+    },
+    {
+      "id": "far-rural-cottage",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 38996,
+      "sha256": "cdd936994129bea9554c9342981cc410506e5d6af68881e807ebd6f4f3126ed1",
+      "meshSha256": "0c7975e74a2f893db4a908ce18300782615e0b677ee9592e89c5eb82055a025d",
+      "sourceBytes": 32272,
+      "meshes": 4,
+      "embeddedBytes": 259128,
+      "embeddedSha256": "326da8292e2af926e1ac9a60f6c75b1fd68b81caee6151853bd6cf4c2cf4dd66",
+      "blendBytes": 308394,
+      "blendSha256": "6452338baa7dd609975f1edf1a17d0f511a4f4828f98d0a8a355df27bb662a0e",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 264,
+      "vertices": 548,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 144,
+      "minimumArea": 0.012166,
+      "roof": 2.912,
+      "doorX": -2.683333,
+      "world": [
+        [
+          -223.545,
+          1.2,
+          -46.77
+        ],
+        [
+          -214.455,
+          5.532,
+          -40.23
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 3.231299
+      },
+      "dock": 109.633571,
+      "riverLow": 27.581,
+      "riverFull": 27.23,
+      "riverProxy": 27.13,
+      "adjacent": []
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 330848,
+      "sha256": "d82b4b3b8221682a98af382e42d4f990cc48b92377b8f0ab9b8545704632a822",
+      "meshSha256": "3217ac0abfdde721bccbb890b387961ec0189645399ba8c2160404b5c8044c91",
+      "sourceBytes": 321488,
+      "meshes": 12,
+      "embeddedBytes": 550956,
+      "embeddedSha256": "72c9e27345bab2c469eca7766241e028c6664b5647e5b7ea8fc6735afca9ecf5",
+      "blendBytes": 374905,
+      "blendSha256": "08c0b4ec92fa5a3266ac1dc7dee8701130f4972aea9cbc1058bca7a006f3460c",
+      "objects": 144,
+      "uriInfos": 6,
+      "triangles": 2780,
+      "vertices": 5620,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1116,
+      "minimumArea": 0.000111999,
+      "roof": 2.95,
+      "doorX": 0,
+      "world": [
+        [
+          -195.14,
+          1.2,
+          41.1394
+        ],
+        [
+          -185.46,
+          5.77,
+          48.8606
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "m": 2.66
+      },
+      "dock": 74.943428,
+      "riverLow": 28.581,
+      "riverFull": 28.1394,
+      "riverProxy": 28.13,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 7.581,
+          "low": 6.131,
+          "solid": 6.125,
+          "full": 5.6894,
+          "proxy": 5.68
+        }
+      ]
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 95488,
+      "sha256": "ce3fc6a31e42420246b9b34496e961412ecb3a134579c60eeddf7aa3214186d1",
+      "meshSha256": "cde9fba03e5829a0a9f1713a4af5588a12fde6bd69fe5594430482223a1378bf",
+      "sourceBytes": 88736,
+      "meshes": 4,
+      "embeddedBytes": 315612,
+      "embeddedSha256": "bb5a3e6dab062b72438cf5348bb102cfd1e78db0f4d81b858a3b7b4cecfdc3ed",
+      "blendBytes": 324166,
+      "blendSha256": "4c9087bbe028442829655a2b154ce59515fd15d21f9a67d2f5cbec3f6c2810ea",
+      "objects": 62,
+      "uriInfos": 6,
+      "triangles": 752,
+      "vertices": 1504,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 468,
+      "minimumArea": 0.000360003,
+      "roof": 2.95,
+      "doorX": 0,
+      "world": [
+        [
+          -195.14,
+          1.2,
+          41.15
+        ],
+        [
+          -185.46,
+          5.77,
+          48.85
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "m": 2.66
+      },
+      "dock": 74.947409,
+      "riverLow": 28.581,
+      "riverFull": 28.15,
+      "riverProxy": 28.13,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 7.581,
+          "low": 6.131,
+          "solid": 6.125,
+          "full": 5.7,
+          "proxy": 5.68
+        }
+      ]
+    },
+    {
+      "id": "stage-village-farmhouse",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 40260,
+      "sha256": "f0de948487f5e2f6413d6704b9f3e52a8b8a8a750615c27c8b0d4d150603ebd7",
+      "meshSha256": "03669590594e79f81668330d164583a87a475bac8eaac10e21a3a59e8340ffed",
+      "sourceBytes": 33512,
+      "meshes": 4,
+      "embeddedBytes": 260388,
+      "embeddedSha256": "cdf6beeffbfa8b3a8ee270e6e2e64a585f33f80c6a369cd94b2db2a1538f6d57",
+      "blendBytes": 309612,
+      "blendSha256": "374ddf2e13d256be45d491c909fb85f4a0c9eecc0cb7acc4e157ec95f23668bb",
+      "objects": 23,
+      "uriInfos": 6,
+      "triangles": 284,
+      "vertices": 568,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 144,
+      "minimumArea": 0.012166,
+      "roof": 2.95,
+      "doorX": 0,
+      "world": [
+        [
+          -195.14,
+          1.2,
+          41.15
+        ],
+        [
+          -185.46,
+          5.77,
+          48.85
+        ]
+      ],
+      "nearest": {
+        "id": "stage-village-outbuilding",
+        "m": 2.66
+      },
+      "dock": 74.947409,
+      "riverLow": 28.581,
+      "riverFull": 28.15,
+      "riverProxy": 28.13,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 7.581,
+          "low": 6.131,
+          "solid": 6.125,
+          "full": 5.7,
+          "proxy": 5.68
+        }
+      ]
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 257012,
+      "sha256": "70e5d66d6bcdd346852039f798661e29212c789d4721cd81cd8e96d6fa079298",
+      "meshSha256": "affcaff887e5084dbe5d225d367f3a63105a75fea5fe5f89e34652cb6fe4c314",
+      "sourceBytes": 248380,
+      "meshes": 8,
+      "embeddedBytes": 477112,
+      "embeddedSha256": "907c5b4919252ed1ffc054cbfcdb6b321d26a8d3fecdaf625a881a9d519aacc8",
+      "blendBytes": 358382,
+      "blendSha256": "f55039a30cdb58f0840f8363d0ecfa1cafbe6b4ba2edff36fab2f3d033ffac5b",
+      "objects": 113,
+      "uriInfos": 6,
+      "triangles": 2102,
+      "vertices": 4286,
+      "stiles": 4,
+      "contacts": 24,
+      "lowTriangles": 840,
+      "minimumArea": 0.000111998,
+      "roof": 2.635,
+      "doorX": 1.4125,
+      "world": [
+        [
+          -182.79,
+          1.2,
+          44.037814
+        ],
+        [
+          -176.01,
+          5.175,
+          49.362186
+        ]
+      ],
+      "nearest": {
+        "id": "rural-theater",
+        "m": 1.055
+      },
+      "dock": 67.561424,
+      "riverLow": 31.481,
+      "riverFull": 31.037814,
+      "riverProxy": 31.03,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 10.481,
+          "low": 9.031,
+          "solid": 9.025,
+          "full": 8.587814,
+          "proxy": 8.58
+        }
+      ]
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 78496,
+      "sha256": "529ce4713c318b776e3b73c8eff43d49f98dc3de74c888a36d19624e9fc1ce6d",
+      "meshSha256": "88b90073d4e7dbfc8976c27280f6168e77724746312508da4e0ea2f9acdce8c5",
+      "sourceBytes": 71744,
+      "meshes": 4,
+      "embeddedBytes": 298620,
+      "embeddedSha256": "441f8ca0121bd965a6042598d9b7e5ecdc5b5a5710b377d9f8eb16eeadca91bb",
+      "blendBytes": 320228,
+      "blendSha256": "2e33dde22791ab4b42e74cf8c6e2276ef2b889b78b322fdb4ec82ed89a370c44",
+      "objects": 50,
+      "uriInfos": 6,
+      "triangles": 608,
+      "vertices": 1216,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 368,
+      "minimumArea": 0.000360002,
+      "roof": 2.635,
+      "doorX": 1.4125,
+      "world": [
+        [
+          -182.79,
+          1.2,
+          44.05
+        ],
+        [
+          -176.01,
+          5.175,
+          49.35
+        ]
+      ],
+      "nearest": {
+        "id": "rural-theater",
+        "m": 1.055
+      },
+      "dock": 67.567023,
+      "riverLow": 31.481,
+      "riverFull": 31.05,
+      "riverProxy": 31.03,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 10.481,
+          "low": 9.031,
+          "solid": 9.025,
+          "full": 8.6,
+          "proxy": 8.58
+        }
+      ]
+    },
+    {
+      "id": "stage-village-outbuilding",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 36012,
+      "sha256": "192e784972f4d4f03ccea180590db2375e29d3d8b3dd7da1b12abdffda736dd7",
+      "meshSha256": "db1279cb6a0a8eea95e914c7bc5d05544ab6d3a20fb656446d0c4da9ebdde319",
+      "sourceBytes": 29264,
+      "meshes": 4,
+      "embeddedBytes": 256132,
+      "embeddedSha256": "7daebc17358abfab1c078dc8388bc2f5a1fd300364182ca102cacfaa08c41d06",
+      "blendBytes": 308546,
+      "blendSha256": "f33f63db23a6d714fe382e21b5d02a3ae170221cbfad02a7912b618b29f2caad",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 248,
+      "vertices": 496,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 116,
+      "minimumArea": 0.00984007,
+      "roof": 2.635,
+      "doorX": 1.4125,
+      "world": [
+        [
+          -182.79,
+          1.2,
+          44.05
+        ],
+        [
+          -176.01,
+          5.175,
+          49.35
+        ]
+      ],
+      "nearest": {
+        "id": "rural-theater",
+        "m": 1.055
+      },
+      "dock": 67.567023,
+      "riverLow": 31.481,
+      "riverFull": 31.05,
+      "riverProxy": 31.03,
+      "adjacent": [
+        {
+          "id": "theater-loop",
+          "center": 10.481,
+          "low": 9.031,
+          "solid": 9.025,
+          "full": 8.6,
+          "proxy": 8.58
+        }
+      ]
+    },
+    {
+      "id": "rural-river-shelter",
+      "lod": 0,
+      "budget": 3500,
+      "bytes": 258892,
+      "sha256": "10936076e0c32021735740e2f9a5e61f36a7f51e842cd8a8cfcf84efaeb2eeca",
+      "meshSha256": "0d1c447051bfb9fed09591fcee382762dd6a56a33174774f216c6d7727c78216",
+      "sourceBytes": 250264,
+      "meshes": 8,
+      "embeddedBytes": 478992,
+      "embeddedSha256": "9777ec6cea95bbc37f3740010100a9e82f6b5757a855f0431a0333c0b2873024",
+      "blendBytes": 358392,
+      "blendSha256": "4fa2b38a254e54506c803a16447e657672c20082852ed6b1fe1b0fa45992e522",
+      "objects": 113,
+      "uriInfos": 6,
+      "triangles": 2136,
+      "vertices": 4316,
+      "stiles": 4,
+      "contacts": 24,
+      "lowTriangles": 840,
+      "minimumArea": 0.000111998,
+      "roof": 2.6945,
+      "doorX": 1.5125,
+      "world": [
+        [
+          -161.69,
+          1.2,
+          14.338794
+        ],
+        [
+          -154.51,
+          5.2345,
+          20.161206
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 5.3262
+      },
+      "dock": 38.533265,
+      "riverLow": 1.825,
+      "riverFull": 1.338794,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "rural-road",
+          "center": 4.281,
+          "low": 2.181,
+          "solid": 2.175,
+          "full": 1.738794,
+          "proxy": 1.73
+        },
+        {
+          "id": "theater-loop",
+          "center": 4.281,
+          "low": 2.831,
+          "solid": 2.825,
+          "full": 2.388794,
+          "proxy": 2.38
+        }
+      ]
+    },
+    {
+      "id": "rural-river-shelter",
+      "lod": 1,
+      "budget": 1470,
+      "bytes": 78492,
+      "sha256": "a2e0f1d21b6a828f7585807bb52d9559654d09e3327fee7cc1eee268cf976a99",
+      "meshSha256": "e9a12c060927a4ea8bc59ae8ec2d4da82a863177a3d661af947d86395138358f",
+      "sourceBytes": 71744,
+      "meshes": 4,
+      "embeddedBytes": 298612,
+      "embeddedSha256": "2cb87e924acd794b37e126587c8dc7c641f182bc6a06b422bf33d7dcbedfaa99",
+      "blendBytes": 320255,
+      "blendSha256": "ccddc9a06778fca94db63a73ca8b88233c42537df624e121d5f7f2946f343792",
+      "objects": 50,
+      "uriInfos": 6,
+      "triangles": 608,
+      "vertices": 1216,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 368,
+      "minimumArea": 0.000360002,
+      "roof": 2.6945,
+      "doorX": 1.5125,
+      "world": [
+        [
+          -161.69,
+          1.2,
+          14.35
+        ],
+        [
+          -154.51,
+          5.2345,
+          20.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 5.3262
+      },
+      "dock": 38.533656,
+      "riverLow": 1.825,
+      "riverFull": 1.35,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "rural-road",
+          "center": 4.281,
+          "low": 2.181,
+          "solid": 2.175,
+          "full": 1.75,
+          "proxy": 1.73
+        },
+        {
+          "id": "theater-loop",
+          "center": 4.281,
+          "low": 2.831,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        }
+      ]
+    },
+    {
+      "id": "rural-river-shelter",
+      "lod": 2,
+      "budget": 560,
+      "bytes": 36008,
+      "sha256": "2e73d29b7e7adbb83ddcfa67f0c7dd5a754eff277294fe124976ae7ec0e1a366",
+      "meshSha256": "d7af51fa7b14b4edcc29cc12e6684193f7469313142c2811eb879b3f9a00dda2",
+      "sourceBytes": 29264,
+      "meshes": 4,
+      "embeddedBytes": 256128,
+      "embeddedSha256": "0b577fcc0ccdf51cfacc2d2189a2c2676052f1f13674fc869531b8d254ffdd5b",
+      "blendBytes": 308737,
+      "blendSha256": "b180162b0238af427f92913173f3df7c0862b5d703ecc1f5be1de6202db01d48",
+      "objects": 20,
+      "uriInfos": 6,
+      "triangles": 248,
+      "vertices": 496,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 116,
+      "minimumArea": 0.00984007,
+      "roof": 2.6945,
+      "doorX": 1.5125,
+      "world": [
+        [
+          -161.69,
+          1.2,
+          14.35
+        ],
+        [
+          -154.51,
+          5.2345,
+          20.15
+        ]
+      ],
+      "nearest": {
+        "id": "west-tree",
+        "m": 5.3262
+      },
+      "dock": 38.533656,
+      "riverLow": 1.845,
+      "riverFull": 1.35,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "rural-road",
+          "center": 4.281,
+          "low": 2.181,
+          "solid": 2.175,
+          "full": 1.75,
+          "proxy": 1.73
+        },
+        {
+          "id": "theater-loop",
+          "center": 4.281,
+          "low": 2.831,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        }
+      ]
+    },
+    {
+      "id": "city-shop-123",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 321896,
+      "sha256": "99f32d95832977c172cc65b51ff5f655f249d5f64e44cb11a450736b5d1600a1",
+      "meshSha256": "4525876b3960523662a01a16c7ac464f7874df7a6d42949a01f29324b8feddfe",
+      "sourceBytes": 312572,
+      "meshes": 12,
+      "embeddedBytes": 541976,
+      "embeddedSha256": "f964012f0c0996cbbc657754e9000f1f13c052a43b0787165f68085b6bd17b50",
+      "blendBytes": 380268,
+      "blendSha256": "5704760ee5de2bc92479edfaf3926f41e3a280ea6e6892a2d96bc6441177ec3c",
+      "objects": 167,
+      "uriInfos": 6,
+      "triangles": 2638,
+      "vertices": 5476,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 3.8,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-123-sign",
+      "world": [
+        [
+          117.822614,
+          1.2,
+          -37.25
+        ],
+        [
+          128.177386,
+          6.722,
+          -28.75
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 0.272614
+      },
+      "dock": 174.054999,
+      "riverLow": 16.1825,
+      "riverFull": 15.75,
+      "riverProxy": 15.73,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.1825,
+          "low": 2.4825,
+          "solid": 2.475,
+          "full": 2.05,
+          "proxy": 2.03
+        }
+      ]
+    },
+    {
+      "id": "city-shop-123",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125004,
+      "sha256": "7fdd078fd0a7a1c1ae4810b6c26874b2ab269c025864d9885e76a655e8912635",
+      "meshSha256": "bea0d806cce8391d83829feec5a72a1e8c3b986b0da9d0b01072281efaf2d6c5",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345092,
+      "embeddedSha256": "42f34567ed4ab4511ade078e2afc4ea5e5bacec33fb0d978f74bfeaf84e978ac",
+      "blendBytes": 331253,
+      "blendSha256": "38d08e793810a641e0b047e07d1cc85b1e978dd413db0fa9521cf4c3f3e4cffb",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.8,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-123-sign",
+      "world": [
+        [
+          117.86,
+          1.2,
+          -37.25
+        ],
+        [
+          128.14,
+          6.722,
+          -28.75
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 0.31
+      },
+      "dock": 174.091476,
+      "riverLow": 16.1825,
+      "riverFull": 15.75,
+      "riverProxy": 15.73,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.1825,
+          "low": 2.4825,
+          "solid": 2.475,
+          "full": 2.05,
+          "proxy": 2.03
+        }
+      ]
+    },
+    {
+      "id": "city-shop-123",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 51728,
+      "sha256": "923c0b0862092e154512920a36a7d26af4b5bb1041397186b2669d4a04f282ad",
+      "meshSha256": "470f598cef22574cc52de3b4285bd480670a9e40cd5da20e6f5ef68287af6322",
+      "sourceBytes": 45016,
+      "meshes": 4,
+      "embeddedBytes": 271828,
+      "embeddedSha256": "391634f49684606f15397d971f4218e97d882dbb82fa2b2c58a560ba2d28453b",
+      "blendBytes": 312206,
+      "blendSha256": "f92db27bd764a7bdde1d555f9ce1a49cffa6ce3db6c925ab9702e4e2bd769cc8",
+      "objects": 29,
+      "uriInfos": 6,
+      "triangles": 372,
+      "vertices": 764,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 3.8,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-123-sign",
+      "world": [
+        [
+          117.86,
+          1.2,
+          -37.25
+        ],
+        [
+          128.14,
+          6.722,
+          -28.75
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 0.31
+      },
+      "dock": 174.091476,
+      "riverLow": 16.1825,
+      "riverFull": 15.75,
+      "riverProxy": 15.73,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.1825,
+          "low": 2.4825,
+          "solid": 2.475,
+          "full": 2.05,
+          "proxy": 2.03
+        }
+      ]
+    },
+    {
+      "id": "city-shop-128",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 328968,
+      "sha256": "8ab04f6761efedb9ef2b724a23533f51120f99fb8b5a02443c930cac930010a2",
+      "meshSha256": "28edd6ba522c86538f958511f2c96fbff6058de12a40febd077cd032314d1a13",
+      "sourceBytes": 319592,
+      "meshes": 12,
+      "embeddedBytes": 549048,
+      "embeddedSha256": "e07bd1e64f98805a81c237f772dbb211a78c82beb19d5f787f2473d18766a844",
+      "blendBytes": 381740,
+      "blendSha256": "fd6daa41de95c1d22c740c3d3465e2302483992f392b169ab3f29df57edac75b",
+      "objects": 175,
+      "uriInfos": 6,
+      "triangles": 2688,
+      "vertices": 5596,
+      "stiles": 8,
+      "contacts": 72,
+      "lowTriangles": 1064,
+      "minimumArea": 0.000111999,
+      "roof": 4,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-128-sign",
+      "posts": 2,
+      "shadeReach": 4.089,
+      "proxyReach": 4.105,
+      "world": [
+        [
+          123.674586,
+          1.2,
+          -21.789
+        ],
+        [
+          132.325414,
+          6.96,
+          -14.3
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 6.124586
+      },
+      "dock": 167.361162,
+      "riverLow": 1.81,
+      "riverFull": 1.3,
+      "riverProxy": 1.28,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.365,
+          "low": -0.335,
+          "solid": -0.335,
+          "full": -0.489,
+          "proxy": -0.505
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 10.663834,
+          "low": 8.413834,
+          "solid": 8.312019,
+          "full": 7.674018,
+          "proxy": 7.646491
+        }
+      ]
+    },
+    {
+      "id": "city-shop-128",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 135000,
+      "sha256": "aebb497ad92d6fc4dca041d92c47131002d3e2a8dca95821be8f4339e6a77619",
+      "meshSha256": "a102813e0a0a8b9d326afc22a820ca9314e225e14ddc12186a8c5ea7997dc13e",
+      "sourceBytes": 128216,
+      "meshes": 4,
+      "embeddedBytes": 355080,
+      "embeddedSha256": "031569f72cbd686de5f308604b197c4a544920c1d49bcbcd3124e99948a62883",
+      "blendBytes": 334303,
+      "blendSha256": "d39631df8ba87830d68023d2a987f839e5cfb9f75d1fc7a2fd2cf16d3e2c78f5",
+      "objects": 78,
+      "uriInfos": 6,
+      "triangles": 1060,
+      "vertices": 2176,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 552,
+      "minimumArea": 0.000360003,
+      "roof": 4,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-128-sign",
+      "posts": 2,
+      "shadeReach": 4.089,
+      "proxyReach": 4.105,
+      "world": [
+        [
+          123.71,
+          1.2,
+          -21.789
+        ],
+        [
+          132.29,
+          6.96,
+          -14.3
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 6.16
+      },
+      "dock": 167.396219,
+      "riverLow": 1.8275,
+      "riverFull": 1.3,
+      "riverProxy": 1.28,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.365,
+          "low": -0.335,
+          "solid": -0.335,
+          "full": -0.489,
+          "proxy": -0.505
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 10.663834,
+          "low": 8.413834,
+          "solid": 8.312019,
+          "full": 7.708545,
+          "proxy": 7.646491
+        }
+      ]
+    },
+    {
+      "id": "city-shop-128",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 61732,
+      "sha256": "c85da8e2c966163e5095f82f613e4b2744198631b9ce2f712dd05548396f3730",
+      "meshSha256": "dce56980eddc10d22bc8549da5f14cfa13dba44e6fc147208cb6c68d07c282cf",
+      "sourceBytes": 54976,
+      "meshes": 4,
+      "embeddedBytes": 281832,
+      "embeddedSha256": "2806eb6088814eb816ac3d192e88461a3ed3f7ade43302ccfed15628dc0ca41a",
+      "blendBytes": 315289,
+      "blendSha256": "504ddc295a24570aa3ddad440208b62817cb5db13b9c61ed281a0814f1701078",
+      "objects": 34,
+      "uriInfos": 6,
+      "triangles": 464,
+      "vertices": 932,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 212,
+      "minimumArea": 0.00186913,
+      "roof": 4,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-128-sign",
+      "posts": 2,
+      "shadeReach": 4.089,
+      "proxyReach": 4.105,
+      "world": [
+        [
+          123.71,
+          1.2,
+          -21.789
+        ],
+        [
+          132.29,
+          6.96,
+          -14.3
+        ]
+      ],
+      "nearest": {
+        "id": "city-gate",
+        "m": 6.16
+      },
+      "dock": 167.396219,
+      "riverLow": 1.8275,
+      "riverFull": 1.3,
+      "riverProxy": 1.28,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.365,
+          "low": -0.335,
+          "solid": -0.335,
+          "full": -0.489,
+          "proxy": -0.505
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 10.663834,
+          "low": 8.413834,
+          "solid": 8.312019,
+          "full": 7.708545,
+          "proxy": 7.646491
+        }
+      ]
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 310656,
+      "sha256": "91648605f9153d31c48151f0a06b3d195b747ca747db06279eb64c15f318ad21",
+      "meshSha256": "b4bd99fb98372218cb93b15e304bd06f06e285833ae1a6f4a74a3ac0a112d40c",
+      "sourceBytes": 301332,
+      "meshes": 12,
+      "embeddedBytes": 530736,
+      "embeddedSha256": "ebfb15016dfb37293c9839148c3c31e34f87f129f745d9e4efb5b08e915df705",
+      "blendBytes": 377796,
+      "blendSha256": "a7c21eb340b69a64d3d60f0256689af48f869c1c75048eecc722ef1feee87616",
+      "objects": 163,
+      "uriInfos": 6,
+      "triangles": 2538,
+      "vertices": 5286,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1020,
+      "minimumArea": 0.000111999,
+      "roof": 3.6,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-153-sign",
+      "world": [
+        [
+          148.373153,
+          1.2,
+          -38.5
+        ],
+        [
+          157.626847,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 1.873153
+      },
+      "dock": 145.933656,
+      "riverLow": 17.9325,
+      "riverFull": 17.5,
+      "riverProxy": 17.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.9325,
+          "low": 4.2325,
+          "solid": 4.225,
+          "full": 3.8,
+          "proxy": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.01,
+          "low": -0.24,
+          "solid": -0.325,
+          "full": -0.75,
+          "proxy": -0.77
+        }
+      ]
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125000,
+      "sha256": "c5778a069d33cfb442fb94a7494010c72a013ea33e1f32a5685c1b5c94151a51",
+      "meshSha256": "7494915e2260360b4c458311b0d3e8472cc0428f318ccfc1de3989dca483ba4d",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345088,
+      "embeddedSha256": "85a20f72df2c7491b18a8e40e7e6fce779e9a7a232f64c1c2fd87bbe77c85ce6",
+      "blendBytes": 330626,
+      "blendSha256": "2eda5da2c499422e1d990b27058205981afd38f0807ca1612b7c65e230cb38ff",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.6,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-153-sign",
+      "world": [
+        [
+          148.41,
+          1.2,
+          -38.5
+        ],
+        [
+          157.59,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 1.91
+      },
+      "dock": 145.9691,
+      "riverLow": 17.9325,
+      "riverFull": 17.5,
+      "riverProxy": 17.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.9325,
+          "low": 4.2325,
+          "solid": 4.225,
+          "full": 3.8,
+          "proxy": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.0275,
+          "low": -0.2225,
+          "solid": -0.325,
+          "full": -0.75,
+          "proxy": -0.77
+        }
+      ]
+    },
+    {
+      "id": "city-shop-153",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 51724,
+      "sha256": "d6bc5e63533c6b39399b94370cd4baa6c94744fa058ae640c167e8f4156b7f97",
+      "meshSha256": "a7801dd213ae69bb9421915e452f968df5ec1aaf2f808efabf8840133cf3bf67",
+      "sourceBytes": 45016,
+      "meshes": 4,
+      "embeddedBytes": 271824,
+      "embeddedSha256": "aa1a60c6d60d2727b611ac1ecb0e8b1c7b23cbed1739caf11173854081932fac",
+      "blendBytes": 311859,
+      "blendSha256": "05d0b108fd332d8287cd9b381617b44f171a51c054b58bdfb24f83193167685e",
+      "objects": 29,
+      "uriInfos": 6,
+      "triangles": 372,
+      "vertices": 764,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 3.6,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-153-sign",
+      "world": [
+        [
+          148.41,
+          1.2,
+          -38.5
+        ],
+        [
+          157.59,
+          6.484,
+          -30.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 1.91
+      },
+      "dock": 145.9691,
+      "riverLow": 17.9325,
+      "riverFull": 17.5,
+      "riverProxy": 17.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.9325,
+          "low": 4.2325,
+          "solid": 4.225,
+          "full": 3.8,
+          "proxy": 3.78
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.0275,
+          "low": -0.2225,
+          "solid": -0.325,
+          "full": -0.75,
+          "proxy": -0.77
+        }
+      ]
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 382168,
+      "sha256": "8fa85d4d5a4caf57840c3ab292d8b77fb6af9f2074c0875e19708f09bd995510",
+      "meshSha256": "d05bc428fa2f8bce1876b410a29ce678727cd55eba59699704c8ad6c0dae2f57",
+      "sourceBytes": 372036,
+      "meshes": 16,
+      "embeddedBytes": 602248,
+      "embeddedSha256": "200e31085b8b8287d8f6ef76983e6a0b8163e9021917e52bac939ababff65598",
+      "blendBytes": 396822,
+      "blendSha256": "97601663203509f12ea11a987221c6fd733418552a6529da4b49b50fbefef3c3",
+      "objects": 207,
+      "uriInfos": 6,
+      "triangles": 3170,
+      "vertices": 6582,
+      "stiles": 12,
+      "contacts": 24,
+      "lowTriangles": 1246,
+      "minimumArea": 0.000112,
+      "roof": 4,
+      "doorX": 1.2725,
+      "awning": 2.368,
+      "sign": "city-shop-155-sign",
+      "world": [
+        [
+          149.333975,
+          1.2,
+          -20.95
+        ],
+        [
+          160.666025,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 7.033975
+      },
+      "dock": 139.423898,
+      "riverLow": 2.16,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.4825,
+          "low": 0.7825,
+          "solid": 0.775,
+          "full": 0.35,
+          "proxy": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 8.53405,
+          "low": 6.28405,
+          "solid": 6.175037,
+          "full": 5.692902,
+          "proxy": 5.653853
+        }
+      ]
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 147712,
+      "sha256": "cc9ec41eb702af9176cadedf0037e7bcf0d28641132fea084c51c02433c5a301",
+      "meshSha256": "e1042fe43dcc6ac53a6a0e17dd7811f9d2bec3b777c50af5867650310d359667",
+      "sourceBytes": 140912,
+      "meshes": 4,
+      "embeddedBytes": 367796,
+      "embeddedSha256": "a051a4985a8f0c4f3818cc46abf778f36ef066d530580e060048803fe9700d86",
+      "blendBytes": 337463,
+      "blendSha256": "493e7ffbf4f961beb80e33d13037a458266ca23fe2022c928f3c99a4b63ebdb1",
+      "objects": 89,
+      "uriInfos": 6,
+      "triangles": 1160,
+      "vertices": 2392,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 604,
+      "minimumArea": 0.000360002,
+      "roof": 4,
+      "doorX": 1.2725,
+      "awning": 2.368,
+      "sign": "city-shop-155-sign",
+      "world": [
+        [
+          149.36,
+          1.2,
+          -20.95
+        ],
+        [
+          160.64,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 7.06
+      },
+      "dock": 139.449533,
+      "riverLow": 2.1775,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.4825,
+          "low": 0.7825,
+          "solid": 0.775,
+          "full": 0.35,
+          "proxy": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 8.53405,
+          "low": 6.28405,
+          "solid": 6.175037,
+          "full": 5.716938,
+          "proxy": 5.653853
+        }
+      ]
+    },
+    {
+      "id": "city-shop-155",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 60284,
+      "sha256": "b87d9a03b1ef934e63e5f4ced5c861e031dc355704a86a22b3ad75cca4dbb1f9",
+      "meshSha256": "bd47019a9b61941c6d5587946d5e9c113726e7074c88d5e0c78faaa3214ac44d",
+      "sourceBytes": 53512,
+      "meshes": 4,
+      "embeddedBytes": 280384,
+      "embeddedSha256": "855de6250016dd38de860f1063274662f6f732ce2b01869d52c9d49d612eadfb",
+      "blendBytes": 314420,
+      "blendSha256": "8d1a064f12e8b9720416c2e162743bdb770e92e1a5fbcbfe57d5f99607bcdf72",
+      "objects": 35,
+      "uriInfos": 6,
+      "triangles": 444,
+      "vertices": 908,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 198,
+      "minimumArea": 0.00359999,
+      "roof": 4,
+      "doorX": 1.2725,
+      "awning": 2.368,
+      "sign": "city-shop-155-sign",
+      "world": [
+        [
+          149.36,
+          1.2,
+          -20.95
+        ],
+        [
+          160.64,
+          6.96,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 7.06
+      },
+      "dock": 139.449533,
+      "riverLow": 2.1775,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.4825,
+          "low": 0.7825,
+          "solid": 0.775,
+          "full": 0.35,
+          "proxy": 0.33
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 8.53405,
+          "low": 6.28405,
+          "solid": 6.175037,
+          "full": 5.716938,
+          "proxy": 5.653853
+        }
+      ]
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 376180,
+      "sha256": "afe812273b029f350cfee4177b3e46bee02c6bf3b840fa8b7a2095b42d32dad0",
+      "meshSha256": "0b11a56cdd68212d6c8739bd4ea5bf634cd6390faaf81211c7f337472eefb5a2",
+      "sourceBytes": 366072,
+      "meshes": 16,
+      "embeddedBytes": 596256,
+      "embeddedSha256": "7ee712a7b576d7cead9f0f7a7e712f18ff6bad304b6725398a9e305a1f683cc9",
+      "blendBytes": 394361,
+      "blendSha256": "b0a569604bdad7b5531d3c93eb6a76ec7b0f7ee180d1131bc87b66f22901445f",
+      "objects": 197,
+      "uriInfos": 6,
+      "triangles": 3128,
+      "vertices": 6480,
+      "stiles": 12,
+      "contacts": 24,
+      "lowTriangles": 1246,
+      "minimumArea": 0.000112,
+      "roof": 4.4,
+      "doorX": -1.4225,
+      "awning": 2.4225,
+      "sign": "city-shop-174-sign",
+      "world": [
+        [
+          167.733827,
+          1.2,
+          -20.45
+        ],
+        [
+          180.266173,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "m": 2.333827
+      },
+      "dock": 120.06605,
+      "riverLow": 1.66,
+      "riverFull": 1.15,
+      "riverProxy": 1.13,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.9825,
+          "low": 1.2825,
+          "solid": 1.275,
+          "full": 0.85,
+          "proxy": 0.83
+        }
+      ]
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 144876,
+      "sha256": "ef7901d9b93934b6e41669ac042ea1ee22da6643276206972e705b6530cda062",
+      "meshSha256": "b6598b1173ee5a330938ca6e422278c49bd0cad4d6be552fb82e568f637cc23b",
+      "sourceBytes": 138080,
+      "meshes": 4,
+      "embeddedBytes": 364964,
+      "embeddedSha256": "255b110ecfdbd1d012eb289447aa264c9bb51f63ad33454a8cde91ca66144dbf",
+      "blendBytes": 335939,
+      "blendSha256": "d019f56811e9f9a0c4ecc980eb96b3828fa55f686bc199fcb43efb31a74c6fd3",
+      "objects": 87,
+      "uriInfos": 6,
+      "triangles": 1136,
+      "vertices": 2344,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 604,
+      "minimumArea": 0.000360002,
+      "roof": 4.4,
+      "doorX": -1.4225,
+      "awning": 2.4225,
+      "sign": "city-shop-174-sign",
+      "world": [
+        [
+          167.76,
+          1.2,
+          -20.45
+        ],
+        [
+          180.24,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "m": 2.36
+      },
+      "dock": 120.091716,
+      "riverLow": 1.6775,
+      "riverFull": 1.15,
+      "riverProxy": 1.13,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.9825,
+          "low": 1.2825,
+          "solid": 1.275,
+          "full": 0.85,
+          "proxy": 0.83
+        }
+      ]
+    },
+    {
+      "id": "city-shop-174",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 57452,
+      "sha256": "38cc3235775f904559bd4ed14f4d3d6758106bda2d1782bc4557ad2f2c131c45",
+      "meshSha256": "bc504a2fbe4f810020551f202600f1c4604d9d94b688964f5de262141ca2371b",
+      "sourceBytes": 50680,
+      "meshes": 4,
+      "embeddedBytes": 277552,
+      "embeddedSha256": "24ca54aadf1ac6df96da1af0643a412700a4d45f3db62e9e4b73de2ea99fcc3f",
+      "blendBytes": 313199,
+      "blendSha256": "12ee59eeab7bc505348447955af1e40bb62319d457bf6a549c1b85bbe6e6289e",
+      "objects": 33,
+      "uriInfos": 6,
+      "triangles": 420,
+      "vertices": 860,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 198,
+      "minimumArea": 0.00552501,
+      "roof": 4.4,
+      "doorX": -1.4225,
+      "awning": 2.4225,
+      "sign": "city-shop-174-sign",
+      "world": [
+        [
+          167.76,
+          1.2,
+          -20.45
+        ],
+        [
+          180.24,
+          7.436,
+          -14.15
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-189",
+        "m": 2.36
+      },
+      "dock": 120.091716,
+      "riverLow": 1.6775,
+      "riverFull": 1.15,
+      "riverProxy": 1.13,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.9825,
+          "low": 1.2825,
+          "solid": 1.275,
+          "full": 0.85,
+          "proxy": 0.83
+        }
+      ]
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 341656,
+      "sha256": "1b7b4b88e39ed64103927bf6efbfd028a04b39e0963450d65213f774e81b1d89",
+      "meshSha256": "d047a397eb7bbc9b68acb6745c72d95b8b19433ced2a157c7eb048f6eca9024d",
+      "sourceBytes": 332288,
+      "meshes": 12,
+      "embeddedBytes": 561732,
+      "embeddedSha256": "412552c7f2aedbc194c3570f2b34e0b800df5dddef63d1671173be50b60bc898",
+      "blendBytes": 384364,
+      "blendSha256": "f8a34541c9614335b0b6f59b344cf70cfc03c253ddec5667d52517e1e0a872a9",
+      "objects": 173,
+      "uriInfos": 6,
+      "triangles": 2788,
+      "vertices": 5812,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1020,
+      "minimumArea": 0.000111999,
+      "roof": 3.75,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-182-sign",
+      "world": [
+        [
+          176.223244,
+          1.2,
+          -37.85
+        ],
+        [
+          187.776756,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 3.723244
+      },
+      "dock": 117.036686,
+      "riverLow": 17.3825,
+      "riverFull": 16.95,
+      "riverProxy": 16.93,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.3825,
+          "low": 3.6825,
+          "solid": 3.675,
+          "full": 3.25,
+          "proxy": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.66,
+          "low": 0.41,
+          "solid": 0.325,
+          "full": -0.1,
+          "proxy": -0.12
+        }
+      ]
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 127860,
+      "sha256": "60a3b65b933020150926a58c878df68c340539f3b2a5b10bcc316928c20903e0",
+      "meshSha256": "cfcb0892e11e692bbd4b1c51bc468be37bd9c1a2bfda976e63c32ae130e2787a",
+      "sourceBytes": 121088,
+      "meshes": 4,
+      "embeddedBytes": 347944,
+      "embeddedSha256": "697ad71b94214e520d71821cdff7e5d2972b4f791bf555ffd57973407dba6096",
+      "blendBytes": 332153,
+      "blendSha256": "fb8aabe9f289659d64b0088d43a2e2a6c8d6e0048107a796cb5c73f070c71942",
+      "objects": 75,
+      "uriInfos": 6,
+      "triangles": 992,
+      "vertices": 2056,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.75,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-182-sign",
+      "world": [
+        [
+          176.26,
+          1.2,
+          -37.85
+        ],
+        [
+          187.74,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 3.76
+      },
+      "dock": 117.071304,
+      "riverLow": 17.3825,
+      "riverFull": 16.95,
+      "riverProxy": 16.93,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.3825,
+          "low": 3.6825,
+          "solid": 3.675,
+          "full": 3.25,
+          "proxy": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.6775,
+          "low": 0.4275,
+          "solid": 0.325,
+          "full": -0.1,
+          "proxy": -0.12
+        }
+      ]
+    },
+    {
+      "id": "city-shop-182",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 54592,
+      "sha256": "986afd1a79a13c6534b8b15cd276ef9016e255266757218c169dd148207937bd",
+      "meshSha256": "f6ec70bc25518eb31d11390ed3156cb6711ecdbb03390030f257d57b65f490ef",
+      "sourceBytes": 47848,
+      "meshes": 4,
+      "embeddedBytes": 274688,
+      "embeddedSha256": "2fb09e9c9b10f71ee75c510e356643fd497dda70fa1f7781f8943d21a1e51f31",
+      "blendBytes": 312964,
+      "blendSha256": "a3ac8f2d3a930d01547f9ba762a149029b49c0e1eae2537ab7667dfc0d9ea79c",
+      "objects": 31,
+      "uriInfos": 6,
+      "triangles": 396,
+      "vertices": 812,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00359999,
+      "roof": 3.75,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-182-sign",
+      "world": [
+        [
+          176.26,
+          1.2,
+          -37.85
+        ],
+        [
+          187.74,
+          6.6625,
+          -29.95
+        ]
+      ],
+      "nearest": {
+        "id": "city-inn-proxy",
+        "m": 3.76
+      },
+      "dock": 117.071304,
+      "riverLow": 17.3825,
+      "riverFull": 16.95,
+      "riverProxy": 16.93,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.3825,
+          "low": 3.6825,
+          "solid": 3.675,
+          "full": 3.25,
+          "proxy": 3.23
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.6775,
+          "low": 0.4275,
+          "solid": 0.325,
+          "full": -0.1,
+          "proxy": -0.12
+        }
+      ]
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 402188,
+      "sha256": "f2f27fef4b636cfee8ac970bb0f86d3346fe536ead56c30738cf7820914659b6",
+      "meshSha256": "699f3ddcb3fb561d60933d0b07d67b625825d498cc4a40a0ac0b0b0bcec7a491",
+      "sourceBytes": 392096,
+      "meshes": 16,
+      "embeddedBytes": 622268,
+      "embeddedSha256": "a6cc2a6e0ec86a98cf68e0160e6dcd947247f218c093fd798cc135a98c94c04b",
+      "blendBytes": 400472,
+      "blendSha256": "c8898d35ea2aa357a1f1148c3e9410d26c1e1478c21b656e0df421a8c887e8c9",
+      "objects": 212,
+      "uriInfos": 6,
+      "triangles": 3340,
+      "vertices": 6922,
+      "stiles": 12,
+      "contacts": 72,
+      "lowTriangles": 1290,
+      "minimumArea": 0.000112,
+      "roof": 5.3,
+      "doorX": -1.4475,
+      "awning": 2.308,
+      "sign": "city-shop-189-sign",
+      "posts": 2,
+      "shadeReach": 3.739,
+      "proxyReach": 3.755,
+      "world": [
+        [
+          182.634024,
+          1.2,
+          -21.439
+        ],
+        [
+          195.365976,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 2.334024
+      },
+      "dock": 105.414161,
+      "riverLow": 2.16,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.715,
+          "low": 0.015,
+          "solid": 0.015,
+          "full": -0.139,
+          "proxy": -0.155
+        }
+      ]
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 154816,
+      "sha256": "5b45389381b119315ddef3ba23a5842656774858fee640c95b108336c0f51d9b",
+      "meshSha256": "2f03ffc7c7009666b6ff13f352bccb037ffa2127930e6201e7c1c113371a8a8c",
+      "sourceBytes": 148040,
+      "meshes": 4,
+      "embeddedBytes": 374904,
+      "embeddedSha256": "f7a0dfa65d539f502b0d8c1b447c7dad4f8c65be57ae242ac7623c75abcd764e",
+      "blendBytes": 338820,
+      "blendSha256": "e90f54cd092457174b979f001ebd0f7778deea8cf6668e24b8a70cbb120e9ffa",
+      "objects": 92,
+      "uriInfos": 6,
+      "triangles": 1228,
+      "vertices": 2512,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 648,
+      "minimumArea": 0.000360002,
+      "roof": 5.3,
+      "doorX": -1.4475,
+      "awning": 2.308,
+      "sign": "city-shop-189-sign",
+      "posts": 2,
+      "shadeReach": 3.739,
+      "proxyReach": 3.755,
+      "world": [
+        [
+          182.66,
+          1.2,
+          -21.439
+        ],
+        [
+          195.34,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 2.36
+      },
+      "dock": 105.439452,
+      "riverLow": 2.1775,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.715,
+          "low": 0.015,
+          "solid": 0.015,
+          "full": -0.139,
+          "proxy": -0.155
+        }
+      ]
+    },
+    {
+      "id": "city-shop-189",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 67392,
+      "sha256": "378c45916a612c40c568cf19206342f974bf7990b68e7f9517d3281f1cc63812",
+      "meshSha256": "43a5011964c87710d1011fe53ea0da7d77a298fa0dfa4b09e70490ced61ad421",
+      "sourceBytes": 60640,
+      "meshes": 4,
+      "embeddedBytes": 287492,
+      "embeddedSha256": "e75f77b6313133f0c92f796882ca47df9655f452e2f9f8f902d8d6bf63dd7821",
+      "blendBytes": 316706,
+      "blendSha256": "ad2ec51741d94347403e384b65eb68fd106c6c0320ae753219f902fd182b1406",
+      "objects": 38,
+      "uriInfos": 6,
+      "triangles": 512,
+      "vertices": 1028,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 242,
+      "minimumArea": 0.00186914,
+      "roof": 5.3,
+      "doorX": -1.4475,
+      "awning": 2.308,
+      "sign": "city-shop-189-sign",
+      "posts": 2,
+      "shadeReach": 3.739,
+      "proxyReach": 3.755,
+      "world": [
+        [
+          182.66,
+          1.2,
+          -21.439
+        ],
+        [
+          195.34,
+          8.507,
+          -14.65
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-174",
+        "m": 2.36
+      },
+      "dock": 105.439452,
+      "riverLow": 2.1775,
+      "riverFull": 1.65,
+      "riverProxy": 1.63,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.715,
+          "low": 0.015,
+          "solid": 0.015,
+          "full": -0.139,
+          "proxy": -0.155
+        }
+      ]
+    },
+    {
+      "id": "city-shop-198",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 326888,
+      "sha256": "0628d131f8349caf7043d2761eed9493ee76ec8a0bb15af600df61aa028fa9ba",
+      "meshSha256": "99d84c6a19fc32a83bb33c3b48660d7e7f66b02a72292f74c9328d172f9930f8",
+      "sourceBytes": 317544,
+      "meshes": 12,
+      "embeddedBytes": 546968,
+      "embeddedSha256": "e6603bb75a517bde9e0b93053fd4fac9f658a378cb46d3254aeb8a4512ba8a63",
+      "blendBytes": 381095,
+      "blendSha256": "f958ce70cc11bc8ec34e5372273e60b60ffd37cfaaa67fbebb84a784fe0fdae6",
+      "objects": 167,
+      "uriInfos": 6,
+      "triangles": 2664,
+      "vertices": 5562,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-198-sign",
+      "world": [
+        [
+          192.772902,
+          1.2,
+          -37.3
+        ],
+        [
+          203.227098,
+          6.841,
+          -29.1
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.93
+      },
+      "dock": 102.294443,
+      "riverLow": 16.5325,
+      "riverFull": 16.1,
+      "riverProxy": 16.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.5325,
+          "low": 2.8325,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 3.21,
+          "low": 0.96,
+          "solid": 0.875,
+          "full": 0.45,
+          "proxy": 0.43
+        }
+      ]
+    },
+    {
+      "id": "city-shop-198",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125032,
+      "sha256": "b16405228c6b965bb594a1aea82a529ddd7b9680b6ccffd55e9d9c08f2065fc2",
+      "meshSha256": "653dbe0a32dee624ecb6b4af701d3b5eb44b86feffac01ef09a688e6019492b4",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345116,
+      "embeddedSha256": "794a90495ab29f643785348d6b8e58fc14e0fa9a2a61994296ff940fed356afe",
+      "blendBytes": 331370,
+      "blendSha256": "5e220707963db9623c12e7b83c72abd19fe94664f3afbaf70782905086acc32a",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-198-sign",
+      "world": [
+        [
+          192.81,
+          1.2,
+          -37.3
+        ],
+        [
+          203.19,
+          6.841,
+          -29.1
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.93
+      },
+      "dock": 102.328814,
+      "riverLow": 16.5325,
+      "riverFull": 16.1,
+      "riverProxy": 16.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.5325,
+          "low": 2.8325,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 3.2275,
+          "low": 0.9775,
+          "solid": 0.875,
+          "full": 0.45,
+          "proxy": 0.43
+        }
+      ]
+    },
+    {
+      "id": "city-shop-198",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 51768,
+      "sha256": "ab26a2deb4dcb2ac1dcb8978eb4c19101f5bfeadf110a362970b50b5f9f703f3",
+      "meshSha256": "104036ad242c03667d39861ced4e9b83d8c505901d98c562ce58331871f862c5",
+      "sourceBytes": 45016,
+      "meshes": 4,
+      "embeddedBytes": 271864,
+      "embeddedSha256": "caedd60e631eb40099b947ce11cbba34f21f736bfdcc708ac95d2fc59860d757",
+      "blendBytes": 312281,
+      "blendSha256": "21e4374baab83a7d3c54ee3db8f53950cafa23fa6103e3522aabcda708f45e35",
+      "objects": 29,
+      "uriInfos": 6,
+      "triangles": 372,
+      "vertices": 764,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 3.9,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-198-sign",
+      "world": [
+        [
+          192.81,
+          1.2,
+          -37.3
+        ],
+        [
+          203.19,
+          6.841,
+          -29.1
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.93
+      },
+      "dock": 102.328814,
+      "riverLow": 16.5325,
+      "riverFull": 16.1,
+      "riverProxy": 16.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.5325,
+          "low": 2.8325,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 3.2275,
+          "low": 0.9775,
+          "solid": 0.875,
+          "full": 0.45,
+          "proxy": 0.43
+        }
+      ]
+    },
+    {
+      "id": "city-shop-206",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 427708,
+      "sha256": "088d2e6bf8972ed131853366d57cd8a11e6fa419fafdaf9fff209162b8636e0d",
+      "meshSha256": "0e4a73252678d02c103254a92c78e56dc3358d339a94c8b8b19ce401995b4a35",
+      "sourceBytes": 416884,
+      "meshes": 20,
+      "embeddedBytes": 647788,
+      "embeddedSha256": "e3560b37eca0662cafcea34764531773d9ef1211d6093e6270db1a16718fe181",
+      "blendBytes": 406312,
+      "blendSha256": "8a1aafcb356c55f4cf6a813f2f4a5db83e8906985b1fd04a1b57db3cc67c1710",
+      "objects": 231,
+      "uriInfos": 6,
+      "triangles": 3562,
+      "vertices": 7442,
+      "stiles": 16,
+      "contacts": 24,
+      "lowTriangles": 1472,
+      "minimumArea": 0.000111999,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-206-sign",
+      "world": [
+        [
+          199.383268,
+          1.2,
+          -20.8
+        ],
+        [
+          212.616732,
+          6.603,
+          -14.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-220",
+        "m": 2.083268
+      },
+      "dock": 88.584776,
+      "riverLow": 1.71,
+      "riverFull": 1.2,
+      "riverProxy": 1.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.6325,
+          "low": 0.9325,
+          "solid": 0.925,
+          "full": 0.5,
+          "proxy": 0.48
+        }
+      ]
+    },
+    {
+      "id": "city-shop-206",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 166112,
+      "sha256": "0c4dd09a8e69f50887f2fcfbaa2072f43c5a1f010471243782d52d8486564d2d",
+      "meshSha256": "12e1f4aaf5eae38014069bb7a00a06a496b1b46cc998c4c333148348d9c04a45",
+      "sourceBytes": 159320,
+      "meshes": 4,
+      "embeddedBytes": 386196,
+      "embeddedSha256": "62dcc795f5f037ed82d6d5e4c6270e5f17c007d0ffd00e23309d0dcb9b6b5d3b",
+      "blendBytes": 340950,
+      "blendSha256": "ed9b71b2eaf9960a116c4d52140ce6cac68d2f4a10ad57305451fdaa1638d344",
+      "objects": 102,
+      "uriInfos": 6,
+      "triangles": 1316,
+      "vertices": 2704,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 710,
+      "minimumArea": 0.000360003,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-206-sign",
+      "world": [
+        [
+          199.41,
+          1.2,
+          -20.8
+        ],
+        [
+          212.59,
+          6.603,
+          -14.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-220",
+        "m": 2.11
+      },
+      "dock": 88.610542,
+      "riverLow": 1.7275,
+      "riverFull": 1.2,
+      "riverProxy": 1.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.6325,
+          "low": 0.9325,
+          "solid": 0.925,
+          "full": 0.5,
+          "proxy": 0.48
+        }
+      ]
+    },
+    {
+      "id": "city-shop-206",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 63112,
+      "sha256": "97ac98f6391a77917c7e38eb55e696de9273d21c910e279220da919c38fc03c6",
+      "meshSha256": "9b090dacf58d79e2c37c7ba41dc90459d30a78c9bffe326275ca096162584cf8",
+      "sourceBytes": 56344,
+      "meshes": 4,
+      "embeddedBytes": 283212,
+      "embeddedSha256": "94e99ae85896c61b496faa089191634b98b98990cd43245b3833f47d59b8c3e9",
+      "blendBytes": 314881,
+      "blendSha256": "4535157ba5f6287a9781a2942be069011f4ddfac3b15607fcbd8121e1248e433",
+      "objects": 37,
+      "uriInfos": 6,
+      "triangles": 468,
+      "vertices": 956,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 228,
+      "minimumArea": 0.00552501,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-206-sign",
+      "world": [
+        [
+          199.41,
+          1.2,
+          -20.8
+        ],
+        [
+          212.59,
+          6.603,
+          -14.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-220",
+        "m": 2.11
+      },
+      "dock": 88.610542,
+      "riverLow": 1.7275,
+      "riverFull": 1.2,
+      "riverProxy": 1.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.6325,
+          "low": 0.9325,
+          "solid": 0.925,
+          "full": 0.5,
+          "proxy": 0.48
+        }
+      ]
+    },
+    {
+      "id": "city-shop-215",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 390884,
+      "sha256": "12e16bd5d8e23ac659b7b61b210bcde9ef6f4acae2dfec3c64ef85ce3333b451",
+      "meshSha256": "cf40308cd9eaf7a53c3a99f55c846858fd83efb200ef251260100be8969b2844",
+      "sourceBytes": 380804,
+      "meshes": 16,
+      "embeddedBytes": 610964,
+      "embeddedSha256": "d47245a9f9b0e8887269ec06e8089467a1db110d02acddd0792ee1b33152daf4",
+      "blendBytes": 397745,
+      "blendSha256": "5c6615146d0b943dbf6ec7bcb55a54d5b96fa5e9825e1a68a5280897cc0867d7",
+      "objects": 211,
+      "uriInfos": 6,
+      "triangles": 3250,
+      "vertices": 6730,
+      "stiles": 12,
+      "contacts": 72,
+      "lowTriangles": 1290,
+      "minimumArea": 0.000112,
+      "roof": 4.65,
+      "doorX": -1.2725,
+      "awning": 2.308,
+      "sign": "city-shop-215-sign",
+      "posts": 2,
+      "shadeReach": 4.739,
+      "proxyReach": 4.755001,
+      "world": [
+        [
+          209.329769,
+          1.2,
+          -37.55
+        ],
+        [
+          220.670231,
+          7.7335,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.68
+      },
+      "dock": 86.233143,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.96,
+          "low": 0.71,
+          "solid": 0.625,
+          "full": 0.2,
+          "proxy": 0.18
+        }
+      ]
+    },
+    {
+      "id": "city-shop-215",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 154800,
+      "sha256": "c0ce2d2a71edd584a95e2084dd4d13a0a1c6faac7088c22ef3048c76f390478d",
+      "meshSha256": "83b71b80028debac6897542611a6d14ec9b67a6c787c2edc3c62820236ed08b1",
+      "sourceBytes": 148040,
+      "meshes": 4,
+      "embeddedBytes": 374884,
+      "embeddedSha256": "3c8b9a28ac122100af1ede27690ece334fbd052bfc8af2e502b996167485018d",
+      "blendBytes": 338522,
+      "blendSha256": "6cdc047c04de6e90ab30062ad2be29bd59b1d191daccd6f4f19b09153193d03d",
+      "objects": 92,
+      "uriInfos": 6,
+      "triangles": 1228,
+      "vertices": 2512,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 648,
+      "minimumArea": 0.000360002,
+      "roof": 4.65,
+      "doorX": -1.2725,
+      "awning": 2.308,
+      "sign": "city-shop-215-sign",
+      "posts": 2,
+      "shadeReach": 4.739,
+      "proxyReach": 4.755001,
+      "world": [
+        [
+          209.36,
+          1.2,
+          -37.55
+        ],
+        [
+          220.64,
+          7.7335,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.68
+      },
+      "dock": 86.260255,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.9775,
+          "low": 0.7275,
+          "solid": 0.625,
+          "full": 0.2,
+          "proxy": 0.18
+        }
+      ]
+    },
+    {
+      "id": "city-shop-215",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 67376,
+      "sha256": "a39c2786f8dcebfc2fd01fbaf6694fc4ede56e03a6f46e079d4aa62bf2febe4f",
+      "meshSha256": "e8a84727d49374e3db5737563286da5af9e36305cde0a7879c997b413fdbf5a7",
+      "sourceBytes": 60640,
+      "meshes": 4,
+      "embeddedBytes": 287472,
+      "embeddedSha256": "c339eec972a2ace62f2f27341a6d000c4b31e34c9430c7fc8361e870a408b75a",
+      "blendBytes": 316126,
+      "blendSha256": "7a9740cb378b81af0d126d1f075ddf2707f25ce24cb9dcceaf37c9c979e6bdda",
+      "objects": 38,
+      "uriInfos": 6,
+      "triangles": 512,
+      "vertices": 1028,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 242,
+      "minimumArea": 0.00186913,
+      "roof": 4.65,
+      "doorX": -1.2725,
+      "awning": 2.308,
+      "sign": "city-shop-215-sign",
+      "posts": 2,
+      "shadeReach": 4.739,
+      "proxyReach": 4.755001,
+      "world": [
+        [
+          209.36,
+          1.2,
+          -37.55
+        ],
+        [
+          220.64,
+          7.7335,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-207",
+        "m": 4.68
+      },
+      "dock": 86.260255,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.9775,
+          "low": 0.7275,
+          "solid": 0.625,
+          "full": 0.2,
+          "proxy": 0.18
+        }
+      ]
+    },
+    {
+      "id": "city-shop-220",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 339900,
+      "sha256": "0db8607f8ece98fbd890b5b2d8d5fffbdfb0a150a2a3a2c6c7b2ee4562396f62",
+      "meshSha256": "ae6573fc83ab82158b73f8e4b633cfbf43c50b0603200d50902b445f05ba183f",
+      "sourceBytes": 330512,
+      "meshes": 12,
+      "embeddedBytes": 559980,
+      "embeddedSha256": "2c2331c11c8e4a188a87bc022443a6327f5c25b06e0e338763967b2c404309da",
+      "blendBytes": 385014,
+      "blendSha256": "b3a6315fc90c965d97ea026028d7204473f7e4880dafb6c5f25f915418075f79",
+      "objects": 176,
+      "uriInfos": 6,
+      "triangles": 2772,
+      "vertices": 5782,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 4.3,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-220-sign",
+      "world": [
+        [
+          214.725121,
+          1.2,
+          -20.9
+        ],
+        [
+          225.274879,
+          7.317,
+          -14.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-206",
+        "m": 2.075121
+      },
+      "dock": 76.551638,
+      "riverLow": 2.01,
+      "riverFull": 1.5,
+      "riverProxy": 1.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.5325,
+          "low": 0.8325,
+          "solid": 0.825,
+          "full": 0.4,
+          "proxy": 0.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 7.138393,
+          "low": 4.888393,
+          "solid": 4.773621,
+          "full": 4.260531,
+          "proxy": 4.22892
+        }
+      ]
+    },
+    {
+      "id": "city-shop-220",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 127884,
+      "sha256": "dcdbe7aaf54bce958a0f534d235acdfe88391c8d47a12fe6a5aa96c51cdc943f",
+      "meshSha256": "ea9c2e7bd54a820051c113037a1aef48b0fe8d96ed96d15b5782d5d72310abab",
+      "sourceBytes": 121088,
+      "meshes": 4,
+      "embeddedBytes": 347968,
+      "embeddedSha256": "edd5de3d54aa35095898ac793b5065e978663f8a63b6ebbff3536057a7340bb5",
+      "blendBytes": 332359,
+      "blendSha256": "4f446b28855926725e839692ea5b95bad6efb93f170bd9cc24d93395fcb34345",
+      "objects": 75,
+      "uriInfos": 6,
+      "triangles": 992,
+      "vertices": 2056,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 4.3,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-220-sign",
+      "world": [
+        [
+          214.76,
+          1.2,
+          -20.9
+        ],
+        [
+          225.24,
+          7.317,
+          -14.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-206",
+        "m": 2.11
+      },
+      "dock": 76.584774,
+      "riverLow": 2.0275,
+      "riverFull": 1.5,
+      "riverProxy": 1.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.5325,
+          "low": 0.8325,
+          "solid": 0.825,
+          "full": 0.4,
+          "proxy": 0.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 7.138393,
+          "low": 4.888393,
+          "solid": 4.773621,
+          "full": 4.291223,
+          "proxy": 4.22892
+        }
+      ]
+    },
+    {
+      "id": "city-shop-220",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 54620,
+      "sha256": "e087d157e081722aa7c365303fe4b68d3a272b94e90d9248bbb4481525024167",
+      "meshSha256": "44e3d27d9e7f6572ad9d9d21b18c47ec24c9ccb587cbfa7b7f5b040af95ad62c",
+      "sourceBytes": 47848,
+      "meshes": 4,
+      "embeddedBytes": 274716,
+      "embeddedSha256": "0a96a28eaada58ee63d877832fba4ae3fa25c43beab29b25140f02f4e4646af5",
+      "blendBytes": 313129,
+      "blendSha256": "2cb77cb186ac595a4ff53c0c444a6885543d6f0e4886fbb8029b6c040ab6b2b6",
+      "objects": 31,
+      "uriInfos": 6,
+      "triangles": 396,
+      "vertices": 812,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00359999,
+      "roof": 4.3,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-220-sign",
+      "world": [
+        [
+          214.76,
+          1.2,
+          -20.9
+        ],
+        [
+          225.24,
+          7.317,
+          -14.5
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-206",
+        "m": 2.11
+      },
+      "dock": 76.584774,
+      "riverLow": 2.0275,
+      "riverFull": 1.5,
+      "riverProxy": 1.48,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.5325,
+          "low": 0.8325,
+          "solid": 0.825,
+          "full": 0.4,
+          "proxy": 0.38
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 7.138393,
+          "low": 4.888393,
+          "solid": 4.773621,
+          "full": 4.291223,
+          "proxy": 4.22892
+        }
+      ]
+    },
+    {
+      "id": "city-shop-242",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 326312,
+      "sha256": "f3742943ff7ebe287bebf8a881b710cf1955401e99732564a81dd7eaa08b534d",
+      "meshSha256": "1013633a1f73e55b62a26aa8061ebe6b035f6754f8e1af1760c1bfc83c13199e",
+      "sourceBytes": 316984,
+      "meshes": 12,
+      "embeddedBytes": 546392,
+      "embeddedSha256": "55fbfdeedb9edd695114e2190a3e2e8628db7619ad3e67ee034f4ab6b0e03152",
+      "blendBytes": 381659,
+      "blendSha256": "1c3bb2efc262d3691e7fae55ad43eca14124c82bb71b6afbc332a62fac637ccd",
+      "objects": 167,
+      "uriInfos": 6,
+      "triangles": 2664,
+      "vertices": 5552,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 4.5,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-242-sign",
+      "world": [
+        [
+          236.772931,
+          1.2,
+          -37.3
+        ],
+        [
+          247.227069,
+          7.555,
+          -29.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 2.472931
+      },
+      "dock": 63.779703,
+      "riverLow": 16.6325,
+      "riverFull": 16.2,
+      "riverProxy": 16.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.6325,
+          "low": 2.9325,
+          "solid": 2.925,
+          "full": 2.5,
+          "proxy": 2.48
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 6.187,
+          "low": 3.937,
+          "solid": 3.875,
+          "full": 3.522931,
+          "proxy": 3.5
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 3.21,
+          "low": 1.51,
+          "solid": 1.425,
+          "full": 1,
+          "proxy": 0.98
+        }
+      ]
+    },
+    {
+      "id": "city-shop-242",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125016,
+      "sha256": "670ff0fb7f27ea20cbc7b2b8ee3dff05cfb13d73c1102c8a9818a5a0b1c36bdd",
+      "meshSha256": "278a888b76c8866abcb28a30c024106bfed436d57eee830709955cec5105d0cc",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345104,
+      "embeddedSha256": "024d49405b32beccc5f492c9012209c4da47607ed4c7ff1b5bb89b8f8fff879d",
+      "blendBytes": 331191,
+      "blendSha256": "d46733e601d861256f5a1a29409abd536ba3bcd607d8a73c06cc014b5569647b",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 4.5,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-242-sign",
+      "world": [
+        [
+          236.81,
+          1.2,
+          -37.3
+        ],
+        [
+          247.19,
+          7.555,
+          -29.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 2.51
+      },
+      "dock": 63.809216,
+      "riverLow": 16.6325,
+      "riverFull": 16.2,
+      "riverProxy": 16.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.6325,
+          "low": 2.9325,
+          "solid": 2.925,
+          "full": 2.5,
+          "proxy": 2.48
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 6.187,
+          "low": 3.937,
+          "solid": 3.875,
+          "full": 3.56,
+          "proxy": 3.5
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 3.2275,
+          "low": 1.5275,
+          "solid": 1.425,
+          "full": 1,
+          "proxy": 0.98
+        }
+      ]
+    },
+    {
+      "id": "city-shop-242",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 51752,
+      "sha256": "b15394cd9cc182e9b349648e85bddfaa2c108b9cf10a459ea8456bb028f56fd5",
+      "meshSha256": "e2f58d82ce5a2cfb957335ae392cb92fe4fcefa6330be6156763eccb6442394a",
+      "sourceBytes": 45016,
+      "meshes": 4,
+      "embeddedBytes": 271852,
+      "embeddedSha256": "7eb9eaabe601334d33776f0d303df7f2b7a69ac91ef13810476db62a35480377",
+      "blendBytes": 312625,
+      "blendSha256": "aec91dbdf4d3e0d799af9c9a4f67661499c39aa740e91a7cc5f3402930d94620",
+      "objects": 29,
+      "uriInfos": 6,
+      "triangles": 372,
+      "vertices": 764,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 4.5,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-242-sign",
+      "world": [
+        [
+          236.81,
+          1.2,
+          -37.3
+        ],
+        [
+          247.19,
+          7.555,
+          -29.2
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 2.51
+      },
+      "dock": 63.809216,
+      "riverLow": 16.6325,
+      "riverFull": 16.2,
+      "riverProxy": 16.18,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 5.6325,
+          "low": 2.9325,
+          "solid": 2.925,
+          "full": 2.5,
+          "proxy": 2.48
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 6.198,
+          "low": 3.948,
+          "solid": 3.875,
+          "full": 3.56,
+          "proxy": 3.5
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 3.2275,
+          "low": 1.5275,
+          "solid": 1.425,
+          "full": 1,
+          "proxy": 0.98
+        }
+      ]
+    },
+    {
+      "id": "city-shop-247",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 394960,
+      "sha256": "a5b157a6caad9658e4a2d5ece38a1b0090d7b373e819cb389f919a07d08de8a0",
+      "meshSha256": "7c53c895c200f999e84f3c6c31fa0fd3905e2621e972a54f84ca41461ab7ae36",
+      "sourceBytes": 384880,
+      "meshes": 16,
+      "embeddedBytes": 615036,
+      "embeddedSha256": "4836c9027e91454debcb681ea3b0412ce57f761f3da397c8542539687771fdb3",
+      "blendBytes": 399156,
+      "blendSha256": "e32c7438827c5de22d084c08159919f728571586cf1e92d89154d1c8bfd63433",
+      "objects": 211,
+      "uriInfos": 6,
+      "triangles": 3276,
+      "vertices": 6800,
+      "stiles": 12,
+      "contacts": 72,
+      "lowTriangles": 1290,
+      "minimumArea": 0.000112,
+      "roof": 3.8,
+      "doorX": 1.31,
+      "awning": 2.308,
+      "sign": "city-shop-247-sign",
+      "posts": 2,
+      "shadeReach": 3.939,
+      "proxyReach": 3.955,
+      "world": [
+        [
+          241.1835,
+          1.2,
+          -21.539
+        ],
+        [
+          252.8165,
+          6.722,
+          -14.35
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-262",
+        "m": 4.7835
+      },
+      "dock": 51.045188,
+      "riverLow": 1.86,
+      "riverFull": 1.35,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.615,
+          "low": -0.085,
+          "solid": -0.085,
+          "full": -0.239,
+          "proxy": -0.255
+        }
+      ]
+    },
+    {
+      "id": "city-shop-247",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 154792,
+      "sha256": "4d0f481423ec1128aec010bb259fe96e6620f8914ab0007f9964ac568c361d2e",
+      "meshSha256": "2254a48104cee7dc5b7e4dc0ccb02294820bf87a4d94f03b8453073fa6a38d97",
+      "sourceBytes": 148040,
+      "meshes": 4,
+      "embeddedBytes": 374876,
+      "embeddedSha256": "44b922cf64629498decf2f26b5897efebe05f954f0f2df1071984689d35c58c5",
+      "blendBytes": 339143,
+      "blendSha256": "2ade44f598b482e1005d17312e5063db2b5f129ed29f20abdbcae775ce192581",
+      "objects": 92,
+      "uriInfos": 6,
+      "triangles": 1228,
+      "vertices": 2512,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 648,
+      "minimumArea": 0.000360002,
+      "roof": 3.8,
+      "doorX": 1.31,
+      "awning": 2.308,
+      "sign": "city-shop-247-sign",
+      "posts": 2,
+      "shadeReach": 3.939,
+      "proxyReach": 3.955,
+      "world": [
+        [
+          241.21,
+          1.2,
+          -21.539
+        ],
+        [
+          252.79,
+          6.722,
+          -14.35
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-262",
+        "m": 4.81
+      },
+      "dock": 51.068646,
+      "riverLow": 1.8775,
+      "riverFull": 1.35,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.615,
+          "low": -0.085,
+          "solid": -0.085,
+          "full": -0.239,
+          "proxy": -0.255
+        }
+      ]
+    },
+    {
+      "id": "city-shop-247",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 67352,
+      "sha256": "e97173da7e12142fa5000c9e4d1a79d3b204df8edf76c4915f0b72af9cdaca60",
+      "meshSha256": "fa0e33c6080a2d8d8db2725e84701def7bb5de8f657fc1c083d0735927f0a76f",
+      "sourceBytes": 60640,
+      "meshes": 4,
+      "embeddedBytes": 287452,
+      "embeddedSha256": "8b5c8b759d44b60a0f27963e75552ae49ed470da0347c655f8b41658abb38b40",
+      "blendBytes": 316509,
+      "blendSha256": "b055deaea530552de5bf8d22a6468efbcda12318398aabf2c84b7ca6cee12c17",
+      "objects": 38,
+      "uriInfos": 6,
+      "triangles": 512,
+      "vertices": 1028,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 242,
+      "minimumArea": 0.00186914,
+      "roof": 3.8,
+      "doorX": 1.31,
+      "awning": 2.308,
+      "sign": "city-shop-247-sign",
+      "posts": 2,
+      "shadeReach": 3.939,
+      "proxyReach": 3.955,
+      "world": [
+        [
+          241.21,
+          1.2,
+          -21.539
+        ],
+        [
+          252.79,
+          6.722,
+          -14.35
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-262",
+        "m": 4.81
+      },
+      "dock": 51.068646,
+      "riverLow": 1.8775,
+      "riverFull": 1.35,
+      "riverProxy": 1.33,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 2.615,
+          "low": -0.085,
+          "solid": -0.085,
+          "full": -0.239,
+          "proxy": -0.255
+        }
+      ]
+    },
+    {
+      "id": "city-shop-255",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 325440,
+      "sha256": "7d6b5ce39dcb57b29a10b21fc364894abac54c6d8155b21f32c0bcccf348c500",
+      "meshSha256": "28616c02899559d8b8b1c10c5c2750ff5a4b9018eb0d84f8ef9b11667153946a",
+      "sourceBytes": 316088,
+      "meshes": 12,
+      "embeddedBytes": 545516,
+      "embeddedSha256": "d0a47e53914ff56734d9f7b3557a081616a735ae9a3aeaca64a5ed2b236d2c8b",
+      "blendBytes": 381181,
+      "blendSha256": "500b965c35551c8a340f7444e8a4544140e28a6e0b55401dac76067978ae2802",
+      "objects": 167,
+      "uriInfos": 6,
+      "triangles": 2664,
+      "vertices": 5536,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-255-sign",
+      "world": [
+        [
+          249.722528,
+          1.2,
+          -38.7
+        ],
+        [
+          260.277472,
+          6.603,
+          -30.1
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-266",
+        "m": 1.522528
+      },
+      "dock": 54.619036,
+      "riverLow": 17.5325,
+      "riverFull": 17.1,
+      "riverProxy": 17.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.5325,
+          "low": 3.8325,
+          "solid": 3.825,
+          "full": 3.4,
+          "proxy": 3.38
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 7.377917,
+          "low": 5.677917,
+          "solid": 5.582256,
+          "full": 5.147071,
+          "proxy": 5.121173
+        }
+      ]
+    },
+    {
+      "id": "city-shop-255",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 125032,
+      "sha256": "5be9dc618d6d744261cc7d3ba64dd91841b824d183b1aefb7f729fe293683b6a",
+      "meshSha256": "b1dcb532e2a50a16af511efd80d373a39070258710717bc2a858780a0ec3961b",
+      "sourceBytes": 118256,
+      "meshes": 4,
+      "embeddedBytes": 345120,
+      "embeddedSha256": "c7c8090b3eb7d5103d94d5e6d8297f2feee8b5d399c4362b69c521d28402b840",
+      "blendBytes": 331785,
+      "blendSha256": "eed53cdad4f6e9b3b0095b793fee655378620e885e7449789d482a00d6b4cb06",
+      "objects": 73,
+      "uriInfos": 6,
+      "triangles": 968,
+      "vertices": 2008,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-255-sign",
+      "world": [
+        [
+          249.76,
+          1.2,
+          -38.7
+        ],
+        [
+          260.24,
+          6.603,
+          -30.1
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-266",
+        "m": 1.56
+      },
+      "dock": 54.644923,
+      "riverLow": 17.5325,
+      "riverFull": 17.1,
+      "riverProxy": 17.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.5325,
+          "low": 3.8325,
+          "solid": 3.825,
+          "full": 3.4,
+          "proxy": 3.38
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 7.377917,
+          "low": 5.677917,
+          "solid": 5.582256,
+          "full": 5.183865,
+          "proxy": 5.121173
+        }
+      ]
+    },
+    {
+      "id": "city-shop-255",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 51768,
+      "sha256": "75aa501091412c1fc3f518013da45a7a933c9a805600a657abc3ba1341accdf6",
+      "meshSha256": "1f2f2e53ee5ee34cbb52363f2f08f568db8c58059d4384108035197a2a0fdcf3",
+      "sourceBytes": 45016,
+      "meshes": 4,
+      "embeddedBytes": 271868,
+      "embeddedSha256": "188b7e12896b3eb865fec7c2e2945fe707650a35b33226eeeda495f5cdc3bee3",
+      "blendBytes": 312368,
+      "blendSha256": "24146d49bd207309d89cc0c756c7d021099d1cf3d4eb1609a6f87a934a778501",
+      "objects": 29,
+      "uriInfos": 6,
+      "triangles": 372,
+      "vertices": 764,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00552501,
+      "roof": 3.7,
+      "doorX": 0,
+      "awning": 2.4225,
+      "sign": "city-shop-255-sign",
+      "world": [
+        [
+          249.76,
+          1.2,
+          -38.7
+        ],
+        [
+          260.24,
+          6.603,
+          -30.1
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-266",
+        "m": 1.56
+      },
+      "dock": 54.644923,
+      "riverLow": 17.5325,
+      "riverFull": 17.1,
+      "riverProxy": 17.08,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.5325,
+          "low": 3.8325,
+          "solid": 3.825,
+          "full": 3.4,
+          "proxy": 3.38
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 7.377917,
+          "low": 5.677917,
+          "solid": 5.582256,
+          "full": 5.183865,
+          "proxy": 5.121173
+        }
+      ]
+    },
+    {
+      "id": "city-shop-262",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 330372,
+      "sha256": "04f3ad36967469ecf5154933f9911aedcb826eb7e7c1583283c5b88f1eb5d505",
+      "meshSha256": "a0bb16225613630c51b8fc78d939fffd4c98a4a46b97a0912929088ab02832b9",
+      "sourceBytes": 321012,
+      "meshes": 12,
+      "embeddedBytes": 550452,
+      "embeddedSha256": "35d2f0ca907554afb4543c766288da0a53c77811f73376336a130fa884579ff9",
+      "blendBytes": 382302,
+      "blendSha256": "9f88c3ba562696f18276f367ccc71f7c2ae83a7639f1309f579f0aae1602ad18",
+      "objects": 175,
+      "uriInfos": 6,
+      "triangles": 2682,
+      "vertices": 5622,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 1060,
+      "minimumArea": 0.000111999,
+      "roof": 3.4,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-262-sign",
+      "world": [
+        [
+          257.625152,
+          1.2,
+          -21.05
+        ],
+        [
+          266.374848,
+          6.246,
+          -14.55
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-247",
+        "m": 4.775152
+      },
+      "dock": 39.670552,
+      "riverLow": 2.06,
+      "riverFull": 1.55,
+      "riverProxy": 1.53,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.3825,
+          "low": 0.6825,
+          "solid": 0.675,
+          "full": 0.25,
+          "proxy": 0.23
+        }
+      ]
+    },
+    {
+      "id": "city-shop-262",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 127856,
+      "sha256": "3e789f88137031458e7fe6c707763a464c4930f9a5a05d7845ef8eae96c600f8",
+      "meshSha256": "6bed5cae15281a1dca8b7013f026c4c48f13d9aeccbf2c5d49b2fdd4914bc20f",
+      "sourceBytes": 121088,
+      "meshes": 4,
+      "embeddedBytes": 347940,
+      "embeddedSha256": "a843f3743ca487b48d91bc201298885ed18116e1ae5d6bc29cf42eeabb9580b7",
+      "blendBytes": 331785,
+      "blendSha256": "fa0a38db938ec81c999fe5af22fb8d137b89695d828c50e34e0d2e974c0ed1af",
+      "objects": 75,
+      "uriInfos": 6,
+      "triangles": 992,
+      "vertices": 2056,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 508,
+      "minimumArea": 0.000360003,
+      "roof": 3.4,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-262-sign",
+      "world": [
+        [
+          257.66,
+          1.2,
+          -21.05
+        ],
+        [
+          266.34,
+          6.246,
+          -14.55
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-247",
+        "m": 4.81
+      },
+      "dock": 39.698339,
+      "riverLow": 2.0775,
+      "riverFull": 1.55,
+      "riverProxy": 1.53,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.3825,
+          "low": 0.6825,
+          "solid": 0.675,
+          "full": 0.25,
+          "proxy": 0.23
+        }
+      ]
+    },
+    {
+      "id": "city-shop-262",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 54580,
+      "sha256": "2cfe6d079aadd7239a8503b460dade1fffdbdf467f77402ce4110d46f5db6fd4",
+      "meshSha256": "27059a217aa7601747608b274a80cd337424a02de92a0f986ffeb691113f87fc",
+      "sourceBytes": 47848,
+      "meshes": 4,
+      "embeddedBytes": 274676,
+      "embeddedSha256": "feb816f50ae8db10588ecab9fbe01e379c10aa2be2e1ac5716a6b56d13c3de53",
+      "blendBytes": 313438,
+      "blendSha256": "31f0cc6dcdd6af390ba90cc1a603f16f3d72ce9984d8c3e378ff68362e50cf4e",
+      "objects": 31,
+      "uriInfos": 6,
+      "triangles": 396,
+      "vertices": 812,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 168,
+      "minimumArea": 0.00359999,
+      "roof": 3.4,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "city-shop-262-sign",
+      "world": [
+        [
+          257.66,
+          1.2,
+          -21.05
+        ],
+        [
+          266.34,
+          6.246,
+          -14.55
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-247",
+        "m": 4.81
+      },
+      "dock": 39.698339,
+      "riverLow": 2.0775,
+      "riverFull": 1.55,
+      "riverProxy": 1.53,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 3.3825,
+          "low": 0.6825,
+          "solid": 0.675,
+          "full": 0.25,
+          "proxy": 0.23
+        }
+      ]
+    },
+    {
+      "id": "city-shop-266",
+      "lod": 0,
+      "budget": 4200,
+      "bytes": 308264,
+      "sha256": "aa37200efa1c0cf43f2f711fc982d80ba149223fd57758a675ed858d07aa1bd8",
+      "meshSha256": "9f2604fd634a354897a4a698bd65687c1cde7c3b25a15bfb3be48968523fb711",
+      "sourceBytes": 298912,
+      "meshes": 12,
+      "embeddedBytes": 528344,
+      "embeddedSha256": "3e4f5bfbf963712e012e12b89994a252dd94a6c7fdaa591a443dafb5588e71ba",
+      "blendBytes": 377450,
+      "blendSha256": "dda015c12004a97c3b799553a18445c12006eb33153a6a3e95a18635ab9a3a9b",
+      "objects": 160,
+      "uriInfos": 6,
+      "triangles": 2508,
+      "vertices": 5246,
+      "stiles": 8,
+      "contacts": 72,
+      "lowTriangles": 1104,
+      "minimumArea": 0.000111999,
+      "roof": 3.2,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-266-sign",
+      "posts": 2,
+      "shadeReach": 4.139,
+      "proxyReach": 4.155,
+      "world": [
+        [
+          261.824588,
+          1.2,
+          -37.45
+        ],
+        [
+          270.175412,
+          6.008,
+          -29.861
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 1.524588
+      },
+      "dock": 48.121033,
+      "riverLow": 17.015,
+      "riverFull": 16.861,
+      "riverProxy": 16.845,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.015,
+          "low": 3.315,
+          "solid": 3.315,
+          "full": 3.161,
+          "proxy": 3.145
+        }
+      ]
+    },
+    {
+      "id": "city-shop-266",
+      "lod": 1,
+      "budget": 1764,
+      "bytes": 117988,
+      "sha256": "caafd75662fe8b6dbbd2480bb7241a7e27a093716ba20e1dfdce485b84b14c47",
+      "meshSha256": "997516e35643bd49d22ce5646b13f4f911daf64c946d33e17716ee05d9f91487",
+      "sourceBytes": 111224,
+      "meshes": 4,
+      "embeddedBytes": 338072,
+      "embeddedSha256": "d7e250e39fb76c8a76326de6b31bf7cfb0b3355f5a71f0fe46e4f695e5d0119e",
+      "blendBytes": 329752,
+      "blendSha256": "ddc9606ec163557ddfc0806f72ab6f6d0093cc5d9a34cdaf8127fd0fa090a888",
+      "objects": 66,
+      "uriInfos": 6,
+      "triangles": 916,
+      "vertices": 1888,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 552,
+      "minimumArea": 0.000360003,
+      "roof": 3.2,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-266-sign",
+      "posts": 2,
+      "shadeReach": 4.139,
+      "proxyReach": 4.155,
+      "world": [
+        [
+          261.86,
+          1.2,
+          -37.45
+        ],
+        [
+          270.14,
+          6.008,
+          -29.861
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 1.56
+      },
+      "dock": 48.141518,
+      "riverLow": 17.015,
+      "riverFull": 16.861,
+      "riverProxy": 16.845,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.015,
+          "low": 3.315,
+          "solid": 3.315,
+          "full": 3.161,
+          "proxy": 3.145
+        }
+      ]
+    },
+    {
+      "id": "city-shop-266",
+      "lod": 2,
+      "budget": 672,
+      "bytes": 57464,
+      "sha256": "a79f5b5b943d6d0b19c19606c978b3b888ed77a8c725deac0e66a7cab8151c95",
+      "meshSha256": "532c2e46f358d616b3c58dc076eaa58ea030ab6d5aa51d5774cd71e5d626ec48",
+      "sourceBytes": 50728,
+      "meshes": 4,
+      "embeddedBytes": 277560,
+      "embeddedSha256": "ea5eda6415b89e2227a673a4f73b9fc204dd3d3af0078851577c98e7bee227f5",
+      "blendBytes": 313759,
+      "blendSha256": "68697ae4443b173f02e18342a4b4217c28edc6c75dc9de6b8e4604df0934ab64",
+      "objects": 31,
+      "uriInfos": 6,
+      "triangles": 428,
+      "vertices": 860,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 212,
+      "minimumArea": 0.00186914,
+      "roof": 3.2,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-shop-266-sign",
+      "posts": 2,
+      "shadeReach": 4.139,
+      "proxyReach": 4.155,
+      "world": [
+        [
+          261.86,
+          1.2,
+          -37.45
+        ],
+        [
+          270.14,
+          6.008,
+          -29.861
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 1.56
+      },
+      "dock": 48.141518,
+      "riverLow": 17.015,
+      "riverFull": 16.861,
+      "riverProxy": 16.845,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 6.015,
+          "low": 3.315,
+          "solid": 3.315,
+          "full": 3.161,
+          "proxy": 3.145
+        }
+      ]
+    },
+    {
+      "id": "city-inn-proxy",
+      "lod": 0,
+      "budget": 7600,
+      "bytes": 605608,
+      "sha256": "ab00ea6555fea84e6a6127bad7677a4a4f42595b1b3a7d28f5277754f0bb25c3",
+      "meshSha256": "2f068f103f04274e9af7e1bb834f430229c967b3b3db25e9288386ae793bda11",
+      "sourceBytes": 589692,
+      "meshes": 41,
+      "embeddedBytes": 825684,
+      "embeddedSha256": "5e7e82f794800907482a1c7cff43a449bfbf33841aa525bd462f865295b8789e",
+      "blendBytes": 453896,
+      "blendSha256": "c80e066a350068e5431eca025fc946a17f8d0b6cb5ac6728642213483ff89e53",
+      "objects": 351,
+      "uriInfos": 6,
+      "triangles": 5294,
+      "vertices": 10848,
+      "stiles": 36,
+      "contacts": 72,
+      "lowTriangles": 1350,
+      "minimumArea": 0.000111999,
+      "roof": 5.8,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-inn-proxy-sign",
+      "posts": 2,
+      "shadeReach": 4.839,
+      "proxyReach": 4.855001,
+      "world": [
+        [
+          159.538,
+          1.2,
+          -37.75
+        ],
+        [
+          172.462,
+          9.102,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-153",
+        "m": 1.888
+      },
+      "dock": 131.209952,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.764,
+          "low": 0.514,
+          "solid": 0.425,
+          "full": 0,
+          "proxy": -0.02
+        }
+      ]
+    },
+    {
+      "id": "city-inn-proxy",
+      "lod": 1,
+      "budget": 3192,
+      "bytes": 306316,
+      "sha256": "12146132a9f168dbbac378c1b6f4ae18129ddc0d658898dd793fca5cb7307ce1",
+      "meshSha256": "61ae322fbc6d09a290e710ba88e81e06a5c87d41dd7d8bee9919b8be3e663315",
+      "sourceBytes": 298136,
+      "meshes": 5,
+      "embeddedBytes": 526404,
+      "embeddedSha256": "53051eaacbece8f5e49281ed6d1532cc00de863e4793c78fb261e199cec92aae",
+      "blendBytes": 377249,
+      "blendSha256": "5303db2883ee12985849b2f0229b62d421f3c3336f6f0713b2128b384449e162",
+      "objects": 198,
+      "uriInfos": 6,
+      "triangles": 2500,
+      "vertices": 5056,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 918,
+      "minimumArea": 0.000360003,
+      "roof": 5.8,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-inn-proxy-sign",
+      "posts": 2,
+      "shadeReach": 4.839,
+      "proxyReach": 4.855001,
+      "world": [
+        [
+          159.538,
+          1.2,
+          -37.75
+        ],
+        [
+          172.462,
+          9.102,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-153",
+        "m": 1.888
+      },
+      "dock": 131.209952,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.764,
+          "low": 0.514,
+          "solid": 0.425,
+          "full": 0,
+          "proxy": -0.02
+        }
+      ]
+    },
+    {
+      "id": "city-inn-proxy",
+      "lod": 2,
+      "budget": 1216,
+      "bytes": 96832,
+      "sha256": "1b993ae6f47492e63074c58dd15ff8e746c255cc7894c80a4c6eed40d3d885f3",
+      "meshSha256": "e581d7ecf0762b0bea311492fb43834f48a0c74111f62d7bb2233a5e59776d1d",
+      "sourceBytes": 88816,
+      "meshes": 5,
+      "embeddedBytes": 316936,
+      "embeddedSha256": "90c2c944ce04001191857770c50ff13dd81a0e2f6a49d307c312f2ebe0c02f7e",
+      "blendBytes": 325357,
+      "blendSha256": "9ffa9fb96c0e3e672904401485ec6eea9b963913fc85182676f46b4e55d0dad5",
+      "objects": 58,
+      "uriInfos": 6,
+      "triangles": 752,
+      "vertices": 1508,
+      "stiles": 0,
+      "contacts": 72,
+      "lowTriangles": 272,
+      "minimumArea": 0.00186912,
+      "roof": 5.8,
+      "doorX": 0,
+      "awning": 2.308,
+      "sign": "city-inn-proxy-sign",
+      "posts": 2,
+      "shadeReach": 4.839,
+      "proxyReach": 4.855001,
+      "world": [
+        [
+          159.538,
+          1.2,
+          -37.75
+        ],
+        [
+          172.462,
+          9.102,
+          -28.761
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-153",
+        "m": 1.888
+      },
+      "dock": 131.209952,
+      "riverLow": 15.915,
+      "riverFull": 15.761,
+      "riverProxy": 15.744999,
+      "adjacent": [
+        {
+          "id": "city-street",
+          "center": 4.915,
+          "low": 2.215,
+          "solid": 2.215,
+          "full": 2.061,
+          "proxy": 2.044999
+        },
+        {
+          "id": "city-side-street-loop",
+          "center": 2.764,
+          "low": 0.514,
+          "solid": 0.425,
+          "full": 0,
+          "proxy": -0.02
+        }
+      ]
+    },
+    {
+      "id": "west-inn-front",
+      "lod": 0,
+      "budget": 7600,
+      "bytes": 441456,
+      "sha256": "ffdf40360a7d253ec77c111886758e31f3766d339723c3a521c934fd77f6030b",
+      "meshSha256": "61410455ea7cd1e48f054b63c7a096f8afcbc4752f64a78afa84eb4673721c25",
+      "sourceBytes": 425500,
+      "meshes": 41,
+      "embeddedBytes": 661532,
+      "embeddedSha256": "6c7af7d7bcca68fd1311c917d3d5d5c308fbb40bb4b82d6eaca15a40ec091012",
+      "blendBytes": 419032,
+      "blendSha256": "6791868d843d2f4b04ef94d24601dc7b681b541e823eb23fcf068c188375465f",
+      "objects": 250,
+      "uriInfos": 6,
+      "triangles": 3894,
+      "vertices": 8066,
+      "stiles": 36,
+      "contacts": 24,
+      "lowTriangles": 1306,
+      "minimumArea": 0.000111999,
+      "roof": 3.5,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-inn-front-sign",
+      "world": [
+        [
+          -107.133516,
+          1.2,
+          28.9
+        ],
+        [
+          -94.866484,
+          6.365,
+          36.7
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 3.716484
+      },
+      "dock": 16.156322,
+      "riverLow": 16.326,
+      "riverFull": 15.9,
+      "riverProxy": 15.88,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.326,
+          "low": 2.826,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "landing-spur",
+          "center": 8.287763,
+          "low": 6.337763,
+          "solid": 6.24184,
+          "full": 5.693666,
+          "proxy": 5.668195
+        }
+      ]
+    },
+    {
+      "id": "west-inn-front",
+      "lod": 1,
+      "budget": 3192,
+      "bytes": 225564,
+      "sha256": "b0724d3f4a9f0083f58f47212740df4178559c00e3cedd41224eac37ac422e7e",
+      "meshSha256": "fcf26c663fdef018fc17cfba722ae5446c53ad96f29b900754e252192c914584",
+      "sourceBytes": 217376,
+      "meshes": 5,
+      "embeddedBytes": 445652,
+      "embeddedSha256": "73b1a3604d6871389a4ba72f5e090a59b6d4c3ac0cf7e41da83f2c65c592dad2",
+      "blendBytes": 357626,
+      "blendSha256": "cc4a8f92ce398c0ac053229cf30f7a01ed746871d6d26f3b139617a8bbbcfebd",
+      "objects": 143,
+      "uriInfos": 6,
+      "triangles": 1808,
+      "vertices": 3688,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 874,
+      "minimumArea": 0.000360003,
+      "roof": 3.5,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-inn-front-sign",
+      "world": [
+        [
+          -107.112,
+          1.2,
+          28.9
+        ],
+        [
+          -94.888,
+          6.365,
+          36.7
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 3.738
+      },
+      "dock": 16.160153,
+      "riverLow": 16.326,
+      "riverFull": 15.9,
+      "riverProxy": 15.88,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.326,
+          "low": 2.826,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "landing-spur",
+          "center": 8.287763,
+          "low": 6.337763,
+          "solid": 6.24184,
+          "full": 5.710192,
+          "proxy": 5.668195
+        }
+      ]
+    },
+    {
+      "id": "west-inn-front",
+      "lod": 2,
+      "budget": 1216,
+      "bytes": 71288,
+      "sha256": "88458e1046271675f311adc440c2c0fd94674c2ff1bf98cb1dab2c58b48cf8e9",
+      "meshSha256": "ec926d75e837b30dc61905d07488556a7d6d4fd215bd173c7c77688a491ebd66",
+      "sourceBytes": 63280,
+      "meshes": 5,
+      "embeddedBytes": 291388,
+      "embeddedSha256": "b626daeb788848dc677f47f604982e5afe0df6f185357f207815b73830081f86",
+      "blendBytes": 318615,
+      "blendSha256": "f5fc27cbe17d4de74abe67c98e1476f0b33fe4ee7deca191bffd83808c17fb88",
+      "objects": 42,
+      "uriInfos": 6,
+      "triangles": 528,
+      "vertices": 1076,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 228,
+      "minimumArea": 0.00359999,
+      "roof": 3.5,
+      "doorX": 0,
+      "awning": 2.368,
+      "sign": "west-inn-front-sign",
+      "world": [
+        [
+          -107.112,
+          1.2,
+          28.9
+        ],
+        [
+          -94.888,
+          6.365,
+          36.7
+        ]
+      ],
+      "nearest": {
+        "id": "west-river-dwelling",
+        "m": 3.738
+      },
+      "dock": 16.160153,
+      "riverLow": 16.326,
+      "riverFull": 15.9,
+      "riverProxy": 15.88,
+      "adjacent": [
+        {
+          "id": "settlement-road",
+          "center": 5.326,
+          "low": 2.826,
+          "solid": 2.825,
+          "full": 2.4,
+          "proxy": 2.38
+        },
+        {
+          "id": "landing-spur",
+          "center": 8.287763,
+          "low": 6.337763,
+          "solid": 6.24184,
+          "full": 5.710192,
+          "proxy": 5.668195
+        }
+      ]
+    },
+    {
+      "id": "city-residential-courtyard",
+      "lod": 0,
+      "budget": 7400,
+      "bytes": 605256,
+      "sha256": "748cf511e4e6ec80797ce30f5a281d186b6e72d78e7b8b1b113c1fac783aa5e1",
+      "meshSha256": "f1cd7b673810a122388af984e940a9ca5264f6745d3f1eb7d133f0558b214dd8",
+      "sourceBytes": 595904,
+      "meshes": 12,
+      "embeddedBytes": 825364,
+      "embeddedSha256": "0a37975851cb024733665af9db78733123316291092ef3281e822b72ebb0411c",
+      "blendBytes": 442590,
+      "blendSha256": "d1792c8b1e0060965ac47480322149774282f04e4cd59fca5edfd8001e00ca9e",
+      "objects": 266,
+      "uriInfos": 6,
+      "triangles": 4836,
+      "vertices": 10300,
+      "stiles": 8,
+      "contacts": 168,
+      "lowTriangles": 1264,
+      "minimumArea": 0.000112,
+      "roof": 1.9755,
+      "doorX": 0,
+      "paving": 12,
+      "gateClear": [
+        4.42,
+        2.3
+      ],
+      "world": [
+        [
+          236.2415,
+          1.2,
+          -49.595
+        ],
+        [
+          249.7585,
+          5.28,
+          -42.405
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 3.685
+      },
+      "dock": 70.788419,
+      "riverLow": 29.405,
+      "riverFull": 29.405,
+      "riverProxy": 29.405,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 5.907878,
+          "low": 3.657878,
+          "solid": 3.657878,
+          "full": 3.516918,
+          "proxy": 3.479226
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 2.21,
+          "low": 0.51,
+          "solid": 0.51,
+          "full": -1.7,
+          "proxy": -1.7
+        }
+      ]
+    },
+    {
+      "id": "city-residential-courtyard",
+      "lod": 1,
+      "budget": 3108,
+      "bytes": 159836,
+      "sha256": "eb9f1d6a342741ca3707ac289f5c87c8e2e624b195d6202f3425da450fb8c94d",
+      "meshSha256": "0c76e686e9a1537b6c7fff6c38a751d7d9feecf906018547a7d84fef6bded290",
+      "sourceBytes": 153064,
+      "meshes": 4,
+      "embeddedBytes": 379956,
+      "embeddedSha256": "73669626e7cfc698e496e737fb17b55d51dac4c278a2f1b1fbe73d2f246cd87c",
+      "blendBytes": 339271,
+      "blendSha256": "4f91e6dc760b73946f357eed47c7433c0ea69d0b20bc31cd3bfb3104e2d55b0e",
+      "objects": 83,
+      "uriInfos": 6,
+      "triangles": 1244,
+      "vertices": 2600,
+      "stiles": 0,
+      "contacts": 168,
+      "lowTriangles": 864,
+      "minimumArea": 0.000247998,
+      "roof": 1.9755,
+      "doorX": 0,
+      "paving": 12,
+      "gateClear": [
+        4.42,
+        2.3
+      ],
+      "world": [
+        [
+          236.305,
+          1.2,
+          -49.595
+        ],
+        [
+          249.695,
+          5.28,
+          -42.405
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 3.685003
+      },
+      "dock": 70.831709,
+      "riverLow": 29.405,
+      "riverFull": 29.405,
+      "riverProxy": 29.405,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 5.907878,
+          "low": 3.657878,
+          "solid": 3.657878,
+          "full": 3.574693,
+          "proxy": 3.479226
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 2.21,
+          "low": 0.51,
+          "solid": 0.51,
+          "full": -1.7,
+          "proxy": -1.7
+        }
+      ]
+    },
+    {
+      "id": "city-residential-courtyard",
+      "lod": 2,
+      "budget": 1184,
+      "bytes": 85552,
+      "sha256": "1c9ee3a891d6e4d5f04aef790069b9d32fc27d2fa676bafb878c6e1345b1ce5d",
+      "meshSha256": "88aeedd38432917852b9a40b9066fb6de1cb45aa1d3d31bcb0428128c447838b",
+      "sourceBytes": 78800,
+      "meshes": 4,
+      "embeddedBytes": 305676,
+      "embeddedSha256": "36b06c8580748530dbfb4715738757c1c042ced62f5d10c54082ca68f571455f",
+      "blendBytes": 320808,
+      "blendSha256": "1f933baa30bf7d6f874aa61fcb2124bb18148cedbdc1f757cc1c498a77399009",
+      "objects": 46,
+      "uriInfos": 6,
+      "triangles": 664,
+      "vertices": 1336,
+      "stiles": 0,
+      "contacts": 168,
+      "lowTriangles": 476,
+      "minimumArea": 0.00182372,
+      "roof": 1.9755,
+      "doorX": 0,
+      "paving": 12,
+      "gateClear": [
+        4.42,
+        2.3
+      ],
+      "world": [
+        [
+          236.305,
+          1.2,
+          -49.595
+        ],
+        [
+          249.695,
+          5.28,
+          -42.405
+        ]
+      ],
+      "nearest": {
+        "id": "city-shop-255",
+        "m": 3.685003
+      },
+      "dock": 70.831709,
+      "riverLow": 29.405,
+      "riverFull": 29.405,
+      "riverProxy": 29.405,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 5.907878,
+          "low": 3.657878,
+          "solid": 3.657878,
+          "full": 3.574693,
+          "proxy": 3.479226
+        },
+        {
+          "id": "city-courtyard-approach",
+          "center": 2.21,
+          "low": 0.51,
+          "solid": 0.51,
+          "full": -1.7,
+          "proxy": -1.7
+        }
+      ]
+    },
+    {
+      "id": "city-domed-pavilion",
+      "lod": 0,
+      "budget": 7400,
+      "bytes": 574080,
+      "sha256": "4abd79e223220c6a20bcad6659fb811406699efa5122932013600281248e3f9b",
+      "meshSha256": "fe301862f347b286aa3f06137a8dc6f242efaabba0ad9b1600ca977445356a6c",
+      "sourceBytes": 564740,
+      "meshes": 12,
+      "embeddedBytes": 794192,
+      "embeddedSha256": "66aee7e823fbe39efea214c801138d17c4b233f4931ecbb754ac5ffccc58f9f4",
+      "blendBytes": 418970,
+      "blendSha256": "1a8d5c321ee61988f06d6301db701659fe922bf09b2a059d6b4df62783df5059",
+      "objects": 213,
+      "uriInfos": 6,
+      "triangles": 4626,
+      "vertices": 9766,
+      "stiles": 8,
+      "contacts": 24,
+      "lowTriangles": 524,
+      "minimumArea": 0.000111999,
+      "roof": 3.0695,
+      "doorX": 0,
+      "cap": [
+        [
+          -2.986,
+          7.01,
+          -2.668
+        ],
+        [
+          2.986,
+          8.46,
+          2.668
+        ]
+      ],
+      "roundLights": 5,
+      "world": [
+        [
+          188.9305,
+          1.2,
+          -49.055
+        ],
+        [
+          197.0695,
+          9.66,
+          -42.927
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-181",
+        "m": 2.9305
+      },
+      "dock": 113.688525,
+      "riverLow": 30.201,
+      "riverFull": 29.927,
+      "riverProxy": 29.915,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 3.201,
+          "low": 0.951,
+          "solid": 0.95,
+          "full": 0.677,
+          "proxy": 0.665
+        }
+      ]
+    },
+    {
+      "id": "city-domed-pavilion",
+      "lod": 1,
+      "budget": 3108,
+      "bytes": 180116,
+      "sha256": "b9a5cc3f16ac2e61adf91cc0acf75d5f3e9f84225defbf0e7374089da9d6d1a0",
+      "meshSha256": "22af4b4aa282922f922ccf70de526e9baadef488d51b1e43475040c867433ede",
+      "sourceBytes": 173344,
+      "meshes": 4,
+      "embeddedBytes": 400232,
+      "embeddedSha256": "ffd09e9959025f0ff1fdb4ad3b1626d9c886b39a704560423daf43c321e62940",
+      "blendBytes": 342287,
+      "blendSha256": "a71f38a716dba1a6bf14c61262f5af05af8cc130caf895f3a3963a7e5ba57073",
+      "objects": 69,
+      "uriInfos": 6,
+      "triangles": 1432,
+      "vertices": 2942,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 336,
+      "minimumArea": 0.000360003,
+      "roof": 3.0695,
+      "doorX": 0,
+      "cap": [
+        [
+          -2.986,
+          7.01,
+          -2.668
+        ],
+        [
+          2.986,
+          8.46,
+          2.668
+        ]
+      ],
+      "roundLights": 5,
+      "world": [
+        [
+          188.9305,
+          1.2,
+          -49.055
+        ],
+        [
+          197.0695,
+          9.66,
+          -42.927
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-181",
+        "m": 2.9305
+      },
+      "dock": 113.688525,
+      "riverLow": 30.201,
+      "riverFull": 29.927,
+      "riverProxy": 29.915,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 3.201,
+          "low": 0.951,
+          "solid": 0.95,
+          "full": 0.677,
+          "proxy": 0.665
+        }
+      ]
+    },
+    {
+      "id": "city-domed-pavilion",
+      "lod": 2,
+      "budget": 1184,
+      "bytes": 63108,
+      "sha256": "cc7558624be447d962603232d853c5c6189ed4cfb34d34f8da16d76983c51d9d",
+      "meshSha256": "29167ee95af4d139a4cbe3e93994569038b81b6b986c47ba3f811a1cd3230fa9",
+      "sourceBytes": 56364,
+      "meshes": 4,
+      "embeddedBytes": 283236,
+      "embeddedSha256": "d26a0302a17ae40b89f0301d23782f137860d658587685f54ba0b7fd067fb8e3",
+      "blendBytes": 317271,
+      "blendSha256": "42f31d9ffc01a02a8f83c5105478f96f38787c7744dd88a901f32374c58fe0b0",
+      "objects": 33,
+      "uriInfos": 6,
+      "triangles": 546,
+      "vertices": 948,
+      "stiles": 0,
+      "contacts": 24,
+      "lowTriangles": 114,
+      "minimumArea": 0.0039741,
+      "roof": 3.0695,
+      "doorX": 0,
+      "cap": [
+        [
+          -2.7,
+          7.01,
+          -2.34
+        ],
+        [
+          2.7,
+          8.46,
+          2.34
+        ]
+      ],
+      "roundLights": 5,
+      "world": [
+        [
+          188.9305,
+          1.2,
+          -49.01
+        ],
+        [
+          197.0695,
+          9.66,
+          -42.927
+        ]
+      ],
+      "nearest": {
+        "id": "side-shop-181",
+        "m": 2.9305
+      },
+      "dock": 113.688525,
+      "riverLow": 30.201,
+      "riverFull": 29.927,
+      "riverProxy": 29.915,
+      "adjacent": [
+        {
+          "id": "city-side-street-loop",
+          "center": 3.201,
+          "low": 0.951,
+          "solid": 0.95,
+          "full": 0.677,
+          "proxy": 0.665
+        }
+      ]
+    }
+  ]
+}

@@ -2,13 +2,15 @@ import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
+import { ordinaryEntryFiles } from './landmark-paths.mjs';
 import { serveSite } from '../scripts/serve.mjs';
 
 const [root,output] = process.argv.slice(2);
 assert(root && output);
 await mkdir(output,{recursive:true});
 const site=await serveSite({root,port:0,mount:'/',quiet:true});
-const city=['gate-lod2.glb','north-lod2.glb','rainbow-bridge.glb','wall-lod2.glb'];
+const city=['gate-lod2.glb','north-lod2.glb','rainbow-bridge.glb','wall-lod2.glb',
+  ...ordinaryEntryFiles(root).filter(p=>p.endsWith('.glb')).map(p=>p.split('/').at(-1))].sort();
 try {
   for(const channel of ['chrome','msedge']){
     const browser=await chromium.launch({channel});
@@ -65,9 +67,9 @@ try {
             },mode);
             await page.waitForFunction(mode=>{
               const expected=mode==='proxy'?'proxy · proxy':'ready · LOD'+(mode==='auto'?'0':mode.at(-1));
-              return document.querySelector('#qingming-review output').textContent===expected+' · 6 textures · 0 pending';
+              return document.querySelector('#qingming-landmark-lod + output').textContent===expected+' · 6 textures · 0 pending';
             },mode);
-            entry.modes.push([mode,await page.locator('#qingming-review output').textContent()]);
+            entry.modes.push([mode,await page.locator('#qingming-landmark-lod + output').textContent()]);
           }
         }
         entry.paths=paths;

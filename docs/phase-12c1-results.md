@@ -1,6 +1,10 @@
 # Gate 12C.1 · Engineering handoff
 
-2026-12-13 (Asia/Taipei) · `feature/phase-12c1-modular-architecture` · **Awaiting instructor review**
+2026-12-13 (Asia/Taipei) · `feature/phase-12c1-modular-architecture` · **Accepted 15/15 on 2026-12-13 (Asia/Taipei)**
+
+The instructor accepted Gate 12C.1 **15/15** on 2026-12-13 (Asia/Taipei) at `1bfba15d2217910dc2daa90e7ee86caabdfd1646`. [PR #17](https://github.com/chingchechung/into-the-paintings/pull/17) merged at `1ca472f9a4006fb9adc78ecaf7cf05f8e7e2943e`. Phase 12C.2 authorizes the 34 registered hosts, approved H1/S1, both inns, court and dome, blank shop signs, local map sharing, cell batching with individual exceptions and selective instancing. Preserve the production palace, navigation, coursework and Starry Night. Stop at Gate 12C.2.
+
+The following is the historical submission.
 
 The instructor accepted [Gate 12B.2](phase-12b-production-instructor-review.md) 16/16 without additional comments at `a8949147b5690fbfe70ee7ded6fef47e6e1f6046`. [PR #16](https://github.com/chingchechung/into-the-paintings/pull/16) merged at `400b0586a9edeaba29dfe5283d68b83770dcfb22`. That verified main revision is the base of the experiment. The [decision log](decision-log.md) records the authorization and the engineering recommendation separately. The draft PR identifies the exact implementation commit.
 

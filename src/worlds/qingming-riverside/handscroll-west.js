@@ -59,7 +59,9 @@ export function createWestReach({ groundY }) {
 
   function house(id, region, x, z, width, height, depth, options) {
     const ground = groundY(x, z);
+    batch.tag(id);
     batch.building(x, ground, z, width, height, depth, options);
+    batch.tag(null);
     obstacle(id, x, z, width + .25, depth + .25, ground, ground + height, options?.yaw);
     envelope(id, region, x, ground, z, width + 1, 1.19 * height + 1, depth + 1.14,
       region === 'R1' ? 'Rural house envelope' : 'Waterfront house or commercial frontage',

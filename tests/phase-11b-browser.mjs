@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryBuildingFiles } from './landmark-paths.mjs';
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -17,6 +17,7 @@ const { values: options } = parseArgs({ options: {
   baseline: { type: 'string' }, headed: { type: 'boolean' }, seconds: { type: 'string', default: '2' },
 } });
 assert(options.root && options.output, 'Supply an isolated static root and output directory.');
+const isOrdinaryBuildingFile = ordinaryBuildingFiles(options.root);
 assert(['chrome', 'msedge'].includes(options.browser));
 assert(['smoke', 'walk', 'captures', 'measure', 'comparison', 'session'].includes(options.mode));
 assert(['forward', 'reverse', 'both'].includes(options.direction));
@@ -72,7 +73,8 @@ async function openReview(page, url = site.url + query) {
 
 function verifyQingmingAssets(paths) {
   assert(!paths.some((path) => path.endsWith('/starry-night.js')
-    || path.includes('/samples/') || (path.includes('/assets/') && !bridgeAsset.test(path) && !isLandmarkFile(path))));
+    || path.includes('/samples/') || (path.includes('/assets/') && !bridgeAsset.test(path)
+      && !isLandmarkFile(path) && !isOrdinaryBuildingFile(path))));
   if (hasProductionBridge) assert(paths.some((path) => path.endsWith('/' + bridgeFile)));
 }
 

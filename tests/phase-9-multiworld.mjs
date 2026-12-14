@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryEntryFiles } from './landmark-paths.mjs';
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { createServer, get } from 'node:http';
 import { join } from 'node:path';
@@ -25,6 +25,7 @@ const hasProductionBridge = await stat(join(options.root, bridgeFile)).then((fil
   if (error.code !== 'ENOENT') throw error;
   return false;
 });
+const ordinaryEntry = ordinaryEntryFiles(options.root).map(p => '/'+p);
 const artworkReferences = {
   [night]: { url: 'https://www.moma.org/collection/works/79802', label: 'Original at MoMA' },
   [day]: { url: 'https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988', label: 'Original at National Palace Museum, Taipei' },
@@ -408,6 +409,7 @@ async function requestsFor({ page, requests }, url, expected) {
   const blobRequests = requestPaths.filter(({ protocol }) => protocol === 'blob:').length;
   assert(paths.includes('/assignments/manifest.json'));
   const starOnly = paths.filter((path) => path !== '/src/world/walking.js'
+    && !ordinaryEntry.includes(path)
     && !bridgeAsset.test(path) && !isLandmarkFile(path)
     && /^\/(assets\/|src\/(?:world\/|sky\/|architecture\.js$|scene\.js$|environment-audio\.js$|viewpoints\.js$|starry-night\.js$))/.test(path));
   const qingmingOnly = paths.filter((path) => path.includes('/qingming-riverside/'));
@@ -418,6 +420,7 @@ async function requestsFor({ page, requests }, url, expected) {
     assert(starOnly.includes('/assets/models/church.glb'), url + ' missing church ' + JSON.stringify(paths));
   } else {
     assert.deepEqual(starOnly, [], url);
+    assert.deepEqual(paths.filter(p=>p.includes('/ordinary/')), ordinaryEntry, url);
     assert(qingmingOnly.length > 0, url);
     if (hasProductionBridge) assert(paths.includes('/' + bridgeFile), url);
   }

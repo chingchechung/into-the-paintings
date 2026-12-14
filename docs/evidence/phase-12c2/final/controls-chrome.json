@@ -1,0 +1,162 @@
+{
+  "channel": "chrome",
+  "version": "159.0.8154.58",
+  "modes": [
+    {
+      "mode": "lod0",
+      "active": 34,
+      "inCells": 20,
+      "batches": 59,
+      "triangles": 103460,
+      "started": 35,
+      "peak": 2,
+      "textures": 6,
+      "refs": 35,
+      "ready": 34
+    },
+    {
+      "mode": "lod3",
+      "active": 34,
+      "inCells": 20,
+      "batches": 12,
+      "triangles": 9270,
+      "started": 35,
+      "peak": 2,
+      "textures": 6,
+      "refs": 35,
+      "ready": 34
+    },
+    {
+      "mode": "lod2",
+      "active": 34,
+      "inCells": 20,
+      "batches": 56,
+      "triangles": 13930,
+      "started": 69,
+      "peak": 2,
+      "textures": 6,
+      "refs": 69,
+      "ready": 34
+    },
+    {
+      "mode": "lod1",
+      "active": 34,
+      "inCells": 20,
+      "batches": 56,
+      "triangles": 36196,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    },
+    {
+      "mode": "lod0",
+      "active": 34,
+      "inCells": 20,
+      "batches": 59,
+      "triangles": 103460,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    },
+    {
+      "mode": "auto",
+      "active": 20,
+      "inCells": 20,
+      "batches": 8,
+      "triangles": 5508,
+      "started": 102,
+      "peak": 2,
+      "textures": 6,
+      "refs": 102,
+      "ready": 34
+    }
+  ],
+  "errors": [],
+  "production": [
+    "bridgeward-shop-row-lod0.glb",
+    "west-river-dwelling-lod0.glb",
+    "grain-albedo.png",
+    "grain-normal.png",
+    "grain-roughness.png",
+    "mineral-albedo.png",
+    "mineral-normal.png",
+    "mineral-roughness.png",
+    "west-inn-front-lod0.glb",
+    "far-bank-outlying-shops-lod0.glb",
+    "west-quay-store-lod0.glb",
+    "quay-side-workshop-lod0.glb",
+    "west-storage-wing-lod0.glb",
+    "rural-river-shelter-lod0.glb",
+    "city-shop-128-lod0.glb",
+    "city-shop-123-lod0.glb",
+    "stage-village-outbuilding-lod0.glb",
+    "stage-village-farmhouse-lod0.glb",
+    "city-shop-155-lod0.glb",
+    "city-shop-153-lod0.glb",
+    "city-inn-proxy-lod0.glb",
+    "city-shop-174-lod0.glb",
+    "far-rural-cottage-lod0.glb",
+    "city-shop-182-lod0.glb",
+    "orchard-shed-lod0.glb",
+    "city-shop-189-lod0.glb",
+    "city-domed-pavilion-lod0.glb",
+    "city-shop-198-lod0.glb",
+    "city-shop-206-lod0.glb",
+    "city-shop-215-lod0.glb",
+    "city-shop-220-lod0.glb",
+    "city-shop-242-lod0.glb",
+    "city-shop-247-lod0.glb",
+    "city-residential-courtyard-lod0.glb",
+    "city-shop-255-lod0.glb",
+    "city-shop-262-lod0.glb",
+    "city-shop-266-lod0.glb",
+    "working-bank-storehouse-lod0.glb",
+    "working-bank-shop-lod0.glb",
+    "eastern-bank-shop-lod0.glb"
+  ],
+  "diagnostics": "WebGL 2 · 1440 × 900\n231 draws · 333,110 tris\nRiver B · 1 reflection passes\nFixed LOD0 · 34/34 ready · 0 jobs · 0 errors\n34 active · 20 in cells · 8 in frustum\n59 batches · 40 in cells · 6 shared maps\n19,128,144 source B · 10,974,692 merged B\nGPU 8.36 ms · frame 62.7 ms\nRegion R2b · route 234.7 m\nCells 9/20 · reflection 5\nSupport near-bank · -22.60, 4.52, 23.40\nFoot 2.86 · eye 4.52 · grade 0.271\nNearby transitions –\nEligible marker –\nLast rejection –",
+  "afterReturn": {
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "policy": "lod0",
+    "passed": [
+      "Q03"
+    ]
+  },
+  "stopped": {
+    "images": 0,
+    "refs": 0,
+    "batches": 0,
+    "keys": 0,
+    "bytes": 0
+  },
+  "held": {
+    "mode": "auto",
+    "status": "loading",
+    "activeLod": 3,
+    "desiredLod": 0,
+    "proxyVisible": false,
+    "visibleModels": 1,
+    "reflective": false
+  },
+  "failure": {
+    "ready": 33,
+    "error": {
+      "id": "city-shop-189-lod0",
+      "error": "city-shop-189-lod0.glb HTTP 404"
+    },
+    "message": "1 resource error(s) · city-shop-189-lod0 city-shop-189-lod0.glb HTTP 404"
+  },
+  "passed": true
+}

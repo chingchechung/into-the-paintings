@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { isLandmarkFile } from './landmark-paths.mjs';
+import { isLandmarkFile, ordinaryEntryFiles } from './landmark-paths.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { cpus, release } from 'node:os';
 import { join } from 'node:path';
@@ -16,6 +16,8 @@ assert(['functional', 'evidence', 'measure'].includes(values.mode));
 const channels = values.browser ? [values.browser] : ['chrome', 'msedge'];
 const duration = 1000 * Number(values.seconds);
 const site = await serveSite({ root: values.root, port: 0, mount: '/course/paintings/', quiet: true });
+const ordinaryEntry = ordinaryEntryFiles(values.root).filter(p=>p.endsWith('.glb'))
+  .map(p=>new URL(p,site.url).pathname);
 const viewport = { width: 1920, height: 1080 };
 const qingming = 'qingming-riverside';
 const starry = 'starry-night';
@@ -61,13 +63,17 @@ async function isolated(browser, painting) {
       if (pass === 'cold') assert((await page.goto(entry(painting))).ok());
       else assert((await page.reload()).ok());
       await ready(page);
-      if (painting === qingming) await readyLod(page, 0);
+      if (painting === qingming) {
+        await readyLod(page, 0);
+        await page.waitForLoadState('networkidle');
+      }
       else await page.waitForFunction(() => performance.getEntriesByType('resource').some((item) => /\/assets\/models\/church\.glb$/.test(new URL(item.name).pathname)));
       await frames(page);
       const paths = urls.slice(firstRequest).filter((item) => item.endsWith('.glb'));
       assert(!paths.some((item) => /\/samples\/|rainbow-bridge-(m[12]|p[12]|r[12]|approach)\.glb$/.test(item)));
       if (painting === qingming) {
-        const bridgePaths = paths.filter(path => !isLandmarkFile(path));
+        assert.deepEqual(paths.filter(p=>p.includes('/ordinary/')).sort(), ordinaryEntry);
+        const bridgePaths = paths.filter(path => !isLandmarkFile(path) && !ordinaryEntry.includes(path));
         assert(bridgePaths.length === 1 && asset0.test(bridgePaths[0]), paths.join(','));
         assert(paths.filter(isLandmarkFile).every(p => /\/(gate|wall|north)-lod2\.glb$/.test(p)));
       }
@@ -136,6 +142,25 @@ async function failedOrSlow(browser, kind) {
   }
 }
 
+// The bridge can already have the requested level before the new camera
+// position has rendered. Include every scripted pose in the allocation test.
+async function stablePose(page, lod) {
+  await frames(page);
+  await readyLod(page, lod);
+  await page.waitForFunction(() => {
+    const { buildings, landmarks } = window.__skyReview.state();
+    return !buildings?.pending && !buildings?.busy && !landmarks?.pending;
+  });
+  await frames(page);
+  const s = await state(page);
+  assert.equal(s.bridge.activeLod, lod);
+  if (s.buildings) {
+    assert.equal(s.buildings.busy + s.buildings.pending, 0);
+    assert.deepEqual(s.buildings.errors, []);
+  }
+  return s;
+}
+
 async function stability(browser) {
   const page = await browser.newPage({ viewport, reducedMotion: 'reduce' });
   const started = performance.now();
@@ -162,8 +187,7 @@ async function stability(browser) {
       const transitions = [];
       for (const [distance, lod] of script) {
         await view(page, [-distance, 9, 0], [0, 3, 0]);
-        await readyLod(page, lod);
-        const s = await state(page);
+        const s = await stablePose(page, lod);
         assert.equal(s.bridge.proxyVisible, false);
         assert.equal(s.contextLost, false);
         maxima.geometries = Math.max(maxima.geometries, s.allocations.geometries);
@@ -195,12 +219,14 @@ async function stability(browser) {
       await page.locator('#quality').selectOption('review');
       await page.locator('#settings > summary').click();
       await page.locator('#restore').click();
-      await readyLod(page, 0);
-      const s = await state(page);
+      const s = await stablePose(page, 0);
       assert.deepEqual(s.pose.position, [-22.6, 4.521078860522236, 23.4]);
-      repeats.push({ transitions, crossing: { startBank, endBank, accelerated }, allocations: s.allocations });
+      const { started: requests, busy, pending, batches, cache } = s.buildings ?? {};
+      repeats.push({ transitions, crossing: { startBank, endBank, accelerated }, allocations: s.allocations,
+        ordinary: { started: requests, busy, pending, batches, keys: cache?.keys } });
     }
-    assert(repeats.every((item) => JSON.stringify(item.allocations) === JSON.stringify(repeats[0].allocations)));
+    assert(repeats.every((item) => JSON.stringify(item.allocations) === JSON.stringify(repeats[0].allocations)),
+      JSON.stringify(repeats.map(({ allocations, ordinary }) => ({ allocations, ordinary }))));
     for (let i = 0; i < 2; i += 1) {
       await worldOption(page, starry);
       await worldOption(page, qingming);

@@ -9,6 +9,11 @@ import { createFrameSizer, openWebGL, qualityOptions } from '../../render-viewpo
 import { createWorldControls } from '../../world-controls.js';
 import { createRiversideArchitecture } from './architecture-prototype.js';
 import { createLandmarkAssets, modes } from './landmark-assets.js';
+import { Vector3 } from 'three';
+import { bands, anticipation } from './modular-building-policy.js';
+import { loadFar } from './modular-building-far.js';
+import { createBuildingAssets } from './modular-building-assets.js';
+import { addBuildingReview } from './modular-building-review.js';
 import { landmarks } from './landmark-registry.js';
 import { bridgeModes, createBridgeAsset } from './bridge-asset.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
@@ -174,6 +179,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   });
   const models = createLandmarkAssets({ lifecycle, cells,
     proxies: Object.assign({}, ...reaches.map(reach => reach.proxies)) });
+  const forward = new Vector3();
+  const buildings = createBuildingAssets({lifecycle,cells,reaches,policy:{bands,anticipation,loadFar},
+    initialPolicy:review ? params.get('building-lod') : undefined});
+  let buildingReview, diagnosticTimer;
   let refreshLandmarks, lastInspection = -Infinity;
   const assetReady = performance.now() - started;
   let composition = params.get('frame') === 'painting';
@@ -271,7 +280,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       learning: learning.state(), markers: markers.state(), audio: { enabled: false, playing: false, status: 'unsupported' },
       drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
-      bridge: bridgeAsset.state(), landmarks: models.state(),
+      bridge: bridgeAsset.state(), landmarks: models.state(), buildings: buildings.state(),
       river: river.state(), population: population.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
@@ -376,6 +385,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     cells.update(camera.position.x);
     models.update(camera.position);
+    buildings.update(camera.position,camera.getWorldDirection(forward));
     const actorStart = performance.now();
     population.update(time, camera, quality);
     const actorElapsed = performance.now() - actorStart;
@@ -386,7 +396,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       bridge.update(time);
     }
     renderer.info.reset();
-    probe?.timer?.begin();
+    // A live diagnostics sample never overlaps the scripted measurement.
+    if (review && controls.showDiagnostics && !probe) diagnosticTimer ??= createGpuTimer(context);
+    const timer = probe ? probe.timer : diagnosticTimer;
+    timer?.begin();
     const submit = performance.now();
     river.renderReflection({ renderer, scene, camera, quality });
     if (probe) {
@@ -395,7 +408,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     }
     renderer.render(scene, camera);
     const submitElapsed = performance.now() - submit;
-    probe?.timer?.end();
+    timer?.end();
 
     if (!firstRender) {
       firstRender = { at: performance.now() - started, submit: submitElapsed };
@@ -420,6 +433,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       refreshLandmarks();
       lastInspection = now;
     }
+    if (diagnosticTimer && !controls.showDiagnostics) {
+      diagnosticTimer.finalize();
+      diagnosticTimer = null;
+    }
     if (controls.showDiagnostics && now - lastDiagnostics > 330) {
       const { res, drawCalls, triangles, support, handscroll } = readState();
       const water = river.state();
@@ -427,6 +444,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
         drawCalls + ' draws · ' + triangles.toLocaleString() + ' tris',
         'River ' + water.actualMode.toUpperCase() + ' · ' + water.reflectionPasses + ' reflection passes'];
       if (review) {
+        const gpuMs = diagnosticTimer?.finalize().gpuMedianMs;
+        diagnosticTimer = null;
+        rows.push(...buildingReview.diagnostics(camera),
+          'GPU '+(gpuMs==null?'n/a':gpuMs.toFixed(2)+' ms')+' · frame '+(elapsed*1000).toFixed(1)+' ms');
         const { x, y, z } = camera.position;
         const nearest = markers.state();
         const anchor = nearest.anchors.find(({ id }) => id === nearest.nearestId);
@@ -462,6 +483,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   });
   lifecycle.onStop(() => {
     cancelAnimationFrame(animationFrame);
+    diagnosticTimer?.finalize();
     learning.stop();
     river.dispose();
   });
@@ -514,6 +536,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const info = document.createElement('output');
     info.style.gridColumn = '1 / -1';
     refreshLandmarks = () => {
+      buildingReview.refresh();
       const {placements,cache,pending} = models.state();
       const item = placements[target.value];
       detail.value = item.mode;
@@ -526,6 +549,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     target.setAttribute('aria-label','Landmark');
     detail.setAttribute('aria-label','Landmark detail');
     panel.append(inspect,target,detail,info);
+    buildingReview = addBuildingReview(panel,buildings,setPlayerPose);
     const timeLabel = document.createElement('label');
     timeLabel.htmlFor = 'qingming-time';
     timeLabel.textContent = 'Fixed time (seconds)';
@@ -559,6 +583,8 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     window.__skyReview = {
       state: readState, setPrototype, setTime, setEnvironmentMotion, measure, canStand: walkingSurface.canStand,
       setBridgeMode, setLandmarkMode: models.setMode,
+      setBuildingPolicy: buildings.setPolicy, setBuildingMode: buildings.setMode, setBuildingStrategy: buildings.setStrategy,
+      buildingReport: buildings.report,
       setPose: (pose) => setPlayerPose(pose, false), setGroundedPose: (pose) => setPlayerPose(pose, true),
       setReflectionAvailable: river.setReflectionAvailable,
       walk: navigation.walk, orient: navigation.orient, stepCamera,

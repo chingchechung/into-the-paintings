@@ -1,0 +1,412 @@
+{
+  "channel": "msedge",
+  "version": "159.0.4402.55",
+  "query": "?painting=qingming-riverside",
+  "positions": [
+    [
+      -0.15625234451582576,
+      2.86,
+      23.410258627992093
+    ],
+    [
+      -0.19152251649765445,
+      2.86,
+      -23.831328205802667
+    ],
+    [
+      146.04937220690482,
+      2.86,
+      -23.76448415822073
+    ]
+  ],
+  "walk": {
+    "frames": 1151,
+    "changes": 0,
+    "violations": 0,
+    "qualities": {
+      "review": 374,
+      "low": 777
+    },
+    "supports": [
+      "near-bank",
+      "near-approach",
+      "bridge-deck",
+      "far-approach",
+      "far-bank",
+      "gate-crossing",
+      "city-bank",
+      "near-bank"
+    ],
+    "landmarks": {
+      "timber": [
+        null,
+        2,
+        null
+      ],
+      "gate": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "wall": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "north": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "gateway": [
+        null
+      ],
+      "island": [
+        null
+      ],
+      "outlook": [
+        null
+      ],
+      "palace": [
+        null
+      ],
+      "wing": [
+        null
+      ],
+      "south": [
+        null
+      ],
+      "songzhu": [
+        null,
+        2,
+        null
+      ],
+      "rainbow": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    "water": [
+      "b",
+      "a"
+    ],
+    "minInCells": 17,
+    "maxInCells": 26,
+    "latest": {
+      "selected": "lod0",
+      "ready": 34,
+      "settled": true,
+      "errors": [],
+      "peak": 2,
+      "started": 34,
+      "active": 34,
+      "triangles": 103460,
+      "maps": 6,
+      "refs": 34,
+      "batches": 59,
+      "builds": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "pending": 0,
+      "busy": 0,
+      "proxies": 0
+    },
+    "initial": {
+      "selected": "lod0",
+      "ready": 34,
+      "settled": true,
+      "errors": [],
+      "peak": 2,
+      "started": 34,
+      "active": 34,
+      "triangles": 103460,
+      "maps": 6,
+      "refs": 34,
+      "batches": 59,
+      "builds": 8,
+      "quality": "review",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "pending": 0,
+      "busy": 0,
+      "proxies": 0
+    },
+    "previous": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "files": [
+    "assets/worlds/qingming-riverside/ordinary/bridgeward-shop-row-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-domed-pavilion-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-inn-proxy-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-residential-courtyard-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-123-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-128-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-153-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-155-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-174-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-182-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-189-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-198-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-206-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-215-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-220-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-242-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-247-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-255-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-262-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/city-shop-266-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/eastern-bank-shop-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/far-bank-outlying-shops-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/far-rural-cottage-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/grain-albedo.png",
+    "assets/worlds/qingming-riverside/ordinary/grain-normal.png",
+    "assets/worlds/qingming-riverside/ordinary/grain-roughness.png",
+    "assets/worlds/qingming-riverside/ordinary/mineral-albedo.png",
+    "assets/worlds/qingming-riverside/ordinary/mineral-normal.png",
+    "assets/worlds/qingming-riverside/ordinary/mineral-roughness.png",
+    "assets/worlds/qingming-riverside/ordinary/orchard-shed-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/quay-side-workshop-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/rural-river-shelter-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/stage-village-farmhouse-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/stage-village-outbuilding-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/west-inn-front-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/west-quay-store-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/west-river-dwelling-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/west-storage-wing-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/working-bank-shop-lod0.glb",
+    "assets/worlds/qingming-riverside/ordinary/working-bank-storehouse-lod0.glb"
+  ],
+  "low": {
+    "frames": 1,
+    "changes": 0,
+    "violations": 0,
+    "qualities": {
+      "low": 1
+    },
+    "supports": [
+      "near-bank"
+    ],
+    "landmarks": {
+      "timber": [
+        null
+      ],
+      "gate": [
+        2
+      ],
+      "wall": [
+        2
+      ],
+      "north": [
+        2
+      ],
+      "gateway": [
+        null
+      ],
+      "island": [
+        null
+      ],
+      "outlook": [
+        null
+      ],
+      "palace": [
+        null
+      ],
+      "wing": [
+        null
+      ],
+      "south": [
+        null
+      ],
+      "songzhu": [
+        null
+      ],
+      "rainbow": [
+        0
+      ]
+    },
+    "water": [
+      "a"
+    ],
+    "minInCells": 20,
+    "maxInCells": 20,
+    "latest": {
+      "selected": "lod0",
+      "ready": 34,
+      "settled": true,
+      "errors": [],
+      "peak": 2,
+      "started": 34,
+      "active": 34,
+      "triangles": 103460,
+      "maps": 6,
+      "refs": 34,
+      "batches": 59,
+      "builds": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "pending": 0,
+      "busy": 0,
+      "proxies": 0
+    },
+    "initial": {
+      "selected": "lod0",
+      "ready": 34,
+      "settled": true,
+      "errors": [],
+      "peak": 2,
+      "started": 34,
+      "active": 34,
+      "triangles": 103460,
+      "maps": 6,
+      "refs": 34,
+      "batches": 59,
+      "builds": 8,
+      "quality": "low",
+      "pose": {
+        "position": [
+          -22.6,
+          4.521078860522236,
+          23.4
+        ],
+        "yaw": -0.8032534085370009,
+        "pitch": -0.06841714989587996
+      },
+      "pending": 0,
+      "busy": 0,
+      "proxies": 0
+    },
+    "previous": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "fallback": {
+    "selected": "lod0",
+    "ready": 33,
+    "settled": false,
+    "errors": [
+      {
+        "id": "city-shop-189-lod0",
+        "error": "city-shop-189-lod0.glb HTTP 404"
+      }
+    ],
+    "peak": 2,
+    "started": 34,
+    "active": 33,
+    "triangles": 100120,
+    "maps": 6,
+    "refs": 33,
+    "batches": 59,
+    "builds": 8,
+    "quality": "review",
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "pending": 0,
+    "busy": 0,
+    "proxies": 1
+  },
+  "passed": true
+}

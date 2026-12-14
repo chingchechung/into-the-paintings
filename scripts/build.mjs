@@ -4,6 +4,7 @@ import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { buildingMaterialIds } from '../src/world/building-materials.js';
+import { buildings, maps, directory } from '../src/worlds/qingming-riverside/modular-building-registry.js';
 import { landmarks } from '../src/worlds/qingming-riverside/landmark-registry.js';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -22,6 +23,9 @@ const authoredFiles = [
   'assets/models/first-cross-house.glb',
   'assets/models/second-cross-house.glb',
   'assets/models/west-branch-house.glb',
+  ...buildings.flatMap(p=>p.files.map(f=>directory+f.file)),
+  ...maps.map(f=>directory+f.file),
+  'assets/worlds/qingming-riverside/building-far.bin',
   ...landmarks.flatMap(({ files }) => files),
   'assets/sky/night-panorama.webp',
   'assets/vegetation/foreground-cypress.glb',
@@ -82,6 +86,7 @@ const authoredFiles = [
   'src/world/walking.js',
   'src/worlds/qingming-riverside/architecture-prototype.js',
   'src/worlds/qingming-riverside/bridge-asset.js',
+  ...['assets','batches','far','far-index','policy','registry','resources','review'].map(name=>'src/worlds/qingming-riverside/modular-building-'+name+'.js'),
   'src/worlds/qingming-riverside/bridge-prototype.js',
   'src/worlds/qingming-riverside/greybox-parts.js',
   'src/worlds/qingming-riverside/handscroll-cells.js',

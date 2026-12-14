@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清明上河圖 · 建物切換複驗</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1550px;background:#f6f3ec;color:#233c36;padding:2vw;font:16px/1.6 system-ui,sans-serif}
+h1,h2{font-family:Georgia,"PMingLiU",serif;margin:.6em 0 .25em}h1{font-size:clamp(25px,3vw,42px)}
+small{letter-spacing:.18em;color:#9c4834;font-weight:bold}
+p{margin:.6em 0 1em} main,section{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+section{grid-template-columns:repeat(3,1fr)}
+figure{margin:0} figcaption,nav{display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+figcaption{justify-content:space-between;padding:.5em 0;font-variant-numeric:tabular-nums}
+nav{padding:.75em 0;border-block:1px solid #d5cebe}
+select,button{font:inherit;color:inherit;background:#fff;border:1px solid #bcb39e;padding:.4em .75em;border-radius:.3em}
+button{background:#245549;color:white;cursor:pointer}input{flex:auto;accent-color:#aa4e32}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#eee5d7}
+a{color:#8f371e}b{color:#8f371e}
+@media(max-width:820px){main,section{grid-template-columns:1fr}}
+</style>
+<small>走進名畫　/　PHASE 12C.2　/　PR #18</small>
+<h1>遠景建物如何接上近景</h1>
+<p>請先看跨河畫面右側的兩層店面。用滑桿來回比對屋頂、門窗與水面。下方為 Chrome 實際步行時連續擷取的畫面，逐格慢播，未補幀。點圖可看原尺寸。</p>
+<nav>
+<label>路線 <select id="route"></select></label>
+<label>比較 <select id="candidate"></select></label>
+<button id="play" type="button">慢播</button>
+<input id="step" type="range" min="0" max="7" value="0" aria-label="逐格比對">
+<output id="position"></output>
+</nav>
+<main></main>
+<p id="note"></p>
+<h2>七棟代表建物</h2>
+<p>相同相機、時間與照明，逐一對照建物輪廓。<select id="sample" aria-label="代表建物"></select></p>
+<section></section>
+<p><a href="comparison.json">量測摘要</a>　<a href="representatives.json">像素比較</a>　<a href="costs/lod.json">主畫面與倒影量測</a></p>
+<script src="frames.js"></script>
+<script>
+const el=id=>document.getElementById(id);
+const routes={across:'隔河望向對岸',bridgeward:'往虹橋店列',riverside:'河岸聚落','street-east':'商街向東','street-west':'商街向西',junction:'側街路口',working:'作業碼頭'};
+const candidates={final:'正式版 · 原門檻附近',seam:'正式版 · 實際切換帶',silhouette:'只加遠景與預載 · 44 m',prefetch:'只預載 · 44 m',extended80:'延長 LOD2 · 80 m'};
+const samples={'city-inn-proxy':'客棧','city-residential-courtyard':'院落','city-domed-pavilion':'圓頂建物','stage-village-farmhouse':'農舍','city-shop-153':'窄店面','city-shop-174':'寬店面','city-shop-189':'高店面'};
+function picture(group) {
+  const figure=document.createElement('figure');
+  const label=document.createElement('figcaption');
+  const name=document.createElement('strong'),detail=document.createElement('b');
+  label.append(name,detail);
+  const a=document.createElement('a'),img=new Image();
+  a.target='_blank';a.rel='noopener';a.append(img);figure.append(label,a);
+  document.querySelector(group).append(figure);
+  return (file,title,metric='')=>{
+    name.textContent=img.alt=title;detail.textContent=metric;img.src=a.href=file;
+  };
+}
+const panels=[picture('main'),picture('main')];
+const rows=['原始代理','新遠景 LOD3','原有 LOD2'].map((label,i)=>{
+  const show=picture('section');
+  return ()=>show('representatives/'+el('sample').value+'-'+['proxy','far','lod2'][i]+'.jpg',label);
+});
+function draw(){
+  const data=frames[el('route').value],mode=el('candidate').value;
+  const step=+el('step').value;
+  el('position').textContent=(step+1)+' / '+(+el('step').max+1);
+  [data.baseline,data[mode]].forEach((set,i)=>{
+    const [file,d,lod,ms]=set[step];
+    panels[i](file,i?candidates[mode]:'原版 · 372362a',d.toFixed(2)+' m　'+(lod===null?'代理':'LOD'+lod)+'　+'+ms.toFixed(1)+' ms');
+  });
+}
+function select(){
+  const set=frames[el('route').value][el('candidate').value];
+  el('step').max=set.length-1;
+  el('step').value=0;
+  el('note').textContent=el('candidate').value==='seam'?
+    '兩側為同一路線各自切換時的畫面，距離不同。請以圖上標示為準。':
+    '兩側都從距目標約 44.3 公尺開始。不同次步行的取樣位置略有差異。代理表示當時仍顯示程序建物。';
+  draw();
+}
+function changeRoute(){
+  const data=frames[el('route').value],menu=el('candidate'),old=menu.value;
+  menu.replaceChildren();
+  for(const [key,label] of Object.entries(candidates)) if(data[key]) menu.add(new Option(label,key));
+  if(data[old])menu.value=old;
+  select();
+}
+for(const [id,items] of [['route',routes],['sample',samples]])
+  for(const [key,label] of Object.entries(items)) el(id).add(new Option(label,key));
+el('route').onchange=changeRoute;
+el('candidate').onchange=select;
+el('step').oninput=draw;
+let timer;
+el('play').onclick=()=>{
+  if(timer){clearInterval(timer);timer=null;el('play').textContent='慢播';return;}
+  el('play').textContent='暫停';
+  timer=setInterval(()=>{el('step').value=(+el('step').value+1)%(+el('step').max+1);draw();},280);
+};
+el('sample').onchange=()=>rows.forEach(f=>f());
+changeRoute();el('sample').onchange();
+</script>
+</html>

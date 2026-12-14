@@ -1,0 +1,3290 @@
+{
+  "mode": "msedge",
+  "channel": "msedge",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 1,
+  "headless": true,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "os": "10.0.26300",
+  "startUTC": "2026-12-13T13:01:36.715Z",
+  "errors": [],
+  "routes": [
+    {
+      "direction": "practice",
+      "regions": [
+        "R1"
+      ],
+      "transitions": [
+        {
+          "id": "near-bank",
+          "frame": 0,
+          "distance": 0.0786600000000135
+        }
+      ],
+      "distance": 4.730999999999909,
+      "activeSeconds": 1.245,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 66,
+      "firstMs": 1141.9,
+      "lastMs": 2366.2,
+      "start": {
+        "position": [
+          -197,
+          2.86,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          -192.2690000000001,
+          2.86,
+          24
+        ],
+        "yaw": -1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fast": false,
+      "legs": [
+        {
+          "frames": 66,
+          "changes": 0,
+          "levels": {
+            "stage-village-farmhouse": [
+              1
+            ],
+            "stage-village-outbuilding": [
+              1
+            ],
+            "rural-river-shelter": [
+              2
+            ]
+          },
+          "peaks": {
+            "active": {
+              "value": 3,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "batches": {
+              "value": 4,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "triangles": {
+              "value": 1608,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "source": {
+              "value": 189744,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "merged": {
+              "value": 189744,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "instances": {
+              "value": 0,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "recent": {
+              "value": 160480,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            },
+            "keys": {
+              "value": 3,
+              "now": 1141.9,
+              "x": -196.92134,
+              "z": 24,
+              "visible": {
+                "stage-village-farmhouse": 1,
+                "stage-village-outbuilding": 1,
+                "rural-river-shelter": 2
+              }
+            }
+          },
+          "heldMs": [
+            1136.699999988079,
+            2373.2999999821186
+          ]
+        }
+      ],
+      "home": {
+        "quality": "review",
+        "water": "b",
+        "draws": 217,
+        "triangles": 308354,
+        "allocations": {
+          "geometries": 173,
+          "textures": 21
+        },
+        "landmarkJobs": 3,
+        "landmarkMaps": 6,
+        "buildingJobs": 3,
+        "hits": 0,
+        "keys": 3,
+        "source": 189744,
+        "merged": 0,
+        "recent": 189744,
+        "instanceBytes": 0,
+        "materials": 4,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "review",
+        "water": "b",
+        "draws": 239,
+        "triangles": 281510,
+        "allocations": {
+          "geometries": 173,
+          "textures": 21
+        },
+        "landmarkJobs": 3,
+        "landmarkMaps": 6,
+        "buildingJobs": 3,
+        "hits": 0,
+        "keys": 3,
+        "source": 189744,
+        "merged": 189744,
+        "recent": 160480,
+        "instanceBytes": 0,
+        "materials": 4,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 8
+      }
+    },
+    {
+      "direction": "rainbow",
+      "regions": [
+        "R2b"
+      ],
+      "transitions": [
+        {
+          "id": "near-bank",
+          "frame": 0,
+          "distance": 0.21374999999999744
+        },
+        {
+          "id": "near-approach",
+          "frame": 15,
+          "distance": 3.154949999999971
+        },
+        {
+          "id": "bridge-deck",
+          "frame": 57,
+          "distance": 11.02151999999997
+        },
+        {
+          "id": "far-approach",
+          "frame": 194,
+          "distance": 37.10414999999997
+        },
+        {
+          "id": "far-bank",
+          "frame": 236,
+          "distance": 45.12803999999997
+        }
+      ],
+      "distance": 47.921039999999955,
+      "activeSeconds": 8.407200000000005,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 252,
+      "firstMs": 3008,
+      "lastMs": 11377.7,
+      "start": {
+        "position": [
+          0,
+          2.86,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          9.803034943486375e-21,
+          2.86,
+          -23.92103999999995
+        ],
+        "yaw": 1.2415191164488907e-19,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 433,
+          "changes": 0,
+          "levels": {},
+          "peaks": {
+            "active": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "batches": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "triangles": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "source": {
+              "value": 189744,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "merged": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "instances": {
+              "value": 0,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "recent": {
+              "value": 189744,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            },
+            "keys": {
+              "value": 3,
+              "now": 3008,
+              "x": 5.93275428784068e-18,
+              "z": 23.786250000000003,
+              "visible": {}
+            }
+          },
+          "heldMs": [
+            3001.699999988079,
+            11381.59999999404
+          ]
+        }
+      ],
+      "home": {
+        "quality": "low",
+        "water": "a",
+        "draws": 132,
+        "triangles": 192272,
+        "allocations": {
+          "geometries": 174,
+          "textures": 20
+        },
+        "landmarkJobs": 3,
+        "landmarkMaps": 6,
+        "buildingJobs": 3,
+        "hits": 0,
+        "keys": 3,
+        "source": 189744,
+        "merged": 0,
+        "recent": 189744,
+        "instanceBytes": 0,
+        "materials": 4,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "low",
+        "water": "a",
+        "draws": 45,
+        "triangles": 122926,
+        "allocations": {
+          "geometries": 174,
+          "textures": 20
+        },
+        "landmarkJobs": 3,
+        "landmarkMaps": 6,
+        "buildingJobs": 3,
+        "hits": 0,
+        "keys": 3,
+        "source": 189744,
+        "merged": 0,
+        "recent": 189744,
+        "instanceBytes": 0,
+        "materials": 4,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 10
+      }
+    },
+    {
+      "direction": "timber",
+      "regions": [
+        "R4"
+      ],
+      "transitions": [
+        {
+          "id": "city-bank",
+          "frame": 0,
+          "distance": 0.10488000000000142
+        },
+        {
+          "id": "timber-far-ramp",
+          "frame": 27,
+          "distance": 3.0648900000000125
+        },
+        {
+          "id": "timber-deck",
+          "frame": 99,
+          "distance": 11.062560000000008
+        },
+        {
+          "id": "timber-near-ramp",
+          "frame": 335,
+          "distance": 37.08021000000001
+        },
+        {
+          "id": "near-bank",
+          "frame": 406,
+          "distance": 45.037409999999994
+        }
+      ],
+      "distance": 47.74604999999999,
+      "activeSeconds": 8.376500000000002,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 431,
+      "firstMs": 11917.4,
+      "lastMs": 20275.5,
+      "start": {
+        "position": [
+          320,
+          2.86,
+          -24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          320,
+          2.86,
+          23.746049999999943
+        ],
+        "yaw": 3.141592653589793,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 431,
+          "changes": 5,
+          "levels": {
+            "working-bank-storehouse": [
+              2
+            ],
+            "working-bank-shop": [
+              1,
+              0,
+              2
+            ],
+            "eastern-bank-shop": [
+              2
+            ]
+          },
+          "peaks": {
+            "active": {
+              "value": 3,
+              "now": 11917.4,
+              "x": 320,
+              "z": -23.89512,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 1,
+                "eastern-bank-shop": 2
+              }
+            },
+            "batches": {
+              "value": 6,
+              "now": 11917.4,
+              "x": 320,
+              "z": -23.89512,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 1,
+                "eastern-bank-shop": 2
+              }
+            },
+            "triangles": {
+              "value": 3210,
+              "now": 12131.2,
+              "x": 320,
+              "z": -22.67645999999999,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 0,
+                "eastern-bank-shop": 2
+              }
+            },
+            "source": {
+              "value": 735108,
+              "now": 19363.6,
+              "x": 320,
+              "z": 18.548219999999947,
+              "visible": {
+                "working-bank-shop": 2
+              }
+            },
+            "merged": {
+              "value": 389644,
+              "now": 12131.2,
+              "x": 320,
+              "z": -22.67645999999999,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 0,
+                "eastern-bank-shop": 2
+              }
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 11917.4,
+              "x": 320,
+              "z": -23.89512,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 1,
+                "eastern-bank-shop": 2
+              }
+            },
+            "instances": {
+              "value": 0,
+              "now": 11917.4,
+              "x": 320,
+              "z": -23.89512,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 1,
+                "eastern-bank-shop": 2
+              }
+            },
+            "recent": {
+              "value": 389644,
+              "now": 15875.2,
+              "x": 320,
+              "z": -1.3356600000000043,
+              "visible": {
+                "working-bank-storehouse": 2,
+                "working-bank-shop": 1,
+                "eastern-bank-shop": 2
+              }
+            },
+            "keys": {
+              "value": 8,
+              "now": 19342.8,
+              "x": 320,
+              "z": 18.429659999999952,
+              "visible": {
+                "working-bank-shop": 1
+              }
+            }
+          },
+          "heldMs": [
+            11910.40000000596,
+            20278.09999999404
+          ]
+        }
+      ],
+      "home": {
+        "quality": "review",
+        "water": "b",
+        "draws": 217,
+        "triangles": 311242,
+        "allocations": {
+          "geometries": 221,
+          "textures": 21
+        },
+        "landmarkJobs": 11,
+        "landmarkMaps": 6,
+        "buildingJobs": 8,
+        "hits": 1,
+        "keys": 8,
+        "source": 735108,
+        "merged": 0,
+        "recent": 0,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "review",
+        "water": "b",
+        "draws": 65,
+        "triangles": 32732,
+        "allocations": {
+          "geometries": 221,
+          "textures": 21
+        },
+        "landmarkJobs": 11,
+        "landmarkMaps": 6,
+        "buildingJobs": 8,
+        "hits": 1,
+        "keys": 8,
+        "source": 735108,
+        "merged": 0,
+        "recent": 0,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 10
+      }
+    },
+    {
+      "direction": "shops",
+      "regions": [
+        "R3"
+      ],
+      "transitions": [
+        {
+          "id": "city-bank",
+          "frame": 0,
+          "distance": 0.11171999999999116
+        }
+      ],
+      "distance": 63.66728999999981,
+      "activeSeconds": 11.169700000000002,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 335,
+      "firstMs": 20940,
+      "lastMs": 32090.1,
+      "start": {
+        "position": [
+          175,
+          2.86,
+          -24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          175.1567499999996,
+          2.86,
+          -24
+        ],
+        "yaw": 1.5707963267948966,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 580,
+          "changes": 35,
+          "levels": {
+            "city-shop-153": [
+              1,
+              2
+            ],
+            "city-shop-155": [
+              1,
+              2
+            ],
+            "city-shop-174": [
+              0,
+              1
+            ],
+            "city-shop-182": [
+              0,
+              1
+            ],
+            "city-shop-189": [
+              0
+            ],
+            "city-shop-198": [
+              1,
+              0
+            ],
+            "city-inn-proxy": [
+              0,
+              1,
+              2
+            ],
+            "city-domed-pavilion": [
+              1
+            ],
+            "city-shop-206": [
+              1,
+              0
+            ],
+            "city-shop-215": [
+              2,
+              1,
+              0
+            ],
+            "city-shop-220": [
+              2,
+              1,
+              0
+            ],
+            "city-shop-242": [
+              2
+            ],
+            "city-shop-247": [
+              2
+            ],
+            "city-residential-courtyard": [
+              2
+            ]
+          },
+          "peaks": {
+            "active": {
+              "value": 12,
+              "now": 25176.8,
+              "x": 199.26147999999998,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 2,
+                "city-shop-155": 2,
+                "city-shop-174": 1,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 1,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 0,
+                "city-shop-215": 1,
+                "city-shop-220": 1,
+                "city-shop-242": 2
+              }
+            },
+            "batches": {
+              "value": 22,
+              "now": 26209.5,
+              "x": 205.14786999999973,
+              "z": -24,
+              "visible": {
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 2,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 0,
+                "city-shop-215": 0,
+                "city-shop-220": 0,
+                "city-shop-242": 2,
+                "city-shop-247": 2,
+                "city-residential-courtyard": 2
+              }
+            },
+            "triangles": {
+              "value": 23762,
+              "now": 23488.8,
+              "x": 189.63987999999992,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 1,
+                "city-shop-155": 1,
+                "city-shop-174": 0,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 1,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 0,
+                "city-shop-215": 1,
+                "city-shop-220": 1
+              }
+            },
+            "source": {
+              "value": 6025216,
+              "now": 26209.5,
+              "x": 205.14786999999973,
+              "z": -24,
+              "visible": {
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 2,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 0,
+                "city-shop-215": 0,
+                "city-shop-220": 0,
+                "city-shop-242": 2,
+                "city-shop-247": 2,
+                "city-residential-courtyard": 2
+              }
+            },
+            "merged": {
+              "value": 2457136,
+              "now": 22275.8,
+              "x": 182.72578000000001,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 1,
+                "city-shop-155": 1,
+                "city-shop-174": 0,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 1,
+                "city-shop-215": 1,
+                "city-shop-220": 2
+              }
+            },
+            "instanceBytes": {
+              "value": 3040,
+              "now": 22275.8,
+              "x": 182.72578000000001,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 1,
+                "city-shop-155": 1,
+                "city-shop-174": 0,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 1,
+                "city-shop-215": 1,
+                "city-shop-220": 2
+              }
+            },
+            "instances": {
+              "value": 40,
+              "now": 22275.8,
+              "x": 182.72578000000001,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 1,
+                "city-shop-155": 1,
+                "city-shop-174": 0,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 1,
+                "city-shop-215": 1,
+                "city-shop-220": 2
+              }
+            },
+            "recent": {
+              "value": 1529064,
+              "now": 20940,
+              "x": 175.11172,
+              "z": -24,
+              "visible": {
+                "city-shop-153": 1,
+                "city-shop-155": 1,
+                "city-shop-174": 0,
+                "city-shop-182": 0,
+                "city-shop-189": 0,
+                "city-shop-198": 1,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 1,
+                "city-shop-215": 2
+              }
+            },
+            "keys": {
+              "value": 34,
+              "now": 26189.3,
+              "x": 205.03272999999973,
+              "z": -24,
+              "visible": {
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 0,
+                "city-shop-198": 0,
+                "city-inn-proxy": 2,
+                "city-domed-pavilion": 1,
+                "city-shop-206": 0,
+                "city-shop-215": 0,
+                "city-shop-220": 0,
+                "city-shop-242": 2,
+                "city-shop-247": 2
+              }
+            }
+          },
+          "heldMs": [
+            20937.19999998808,
+            32100.19999998808
+          ]
+        }
+      ],
+      "home": {
+        "quality": "low",
+        "water": "a",
+        "draws": 132,
+        "triangles": 189500,
+        "allocations": {
+          "geometries": 275,
+          "textures": 20
+        },
+        "landmarkJobs": 14,
+        "landmarkMaps": 6,
+        "buildingJobs": 34,
+        "hits": 15,
+        "keys": 34,
+        "source": 6025216,
+        "merged": 0,
+        "recent": 267808,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "low",
+        "water": "a",
+        "draws": 151,
+        "triangles": 182525,
+        "allocations": {
+          "geometries": 280,
+          "textures": 20
+        },
+        "landmarkJobs": 14,
+        "landmarkMaps": 6,
+        "buildingJobs": 34,
+        "hits": 15,
+        "keys": 34,
+        "source": 6025216,
+        "merged": 2171864,
+        "recent": 355208,
+        "instanceBytes": 2432,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9
+      }
+    },
+    {
+      "direction": "alley",
+      "regions": [
+        "R3"
+      ],
+      "transitions": [
+        {
+          "id": "city-bank",
+          "frame": 0,
+          "distance": 0.10089000000000681
+        },
+        {
+          "id": "city-inland",
+          "frame": 93,
+          "distance": 10.069619999999965
+        }
+      ],
+      "distance": 32.598299999999895,
+      "activeSeconds": 5.719000000000007,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 302,
+      "firstMs": 32587.5,
+      "lastMs": 38288.8,
+      "start": {
+        "position": [
+          142,
+          2.86,
+          -24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          158.7922348690356,
+          2.86,
+          -39.99761632287392
+        ],
+        "yaw": -1.5593238889668755,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 302,
+          "changes": 9,
+          "levels": {
+            "city-shop-123": [
+              1
+            ],
+            "city-shop-128": [
+              0,
+              1
+            ],
+            "city-shop-153": [
+              0
+            ],
+            "city-shop-155": [
+              0,
+              1
+            ],
+            "city-shop-174": [
+              1,
+              2
+            ],
+            "city-shop-182": [
+              2,
+              1
+            ],
+            "city-inn-proxy": [
+              1,
+              0
+            ],
+            "city-domed-pavilion": [
+              2
+            ],
+            "city-shop-189": [
+              2
+            ],
+            "city-shop-198": [
+              2
+            ]
+          },
+          "peaks": {
+            "active": {
+              "value": 10,
+              "now": 37567.9,
+              "x": 154.68337528140148,
+              "z": -39.950475618522525,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "batches": {
+              "value": 17,
+              "now": 36674.5,
+              "x": 149.59133039918152,
+              "z": -39.89205488712087,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "triangles": {
+              "value": 14578,
+              "now": 37567.9,
+              "x": 154.68337528140148,
+              "z": -39.950475618522525,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "source": {
+              "value": 7560596,
+              "now": 37567.9,
+              "x": 154.68337528140148,
+              "z": -39.950475618522525,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "merged": {
+              "value": 1385620,
+              "now": 37567.9,
+              "x": 154.68337528140148,
+              "z": -39.950475618522525,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 32587.5,
+              "x": 142,
+              "z": -24.100890000000007,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 0,
+                "city-shop-153": 0,
+                "city-shop-155": 0,
+                "city-shop-174": 1,
+                "city-shop-182": 2,
+                "city-inn-proxy": 1
+              }
+            },
+            "instances": {
+              "value": 0,
+              "now": 32587.5,
+              "x": 142,
+              "z": -24.100890000000007,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 0,
+                "city-shop-153": 0,
+                "city-shop-155": 0,
+                "city-shop-174": 1,
+                "city-shop-182": 2,
+                "city-inn-proxy": 1
+              }
+            },
+            "recent": {
+              "value": 1340604,
+              "now": 37567.9,
+              "x": 154.68337528140148,
+              "z": -39.950475618522525,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            },
+            "keys": {
+              "value": 45,
+              "now": 38288.8,
+              "x": 158.7922348690356,
+              "z": -39.99761632287392,
+              "visible": {
+                "city-shop-123": 1,
+                "city-shop-128": 1,
+                "city-shop-153": 0,
+                "city-shop-155": 1,
+                "city-shop-174": 1,
+                "city-shop-182": 1,
+                "city-shop-189": 2,
+                "city-shop-198": 2,
+                "city-inn-proxy": 0,
+                "city-domed-pavilion": 2
+              }
+            }
+          },
+          "heldMs": [
+            32569.40000000596,
+            38294.5
+          ]
+        }
+      ],
+      "home": {
+        "quality": "review",
+        "water": "b",
+        "draws": 217,
+        "triangles": 307950,
+        "allocations": {
+          "geometries": 290,
+          "textures": 21
+        },
+        "landmarkJobs": 17,
+        "landmarkMaps": 6,
+        "buildingJobs": 45,
+        "hits": 21,
+        "keys": 45,
+        "source": 7615572,
+        "merged": 0,
+        "recent": 1312380,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "review",
+        "water": "b",
+        "draws": 142,
+        "triangles": 69970,
+        "allocations": {
+          "geometries": 295,
+          "textures": 21
+        },
+        "landmarkJobs": 17,
+        "landmarkMaps": 6,
+        "buildingJobs": 45,
+        "hits": 21,
+        "keys": 45,
+        "source": 7615572,
+        "merged": 1312380,
+        "recent": 1385620,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9
+      }
+    },
+    {
+      "direction": "landing",
+      "regions": [
+        "R2a"
+      ],
+      "transitions": [
+        {
+          "id": "near-bank",
+          "frame": 0,
+          "distance": 0.20918999999997823
+        },
+        {
+          "id": "near-west-quay",
+          "frame": 15,
+          "distance": 3.122459999999972
+        },
+        {
+          "id": "west-dock",
+          "frame": 56,
+          "distance": 11.187959999999945
+        },
+        {
+          "id": "near-west-quay",
+          "frame": 93,
+          "distance": 18.15221999999995
+        },
+        {
+          "id": "near-bank",
+          "frame": 134,
+          "distance": 26.166419999999928
+        }
+      ],
+      "distance": 28.852829999999955,
+      "activeSeconds": 5.061900000000001,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 149,
+      "firstMs": 38882,
+      "lastMs": 44687.4,
+      "start": {
+        "position": [
+          -113,
+          2.86,
+          24
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          -113,
+          2.86,
+          23.79537000000003
+        ],
+        "yaw": 3.141592653589793,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 254,
+          "changes": 6,
+          "levels": {
+            "west-quay-store": [
+              0,
+              1
+            ],
+            "west-storage-wing": [
+              1
+            ],
+            "quay-side-workshop": [
+              0
+            ],
+            "west-river-dwelling": [
+              1
+            ],
+            "bridgeward-shop-row": [
+              2
+            ],
+            "west-inn-front": [
+              0,
+              1
+            ],
+            "far-bank-outlying-shops": [
+              2
+            ]
+          },
+          "peaks": {
+            "active": {
+              "value": 7,
+              "now": 41104.5,
+              "x": -113,
+              "z": 13.254930000000037,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "far-bank-outlying-shops": 2,
+                "west-inn-front": 1
+              }
+            },
+            "batches": {
+              "value": 17,
+              "now": 38864.3,
+              "x": -113,
+              "z": 24,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "west-inn-front": 0
+              }
+            },
+            "triangles": {
+              "value": 11950,
+              "now": 38864.3,
+              "x": -113,
+              "z": 24,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "west-inn-front": 0
+              }
+            },
+            "source": {
+              "value": 9513992,
+              "now": 41220.9,
+              "x": -113,
+              "z": 12.698040000000054,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "far-bank-outlying-shops": 2,
+                "west-inn-front": 1
+              }
+            },
+            "merged": {
+              "value": 1261248,
+              "now": 38864.3,
+              "x": -113,
+              "z": 24,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "west-inn-front": 0
+              }
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 38864.3,
+              "x": -113,
+              "z": 24,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "west-inn-front": 0
+              }
+            },
+            "instances": {
+              "value": 0,
+              "now": 38864.3,
+              "x": -113,
+              "z": 24,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "west-inn-front": 0
+              }
+            },
+            "recent": {
+              "value": 824688,
+              "now": 41239.3,
+              "x": -113,
+              "z": 12.486570000000018,
+              "visible": {
+                "west-quay-store": 1,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "far-bank-outlying-shops": 2,
+                "west-inn-front": 1
+              }
+            },
+            "keys": {
+              "value": 54,
+              "now": 41202.2,
+              "x": -113,
+              "z": 12.698040000000054,
+              "visible": {
+                "west-quay-store": 0,
+                "west-storage-wing": 1,
+                "quay-side-workshop": 0,
+                "west-river-dwelling": 1,
+                "bridgeward-shop-row": 2,
+                "far-bank-outlying-shops": 2,
+                "west-inn-front": 1
+              }
+            }
+          },
+          "heldMs": [
+            38860.29999998212,
+            44697.90000000596
+          ]
+        }
+      ],
+      "home": {
+        "quality": "low",
+        "water": "a",
+        "draws": 132,
+        "triangles": 187940,
+        "allocations": {
+          "geometries": 302,
+          "textures": 20
+        },
+        "landmarkJobs": 17,
+        "landmarkMaps": 6,
+        "buildingJobs": 54,
+        "hits": 23,
+        "keys": 54,
+        "source": 9513992,
+        "merged": 0,
+        "recent": 436560,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "low",
+        "water": "a",
+        "draws": 46,
+        "triangles": 63302,
+        "allocations": {
+          "geometries": 308,
+          "textures": 20
+        },
+        "landmarkJobs": 17,
+        "landmarkMaps": 6,
+        "buildingJobs": 54,
+        "hits": 23,
+        "keys": 54,
+        "source": 9513992,
+        "merged": 1261248,
+        "recent": 140616,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 8
+      }
+    },
+    {
+      "direction": "palace",
+      "regions": [
+        "R5"
+      ],
+      "transitions": [
+        {
+          "id": "pool-east",
+          "frame": 0,
+          "distance": 0.10944000000006326
+        }
+      ],
+      "distance": 40.034520000000235,
+      "activeSeconds": 7.0236000000000045,
+      "gradeResidual": 0,
+      "rejected": 0,
+      "frames": 363,
+      "firstMs": 45209.9,
+      "lastMs": 52214.3,
+      "start": {
+        "position": [
+          481,
+          2.86,
+          67
+        ],
+        "yaw": 0,
+        "pitch": 0
+      },
+      "end": {
+        "position": [
+          480.9957743184665,
+          2.86,
+          56.22715387220095
+        ],
+        "yaw": -0.018600581822505104,
+        "pitch": -0.03
+      },
+      "fast": true,
+      "legs": [
+        {
+          "frames": 363,
+          "changes": 0,
+          "levels": {},
+          "peaks": {
+            "active": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "batches": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "triangles": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "source": {
+              "value": 9513992,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "merged": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "instanceBytes": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "instances": {
+              "value": 0,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "recent": {
+              "value": 436560,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            },
+            "keys": {
+              "value": 54,
+              "now": 45209.9,
+              "x": 480.89055999999994,
+              "z": 67,
+              "visible": {}
+            }
+          },
+          "heldMs": [
+            45207.19999998808,
+            52220.29999998212
+          ]
+        }
+      ],
+      "home": {
+        "quality": "review",
+        "water": "b",
+        "draws": 217,
+        "triangles": 310722,
+        "allocations": {
+          "geometries": 358,
+          "textures": 21
+        },
+        "landmarkJobs": 23,
+        "landmarkMaps": 6,
+        "buildingJobs": 54,
+        "hits": 23,
+        "keys": 54,
+        "source": 9513992,
+        "merged": 0,
+        "recent": 436560,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 9,
+        "passed": [
+          "Q02"
+        ]
+      },
+      "reached": {
+        "quality": "review",
+        "water": "b",
+        "draws": 127,
+        "triangles": 64314,
+        "allocations": {
+          "geometries": 358,
+          "textures": 21
+        },
+        "landmarkJobs": 23,
+        "landmarkMaps": 6,
+        "buildingJobs": 54,
+        "hits": 23,
+        "keys": 54,
+        "source": 9513992,
+        "merged": 0,
+        "recent": 436560,
+        "instanceBytes": 0,
+        "materials": 6,
+        "images": 6,
+        "textures": 6,
+        "visibleCells": 6
+      }
+    }
+  ],
+  "switches": [
+    {
+      "painting": "starry-night",
+      "requests": 80
+    },
+    {
+      "painting": "qingming-riverside",
+      "requests": 53
+    },
+    {
+      "painting": "starry-night",
+      "requests": 80
+    },
+    {
+      "painting": "qingming-riverside",
+      "requests": 53
+    }
+  ],
+  "runtimeSha256": "0cffee3d9bdaa33a8a213e91e66c984b0d2be38da5fed2e984dcbaf9c9b0f90e",
+  "browser": "159.0.4402.55",
+  "devices": [
+    {
+      "vendorId": 32902,
+      "deviceId": 18048,
+      "subSysId": 2257850435,
+      "revision": 12,
+      "vendorString": "",
+      "deviceString": "Intel(R) UHD Graphics 770",
+      "driverVendor": "Intel",
+      "driverVersion": "30.0.101.1002"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "Microsoft",
+      "driverVersion": "10.0.26100.10248"
+    }
+  ],
+  "initial": {
+    "quality": "review",
+    "water": "b",
+    "draws": 217,
+    "triangles": 309798,
+    "allocations": {
+      "geometries": 126,
+      "textures": 14
+    },
+    "landmarkJobs": 3,
+    "landmarkMaps": 6,
+    "buildingJobs": 0,
+    "hits": 0,
+    "keys": 0,
+    "source": 0,
+    "merged": 0,
+    "recent": 0,
+    "instanceBytes": 0,
+    "materials": 0,
+    "images": 0,
+    "textures": 0,
+    "visibleCells": 9,
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "res": [
+      1920,
+      1080
+    ]
+  },
+  "measured": {
+    "durationMs": 45005,
+    "samples": 1726,
+    "timing": {
+      "callbackIntervals": {
+        "p50Ms": 19.100000000000364,
+        "p95Ms": 21.200000000000728,
+        "p99Ms": 22.399999999997817,
+        "maxMs": 488.09999999999854,
+        "samples": 2293
+      },
+      "submittedIntervals": {
+        "p50Ms": 19.80000000000291,
+        "p95Ms": 40,
+        "p99Ms": 41.5,
+        "maxMs": 506.09999999999854,
+        "samples": 1726
+      },
+      "movementDeltas": {
+        "p50Ms": 19.80000000000291,
+        "p95Ms": 40,
+        "p99Ms": 41.5,
+        "maxMs": 100,
+        "samples": 1727
+      },
+      "intentionalSkips": 567,
+      "hiddenCallbacks": 0,
+      "visibility": [],
+      "overMs": {
+        "33": 570,
+        "50": 2,
+        "100": 2,
+        "250": 2
+      },
+      "cpuSubmit": {
+        "p50Ms": 1.5,
+        "p95Ms": 2.699999988079071,
+        "p99Ms": 3.5,
+        "maxMs": 36.099999994039536,
+        "samples": 1727
+      },
+      "actorUpdate": {
+        "p50Ms": 0.19999998807907104,
+        "p95Ms": 0.5999999940395355,
+        "p99Ms": 0.9000000059604645,
+        "maxMs": 1.5,
+        "samples": 1727
+      },
+      "movementUpdate": {
+        "p50Ms": 0,
+        "p95Ms": 0.10000002384185791,
+        "p99Ms": 0.20000001788139343,
+        "maxMs": 0.4000000059604645,
+        "samples": 1572
+      },
+      "supportResolution": {
+        "p50Ms": 0,
+        "p95Ms": 0.09999999403953552,
+        "p99Ms": 0.19999998807907104,
+        "maxMs": 0.4000000059604645,
+        "samples": 1572
+      },
+      "mainDrawsMedian": 71,
+      "mainTrianglesMedian": 46206,
+      "reflectionDrawsMedian": 26,
+      "reflectionTrianglesMedian": 16276,
+      "longTasks": [],
+      "jsHeapStartBytes": 46187062,
+      "jsHeapEndBytes": 59701761
+    },
+    "callbackOverMs": {
+      "50": 2,
+      "100": 2,
+      "250": 2
+    },
+    "cpuSubmitMedianMs": 1.5,
+    "gpuMedianMs": 9.105312,
+    "gpuP95Ms": 13.99901,
+    "gpuP99Ms": 16.438176,
+    "gpuDisjoint": false,
+    "gpuSamples": 1726
+  },
+  "elapsedSeconds": 51.6692398,
+  "final": {
+    "quality": "review",
+    "water": "b",
+    "draws": 217,
+    "triangles": 310722,
+    "allocations": {
+      "geometries": 358,
+      "textures": 21
+    },
+    "landmarkJobs": 23,
+    "landmarkMaps": 6,
+    "buildingJobs": 54,
+    "hits": 23,
+    "keys": 54,
+    "source": 9513992,
+    "merged": 0,
+    "recent": 436560,
+    "instanceBytes": 0,
+    "materials": 6,
+    "images": 6,
+    "textures": 6,
+    "visibleCells": 9,
+    "passed": [
+      "Q02"
+    ],
+    "landmarks": {
+      "placements": {
+        "timber": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 343.3981945205886,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1254636,
+              "decodeMs": 11.199999988079071,
+              "loadMs": 29.299999982118607,
+              "readyAtMs": 11690.199999988079,
+              "transfer": 1254936
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 456276,
+              "decodeMs": 16.899999976158142,
+              "loadMs": 20.30000001192093,
+              "readyAtMs": 20626,
+              "transfer": 456576
+            }
+          ]
+        },
+        "gate": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 141.75937358778077,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 544656,
+              "decodeMs": 100.7999999821186,
+              "loadMs": 294.90000000596046,
+              "readyAtMs": 585.0999999940395,
+              "transfer": 544956
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 1130876,
+              "decodeMs": 12.800000011920929,
+              "loadMs": 32.69999998807907,
+              "readyAtMs": 20606.59999999404,
+              "transfer": 1131176
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 2419572,
+              "decodeMs": 15.199999988079071,
+              "loadMs": 43.60000002384186,
+              "readyAtMs": 32394.90000000596,
+              "transfer": 2419872
+            }
+          ]
+        },
+        "wall": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 138.97458625590505,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 137948,
+              "decodeMs": 26.80000001192093,
+              "loadMs": 214.60000002384186,
+              "readyAtMs": 503.90000000596046,
+              "transfer": 138248
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 185492,
+              "decodeMs": 25.900000005960464,
+              "loadMs": 41.29999998211861,
+              "readyAtMs": 32392.79999998212,
+              "transfer": 185792
+            }
+          ]
+        },
+        "north": {
+          "mode": "auto",
+          "status": "ready",
+          "activeLod": 2,
+          "desiredLod": 2,
+          "distanceM": 148.36588430296231,
+          "relevant": true,
+          "proxyVisible": false,
+          "visibleModels": 1,
+          "reflective": true,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 160612,
+              "decodeMs": 8,
+              "loadMs": 94.5,
+              "readyAtMs": 598.5,
+              "transfer": 160912
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 230148,
+              "decodeMs": 3.2999999821186066,
+              "loadMs": 6.5,
+              "readyAtMs": 32399.29999998212,
+              "transfer": 230448
+            }
+          ]
+        },
+        "gateway": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 408.6004405283969,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 367052,
+              "decodeMs": 12.400000005960464,
+              "loadMs": 17.400000005960464,
+              "readyAtMs": 11706.90000000596,
+              "transfer": 367352
+            }
+          ]
+        },
+        "island": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 462.2080159408749,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 273400,
+              "decodeMs": 11,
+              "loadMs": 18.5,
+              "readyAtMs": 11708.699999988079,
+              "transfer": 273700
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 374292,
+              "decodeMs": 5.9000000059604645,
+              "loadMs": 13.400000005960464,
+              "readyAtMs": 46493.90000000596,
+              "transfer": 374592
+            }
+          ]
+        },
+        "outlook": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 502.6016812546492,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 291496,
+              "decodeMs": 15,
+              "loadMs": 19.69999998807907,
+              "readyAtMs": 11726.59999999404,
+              "transfer": 291796
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 459556,
+              "decodeMs": 10.199999988079071,
+              "loadMs": 20.100000023841858,
+              "readyAtMs": 45036.90000000596,
+              "transfer": 459856
+            }
+          ]
+        },
+        "palace": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 499.256767605608,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 322700,
+              "decodeMs": 8.600000023841858,
+              "loadMs": 17.400000005960464,
+              "readyAtMs": 11746.59999999404,
+              "transfer": 323000
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1693932,
+              "decodeMs": 7.5999999940395355,
+              "loadMs": 25.69999998807907,
+              "readyAtMs": 45016.69999998808,
+              "transfer": 1694232
+            }
+          ]
+        },
+        "wing": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 490.7296302445982,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 311316,
+              "decodeMs": 14.599999994039536,
+              "loadMs": 18.80000001192093,
+              "readyAtMs": 11745.5,
+              "transfer": 311616
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 1101464,
+              "decodeMs": 13,
+              "loadMs": 24.599999994039536,
+              "readyAtMs": 45015.19999998808,
+              "transfer": 1101764
+            }
+          ]
+        },
+        "south": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 497.9147015302923,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 298104,
+              "decodeMs": 8.599999994039536,
+              "loadMs": 20.5,
+              "readyAtMs": 11729.199999988079,
+              "transfer": 298404
+            },
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 358076,
+              "decodeMs": 16.099999994039536,
+              "loadMs": 20.100000023841858,
+              "readyAtMs": 45035.40000000596,
+              "transfer": 358376
+            },
+            {
+              "status": "ready",
+              "level": 0,
+              "bytes": 900856,
+              "decodeMs": 5.5999999940395355,
+              "loadMs": 15.099999994039536,
+              "readyAtMs": 51538.69999998808,
+              "transfer": 901156
+            }
+          ]
+        },
+        "songzhu": {
+          "mode": "auto",
+          "status": "proxy",
+          "activeLod": null,
+          "desiredLod": null,
+          "distanceM": 316.41826748783006,
+          "relevant": false,
+          "proxyVisible": true,
+          "visibleModels": 0,
+          "reflective": false,
+          "assets": [
+            {
+              "status": "ready",
+              "level": 1,
+              "bytes": 440312,
+              "decodeMs": 12.399999976158142,
+              "loadMs": 28.30000001192093,
+              "readyAtMs": 11689.40000000596,
+              "transfer": 440612
+            },
+            {
+              "status": "ready",
+              "level": 2,
+              "bytes": 334348,
+              "decodeMs": 15.199999988079071,
+              "loadMs": 31.5,
+              "readyAtMs": 20605.69999998808,
+              "transfer": 334648
+            }
+          ]
+        }
+      },
+      "pending": 0,
+      "busy": 0,
+      "peak": 2,
+      "started": 23,
+      "cache": {
+        "uniqueTextures": 6,
+        "uniqueImages": 6,
+        "duplicates": 120,
+        "mipBytes": 2097152,
+        "refs": [
+          23,
+          23,
+          23,
+          19,
+          19,
+          19
+        ]
+      }
+    }
+  },
+  "transfers": [
+    {
+      "path": "/review/course/into-the-paintings/src/style.css",
+      "body": 6230,
+      "transfer": 6530,
+      "duration": 4.800000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/learning.css",
+      "body": 3495,
+      "transfer": 3795,
+      "duration": 5.700000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/main.js",
+      "body": 3287,
+      "transfer": 3587,
+      "duration": 5.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/document-lifecycle.js",
+      "body": 706,
+      "transfer": 1006,
+      "duration": 2.600000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/painting-registry.js",
+      "body": 1428,
+      "transfer": 1728,
+      "duration": 2.600000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/visual-prototype.js",
+      "body": 29154,
+      "transfer": 29454,
+      "duration": 1.699999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/camera-view.js",
+      "body": 1429,
+      "transfer": 1729,
+      "duration": 9.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/vendor/three/three.module.js",
+      "body": 658900,
+      "transfer": 659200,
+      "duration": 12.299999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/learning.js",
+      "body": 13496,
+      "transfer": 13796,
+      "duration": 9.400000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/marker-display.js",
+      "body": 9974,
+      "transfer": 10274,
+      "duration": 9.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/measure.js",
+      "body": 2374,
+      "transfer": 2674,
+      "duration": 9.199999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/navigation.js",
+      "body": 3636,
+      "transfer": 3936,
+      "duration": 9.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/player-config.js",
+      "body": 182,
+      "transfer": 482,
+      "duration": 11.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/render-viewport.js",
+      "body": 1264,
+      "transfer": 1564,
+      "duration": 11.900000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/world-controls.js",
+      "body": 2260,
+      "transfer": 2560,
+      "duration": 12.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/modular-building-assets.js",
+      "body": 6675,
+      "transfer": 6975,
+      "duration": 13
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/landmark-assets.js",
+      "body": 8251,
+      "transfer": 8551,
+      "duration": 12.900000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/architecture-prototype.js",
+      "body": 22668,
+      "transfer": 22968,
+      "duration": 12.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/modular-building-review.js",
+      "body": 1777,
+      "transfer": 2077,
+      "duration": 13.900000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/landmark-registry.js",
+      "body": 2598,
+      "transfer": 2898,
+      "duration": 14.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/bridge-asset.js",
+      "body": 7694,
+      "transfer": 7994,
+      "duration": 14.399999976158142
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/greybox-parts.js",
+      "body": 3815,
+      "transfer": 4115,
+      "duration": 14.799999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/bridge-prototype.js",
+      "body": 10657,
+      "transfer": 10957,
+      "duration": 14.799999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-cells.js",
+      "body": 1796,
+      "transfer": 2096,
+      "duration": 15.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-city.js",
+      "body": 16759,
+      "transfer": 17059,
+      "duration": 17.400000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-east.js",
+      "body": 22076,
+      "transfer": 22376,
+      "duration": 18
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-layout.js",
+      "body": 8664,
+      "transfer": 8964,
+      "duration": 18.400000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-west.js",
+      "body": 14538,
+      "transfer": 14838,
+      "duration": 19.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/handscroll-terrain.js",
+      "body": 9436,
+      "transfer": 9736,
+      "duration": 18.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/landscape-prototype.js",
+      "body": 7354,
+      "transfer": 7654,
+      "duration": 19.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/walking-markers.js",
+      "body": 906,
+      "transfer": 1206,
+      "duration": 19.80000001192093
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/population-prototype.js",
+      "body": 17913,
+      "transfer": 18213,
+      "duration": 19.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/river-prototype.js",
+      "body": 26486,
+      "transfer": 26786,
+      "duration": 19.700000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/demo.js",
+      "body": 2512,
+      "transfer": 2812,
+      "duration": 2.100000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/loader.js",
+      "body": 3437,
+      "transfer": 3737,
+      "duration": 2.2000000178813934
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/session.js",
+      "body": 1487,
+      "transfer": 1787,
+      "duration": 2.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/world/walking.js",
+      "body": 3005,
+      "transfer": 3305,
+      "duration": 2.2999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/modular-building-resources.js",
+      "body": 6429,
+      "transfer": 6729,
+      "duration": 3.2999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/modular-building-batches.js",
+      "body": 6963,
+      "transfer": 7263,
+      "duration": 3.899999976158142
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/modular-building-registry.js",
+      "body": 29372,
+      "transfer": 29672,
+      "duration": 2.699999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/landmark-textures.js",
+      "body": 3870,
+      "transfer": 4170,
+      "duration": 4.699999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/vendor/three/addons/loaders/GLTFLoader.js",
+      "body": 119861,
+      "transfer": 120161,
+      "duration": 4
+    },
+    {
+      "path": "/review/course/into-the-paintings/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "body": 39153,
+      "transfer": 39453,
+      "duration": 6.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/vendor/three/three.core.js",
+      "body": 1474799,
+      "transfer": 1475099,
+      "duration": 8.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/worlds/qingming-riverside/walking-surfaces.js",
+      "body": 14253,
+      "transfer": 14553,
+      "duration": 5.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/src/education/contract.js",
+      "body": 8228,
+      "transfer": 8528,
+      "duration": 1.5999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/vendor/three/addons/utils/SkeletonUtils.js",
+      "body": 11535,
+      "transfer": 11835,
+      "duration": 1.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/wall-lod2.glb",
+      "body": 137948,
+      "transfer": 138248,
+      "duration": 2.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/gate-lod2.glb",
+      "body": 544656,
+      "transfer": 544956,
+      "duration": 3
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge.glb",
+      "body": 2594612,
+      "transfer": 2594912,
+      "duration": 179.7999999821186
+    },
+    {
+      "path": "/review/course/into-the-paintings/assignments/manifest.json",
+      "body": 44,
+      "transfer": 344,
+      "duration": 1.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/north-lod2.glb",
+      "body": 160612,
+      "transfer": 160912,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/stage-village-farmhouse-lod1.glb",
+      "body": 95488,
+      "transfer": 95788,
+      "duration": 3.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/stage-village-outbuilding-lod1.glb",
+      "body": 78496,
+      "transfer": 78796,
+      "duration": 3.7000000178813934
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/hero-assets/rainbow-bridge-lod2.glb",
+      "body": 664464,
+      "transfer": 664764,
+      "duration": 6.699999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/grain-albedo.png",
+      "body": 19640,
+      "transfer": 19940,
+      "duration": 2.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/grain-normal.png",
+      "body": 57383,
+      "transfer": 57683,
+      "duration": 2.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/grain-roughness.png",
+      "body": 23005,
+      "transfer": 23305,
+      "duration": 3
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/mineral-albedo.png",
+      "body": 21103,
+      "transfer": 21403,
+      "duration": 3.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/mineral-normal.png",
+      "body": 73668,
+      "transfer": 73968,
+      "duration": 3.2999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/mineral-roughness.png",
+      "body": 25112,
+      "transfer": 25412,
+      "duration": 3.199999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/rural-river-shelter-lod2.glb",
+      "body": 36008,
+      "transfer": 36308,
+      "duration": 1.5999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/timber-lod0.glb",
+      "body": 1254636,
+      "transfer": 1254936,
+      "duration": 8.599999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/songzhu-lod1.glb",
+      "body": 440312,
+      "transfer": 440612,
+      "duration": 7
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/working-bank-shop-lod1.glb",
+      "body": 110876,
+      "transfer": 111176,
+      "duration": 6.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/eastern-bank-shop-lod2.glb",
+      "body": 54592,
+      "transfer": 54892,
+      "duration": 6.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/gateway-lod2.glb",
+      "body": 367052,
+      "transfer": 367352,
+      "duration": 2.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/island-lod2.glb",
+      "body": 273400,
+      "transfer": 273700,
+      "duration": 1.600000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/working-bank-storehouse-lod2.glb",
+      "body": 40212,
+      "transfer": 40512,
+      "duration": 3.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/outlook-lod2.glb",
+      "body": 291496,
+      "transfer": 291796,
+      "duration": 2.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/south-lod2.glb",
+      "body": 298104,
+      "transfer": 298404,
+      "duration": 2.899999976158142
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/wing-lod2.glb",
+      "body": 311316,
+      "transfer": 311616,
+      "duration": 2.4000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/palace-lod2.glb",
+      "body": 322700,
+      "transfer": 323000,
+      "duration": 2.399999976158142
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/working-bank-shop-lod0.glb",
+      "body": 314348,
+      "transfer": 314648,
+      "duration": 5.799999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/working-bank-shop-lod2.glb",
+      "body": 50360,
+      "transfer": 50660,
+      "duration": 7.299999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/gate-lod1.glb",
+      "body": 1130876,
+      "transfer": 1131176,
+      "duration": 9.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/songzhu-lod2.glb",
+      "body": 334348,
+      "transfer": 334648,
+      "duration": 7.200000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-174-lod0.glb",
+      "body": 376180,
+      "transfer": 376480,
+      "duration": 8.099999994039536
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-182-lod0.glb",
+      "body": 341656,
+      "transfer": 341956,
+      "duration": 8.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/timber-lod2.glb",
+      "body": 456276,
+      "transfer": 456576,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-inn-proxy-lod0.glb",
+      "body": 605608,
+      "transfer": 605908,
+      "duration": 2.600000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-189-lod0.glb",
+      "body": 402188,
+      "transfer": 402488,
+      "duration": 2.100000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-155-lod1.glb",
+      "body": 147712,
+      "transfer": 148012,
+      "duration": 2.2000000178813934
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-153-lod1.glb",
+      "body": 125000,
+      "transfer": 125300,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-198-lod1.glb",
+      "body": 125032,
+      "transfer": 125332,
+      "duration": 2.2000000178813934
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-domed-pavilion-lod1.glb",
+      "body": 180116,
+      "transfer": 180416,
+      "duration": 2.199999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-206-lod1.glb",
+      "body": 166112,
+      "transfer": 166412,
+      "duration": 2.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-215-lod2.glb",
+      "body": 67376,
+      "transfer": 67676,
+      "duration": 1.800000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-220-lod2.glb",
+      "body": 54620,
+      "transfer": 54920,
+      "duration": 1.5999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-215-lod1.glb",
+      "body": 154800,
+      "transfer": 155100,
+      "duration": 6.100000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-198-lod0.glb",
+      "body": 326888,
+      "transfer": 327188,
+      "duration": 5.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-inn-proxy-lod1.glb",
+      "body": 306316,
+      "transfer": 306616,
+      "duration": 5.4000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-220-lod1.glb",
+      "body": 127884,
+      "transfer": 128184,
+      "duration": 5.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-206-lod0.glb",
+      "body": 427708,
+      "transfer": 428008,
+      "duration": 8.900000005960464
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-153-lod2.glb",
+      "body": 51724,
+      "transfer": 52024,
+      "duration": 3.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-155-lod2.glb",
+      "body": 60284,
+      "transfer": 60584,
+      "duration": 8.700000017881393
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-174-lod1.glb",
+      "body": 144876,
+      "transfer": 145176,
+      "duration": 2.7000000178813934
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-242-lod2.glb",
+      "body": 51752,
+      "transfer": 52052,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-215-lod0.glb",
+      "body": 390884,
+      "transfer": 391184,
+      "duration": 3.100000023841858
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-182-lod1.glb",
+      "body": 127860,
+      "transfer": 128160,
+      "duration": 4.299999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-inn-proxy-lod2.glb",
+      "body": 96832,
+      "transfer": 97132,
+      "duration": 3.899999976158142
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-220-lod0.glb",
+      "body": 339900,
+      "transfer": 340200,
+      "duration": 4.5999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-247-lod2.glb",
+      "body": 67352,
+      "transfer": 67652,
+      "duration": 4.799999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-residential-courtyard-lod2.glb",
+      "body": 85552,
+      "transfer": 85852,
+      "duration": 6.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/wall-lod1.glb",
+      "body": 185492,
+      "transfer": 185792,
+      "duration": 6
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/gate-lod0.glb",
+      "body": 2419572,
+      "transfer": 2419872,
+      "duration": 12.299999982118607
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-155-lod0.glb",
+      "body": 382168,
+      "transfer": 382468,
+      "duration": 7.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-153-lod0.glb",
+      "body": 310656,
+      "transfer": 310956,
+      "duration": 6.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-128-lod0.glb",
+      "body": 328968,
+      "transfer": 329268,
+      "duration": 2.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-123-lod1.glb",
+      "body": 125004,
+      "transfer": 125304,
+      "duration": 2.199999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-182-lod2.glb",
+      "body": 54592,
+      "transfer": 54892,
+      "duration": 1.7999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/north-lod1.glb",
+      "body": 230148,
+      "transfer": 230448,
+      "duration": 1.7999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-128-lod1.glb",
+      "body": 135000,
+      "transfer": 135300,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-174-lod2.glb",
+      "body": 57452,
+      "transfer": 57752,
+      "duration": 4
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-domed-pavilion-lod2.glb",
+      "body": 63108,
+      "transfer": 63408,
+      "duration": 3.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-189-lod2.glb",
+      "body": 67392,
+      "transfer": 67692,
+      "duration": 4
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-198-lod2.glb",
+      "body": 51768,
+      "transfer": 52068,
+      "duration": 4.300000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/city-shop-128-lod2.glb",
+      "body": 61732,
+      "transfer": 62032,
+      "duration": 3.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-quay-store-lod0.glb",
+      "body": 453396,
+      "transfer": 453696,
+      "duration": 3.7999999821186066
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-inn-front-lod0.glb",
+      "body": 441456,
+      "transfer": 441756,
+      "duration": 4.4000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/quay-side-workshop-lod0.glb",
+      "body": 296632,
+      "transfer": 296932,
+      "duration": 2.4000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-storage-wing-lod1.glb",
+      "body": 78444,
+      "transfer": 78744,
+      "duration": 2
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-river-dwelling-lod1.glb",
+      "body": 102360,
+      "transfer": 102660,
+      "duration": 2.4000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/bridgeward-shop-row-lod2.glb",
+      "body": 63128,
+      "transfer": 63428,
+      "duration": 3.199999988079071
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-inn-front-lod1.glb",
+      "body": 225564,
+      "transfer": 225864,
+      "duration": 5.800000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/far-bank-outlying-shops-lod2.glb",
+      "body": 65892,
+      "transfer": 66192,
+      "duration": 7.0999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/ordinary/west-quay-store-lod1.glb",
+      "body": 168952,
+      "transfer": 169252,
+      "duration": 4.9000000059604645
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/wing-lod0.glb",
+      "body": 1101464,
+      "transfer": 1101764,
+      "duration": 5.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/palace-lod0.glb",
+      "body": 1693932,
+      "transfer": 1694232,
+      "duration": 6.800000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/south-lod1.glb",
+      "body": 358076,
+      "transfer": 358376,
+      "duration": 2.800000011920929
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/outlook-lod1.glb",
+      "body": 459556,
+      "transfer": 459856,
+      "duration": 2.5999999940395355
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/island-lod1.glb",
+      "body": 374292,
+      "transfer": 374592,
+      "duration": 5.5
+    },
+    {
+      "path": "/review/course/into-the-paintings/assets/worlds/qingming-riverside/landmarks/south-lod0.glb",
+      "body": 900856,
+      "transfer": 901156,
+      "duration": 6.800000011920929
+    }
+  ],
+  "movement": {
+    "callbacks": {
+      "count": 54,
+      "p50": 1.300000011920929,
+      "p95": 4,
+      "max": 4.4000000059604645
+    },
+    "rebuilds": {
+      "count": 54,
+      "p50": 1.300000011920929,
+      "p95": 4,
+      "max": 4.4000000059604645
+    },
+    "queue": {
+      "count": 54,
+      "p50": 0,
+      "p95": 0.09999999403953552,
+      "max": 0.09999999403953552
+    },
+    "peaks": {
+      "active": {
+        "value": 12,
+        "now": 25176.8,
+        "x": 199.26147999999998,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 2,
+          "city-shop-155": 2,
+          "city-shop-174": 1,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 1,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 0,
+          "city-shop-215": 1,
+          "city-shop-220": 1,
+          "city-shop-242": 2
+        }
+      },
+      "batches": {
+        "value": 22,
+        "now": 26209.5,
+        "x": 205.14786999999973,
+        "z": -24,
+        "visible": {
+          "city-shop-174": 1,
+          "city-shop-182": 1,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 2,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 0,
+          "city-shop-215": 0,
+          "city-shop-220": 0,
+          "city-shop-242": 2,
+          "city-shop-247": 2,
+          "city-residential-courtyard": 2
+        }
+      },
+      "triangles": {
+        "value": 23762,
+        "now": 23488.8,
+        "x": 189.63987999999992,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 1,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 0,
+          "city-shop-215": 1,
+          "city-shop-220": 1
+        }
+      },
+      "source": {
+        "value": 9513992,
+        "now": 41220.9,
+        "x": -113,
+        "z": 12.698040000000054,
+        "visible": {
+          "west-quay-store": 0,
+          "west-storage-wing": 1,
+          "quay-side-workshop": 0,
+          "west-river-dwelling": 1,
+          "bridgeward-shop-row": 2,
+          "far-bank-outlying-shops": 2,
+          "west-inn-front": 1
+        }
+      },
+      "merged": {
+        "value": 2457136,
+        "now": 22275.8,
+        "x": 182.72578000000001,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 1,
+          "city-shop-215": 1,
+          "city-shop-220": 2
+        }
+      },
+      "instanceBytes": {
+        "value": 3040,
+        "now": 22275.8,
+        "x": 182.72578000000001,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 1,
+          "city-shop-215": 1,
+          "city-shop-220": 2
+        }
+      },
+      "instances": {
+        "value": 40,
+        "now": 22275.8,
+        "x": 182.72578000000001,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 0,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 1,
+          "city-shop-215": 1,
+          "city-shop-220": 2
+        }
+      },
+      "recent": {
+        "value": 1529064,
+        "now": 20940,
+        "x": 175.11172,
+        "z": -24,
+        "visible": {
+          "city-shop-153": 1,
+          "city-shop-155": 1,
+          "city-shop-174": 0,
+          "city-shop-182": 0,
+          "city-shop-189": 0,
+          "city-shop-198": 1,
+          "city-inn-proxy": 0,
+          "city-domed-pavilion": 1,
+          "city-shop-206": 1,
+          "city-shop-215": 2
+        }
+      },
+      "keys": {
+        "value": 54,
+        "now": 41202.2,
+        "x": -113,
+        "z": 12.698040000000054,
+        "visible": {
+          "west-quay-store": 0,
+          "west-storage-wing": 1,
+          "quay-side-workshop": 0,
+          "west-river-dwelling": 1,
+          "bridgeward-shop-row": 2,
+          "far-bank-outlying-shops": 2,
+          "west-inn-front": 1
+        }
+      }
+    },
+    "changes": 55,
+    "intervals": {
+      "withRebuild": {
+        "count": 54,
+        "p50": 21,
+        "p95": 39.20000000000073,
+        "max": 40.5
+      },
+      "withoutRebuild": {
+        "count": 1518,
+        "p50": 20,
+        "p95": 40.100000000000364,
+        "max": 506.09999999999854
+      },
+      "aboveMs": {
+        "50": 2,
+        "100": 2,
+        "250": 2
+      },
+      "slowest": [
+        {
+          "at": 43229.4,
+          "gap": 506.09999999999854,
+          "total": 0
+        },
+        {
+          "at": 39622.6,
+          "gap": 474.09999999999854,
+          "total": 0
+        }
+      ]
+    }
+  },
+  "disposed": {
+    "source": 0,
+    "merged": 0,
+    "keys": 0,
+    "images": 0,
+    "textures": 0,
+    "pending": 0,
+    "busy": 0
+  },
+  "endUTC": "2026-12-13T13:02:35.947Z"
+}

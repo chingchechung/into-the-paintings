@@ -33,11 +33,12 @@ const material = new MeshLambertMaterial();
 
 export function createProxyBatch() {
   const entries = new Map();
+  let owner = null;
   const pose = new Object3D();
   const color = new Color();
   function place(kind, x, y, z, w, h, d, tint, yaw) {
     if (!entries.has(kind)) entries.set(kind, []);
-    entries.get(kind).push([x, y, z, w, h, d, tint, yaw]);
+    entries.get(kind).push([x, y, z, w, h, d, tint, yaw, owner]);
   }
   const box = (x, y, z, w, h, d, tint, yaw = 0) => place('box', x, y, z, w, h, d, tint, yaw);
   const roof = (x, y, z, w, h, d, tint, yaw = 0) => place('roof', x, y, z, w, h, d, tint, yaw);
@@ -78,9 +79,10 @@ export function createProxyBatch() {
       }
       batch.instanceMatrix.needsUpdate = true;
       batch.computeBoundingSphere();
+      if (rows.some(row=>row[8])) batch.userData.owners = rows.map(row=>row[8]);
       group.add(batch);
     }
     return group;
   }
-  return { box, column, crown, roof, building, tree, finish };
+  return { tag(id) { owner = id; }, box, column, crown, roof, building, tree, finish };
 }

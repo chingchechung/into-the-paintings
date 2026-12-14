@@ -1,0 +1,252 @@
+{
+  "method": "Warm 102-LOD geometry cache, bidirectional <=1 m route samples, settled before each advance, no rendering",
+  "forced": [
+    {
+      "level": "lod2",
+      "triangles": 13930,
+      "instances": 0,
+      "batches": 56,
+      "source": 1659868
+    },
+    {
+      "level": "lod1",
+      "triangles": 36196,
+      "instances": 0,
+      "batches": 56,
+      "source": 6041092
+    },
+    {
+      "level": "lod0",
+      "triangles": 103460,
+      "instances": 188,
+      "batches": 59,
+      "source": 18733620
+    }
+  ],
+  "summary": {
+    "individual": {
+      "batches": 138,
+      "triangles": 103460,
+      "instances": 0
+    },
+    "static": {
+      "batches": 42,
+      "triangles": 103460,
+      "instances": 0
+    },
+    "auto": {
+      "batches": 59,
+      "triangles": 103460,
+      "instances": 188
+    }
+  },
+  "stileEncodings": 19,
+  "maxStileDelta": 4.76837158203125e-7,
+  "sourceBytes": 18733620,
+  "stockBytes": 1416,
+  "geometries": 783,
+  "materials": 6,
+  "steps": 1686,
+  "routeKeys": 89,
+  "peaks": {
+    "active": {
+      "p50": 2,
+      "p95": 11,
+      "max": {
+        "x": 215,
+        "z": -24,
+        "active": 13,
+        "triangles": 18236,
+        "batches": 17,
+        "instances": 36,
+        "mergedBytes": 1847936,
+        "instanceBytes": 2736,
+        "recentBytes": 314144,
+        "keys": [
+          "city-shop-174-lod2",
+          "city-shop-182-lod2",
+          "city-shop-189-lod1",
+          "city-shop-198-lod1",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod0",
+          "city-shop-215-lod0",
+          "city-shop-220-lod0",
+          "city-shop-242-lod1",
+          "city-shop-247-lod1",
+          "city-shop-255-lod2",
+          "city-shop-262-lod2",
+          "city-residential-courtyard-lod1"
+        ]
+      }
+    },
+    "batches": {
+      "p50": 6,
+      "p95": 18,
+      "max": {
+        "x": 159,
+        "z": -24,
+        "active": 11,
+        "triangles": 19168,
+        "batches": 22,
+        "instances": 32,
+        "mergedBytes": 1917976,
+        "instanceBytes": 2432,
+        "recentBytes": 116984,
+        "keys": [
+          "city-shop-123-lod2",
+          "city-shop-128-lod1",
+          "city-shop-153-lod0",
+          "city-shop-155-lod0",
+          "city-shop-174-lod0",
+          "city-shop-182-lod1",
+          "city-shop-189-lod1",
+          "city-shop-198-lod2",
+          "city-inn-proxy-lod0",
+          "city-domed-pavilion-lod2",
+          "city-shop-206-lod2"
+        ]
+      }
+    },
+    "triangles": {
+      "p50": 1580,
+      "p95": 20458,
+      "max": {
+        "x": 185,
+        "z": -24,
+        "active": 11,
+        "triangles": 23762,
+        "batches": 18,
+        "instances": 40,
+        "mergedBytes": 2368756,
+        "instanceBytes": 3040,
+        "recentBytes": 1503904,
+        "keys": [
+          "city-shop-153-lod1",
+          "city-shop-155-lod1",
+          "city-shop-174-lod0",
+          "city-shop-182-lod0",
+          "city-shop-189-lod0",
+          "city-shop-198-lod0",
+          "city-inn-proxy-lod1",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod0",
+          "city-shop-215-lod1",
+          "city-shop-220-lod1"
+        ]
+      }
+    },
+    "instances": {
+      "p50": 0,
+      "p95": 36,
+      "max": {
+        "x": 168,
+        "z": -24,
+        "active": 11,
+        "triangles": 22532,
+        "batches": 18,
+        "instances": 44,
+        "mergedBytes": 2305724,
+        "instanceBytes": 3344,
+        "recentBytes": 219960,
+        "keys": [
+          "city-shop-128-lod2",
+          "city-shop-153-lod1",
+          "city-shop-155-lod0",
+          "city-shop-174-lod0",
+          "city-shop-182-lod0",
+          "city-shop-189-lod0",
+          "city-shop-198-lod1",
+          "city-inn-proxy-lod0",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod2",
+          "city-shop-215-lod2"
+        ]
+      }
+    },
+    "mergedBytes": {
+      "p50": 118000,
+      "p95": 2048416,
+      "max": {
+        "x": 179,
+        "z": -24,
+        "active": 11,
+        "triangles": 23714,
+        "batches": 18,
+        "instances": 40,
+        "mergedBytes": 2457136,
+        "instanceBytes": 3040,
+        "recentBytes": 428448,
+        "keys": [
+          "city-shop-153-lod1",
+          "city-shop-155-lod1",
+          "city-shop-174-lod0",
+          "city-shop-182-lod0",
+          "city-shop-189-lod0",
+          "city-shop-198-lod0",
+          "city-inn-proxy-lod0",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod1",
+          "city-shop-215-lod1",
+          "city-shop-220-lod2"
+        ]
+      }
+    },
+    "instanceBytes": {
+      "p50": 0,
+      "p95": 2736,
+      "max": {
+        "x": 168,
+        "z": -24,
+        "active": 11,
+        "triangles": 22532,
+        "batches": 18,
+        "instances": 44,
+        "mergedBytes": 2305724,
+        "instanceBytes": 3344,
+        "recentBytes": 219960,
+        "keys": [
+          "city-shop-128-lod2",
+          "city-shop-153-lod1",
+          "city-shop-155-lod0",
+          "city-shop-174-lod0",
+          "city-shop-182-lod0",
+          "city-shop-189-lod0",
+          "city-shop-198-lod1",
+          "city-inn-proxy-lod0",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod2",
+          "city-shop-215-lod2"
+        ]
+      }
+    },
+    "recentBytes": {
+      "p50": 0,
+      "p95": 1126888,
+      "max": {
+        "x": 218,
+        "z": -24,
+        "active": 12,
+        "triangles": 17816,
+        "batches": 17,
+        "instances": 36,
+        "mergedBytes": 1797256,
+        "instanceBytes": 2736,
+        "recentBytes": 1559088,
+        "keys": [
+          "city-shop-182-lod2",
+          "city-shop-189-lod1",
+          "city-shop-198-lod1",
+          "city-domed-pavilion-lod1",
+          "city-shop-206-lod0",
+          "city-shop-215-lod0",
+          "city-shop-220-lod0",
+          "city-shop-242-lod1",
+          "city-shop-247-lod1",
+          "city-shop-255-lod2",
+          "city-shop-262-lod2",
+          "city-residential-courtyard-lod1"
+        ]
+      }
+    }
+  }
+}

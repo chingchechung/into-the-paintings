@@ -1,0 +1,2171 @@
+{
+  "runs": {
+    "baseline-chrome-continuous": {
+      "coldBytes": 7801515,
+      "changes": 178,
+      "late": 38,
+      "proxyIn": 29,
+      "proxyOut": 28,
+      "rebuildMs": {
+        "n": 177,
+        "min": 0,
+        "median": 0.7,
+        "p95": 1.4,
+        "max": 2.1
+      },
+      "stages": [
+        {
+          "key": "w",
+          "shift": false,
+          "quality": "review",
+          "water": "b",
+          "added": 36,
+          "gpu": 5.133,
+          "cpu": 0.8,
+          "ms": {
+            "p50Ms": 16.69999999999891,
+            "p95Ms": 16.799999999999272,
+            "p99Ms": 16.80000000000109,
+            "maxMs": 66.60000000000036,
+            "samples": 1108
+          },
+          "gaps": {
+            "33": 1,
+            "50": 1,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "s",
+          "shift": false,
+          "quality": "review",
+          "water": "b",
+          "added": 0,
+          "gpu": 5.223,
+          "cpu": 0.8,
+          "ms": {
+            "p50Ms": 16.69999999999709,
+            "p95Ms": 16.799999999999272,
+            "p99Ms": 16.80000000000291,
+            "maxMs": 16.900000000001455,
+            "samples": 1111
+          },
+          "gaps": {
+            "33": 0,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "w",
+          "shift": true,
+          "quality": "review",
+          "water": "b",
+          "added": 0,
+          "gpu": 5.69,
+          "cpu": 0.8,
+          "ms": {
+            "p50Ms": 16.69999999999709,
+            "p95Ms": 16.799999999995634,
+            "p99Ms": 16.80000000000291,
+            "maxMs": 16.900000000001455,
+            "samples": 721
+          },
+          "gaps": {
+            "33": 0,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "s",
+          "shift": true,
+          "quality": "low",
+          "water": "a",
+          "added": 0,
+          "gpu": 4.431,
+          "cpu": 0.5,
+          "ms": {
+            "p50Ms": 33.30000000000291,
+            "p95Ms": 33.400000000001455,
+            "p99Ms": 33.5,
+            "maxMs": 33.5,
+            "samples": 361
+          },
+          "gaps": {
+            "33": 361,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        }
+      ]
+    },
+    "baseline-chrome": {
+      "paths": 7,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": false,
+          "requestM": 43.98,
+          "readyM": null,
+          "selectedM": 43.98,
+          "activeM": 43.922,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 13.7,
+          "firstWaitMs": 16.7,
+          "bytes": 2115735,
+          "requests": 15,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 8,
+          "late": 3
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": false,
+          "requestM": 43.988,
+          "readyM": null,
+          "selectedM": 43.988,
+          "activeM": 43.861,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 32.9,
+          "firstWaitMs": 33.9,
+          "bytes": 1955887,
+          "requests": 15,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 8,
+          "late": 3
+        },
+        "junction": {
+          "host": "city-domed-pavilion",
+          "bands": [
+            22,
+            40,
+            54.99
+          ],
+          "prefetch": false,
+          "requestM": 43.939,
+          "readyM": null,
+          "selectedM": 43.939,
+          "activeM": 43.75,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 39.5,
+          "firstWaitMs": 50,
+          "bytes": 2417255,
+          "requests": 19,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 6,
+          "proxyOut": 6,
+          "other": 12,
+          "late": 6
+        },
+        "riverside": {
+          "host": "west-quay-store",
+          "bands": [
+            21.868,
+            39.76,
+            51.688
+          ],
+          "prefetch": false,
+          "requestM": 43.95,
+          "readyM": null,
+          "selectedM": 43.95,
+          "activeM": 43.704,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 64.3,
+          "firstWaitMs": 66.3,
+          "bytes": 988691,
+          "requests": 14,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 3,
+          "proxyOut": 2,
+          "other": 5,
+          "late": 4
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": false,
+          "requestM": 43.981,
+          "readyM": null,
+          "selectedM": 43.981,
+          "activeM": 43.73,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 60.6,
+          "firstWaitMs": 66.7,
+          "bytes": 3460411,
+          "requests": 21,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 3,
+          "proxyOut": 2,
+          "other": 16,
+          "late": 9
+        },
+        "street-west": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": false,
+          "requestM": 43.98,
+          "readyM": null,
+          "selectedM": 43.98,
+          "activeM": 43.791,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 68.6,
+          "firstWaitMs": 50.2,
+          "bytes": 3119563,
+          "requests": 24,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 6,
+          "proxyOut": 6,
+          "other": 14,
+          "late": 8
+        },
+        "working": {
+          "host": "working-bank-shop",
+          "bands": [
+            18,
+            34,
+            46
+          ],
+          "prefetch": false,
+          "requestM": 43.992,
+          "readyM": null,
+          "selectedM": 43.992,
+          "activeM": 43.806,
+          "initial": false,
+          "queueMs": null,
+          "readyMs": 51.1,
+          "firstWaitMs": 50,
+          "bytes": 2963131,
+          "requests": 19,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 4,
+          "proxyOut": 4,
+          "other": 12,
+          "late": 4
+        }
+      },
+      "bytes": 17020673,
+      "requests": 127,
+      "levels": 85,
+      "speculative": 0,
+      "prefetchQueueMs": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "readyMs": {
+        "n": 85,
+        "min": 3.2,
+        "median": 9.3,
+        "p95": 87.2,
+        "max": 185.6
+      },
+      "farMs": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "cellQueueMs": {
+        "n": 124,
+        "min": 0,
+        "median": 0,
+        "p95": 0.1,
+        "max": 33.3
+      },
+      "rebuildMs": {
+        "n": 124,
+        "min": 0,
+        "median": 0.7,
+        "p95": 6.4,
+        "max": 8.5
+      },
+      "rafMs": {
+        "n": 4416,
+        "min": 13.2,
+        "median": 16.7,
+        "p95": 17,
+        "max": 116.6
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 0,
+      "changes": 126,
+      "late": 37,
+      "waiting": 36,
+      "forward": 88,
+      "forwardLate": 29,
+      "proxyIn": 26,
+      "proxyOut": 24,
+      "other": 75,
+      "transitions": {
+        "approach": {
+          "total": 38,
+          "late": 36
+        },
+        "retreat": {
+          "total": 30,
+          "late": 0
+        },
+        "shift": {
+          "total": 29,
+          "late": 0
+        },
+        "low": {
+          "total": 29,
+          "late": 1
+        }
+      }
+    },
+    "extended80-chrome": {
+      "paths": 7,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": false,
+          "requestM": 51.779,
+          "readyM": 51.779,
+          "selectedM": 51.72,
+          "activeM": 51.72,
+          "initial": true,
+          "queueMs": 49.9,
+          "readyMs": 4.8,
+          "firstWaitMs": 0,
+          "bytes": 2338291,
+          "requests": 20,
+          "shiftKeys": 0,
+          "extraWarmKeys": 1,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 8,
+          "late": 2
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": false,
+          "requestM": 50.553,
+          "readyM": 50.553,
+          "selectedM": 50.991,
+          "activeM": 50.991,
+          "initial": true,
+          "queueMs": 0.1,
+          "readyMs": 111.6,
+          "firstWaitMs": 0,
+          "bytes": 2709915,
+          "requests": 22,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 8,
+          "late": 0
+        },
+        "junction": {
+          "host": "city-domed-pavilion",
+          "bands": [
+            22,
+            40,
+            54.99
+          ],
+          "prefetch": false,
+          "requestM": 51.352,
+          "readyM": 51.352,
+          "selectedM": 51.289,
+          "activeM": 51.289,
+          "initial": true,
+          "queueMs": 64.4,
+          "readyMs": 8.5,
+          "firstWaitMs": 0,
+          "bytes": 3797251,
+          "requests": 30,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 1,
+          "proxyOut": 0,
+          "other": 12,
+          "late": 0
+        },
+        "riverside": {
+          "host": "west-quay-store",
+          "bands": [
+            21.868,
+            39.76,
+            51.688
+          ],
+          "prefetch": false,
+          "requestM": 51.841,
+          "readyM": 51.841,
+          "selectedM": 51.779,
+          "activeM": 51.779,
+          "initial": true,
+          "queueMs": 33.4,
+          "readyMs": 5.2,
+          "firstWaitMs": 0,
+          "bytes": 1302955,
+          "requests": 20,
+          "shiftKeys": 0,
+          "extraWarmKeys": 1,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 5,
+          "late": 0
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": false,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 51.325,
+          "activeM": 51.325,
+          "initial": true,
+          "queueMs": 65.5,
+          "readyMs": 6.6,
+          "firstWaitMs": 0,
+          "bytes": 4088615,
+          "requests": 30,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 1,
+          "proxyOut": 0,
+          "other": 15,
+          "late": 2
+        },
+        "street-west": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": false,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 51.325,
+          "activeM": 51.325,
+          "initial": true,
+          "queueMs": 100,
+          "readyMs": 3.9,
+          "firstWaitMs": 0,
+          "bytes": 4902547,
+          "requests": 37,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 4,
+          "proxyOut": 4,
+          "other": 14,
+          "late": 3
+        },
+        "working": {
+          "host": "working-bank-shop",
+          "bands": [
+            18,
+            34,
+            46
+          ],
+          "prefetch": false,
+          "requestM": 52.042,
+          "readyM": 52.042,
+          "selectedM": 51.98,
+          "activeM": 51.98,
+          "initial": true,
+          "queueMs": 99.7,
+          "readyMs": 4.9,
+          "firstWaitMs": 0,
+          "bytes": 4461723,
+          "requests": 32,
+          "shiftKeys": 0,
+          "extraWarmKeys": 1,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 12,
+          "late": 2
+        }
+      },
+      "bytes": 23601297,
+      "requests": 191,
+      "levels": 149,
+      "speculative": 41,
+      "prefetchQueueMs": {
+        "n": 41,
+        "min": 0,
+        "median": 0.1,
+        "p95": 132.1,
+        "max": 182.9
+      },
+      "readyMs": {
+        "n": 149,
+        "min": 3.1,
+        "median": 7,
+        "p95": 113.4,
+        "max": 208.8
+      },
+      "farMs": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "cellQueueMs": {
+        "n": 92,
+        "min": 0,
+        "median": 0,
+        "p95": 0.1,
+        "max": 33.7
+      },
+      "rebuildMs": {
+        "n": 92,
+        "min": 0,
+        "median": 0.8,
+        "p95": 3,
+        "max": 4.5
+      },
+      "rafMs": {
+        "n": 4396,
+        "min": 15.9,
+        "median": 16.7,
+        "p95": 16.9,
+        "max": 66.7
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 3,
+      "changes": 92,
+      "late": 9,
+      "waiting": 7,
+      "forward": 58,
+      "forwardLate": 2,
+      "proxyIn": 10,
+      "proxyOut": 8,
+      "other": 74,
+      "transitions": {
+        "approach": {
+          "total": 29,
+          "late": 7
+        },
+        "retreat": {
+          "total": 21,
+          "late": 1
+        },
+        "shift": {
+          "total": 21,
+          "late": 0
+        },
+        "low": {
+          "total": 21,
+          "late": 1
+        }
+      }
+    },
+    "final-chrome-continuous": {
+      "coldBytes": 8896939,
+      "changes": 172,
+      "late": 6,
+      "proxyIn": 0,
+      "proxyOut": 0,
+      "rebuildMs": {
+        "n": 170,
+        "min": 0,
+        "median": 0.7,
+        "p95": 1.5,
+        "max": 1.9
+      },
+      "stages": [
+        {
+          "key": "w",
+          "shift": false,
+          "quality": "review",
+          "water": "b",
+          "added": 37,
+          "gpu": 5.429,
+          "cpu": 0.9,
+          "ms": {
+            "p50Ms": 16.699999999999818,
+            "p95Ms": 16.799999999999272,
+            "p99Ms": 16.80000000000109,
+            "maxMs": 66.70000000000073,
+            "samples": 1108
+          },
+          "gaps": {
+            "33": 1,
+            "50": 1,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "s",
+          "shift": false,
+          "quality": "review",
+          "water": "b",
+          "added": 0,
+          "gpu": 5.089,
+          "cpu": 0.9,
+          "ms": {
+            "p50Ms": 16.69999999999709,
+            "p95Ms": 16.799999999999272,
+            "p99Ms": 16.80000000000291,
+            "maxMs": 17,
+            "samples": 1111
+          },
+          "gaps": {
+            "33": 0,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "w",
+          "shift": true,
+          "quality": "review",
+          "water": "b",
+          "added": 0,
+          "gpu": 5.137,
+          "cpu": 0.9,
+          "ms": {
+            "p50Ms": 16.69999999999709,
+            "p95Ms": 16.799999999995634,
+            "p99Ms": 16.80000000000291,
+            "maxMs": 16.80000000000291,
+            "samples": 721
+          },
+          "gaps": {
+            "33": 0,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        },
+        {
+          "key": "s",
+          "shift": true,
+          "quality": "low",
+          "water": "a",
+          "added": 0,
+          "gpu": 4.547,
+          "cpu": 0.6,
+          "ms": {
+            "p50Ms": 33.30000000000291,
+            "p95Ms": 33.400000000001455,
+            "p99Ms": 33.5,
+            "maxMs": 33.5,
+            "samples": 361
+          },
+          "gaps": {
+            "33": 361,
+            "50": 0,
+            "100": 0,
+            "250": 0
+          }
+        }
+      ]
+    },
+    "final-chrome": {
+      "paths": 7,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": false,
+          "requestM": 51.779,
+          "readyM": 51.779,
+          "selectedM": 51.72,
+          "activeM": 51.72,
+          "initial": true,
+          "queueMs": 66.8,
+          "readyMs": 4.8,
+          "firstWaitMs": 0,
+          "bytes": 2433251,
+          "requests": 17,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 4,
+          "late": 1
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": true,
+          "requestM": 51.054,
+          "readyM": 51.054,
+          "selectedM": 48.737,
+          "activeM": 48.737,
+          "initial": false,
+          "queueMs": 83.1,
+          "readyMs": 4,
+          "firstWaitMs": 0,
+          "bytes": 2843911,
+          "requests": 20,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 10,
+          "late": 0
+        },
+        "junction": {
+          "host": "city-domed-pavilion",
+          "bands": [
+            22,
+            40,
+            54.99
+          ],
+          "prefetch": false,
+          "requestM": 51.352,
+          "readyM": 51.352,
+          "selectedM": 51.289,
+          "activeM": 51.289,
+          "initial": true,
+          "queueMs": 83.1,
+          "readyMs": 4.2,
+          "firstWaitMs": 0,
+          "bytes": 3800919,
+          "requests": 25,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 18,
+          "late": 0
+        },
+        "riverside": {
+          "host": "west-quay-store",
+          "bands": [
+            21.868,
+            39.76,
+            51.688
+          ],
+          "prefetch": true,
+          "requestM": 51.841,
+          "readyM": 51.841,
+          "selectedM": 51.654,
+          "activeM": 51.654,
+          "initial": false,
+          "queueMs": 229.7,
+          "readyMs": 3.8,
+          "firstWaitMs": 0,
+          "bytes": 1439199,
+          "requests": 16,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 6,
+          "late": 0
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 47.494,
+          "activeM": 47.494,
+          "initial": false,
+          "queueMs": 116.2,
+          "readyMs": 3.7,
+          "firstWaitMs": 0,
+          "bytes": 4450951,
+          "requests": 27,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 24,
+          "late": 2
+        },
+        "street-west": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 47.493,
+          "activeM": 47.493,
+          "initial": false,
+          "queueMs": 133,
+          "readyMs": 5.2,
+          "firstWaitMs": 0,
+          "bytes": 4868503,
+          "requests": 31,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 18,
+          "late": 4
+        },
+        "working": {
+          "host": "working-bank-shop",
+          "bands": [
+            18,
+            34,
+            46
+          ],
+          "prefetch": true,
+          "requestM": 52.042,
+          "readyM": 52.042,
+          "selectedM": 45.985,
+          "activeM": 45.985,
+          "initial": false,
+          "queueMs": 116.3,
+          "readyMs": 4.8,
+          "firstWaitMs": 0,
+          "bytes": 4293607,
+          "requests": 26,
+          "shiftKeys": 0,
+          "extraWarmKeys": 2,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 24,
+          "late": 2
+        }
+      },
+      "bytes": 24130341,
+      "requests": 162,
+      "levels": 113,
+      "speculative": 51,
+      "prefetchQueueMs": {
+        "n": 51,
+        "min": 0,
+        "median": 0.1,
+        "p95": 117,
+        "max": 229.7
+      },
+      "readyMs": {
+        "n": 113,
+        "min": 3.2,
+        "median": 6.4,
+        "p95": 48.9,
+        "max": 197.4
+      },
+      "farMs": {
+        "n": 7,
+        "min": 90.3,
+        "median": 94,
+        "p95": 189.8,
+        "max": 189.8
+      },
+      "cellQueueMs": {
+        "n": 102,
+        "min": 0,
+        "median": 0,
+        "p95": 0.1,
+        "max": 65.9
+      },
+      "rebuildMs": {
+        "n": 102,
+        "min": 0,
+        "median": 0.8,
+        "p95": 3.6,
+        "max": 4.9
+      },
+      "rafMs": {
+        "n": 4405,
+        "min": 15.8,
+        "median": 16.7,
+        "p95": 16.9,
+        "max": 83.3
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 2,
+      "changes": 104,
+      "late": 9,
+      "waiting": 6,
+      "forward": 66,
+      "forwardLate": 3,
+      "proxyIn": 0,
+      "proxyOut": 0,
+      "other": 104,
+      "transitions": {
+        "approach": {
+          "total": 35,
+          "late": 6
+        },
+        "retreat": {
+          "total": 23,
+          "late": 1
+        },
+        "shift": {
+          "total": 23,
+          "late": 0
+        },
+        "low": {
+          "total": 23,
+          "late": 2
+        }
+      }
+    },
+    "final-msedge": {
+      "paths": 3,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": false,
+          "requestM": 51.779,
+          "readyM": 51.779,
+          "selectedM": 51.72,
+          "activeM": 51.72,
+          "initial": true,
+          "queueMs": 66.7,
+          "readyMs": 5.7,
+          "firstWaitMs": 0,
+          "bytes": 2433251,
+          "requests": 17,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 4,
+          "late": 1
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": true,
+          "requestM": 51.054,
+          "readyM": 51.054,
+          "selectedM": 48.737,
+          "activeM": 48.737,
+          "initial": false,
+          "queueMs": 259.4,
+          "readyMs": 4.3,
+          "firstWaitMs": 0,
+          "bytes": 2843911,
+          "requests": 20,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 10,
+          "late": 0
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 47.493,
+          "activeM": 47.493,
+          "initial": false,
+          "queueMs": 116.5,
+          "readyMs": 4.5,
+          "firstWaitMs": 0,
+          "bytes": 4450951,
+          "requests": 27,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 24,
+          "late": 2
+        }
+      },
+      "bytes": 9728113,
+      "requests": 64,
+      "levels": 43,
+      "speculative": 19,
+      "prefetchQueueMs": {
+        "n": 19,
+        "min": 0,
+        "median": 0.2,
+        "p95": 259.6,
+        "max": 259.6
+      },
+      "readyMs": {
+        "n": 43,
+        "min": 3.7,
+        "median": 6.5,
+        "p95": 51,
+        "max": 200.3
+      },
+      "farMs": {
+        "n": 3,
+        "min": 90.9,
+        "median": 95.4,
+        "p95": 193.4,
+        "max": 193.4
+      },
+      "cellQueueMs": {
+        "n": 36,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0.1
+      },
+      "rebuildMs": {
+        "n": 36,
+        "min": 0,
+        "median": 0.5,
+        "p95": 1.3,
+        "max": 3
+      },
+      "rafMs": {
+        "n": 1872,
+        "min": 16.3,
+        "median": 16.7,
+        "p95": 16.8,
+        "max": 17
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 0,
+      "changes": 38,
+      "late": 3,
+      "waiting": 3,
+      "forward": 25,
+      "forwardLate": 0,
+      "proxyIn": 0,
+      "proxyOut": 0,
+      "other": 38,
+      "transitions": {
+        "approach": {
+          "total": 14,
+          "late": 3
+        },
+        "retreat": {
+          "total": 8,
+          "late": 0
+        },
+        "shift": {
+          "total": 8,
+          "late": 0
+        },
+        "low": {
+          "total": 8,
+          "late": 0
+        }
+      }
+    },
+    "prefetch-chrome": {
+      "paths": 7,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": true,
+          "requestM": 51.779,
+          "readyM": 51.779,
+          "selectedM": 43.979,
+          "activeM": 43.979,
+          "initial": false,
+          "queueMs": 83.3,
+          "readyMs": 5.1,
+          "firstWaitMs": 0,
+          "bytes": 2151743,
+          "requests": 16,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 8,
+          "late": 2
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": true,
+          "requestM": 51.054,
+          "readyM": 51.054,
+          "selectedM": 43.988,
+          "activeM": 43.988,
+          "initial": false,
+          "queueMs": 83.2,
+          "readyMs": 3.6,
+          "firstWaitMs": 0,
+          "bytes": 2496463,
+          "requests": 18,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 2,
+          "proxyOut": 2,
+          "other": 8,
+          "late": 0
+        },
+        "junction": {
+          "host": "city-domed-pavilion",
+          "bands": [
+            22,
+            40,
+            54.99
+          ],
+          "prefetch": true,
+          "requestM": 51.352,
+          "readyM": 51.352,
+          "selectedM": 43.939,
+          "activeM": 43.939,
+          "initial": false,
+          "queueMs": 116.3,
+          "readyMs": 5.4,
+          "firstWaitMs": 0,
+          "bytes": 3301435,
+          "requests": 22,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 6,
+          "proxyOut": 6,
+          "other": 12,
+          "late": 0
+        },
+        "riverside": {
+          "host": "west-quay-store",
+          "bands": [
+            21.868,
+            39.76,
+            51.688
+          ],
+          "prefetch": true,
+          "requestM": 51.841,
+          "readyM": 51.841,
+          "selectedM": 43.952,
+          "activeM": 43.952,
+          "initial": false,
+          "queueMs": 83.4,
+          "readyMs": 4.9,
+          "firstWaitMs": 0,
+          "bytes": 988691,
+          "requests": 14,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 3,
+          "proxyOut": 2,
+          "other": 5,
+          "late": 0
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 43.981,
+          "activeM": 43.981,
+          "initial": false,
+          "queueMs": 116.2,
+          "readyMs": 3.3,
+          "firstWaitMs": 0,
+          "bytes": 3730103,
+          "requests": 24,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 3,
+          "proxyOut": 2,
+          "other": 19,
+          "late": 2
+        },
+        "street-west": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 43.98,
+          "activeM": 43.98,
+          "initial": false,
+          "queueMs": 133,
+          "readyMs": 5.1,
+          "firstWaitMs": 0,
+          "bytes": 4412491,
+          "requests": 29,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 6,
+          "proxyOut": 6,
+          "other": 14,
+          "late": 3
+        },
+        "working": {
+          "host": "working-bank-shop",
+          "bands": [
+            18,
+            34,
+            46
+          ],
+          "prefetch": true,
+          "requestM": 52.042,
+          "readyM": 52.042,
+          "selectedM": 43.992,
+          "activeM": 43.992,
+          "initial": false,
+          "queueMs": 116.6,
+          "readyMs": 4.5,
+          "firstWaitMs": 0,
+          "bytes": 3897175,
+          "requests": 23,
+          "shiftKeys": 0,
+          "extraWarmKeys": 1,
+          "proxyIn": 4,
+          "proxyOut": 4,
+          "other": 12,
+          "late": 2
+        }
+      },
+      "bytes": 20978101,
+      "requests": 146,
+      "levels": 104,
+      "speculative": 48,
+      "prefetchQueueMs": {
+        "n": 48,
+        "min": 0,
+        "median": 0.1,
+        "p95": 116.6,
+        "max": 149.5
+      },
+      "readyMs": {
+        "n": 104,
+        "min": 3.1,
+        "median": 6.9,
+        "p95": 51.7,
+        "max": 60.3
+      },
+      "farMs": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "cellQueueMs": {
+        "n": 125,
+        "min": 0,
+        "median": 0,
+        "p95": 0.1,
+        "max": 33.4
+      },
+      "rebuildMs": {
+        "n": 125,
+        "min": 0,
+        "median": 0.7,
+        "p95": 2.6,
+        "max": 4.1
+      },
+      "rafMs": {
+        "n": 4402,
+        "min": 15.3,
+        "median": 16.7,
+        "p95": 16.8,
+        "max": 66.7
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 1,
+      "changes": 128,
+      "late": 9,
+      "waiting": 7,
+      "forward": 90,
+      "forwardLate": 2,
+      "proxyIn": 26,
+      "proxyOut": 24,
+      "other": 78,
+      "transitions": {
+        "approach": {
+          "total": 38,
+          "late": 7
+        },
+        "retreat": {
+          "total": 30,
+          "late": 1
+        },
+        "shift": {
+          "total": 30,
+          "late": 0
+        },
+        "low": {
+          "total": 30,
+          "late": 1
+        }
+      }
+    },
+    "silhouette-chrome": {
+      "paths": 7,
+      "perPath": {
+        "across": {
+          "host": "far-bank-outlying-shops",
+          "bands": [
+            22,
+            40,
+            56
+          ],
+          "prefetch": true,
+          "requestM": 51.779,
+          "readyM": 51.779,
+          "selectedM": 43.979,
+          "activeM": 43.979,
+          "initial": false,
+          "queueMs": 65,
+          "readyMs": 4.5,
+          "firstWaitMs": 0,
+          "bytes": 2433299,
+          "requests": 17,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 12,
+          "late": 2
+        },
+        "bridgeward": {
+          "host": "bridgeward-shop-row",
+          "bands": [
+            20.636,
+            37.52,
+            48.776
+          ],
+          "prefetch": true,
+          "requestM": 51.054,
+          "readyM": 51.054,
+          "selectedM": 43.988,
+          "activeM": 43.988,
+          "initial": false,
+          "queueMs": 227.5,
+          "readyMs": 3.3,
+          "firstWaitMs": 0,
+          "bytes": 2778019,
+          "requests": 19,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 12,
+          "late": 0
+        },
+        "junction": {
+          "host": "city-domed-pavilion",
+          "bands": [
+            22,
+            40,
+            54.99
+          ],
+          "prefetch": true,
+          "requestM": 51.352,
+          "readyM": 51.352,
+          "selectedM": 43.939,
+          "activeM": 43.939,
+          "initial": false,
+          "queueMs": 99.6,
+          "readyMs": 5.3,
+          "firstWaitMs": 0,
+          "bytes": 3582991,
+          "requests": 23,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 24,
+          "late": 0
+        },
+        "riverside": {
+          "host": "west-quay-store",
+          "bands": [
+            21.868,
+            39.76,
+            51.688
+          ],
+          "prefetch": true,
+          "requestM": 51.841,
+          "readyM": 51.841,
+          "selectedM": 43.952,
+          "activeM": 43.952,
+          "initial": false,
+          "queueMs": 66.9,
+          "readyMs": 4.1,
+          "firstWaitMs": 0,
+          "bytes": 1270247,
+          "requests": 15,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 10,
+          "late": 0
+        },
+        "street-east": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 43.98,
+          "activeM": 43.98,
+          "initial": false,
+          "queueMs": 99.6,
+          "readyMs": 5.4,
+          "firstWaitMs": 0,
+          "bytes": 4011659,
+          "requests": 25,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 24,
+          "late": 2
+        },
+        "street-west": {
+          "host": "city-shop-189",
+          "bands": [
+            20.094,
+            36.535,
+            47.495
+          ],
+          "prefetch": true,
+          "requestM": 51.388,
+          "readyM": 51.388,
+          "selectedM": 43.98,
+          "activeM": 43.98,
+          "initial": false,
+          "queueMs": 131.5,
+          "readyMs": 5.4,
+          "firstWaitMs": 0,
+          "bytes": 4694047,
+          "requests": 30,
+          "shiftKeys": 0,
+          "extraWarmKeys": 0,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 26,
+          "late": 3
+        },
+        "working": {
+          "host": "working-bank-shop",
+          "bands": [
+            18,
+            34,
+            46
+          ],
+          "prefetch": true,
+          "requestM": 52.042,
+          "readyM": 52.042,
+          "selectedM": 43.992,
+          "activeM": 43.992,
+          "initial": false,
+          "queueMs": 80.5,
+          "readyMs": 24,
+          "firstWaitMs": 0,
+          "bytes": 4178731,
+          "requests": 24,
+          "shiftKeys": 0,
+          "extraWarmKeys": 1,
+          "proxyIn": 0,
+          "proxyOut": 0,
+          "other": 20,
+          "late": 2
+        }
+      },
+      "bytes": 22948993,
+      "requests": 153,
+      "levels": 104,
+      "speculative": 48,
+      "prefetchQueueMs": {
+        "n": 48,
+        "min": 0,
+        "median": 0.1,
+        "p95": 131.5,
+        "max": 227.5
+      },
+      "readyMs": {
+        "n": 104,
+        "min": 3.1,
+        "median": 6.7,
+        "p95": 42.2,
+        "max": 177.6
+      },
+      "farMs": {
+        "n": 7,
+        "min": 92,
+        "median": 94.3,
+        "p95": 201.6,
+        "max": 201.6
+      },
+      "cellQueueMs": {
+        "n": 125,
+        "min": 0,
+        "median": 0,
+        "p95": 0.1,
+        "max": 33.1
+      },
+      "rebuildMs": {
+        "n": 125,
+        "min": 0,
+        "median": 0.8,
+        "p95": 3.5,
+        "max": 5.2
+      },
+      "rafMs": {
+        "n": 4402,
+        "min": 15.9,
+        "median": 16.7,
+        "p95": 16.9,
+        "max": 66.6
+      },
+      "over250": 0,
+      "requestsOnShift": 0,
+      "extraWarmKeys": 1,
+      "changes": 128,
+      "late": 9,
+      "waiting": 7,
+      "forward": 90,
+      "forwardLate": 2,
+      "proxyIn": 0,
+      "proxyOut": 0,
+      "other": 128,
+      "transitions": {
+        "approach": {
+          "total": 38,
+          "late": 7
+        },
+        "retreat": {
+          "total": 30,
+          "late": 1
+        },
+        "shift": {
+          "total": 30,
+          "late": 0
+        },
+        "low": {
+          "total": 30,
+          "late": 1
+        }
+      }
+    }
+  },
+  "representatives": [
+    {
+      "id": "stage-village-farmhouse",
+      "proxy": 2186509,
+      "far": 324247,
+      "lod1": 258247,
+      "near": 427414,
+      "reduction": 85.171
+    },
+    {
+      "id": "city-shop-153",
+      "proxy": 3076771,
+      "far": 385181,
+      "lod1": 757966,
+      "near": 386510,
+      "reduction": 87.481
+    },
+    {
+      "id": "city-shop-174",
+      "proxy": 5688220,
+      "far": 452102,
+      "lod1": 1024321,
+      "near": 523841,
+      "reduction": 92.052
+    },
+    {
+      "id": "city-shop-189",
+      "proxy": 6814205,
+      "far": 506164,
+      "lod1": 1015274,
+      "near": 503057,
+      "reduction": 92.572
+    },
+    {
+      "id": "city-inn-proxy",
+      "proxy": 8893520,
+      "far": 643040,
+      "lod1": 1424581,
+      "near": 1052685,
+      "reduction": 92.77
+    },
+    {
+      "id": "city-residential-courtyard",
+      "proxy": 3617257,
+      "far": 997017,
+      "lod1": 415123,
+      "near": 238840,
+      "reduction": 72.437
+    },
+    {
+      "id": "city-domed-pavilion",
+      "proxy": 3032776,
+      "far": 359556,
+      "lod1": 2263956,
+      "near": 354987,
+      "reduction": 88.144
+    }
+  ],
+  "costs": [
+    {
+      "name": "baseline",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            92.714,
+            93457.857
+          ],
+          "ordinary": [
+            7.143,
+            7740
+          ]
+        },
+        "reflection": {
+          "total": [
+            70.143,
+            59010.429
+          ],
+          "ordinary": [
+            7,
+            7738.286
+          ]
+        },
+        "gpu": 7.6,
+        "cpu": 1.086,
+        "over250": 0,
+        "cold": [
+          217,
+          309798
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            92.714,
+            89027.571
+          ],
+          "ordinary": [
+            7.143,
+            7740
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 6.625,
+        "cpu": 0.557,
+        "over250": 0,
+        "cold": [
+          132,
+          189904
+        ]
+      },
+      "glbAndPng": 7254575,
+      "readyAt": 769.8,
+      "initialOrdinary": 0,
+      "requests": 40
+    },
+    {
+      "name": "prefetch",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            92.714,
+            93457.857
+          ],
+          "ordinary": [
+            7.143,
+            7740
+          ]
+        },
+        "reflection": {
+          "total": [
+            70.143,
+            59010.429
+          ],
+          "ordinary": [
+            7,
+            7738.286
+          ]
+        },
+        "gpu": 7.716,
+        "cpu": 1.114,
+        "over250": 0,
+        "cold": [
+          217,
+          309798
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            92.714,
+            89027.571
+          ],
+          "ordinary": [
+            7.143,
+            7740
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 5.232,
+        "cpu": 0.557,
+        "over250": 0,
+        "cold": [
+          132,
+          189904
+        ]
+      },
+      "glbAndPng": 8319723,
+      "readyAt": 556,
+      "initialOrdinary": 0,
+      "requests": 48
+    },
+    {
+      "name": "extended60",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            95.286,
+            93842.429
+          ],
+          "ordinary": [
+            10.571,
+            8690.286
+          ]
+        },
+        "reflection": {
+          "total": [
+            72.714,
+            59395
+          ],
+          "ordinary": [
+            10.429,
+            8688.571
+          ]
+        },
+        "gpu": 7.671,
+        "cpu": 1.1,
+        "over250": 0,
+        "cold": [
+          217,
+          309798
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            95.286,
+            89412.143
+          ],
+          "ordinary": [
+            10.571,
+            8690.286
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 6.139,
+        "cpu": 0.557,
+        "over250": 0,
+        "cold": [
+          132,
+          189904
+        ]
+      },
+      "glbAndPng": 8418843,
+      "readyAt": 449.5,
+      "initialOrdinary": 7,
+      "requests": 50
+    },
+    {
+      "name": "extended80",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            96.857,
+            93959.571
+          ],
+          "ordinary": [
+            12.143,
+            9189.143
+          ]
+        },
+        "reflection": {
+          "total": [
+            74.429,
+            59508.714
+          ],
+          "ordinary": [
+            12.143,
+            9189.143
+          ]
+        },
+        "gpu": 7.582,
+        "cpu": 1.186,
+        "over250": 0,
+        "cold": [
+          217,
+          309798
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            96.857,
+            89529.286
+          ],
+          "ordinary": [
+            12.143,
+            9189.143
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 6.565,
+        "cpu": 0.629,
+        "over250": 0,
+        "cold": [
+          132,
+          189904
+        ]
+      },
+      "glbAndPng": 8584435,
+      "readyAt": 520.7,
+      "initialOrdinary": 9,
+      "requests": 54
+    },
+    {
+      "name": "extended100",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            98.857,
+            94002.429
+          ],
+          "ordinary": [
+            14.143,
+            9677.143
+          ]
+        },
+        "reflection": {
+          "total": [
+            76.286,
+            59546.429
+          ],
+          "ordinary": [
+            14.143,
+            9677.143
+          ]
+        },
+        "gpu": 7.974,
+        "cpu": 1.186,
+        "over250": 0,
+        "cold": [
+          217,
+          309798
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            98.857,
+            89572.143
+          ],
+          "ordinary": [
+            14.143,
+            9677.143
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 6.878,
+        "cpu": 0.571,
+        "over250": 0,
+        "cold": [
+          132,
+          189904
+        ]
+      },
+      "glbAndPng": 9183547,
+      "readyAt": 457.8,
+      "initialOrdinary": 11,
+      "requests": 64
+    },
+    {
+      "name": "silhouette",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            94.143,
+            93100.143
+          ],
+          "ordinary": [
+            10.143,
+            9929.714
+          ]
+        },
+        "reflection": {
+          "total": [
+            71,
+            58644.143
+          ],
+          "ordinary": [
+            9.286,
+            9336
+          ]
+        },
+        "gpu": 8.025,
+        "cpu": 1.186,
+        "over250": 0,
+        "cold": [
+          218,
+          309888
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            94.143,
+            88669.857
+          ],
+          "ordinary": [
+            10.143,
+            9929.714
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 5.381,
+        "cpu": 0.743,
+        "over250": 0,
+        "cold": [
+          133,
+          190014
+        ]
+      },
+      "glbAndPng": 8319723,
+      "readyAt": 502.8,
+      "initialOrdinary": 0,
+      "requests": 48
+    },
+    {
+      "name": "production",
+      "review": {
+        "views": 7,
+        "main": {
+          "total": [
+            95.714,
+            93385
+          ],
+          "ordinary": [
+            11.714,
+            10214.571
+          ]
+        },
+        "reflection": {
+          "total": [
+            72.571,
+            58929
+          ],
+          "ordinary": [
+            10.857,
+            9620.857
+          ]
+        },
+        "gpu": 7.615,
+        "cpu": 1.243,
+        "over250": 0,
+        "cold": [
+          218,
+          309888
+        ]
+      },
+      "low": {
+        "views": 7,
+        "main": {
+          "total": [
+            95.714,
+            88954.714
+          ],
+          "ordinary": [
+            11.714,
+            10214.571
+          ]
+        },
+        "reflection": {
+          "total": [
+            0,
+            0
+          ],
+          "ordinary": [
+            0,
+            0
+          ]
+        },
+        "gpu": 5.164,
+        "cpu": 0.771,
+        "over250": 0,
+        "cold": [
+          133,
+          190014
+        ]
+      },
+      "glbAndPng": 8418843,
+      "readyAt": 579.4,
+      "initialOrdinary": 0,
+      "requests": 50
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>走進名畫 · 商街建物細節比較</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1680px;margin:0 auto;padding:2.5vw;font:16px/1.6 system-ui,sans-serif;background:#f8f5ec;color:#1a3933}
+small{color:#945432;letter-spacing:.14em;font-weight:bold}
+h1{font:700 clamp(26px,3vw,44px) Georgia,"PMingLiU",serif;margin:.4em 0}
+nav,figcaption{display:flex;gap:.75em;align-items:center;flex-wrap:wrap}
+nav{border-block:1px solid #c8c8b8;padding:.8em 0}
+input{flex:1;min-width:180px;accent-color:#905237}
+select,button{font:inherit;border:1px solid #cac2b0;border-radius:4px;padding:.35em .8em;color:inherit;background:white}
+button{background:#23483e;color:white;cursor:pointer}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2vw}
+figure{margin:0} figcaption{justify-content:space-between;margin:1em 0 .5em;font-variant-numeric:tabular-nums}
+figure a{display:block;overflow:hidden}.zoom img{transform:scale(2.5);transform-origin:75% 45%}
+img{display:block;width:100%;aspect-ratio:16/9;background:#ddd}
+a{color:#884023} strong{font-weight:650}output{font-variant-numeric:tabular-nums}
+aside{padding:1em 0;border-block-start:1px solid #c8c8b8}
+@media(max-width:960px){main{grid-template-columns:1fr}}
+</style>
+<small>走進名畫　/　清明上河圖　/　工程實驗 12C.2</small>
+<h1>走過商街，觀察窗框與木構件</h1>
+<p>兩側均為 Chrome 實際向東步行時擷取的連續畫面。看向街道右側 174 號店面，先比較第 1、2 幀的側窗格條、兩側直柱與下方橫樑。點圖可開啟原尺寸。</p>
+<nav>
+<button id="zoom" type="button" aria-pressed="false">放大店面</button>
+<button id="play" type="button">慢速播放</button>
+<input id="step" type="range" min="0" max="9" value="0" aria-label="連續影格">
+<output id="count"></output>
+</nav>
+<main></main>
+<p>每組以距離相近的第一幀開始，逐格同步播放。攝影機位置略有差異。畫面上方標示實際位置與當時店面模型等級。慢播速度不代表實際行走效能。</p>
+<aside>同一條路線　·　3.8 m/s　·　Review / Water B　·　1920 × 1079　·　62°　·　<a href="measurements.md">效能資料</a>　·　<a href="settings.jpg">工程設定畫面</a></aside>
+<script src="frames.js"></script>
+<script>
+const step=document.getElementById('step'),play=document.getElementById('play');
+const labels={auto:'Automatic',lod0:'Fixed LOD0',lod1:'Fixed LOD1',lod2:'Fixed LOD2',lod3:'Fixed LOD3'};
+function makePanel(mode,label){
+  const figure=document.createElement('figure'),caption=document.createElement('figcaption');
+  const menu=document.createElement('select'),info=document.createElement('strong');
+  menu.setAttribute('aria-label',label);
+  for(const [key,name] of Object.entries(labels))menu.add(new Option(name,key));
+  menu.value=mode;
+  const link=document.createElement('a'),image=new Image();
+  link.target='_blank';link.rel='noopener';link.append(image);
+  caption.append(menu,info);figure.append(caption,link);document.querySelector('main').append(figure);
+  menu.onchange=draw;
+  return ()=>{
+    const [x,lod]=positions[menu.value][Number(step.value)];
+    info.textContent='x '+x.toFixed(2)+' m　·　店面 LOD'+lod;
+    image.alt=labels[menu.value]+' '+info.textContent;
+    image.src=link.href='pictures-headed/'+menu.value+'-'+step.value+'.jpg';
+  };
+}
+const panels=[makePanel('auto','左側政策'),makePanel('lod0','右側政策')];
+function draw(){
+  document.getElementById('count').textContent=(Number(step.value)+1)+' / 10';
+  for(const show of panels)show();
+}
+document.getElementById('zoom').onclick=function(){
+  const zoom=document.querySelector('main').classList.toggle('zoom');
+  this.setAttribute('aria-pressed',String(zoom));
+  this.textContent=zoom?'完整畫面':'放大店面';
+};
+let timer;
+play.onclick=()=>{
+  if(timer){clearInterval(timer);timer=null;play.textContent='慢速播放';return;}
+  play.textContent='暫停';
+  timer=setInterval(()=>{step.value=(Number(step.value)+1)%10;draw();},260);
+};
+step.oninput=draw;
+draw();
+</script>
+</html>
