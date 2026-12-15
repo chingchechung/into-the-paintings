@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.4A.** [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) merged at `9ac19d0060719fee8aa8b8a502309f8231012ebb`. On 2026-12-15 (Asia/Taipei) the instructor retained the rural theater exterior and architectural style as the foundation and authorized [Phase 12C.4A](docs/phase-12c4a-results.md). Add the Qingming-only Handscroll Overview and reassess all 22 source images against the existing six regions. The local artwork version, atlas and all screenshots containing exhibition pixels stay in ignored `.review-output/phase-12c4a/`. Ship the original six-region diagram in the verification ZIP. Verify the exact file and rights before any future image substitution. No new models, people, merchandise, terrain or route changes. All expansion and density scenarios remain proposals. Stop for [instructor review](docs/phase-12c4a-instructor-review.md).
+**CURRENT SCOPE — PHASE 12C.4B.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) merged into main at `5b7eb875dcd3e1762a2421eaa947cb5fdefa0beb`. The instructor accepted 12C.4A **14/14** and selected the wide handscroll locator, private 22-image atlas and continued Fixed LOD0. On 2026-12-15 (Asia/Taipei) the owner authorized [regional reconstruction of R1](docs/phase-12c4b-results.md) only. Retain the approved theater, H1, all routes and controls. [Gate 12C.4B](docs/phase-12c4b-instructor-review.md) awaits player-height review.
+
+**Previous scope — 12C.4A.** [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) merged at `9ac19d0060719fee8aa8b8a502309f8231012ebb`. On 2026-12-15 (Asia/Taipei) the instructor retained the rural theater exterior and architectural style as the foundation and authorized [Phase 12C.4A](docs/phase-12c4a-results.md). Add the Qingming-only Handscroll Overview and reassess all 22 source images against the existing six regions. The local artwork version, atlas and all screenshots containing exhibition pixels stay in ignored `.review-output/phase-12c4a/`. Ship the original six-region diagram in the verification ZIP. Verify the exact file and rights before any future image substitution. No new models, people, merchandise, terrain or route changes. All expansion and density scenarios remain proposals. Stop for [instructor review](docs/phase-12c4a-instructor-review.md).
 
 **Historical Gate 12C.3A.** The instructor authorized the remaining architecture on 2026-12-14 (Asia/Taipei) after [PR #18](https://github.com/chingchechung/into-the-paintings/pull/18) merged at `2926ed8c1bd02410a4a8b10badbf01a080b71b12`. [Phase 12C.3A](docs/phase-12c3a-results.md) adds 21 ordinary buildings and an independent rural theater to the original 34. Keep all 56 structures at Fixed LOD0 in both qualities. Only the original 34 have alternative assets. Preserve all 12 major landmark policies, actors, routes, 20 cells, coursework, Starry Night and both composition roofs. No prop, crossing or environmental work. Stop for [instructor review](docs/phase-12c3a-instructor-review.md).
 
@@ -128,7 +130,11 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.4A
+## 10. Gate 12C.4B
+
+Use `feature/phase-12c4b-r1-regional-scene-reconstruction` and one draft PR. Keep regional work in 01–04. Preserve 117 dynamic actors, 20 cells, both architecture policies, the 840.344 m route, coursework and Starry Night. Keep all museum imagery and comparisons private under ignored `.review-output/phase-12c4b/`. Keep the ordinary website independent of them. Preserve PR #20 and older archives. No merge, deployment, release, tags or R2a work without fresh authorization.
+
+### Archived Gate 12C.4A instructions
 
 Use `feature/phase-12c4a-handscroll-overview` from verified main and a single draft PR. Keep the 840.344 m route, 36 supports, 41 seams, 20 cells, 55 ordinary buildings and theater at Fixed LOD0, 12 independent landmark policies and all previously reviewed controls, artwork presentation and education. Compare UI separately from canvas parity. Preserve earlier archives and teacher files. No merge, publication, deployment or further work without a new instruction.
 

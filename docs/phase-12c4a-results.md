@@ -1,6 +1,8 @@
 # Phase 12C.4A · Handscroll navigation and full artwork review
 
-**Gate pending instructor review.** Work is on `feature/phase-12c4a-handscroll-overview` from verified main `9ac19d0060719fee8aa8b8a502309f8231012ebb`, the merge of [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) at 08:07:29 on 2026-12-15 (Asia/Taipei). Its reviewed head was `5e9140dcc3c99434ccf1c31ec54a240de59a1b9b`. The instructor retained the stage exterior and the architectural standard as the foundation for future scene work. No further checklist outcome is inferred. See [D87–D88](decision-log.md) and the [繁體中文啟動指令與驗收表](phase-12c4a-instructor-review.md).
+**Instructor accepted 14/14.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) merged at `5b7eb875dcd3e1762a2421eaa947cb5fdefa0beb`. The instructor selected the wide locator, 22-image offline atlas and continued Fixed LOD0. See [D89–D90](decision-log.md).
+
+**Original handoff.** Work was on `feature/phase-12c4a-handscroll-overview` from verified main `9ac19d0060719fee8aa8b8a502309f8231012ebb`, the merge of [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) at 08:07:29 on 2026-12-15 (Asia/Taipei). Its reviewed head was `5e9140dcc3c99434ccf1c31ec54a240de59a1b9b`. The instructor retained the stage exterior and the architectural standard as the foundation for future scene work. No further checklist outcome is inferred. See [D87–D88](decision-log.md) and the [繁體中文啟動指令與驗收表](phase-12c4a-instructor-review.md).
 
 The verified implementation and source data commit is `57c46af35b5dd3b4b8933806c49ecd7ae87f7773`. The subsequent handoff commit contains documentation only.
 

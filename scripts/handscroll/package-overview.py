@@ -8,18 +8,29 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
-target = Path('.review-output/phase-12c4a/final').absolute()
-name = 'into-the-paintings-phase-12c4a-verification-web.zip'
-baseline = json.loads(Path('docs/evidence/phase-12c3a/runtime-inventory.json').read_bytes())
-old = Path('.review-output/phase-12c3a/verification') / baseline['archive']
+rural = '--rural' in sys.argv
+phase = 'phase-12c4b' if rural else 'phase-12c4a'
+target = Path('.review-output', phase, 'final').absolute()
+name = f'into-the-paintings-{phase}-verification-web.zip'
+control = Path('.review-output/phase-12c4a/final' if rural else '.review-output/phase-12c3a/verification')
+inventory = control if rural else Path('docs/evidence/phase-12c3a')
+baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
+old = control / baseline['archive']
+if rural:
+    assert baseline['zipSha256'] == '45ccde712c5be54459a691158e4812773257eaa136dec2e38ac50c8c3e60db37'
 if old.exists():
     assert digest(old.read_bytes()) == baseline['zipSha256']
 expected = {f['path']: f['sha256'] for f in baseline['files']}
 source = 'src/worlds/qingming-riverside/'
 additional = {source+'handscroll-'+p for p in
               ['overview.js', 'mapping.js', 'image.js', 'diagram.svg', 'overview.css']}
-assert len(expected) == 289 and not additional.intersection(expected)
+if rural:
+    additional = {source+p+'.js' for p in
+                  ['rural-scene', 'rural-layout', 'village-actors', 'village-props', 'village-craft']}
+assert len(expected) == (294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
+if rural:
+    changes.add(source+'handscroll-west.js')
 expected.update(dict.fromkeys(additional))
 assert target.resolve() == target and not any(p.endswith(('.jpg', '.jpeg')) for p in expected)
 target.mkdir(parents=True, exist_ok=False)
@@ -39,7 +50,7 @@ for folder in (target, target/'repeat'):
             file.write_bytes(data.replace(b'\r\n', b'\n'))
             continue
         # Reproduce recorded line endings even on a different checkout.
-        if digest(data) != sha and path.endswith(('.js', '.html', '.css', '.txt', '.json')):
+        if digest(data) != sha and path.endswith(('.js', '.html', '.css', '.txt', '.json', '.svg')):
             lf = data.replace(b'\r\n', b'\n')
             data = lf if digest(lf) == sha else lf.replace(b'\n', b'\r\n')
             file.write_bytes(data)

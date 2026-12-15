@@ -287,7 +287,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
       bridge: bridgeAsset.state(), landmarks: models.state(), buildings: buildings.state(),
-      river: river.state(), population: population.state(),
+      river: river.state(), population: population.state(), rural: reaches[0].rural.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
   }
@@ -395,6 +395,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     buildings.update(camera.position,camera.getWorldDirection(forward));
     const actorStart = performance.now();
     population.update(time, camera, quality);
+    reaches[0].rural.update(time, camera.position.x);
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
     if (bridge.group.visible) {
@@ -492,6 +493,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     cancelAnimationFrame(animationFrame);
     diagnosticTimer?.finalize();
     learning.stop();
+    reaches[0].rural.dispose();
     river.dispose();
   });
 
