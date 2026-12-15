@@ -74,8 +74,10 @@ foreach ($browser in 'chrome','msedge') {
         '--root',$site,'--output',"$output/bridge",'--browser',$browser)
     Invoke-OrdinaryRegression "smoke-$browser" @('tests/phase-11b-browser.mjs',
         '--root',$site,'--output',"$output/smoke",'--browser',$browser)
-    Invoke-OrdinaryRegression "canonical-$browser" @('tests/phase-11c-refinement.mjs',
+    $composition = @('tests/phase-11c-refinement.mjs',
         '--root',$site,'--baseline',"$control/static",'--output',"$output/canonical",'--browser',$browser)
+    if ($Market) { $composition += @('--market-baseline','.review-output/phase-12c4c/final/static') }
+    Invoke-OrdinaryRegression "canonical-$browser" $composition
 }
 # Probe the accepted isolated gallery without loading it in an ordinary page.
 Invoke-OrdinaryRegression 'gallery-chrome' @('tests/phase-12c1-gallery.mjs','chrome',"$output/gallery",'check')

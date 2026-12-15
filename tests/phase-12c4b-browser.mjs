@@ -38,6 +38,7 @@ const views=market?marketViews:riverside?[
   ['C2'],['gate',85,-24,101,-24,0],['garden',386,24,399,24,0],
 ];
 const repeat=market&&mode==='perf'&&process.argv.includes('--repeat-walk');
+const incline=market&&mode==='perf'&&process.argv.includes('--low-incline');
 const perf=mode==='perf',viewport={width:1920,height:1080};
 const site=await serveSite({root,port:0,mount:'/teaching/r1/',quiet:true});
 const browser=await chromium.launch({channel,headless:!perf,args:perf?['--window-size=1920,1080']:[]});
@@ -90,7 +91,7 @@ async function session(quality){
     })});
   // Separate reverse-order Review sample for the newly visible raft sightline
   // and the long walk. The default matrix still covers both qualities.
-  const samples=repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
+  const samples=incline?Array(3).fill(views.find(v=>v[0]==='up')):repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
     market&&perf?marketSamples:perf&&riverside?[views[0],views[1],views[2],views.find(v=>v[0]==='shop'),
     ['normal',-164,24,-43,24,0],['shift',-164,24,-43,24,0]]:perf?[views[0],views[2],views[3],['normal',-191,24,-154,24,0],['shift',-207,24,-153,24,0]]:mode==='front'?[['stage',-168,32,-168,43,-.03]]:views;
   const includeRaft=market&&perf&&!repeat&&quality==='review'&&process.argv.includes('--raft');
@@ -153,7 +154,7 @@ async function session(quality){
   await p.close();
 }
 try{
-  for(const quality of repeat||mode==='preview'?['review']:['review','low'])await session(quality);
+  for(const quality of incline?['low']:repeat||mode==='preview'?['review']:['review','low'])await session(quality);
   assert.deepEqual(report.errors,[]);
 }finally{
   await save();

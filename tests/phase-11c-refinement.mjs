@@ -9,7 +9,7 @@ import { serveSite } from '../scripts/serve.mjs';
 
 const { values } = parseArgs({ options: {
   root: { type: 'string' }, baseline: { type: 'string' }, output: { type: 'string' },
-  browser: { type: 'string' },
+  browser: { type: 'string' }, 'market-baseline': { type: 'string' },
 } });
 assert(values.root && values.baseline && values.output, 'Supply the isolated site, verified reviewed extraction and evidence output.');
 const mount = '/review/phase-11c/refinement/';
@@ -112,10 +112,39 @@ async function run(channel, site, baseline) {
       const reference = await state(page);
       const explicit = await canvas(page);
       if (width === 1920) await image('review-explicit-1920x1080', { canvasOnly: true });
-      // Recreate the historical shells for the historical pixel check. Only
-      // the 22 new exteriors may change. Keep every prior ordinary host at LOD0.
-      let comparable=ordinary;
+      // Recreate the historical shells for the historical pixel check.
+      // Keep the current market in both ordinary and explicit captures above.
+      let comparable=ordinary,exteriors=ordinary;
       if(site.root){
+        if(marketBaseline){
+          assert.equal(reference.market.density,'B');
+          // The 12B.2 reference predates the market. Isolate just these new
+          // groups for this historical frame, including the two boat children.
+          const hidden=await page.evaluate(async()=>{
+            const {Scene}=await import(new URL('vendor/three/three.module.js',location.href).href);
+            const before=Scene.prototype.onBeforeRender;
+            return new Promise((resolve,reject)=>{
+              const timeout=setTimeout(()=>reject(Error('Missing market groups')),5000);
+              Scene.prototype.onBeforeRender=function(...args){
+                before.call(this,...args);
+                if(!this.getObjectByName('R2b · cargo'))return;
+                clearTimeout(timeout);
+                Scene.prototype.onBeforeRender=before;
+                const roots=[];
+                this.traverse(node=>{
+                  if(node.isGroup&&node.name.startsWith('R2b · '))roots.push(node);
+                });
+                for(const root of roots)root.visible=false;
+                resolve({sectors:roots.length,batches:roots.reduce((n,g)=>n+g.children.length,0)});
+              };
+            });
+          });
+          assert.equal(hidden.sectors,reference.market.sectors);
+          assert.equal(hidden.batches,reference.market.batches);
+          await settle(page);
+          exteriors=await canvas(page);
+        }
+
         await page.evaluate(()=>{
           const api=window.__skyReview;
           api.setBuildingPolicy('auto');
@@ -142,15 +171,33 @@ async function run(channel, site, baseline) {
       const previous=await canvas(page);
       const ordinaryToReviewed = await pixelDifference(page, ordinary, previous);
       const shellsToReviewed = await pixelDifference(page, comparable, previous);
-      console.log({width,ordinaryToExplicit,ordinaryToReviewed,shellsToReviewed});
+      // Historical mode keeps its original full-frame check. The separate
+      // market comparison uses the unmodified, accepted PR #22 extraction.
+      let marketDelta=null,backgroundDelta=null,exteriorDelta=ordinaryToReviewed;
+      if(marketBaseline){
+        await open(page,marketBaseline,frame+'&review=1');
+        const prior=await state(page);
+        assertComposition(prior,width,height);
+        assert.deepEqual(prior.pose,reference.pose);
+        assert.equal(prior.market,undefined);
+        const priorImage=await canvas(page);
+        marketDelta=await pixelDifference(page,ordinary,priorImage);
+        backgroundDelta=await pixelDifference(page,exteriors,priorImage);
+        exteriorDelta=await pixelDifference(page,exteriors,previous);
+        assert(backgroundDelta.meanRgb<.1);
+      }
+      console.log({width,ordinaryToExplicit,ordinaryToReviewed,shellsToReviewed,backgroundDelta,marketDelta,exteriorDelta});
       assert(ordinaryToExplicit.meanRgb < .1 && shellsToReviewed.meanRgb < .1,
         'Ordinary and explicit must agree, as must the reviewed and restored historical shells.');
       if(site.root){
-        // Bound the new silhouettes and check that the authorized change is visible.
-        assert(ordinaryToReviewed.changedPixels>0 && ordinaryToReviewed.changedPixels<width*height*.05);
+        // Bound the two independent changes at the original threshold apiece.
+        // Keep the aggregate delta in the report for comparison with 12B.2.
+        for(const delta of [exteriorDelta,marketDelta].filter(Boolean)){
+          assert(delta.changedPixels>0 && delta.changedPixels<width*height*.05);
+        }
       }
       matches.push({ width, height, pose: reference.pose, support: reference.support.supportId, settings: reference.prototype,
-        ordinaryToExplicit, ordinaryToReviewed, shellsToReviewed });
+        ordinaryToExplicit, ordinaryToReviewed, shellsToReviewed, backgroundDelta, exteriorDelta, marketDelta });
     }
 
     await open(page, site);
@@ -233,6 +280,9 @@ await mkdir(values.output, { recursive: true });
 const site = await serveSite({ port: 0, root: values.root, mount, quiet: true });
 if(ordinaryEntryFiles(values.root).length===62)site.root=values.root;
 const baseline = await serveSite({ port: 0, root: values.baseline, mount, quiet: true });
+const priorRoot=values['market-baseline'];
+const marketBaseline=priorRoot?await serveSite({port:0,root:priorRoot,mount,quiet:true}):null;
+if(marketBaseline)marketBaseline.root=priorRoot;
 try {
   for (const channel of values.browser ? [values.browser] : ['chrome', 'msedge']) {
     const report = await run(channel, site, baseline);
@@ -240,5 +290,5 @@ try {
     console.log(channel, report.version, 'accepted composition and performance sanity passed');
   }
 } finally {
-  await Promise.all([site, baseline].map(({ server }) => new Promise((close) => server.close(close))));
+  await Promise.all([site, baseline, marketBaseline].filter(Boolean).map(({ server }) => new Promise((close) => server.close(close))));
 }
