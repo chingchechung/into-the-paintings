@@ -171,9 +171,9 @@ export function marketLayout(density=marketDensity,firstId=96){
   person('sackman',22.91,-20.83,-1.53,.95);
   crowd('porter',25.32,-21.62,1.59,.93);
   stock('bound',24.59,-20.16,1.08,1.08,.31,.9);
-  // Onlookers grouped with a common focus instead of a linear queue.
+  // Two groups share a view of the boat. Keep the diagonal approach to the quay open.
   for(const [i,[x,z]] of [[5.42,-14.07],[6.26,-13.84],[7.09,-14.04],[5.8,-14.84],
-    [6.76,-14.79],[7.73,-14.52],[8.58,-13.85],[9.49,-14.27]].entries()){
+    [6.76,-14.79],[7.73,-14.52],[11.76,-13.85],[12.57,-14.27]].entries()){
     person(['straw','child','rust','indigo','plum','sage','carrier','flyer'][i],x,z,
       Math.atan2(-6-x,15),i===1?.67:.94+i*.01,i===2,i%2===1);
   }

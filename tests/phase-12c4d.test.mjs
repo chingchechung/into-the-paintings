@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {Group,Scene,Vector3} from 'three';
+import {PLAYER} from '../src/player-config.js';
 import {createRiversideArchitecture} from '../src/worlds/qingming-riverside/architecture-prototype.js';
 import {createRainbowBridge,deckHeight} from '../src/worlds/qingming-riverside/bridge-prototype.js';
 import {createRiversideLandscape} from '../src/worlds/qingming-riverside/landscape-prototype.js';
@@ -70,6 +71,17 @@ for(const density of ['A','B'])test(density+' retains the walking lanes, both do
         x=u;z=v;
       }
     }
+  }
+  // Preserve the original diagonal and a short key-down stagger on each quay.
+  for(const side of [-1,1])for(const delay of [0,2,6,10]){
+    let x=8.8*side,z=-15*side;
+    assert(surface.place(x,z));
+    for(let i=0;i<32;i++){
+      [x,,z]=surface.move(x,z,i>=delay?.075*side:0,.075*side);
+      if(surface.state(x,z).lastRejection)break;
+    }
+    assert.equal(surface.state(x,z).lastRejection,'edge-clearance');
+    assert(Math.abs(z+side*(13+PLAYER.radius))<.15);
   }
   for(const [name,x,z] of marketViews)if(x!==undefined)assert.notEqual(surface.place(x,z),null,name);
   for(const [x,z] of [[-22.6,23.4],[-3.75,.55],[3.75,1.9]])assert.notEqual(surface.place(x,z),null);

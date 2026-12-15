@@ -93,7 +93,9 @@ async function session(quality){
   const samples=repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
     market&&perf?marketSamples:perf&&riverside?[views[0],views[1],views[2],views.find(v=>v[0]==='shop'),
     ['normal',-164,24,-43,24,0],['shift',-164,24,-43,24,0]]:perf?[views[0],views[2],views[3],['normal',-191,24,-154,24,0],['shift',-207,24,-153,24,0]]:mode==='front'?[['stage',-168,32,-168,43,-.03]]:views;
-  for(const [name,x,z,tx,tz,pitch] of samples){
+  const includeRaft=market&&perf&&!repeat&&quality==='review'&&process.argv.includes('--raft');
+  const poses=includeRaft?[...samples,views.find(v=>v[0]==='raft')]:samples;
+  for(const [name,x,z,tx,tz,pitch] of poses){
     await p.evaluate(({name,x,z,tx,tz,pitch,perf})=>{
       const api=window.__skyReview;
       if(!perf)api.setTime(6);
