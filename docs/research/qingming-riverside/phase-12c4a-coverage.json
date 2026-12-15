@@ -1,0 +1,1578 @@
+[
+  {
+    "tile": 1,
+    "regions": [
+      "R1"
+    ],
+    "title": "水田與牧牛",
+    "visible": "畫段上方有題字、印章與遠帆，下方田埂分格，兩名小人物跨坐牛背。右端另有金色裝裱與題字區。 人數粗估為田邊約 2–5 人，牛背成對，其餘零星。",
+    "focus": [
+      0.3,
+      0.79
+    ],
+    "crowd": "田邊約 2–5 人，牛背成對，其餘零星",
+    "world": "field-loop、orchard-shed 與田地圍欄構成起點。",
+    "gaps": "缺牧牛主題和細田埂。",
+    "next": "P3 保持空曠，只在田邊安排牧牛小組。",
+    "manualPages": "",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "田舍與棚",
+        "status": "PARTIAL",
+        "note": "田舍可辨"
+      },
+      {
+        "category": "建築群規模",
+        "label": "稀疏村落",
+        "status": "PARTIAL",
+        "note": "前後屋分離"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "田埂",
+        "status": "PARTIAL",
+        "note": "田間環路替代"
+      },
+      {
+        "category": "人群",
+        "label": "牧童",
+        "status": "MISSING",
+        "note": "起點無對應人物組"
+      },
+      {
+        "category": "活動與職業",
+        "label": "放牧",
+        "status": "MISSING",
+        "note": "缺人牛配對"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "農具",
+        "status": "UNCERTAIN",
+        "note": "無明顯攤店或可辨貨物"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "牛與遠帆",
+        "status": "MISSING",
+        "note": "缺這組水陸遠近對照"
+      },
+      {
+        "category": "環境與園林",
+        "label": "水田與遠山",
+        "status": "PARTIAL",
+        "note": "缺低堤水網"
+      },
+      {
+        "category": "畫面邊界",
+        "label": "題跋與裝裱",
+        "status": "OUT OF SCOPE",
+        "note": "不作可走場景"
+      }
+    ]
+  },
+  {
+    "tile": 2,
+    "regions": [
+      "R1"
+    ],
+    "title": "小橋與紙鳶",
+    "visible": "小木橋橫過支水，坡上兩隻風箏與細線，下方挑擔者和載圓篷的車，遠岸帆影，樹冠高出街道。 人數粗估 15–35 人，集中橋頭、坡頂及車旁。",
+    "focus": [
+      0.28,
+      0.79
+    ],
+    "crowd": "約 15–35 人，集中橋頭、坡頂及車旁",
+    "world": "scholar-crossing 接田野與聚落，已有護欄。",
+    "gaps": "橋面簡化，風箏與上下視線聯繫缺席。",
+    "next": "P2 先保留天空空間，再安排放線者與橋頭交通。",
+    "manualPages": "19",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "遠岸屋影",
+        "status": "UNCERTAIN",
+        "note": "無清楚店名或主樓"
+      },
+      {
+        "category": "建築群規模",
+        "label": "村口疏密",
+        "status": "PARTIAL",
+        "note": "散置農舍"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "欄橋",
+        "status": "PROXY",
+        "note": "平面步行支撐與欄杆"
+      },
+      {
+        "category": "人群",
+        "label": "坡上小群",
+        "status": "MISSING",
+        "note": "未見對應放線人群"
+      },
+      {
+        "category": "活動與職業",
+        "label": "放風箏",
+        "status": "MISSING",
+        "note": "缺牽線動作"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "擔籃與篷載",
+        "status": "MISSING",
+        "note": "荷物形狀不足，無明確店種"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "篷車與遠帆",
+        "status": "MISSING",
+        "note": "缺過橋運輸隊"
+      },
+      {
+        "category": "環境與園林",
+        "label": "坡樹水汊",
+        "status": "PARTIAL",
+        "note": "林帶與細流簡化"
+      }
+    ]
+  },
+  {
+    "tile": 3,
+    "regions": [
+      "R1"
+    ],
+    "title": "紅轎行列與村口",
+    "visible": "紅色轎體和傘蓋穿過大路，騎者、旗幟、肩輿、犬與馱隊交錯，屋前有人駐足，後景有樹叢、坡亭與水面。 人數粗估 40–85 人，長隊與門前旁觀者分流。",
+    "focus": [
+      0.41,
+      0.74
+    ],
+    "crowd": "約 40–85 人，長隊與門前旁觀者分流",
+    "world": "stage-village-farmhouse、附屋與通往戲臺的大路。",
+    "gaps": "迎娶行列和旁觀者皆無專屬配置。",
+    "next": "P2 分出行進中心線與兩側觀看點。",
+    "manualPages": "22",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "村舍與坡亭",
+        "status": "PARTIAL",
+        "note": "農居有代表，缺坡亭"
+      },
+      {
+        "category": "建築群規模",
+        "label": "院門與村巷",
+        "status": "PARTIAL",
+        "note": "屋後深度不足"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "大道與板橋",
+        "status": "PARTIAL",
+        "note": "主路有，缺並行小渡點"
+      },
+      {
+        "category": "人群",
+        "label": "儀仗隊列",
+        "status": "MISSING",
+        "note": "鄉區行人不成隊"
+      },
+      {
+        "category": "活動與職業",
+        "label": "抬轎迎娶",
+        "status": "MISSING",
+        "note": "解讀依手冊，缺分工"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "紅蓋旗幟包袱",
+        "status": "MISSING",
+        "note": "無相應裝束，未見確定店種"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "騎乘與馱隊",
+        "status": "MISSING",
+        "note": "缺馬、犬與轎隊組合"
+      },
+      {
+        "category": "環境與園林",
+        "label": "林坡水岸",
+        "status": "PARTIAL",
+        "note": "缺後坡層次"
+      }
+    ]
+  },
+  {
+    "tile": 4,
+    "regions": [
+      "R1"
+    ],
+    "title": "廟前戲臺與觀眾",
+    "visible": "棚頂高臺上有人著彩衣，前方與左側密集圍觀。右下有門樓、長桿與圍院，臺邊有傘攤、載貨隊。後方河上有渡船、桅船，遠處另有小拱橋與竹坡。 人數粗估 180–400 人，觀眾呈扇面，攤客與行旅在邊緣。",
+    "focus": [
+      0.38,
+      0.64
+    ],
+    "crowd": "約 180–400 人，觀眾呈扇面，攤客與行旅在邊緣",
+    "world": "rural-theater 已有獨立模型及前場，theater-loop 經過村屋。",
+    "gaps": "欠廟院、臺上演員與臺下數層觀眾。",
+    "next": "P1 保留戲臺外觀，先驗證廣場、廟門視線和人群分層。",
+    "manualPages": "19",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "戲臺外觀",
+        "status": "COMPLETE",
+        "note": "教師已接受現設計"
+      },
+      {
+        "category": "建築群規模",
+        "label": "廟院與門前廣場",
+        "status": "MISSING",
+        "note": "僅留空地，無完整組群"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "前場繞道",
+        "status": "PARTIAL",
+        "note": "後岸渡口與遠橋不足"
+      },
+      {
+        "category": "人群",
+        "label": "戲臺觀眾",
+        "status": "MISSING",
+        "note": "通行者不能代表扇形觀眾"
+      },
+      {
+        "category": "活動與職業",
+        "label": "戲臺表演",
+        "status": "MISSING",
+        "note": "缺演員、看戲與場邊招徠"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "傘攤與小販",
+        "status": "MISSING",
+        "note": "缺攤下器物，食物種類不確定"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "渡船與載貨隊",
+        "status": "MISSING",
+        "note": "缺此處人船和牲畜組合"
+      },
+      {
+        "category": "環境與園林",
+        "label": "田地竹坡",
+        "status": "PARTIAL",
+        "note": "缺堤岸起伏與後村"
+      },
+      {
+        "category": "用途考證",
+        "label": "廟名",
+        "status": "UNCERTAIN",
+        "note": "長桿、院門不足以指認廟名"
+      }
+    ]
+  },
+  {
+    "tile": 5,
+    "regions": [
+      "R2a"
+    ],
+    "title": "河港與大宗貨運",
+    "visible": "臨水木面上有圓鼓大捆、車輪、轎夫、牲口和籃擔。兩側大船可見桅杆、艙棚、槳與牽索，堤後竹林圍住低屋。 人數粗估 35–80 人，船首、車後和木面兩端聚集。",
+    "focus": [
+      0.67,
+      0.86
+    ],
+    "crowd": "約 35–80 人，船首、車後和木面兩端聚集",
+    "world": "west-quay-store、west-storage-wing 與 west-dock 形成倉岸節點。",
+    "gaps": "木面與倉庫缺乏連續搬運關係。",
+    "next": "P1 用裝船、暫存、裝車三個工作點串聯。",
+    "manualPages": "14–16",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "倉屋與低宅",
+        "status": "PARTIAL",
+        "note": "已有倉儲輪廓"
+      },
+      {
+        "category": "建築群規模",
+        "label": "堤岸作業帶",
+        "status": "PARTIAL",
+        "note": "建築與落貨處關係弱"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "木棧面",
+        "status": "PROXY",
+        "note": "簡化碼頭，原圖也可能兼具過橋功能"
+      },
+      {
+        "category": "人群",
+        "label": "船岸兩群",
+        "status": "PARTIAL",
+        "note": "現有行人集中陸路"
+      },
+      {
+        "category": "活動與職業",
+        "label": "車船轉運",
+        "status": "MISSING",
+        "note": "無接貨、牽索與划槳作業"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "圓捆與籃擔",
+        "status": "PROXY",
+        "note": "現貨堆以箱體替代，無明確店種"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "桅船與篷車",
+        "status": "PROXY",
+        "note": "有泊船替代，車畜未成列"
+      },
+      {
+        "category": "環境與園林",
+        "label": "林堤與牧地",
+        "status": "PARTIAL",
+        "note": "缺竹林包圍的地塊"
+      }
+    ]
+  },
+  {
+    "tile": 6,
+    "regions": [
+      "R2a"
+    ],
+    "title": "牽纜、筏運與支水",
+    "visible": "一列人沿堤俯身牽長纜，水上有帶棚筏、篷船，左上支流旁立高木架，村屋間有獸群，近岸也有成群牲畜及散開的挑夫。 人數粗估 45–90 人，牽纜者成線，筏上與近岸成小群。",
+    "focus": [
+      0.51,
+      0.48
+    ],
+    "crowd": "約 45–90 人，牽纜者成線，筏上與近岸成小群",
+    "world": "quay-side-workshop、far-bank-long-house 與沿岸行人。",
+    "gaps": "牽纜節奏、筏運和牲畜造成的混亂感均缺。",
+    "next": "P2 先核對木架用途，再規劃河面與長堤的連動。",
+    "manualPages": "16",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "臨河工舍",
+        "status": "PARTIAL",
+        "note": "已有作坊外觀"
+      },
+      {
+        "category": "建築群規模",
+        "label": "村落與工作院",
+        "status": "PARTIAL",
+        "note": "缺作業前後院"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "支流與纖道",
+        "status": "PARTIAL",
+        "note": "有河岸路，缺小橋分水"
+      },
+      {
+        "category": "人群",
+        "label": "牽纜群",
+        "status": "PARTIAL",
+        "note": "有路人，缺成列工人"
+      },
+      {
+        "category": "活動與職業",
+        "label": "拉纜與撐筏",
+        "status": "MISSING",
+        "note": "未表現集體出力"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "筏棚與容器",
+        "status": "MISSING",
+        "note": "無對應物件組，非明確店面"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "筏與兩岸獸群",
+        "status": "MISSING",
+        "note": "缺獨立筏、牲群及趕牲者"
+      },
+      {
+        "category": "環境與園林",
+        "label": "堤林田園",
+        "status": "PARTIAL",
+        "note": "遠近岸層次簡化"
+      },
+      {
+        "category": "用途考證",
+        "label": "高木架",
+        "status": "UNCERTAIN",
+        "note": "用途未證，避免指定行業"
+      }
+    ]
+  },
+  {
+    "tile": 7,
+    "regions": [
+      "R2a"
+    ],
+    "title": "分汊河道與橋市前泊地",
+    "visible": "兩道水面間有帶欄長堤、岸石和小橋。左側密集船桅，路上有挑擔者、小車、牛車與成束長貨，林後露出拱門。 人數粗估 40–90 人，左側泊區最密，堤上間隔拉長。",
+    "focus": [
+      0.25,
+      0.54
+    ],
+    "crowd": "約 40–90 人，左側泊區最密，堤上間隔拉長",
+    "world": "west-inn-front、bridgeward-shop-row、沿岸籬與泊船。",
+    "gaps": "缺連續泊位、堤道分流、店前生活。",
+    "next": "P1 先串聯裝卸岸、商店與往虹橋方向的貨流。",
+    "manualPages": "14–16",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "河岸商鋪",
+        "status": "PARTIAL",
+        "note": "店屋具體，拱門未定位"
+      },
+      {
+        "category": "建築群規模",
+        "label": "林後街廓",
+        "status": "PARTIAL",
+        "note": "缺後排交通與宅院"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "河汊小橋",
+        "status": "PARTIAL",
+        "note": "有岸路與圍欄，缺分汊雙橋"
+      },
+      {
+        "category": "人群",
+        "label": "泊區與堤道",
+        "status": "PARTIAL",
+        "note": "行人密度差不足"
+      },
+      {
+        "category": "活動與職業",
+        "label": "候船搬貨",
+        "status": "MISSING",
+        "note": "缺靠泊、議價、接運"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "長捆與店貨",
+        "status": "PROXY",
+        "note": "箱貨替代，店類不明"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "船列與車畜",
+        "status": "PROXY",
+        "note": "泊船簡化，缺牛車與推車"
+      },
+      {
+        "category": "環境與園林",
+        "label": "石岸與密林",
+        "status": "PARTIAL",
+        "note": "少礁石、林後開口"
+      }
+    ]
+  },
+  {
+    "tile": 8,
+    "regions": [
+      "R2b"
+    ],
+    "title": "虹橋橋市",
+    "visible": "石拱大橋斜貫兩岸，橋坡並列棚攤，傘下有桌案和器皿，人、車、牲畜與擔貨擠在一起。拱旁大船滿載袋貨，繩索和長篙交錯，遠處院牆後樹木成蔭。 人數粗估 250–600 人，橋頂成帶，兩端成團，另有船上群。",
+    "focus": [
+      0.375,
+      0.34
+    ],
+    "crowd": "約 250–600 人，橋頂成帶，兩端成團，另有船上群",
+    "world": "虹橋、橋攤、旗、商販、行人、挑夫與岸店。貨船有三個簡化船員，小船另有一個。",
+    "gaps": "缺船工協作，攤前停留不足，前中後景密度差弱。",
+    "next": "P1 先比較近船、中橋、遠街三層密度與視線。",
+    "manualPages": "8–9、16",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "橋頭房舍",
+        "status": "PARTIAL",
+        "note": "已有店屋，後方深院不足"
+      },
+      {
+        "category": "建築群規模",
+        "label": "兩岸市場",
+        "status": "PARTIAL",
+        "note": "連續攤帶向後街延伸不足"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "虹橋主體",
+        "status": "COMPLETE",
+        "note": "拱跨與兩坡辨識度足夠"
+      },
+      {
+        "category": "人群",
+        "label": "橋頂及橋頭",
+        "status": "PARTIAL",
+        "note": "有人流，缺擁塞與停購圈"
+      },
+      {
+        "category": "活動與職業",
+        "label": "販售與挑貨",
+        "status": "PARTIAL",
+        "note": "已有角色，缺顧客交流"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "棚攤桌器與貨袋",
+        "status": "PROXY",
+        "note": "有攤具，品項與材質簡略"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "大貨船與車畜",
+        "status": "PROXY",
+        "note": "船體簡化，缺密集車畜"
+      },
+      {
+        "category": "環境與園林",
+        "label": "後院與林蔭",
+        "status": "PARTIAL",
+        "note": "缺縱深遮擋"
+      },
+      {
+        "category": "水上作業",
+        "label": "船夫協作與岸邊接貨",
+        "status": "MISSING",
+        "note": "已有固定船員造型，缺多組撐船、收纜與接貨的互動"
+      }
+    ]
+  },
+  {
+    "tile": 9,
+    "regions": [
+      "R2b",
+      "R3"
+    ],
+    "title": "橋尾攤市與校場",
+    "visible": "右下延續棚傘、食案與顧客，樹旁停彩棚船。隔河可見石岸、車隊和欄門，上方大空場左列紅衣人與高臺，右有騎隊，周邊旗桿、樹列和低屋環抱。 人數粗估 200–500 人，前景攤密，場邊成列，場心疏空。",
+    "focus": [
+      0.16,
+      0.15
+    ],
+    "crowd": "約 200–500 人，前景攤密，場邊成列，場心疏空",
+    "world": "橋市與進城方向的岸路可對照，無校場入口或場地。",
+    "gaps": "校場、檢閱臺、官兵與馬隊整組缺失。",
+    "next": "P1 研究在橋市與城門間側向留出開闊場心，保持沿河視線。",
+    "manualPages": "27",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "檢閱臺",
+        "status": "MISSING",
+        "note": "缺高臺與旗門"
+      },
+      {
+        "category": "建築群規模",
+        "label": "校場廣場及附屋",
+        "status": "MISSING",
+        "note": "缺場心、周界和棚舍"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "石岸與隔河關係",
+        "status": "PARTIAL",
+        "note": "有河岸，無通場支線"
+      },
+      {
+        "category": "人群",
+        "label": "官兵隊列與場邊觀眾",
+        "status": "MISSING",
+        "note": "橋上行人不代表場內人"
+      },
+      {
+        "category": "活動與職業",
+        "label": "檢閱與騎隊活動",
+        "status": "MISSING",
+        "note": "缺群體動作"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "傘攤食案",
+        "status": "PARTIAL",
+        "note": "橋攤有，少圍坐食客"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "騎隊與車列",
+        "status": "MISSING",
+        "note": "缺場內馬群與場外車流"
+      },
+      {
+        "category": "環境與園林",
+        "label": "校場林帶",
+        "status": "MISSING",
+        "note": "未形成框景"
+      },
+      {
+        "category": "橋市人群",
+        "label": "橋尾攤客",
+        "status": "PARTIAL",
+        "note": "有橋市人流，缺食案群聚"
+      },
+      {
+        "category": "遊船",
+        "label": "彩棚船",
+        "status": "PROXY",
+        "note": "現有舟船僅可借作輪廓"
+      }
+    ]
+  },
+  {
+    "tile": 10,
+    "regions": [
+      "R3",
+      "R2b"
+    ],
+    "title": "城外渡口與橋路",
+    "visible": "裝飾船、渡船、臺階夾在雙岸街屋間。下方平橋有轎、車，另一岸有弧橋，左緣接長牆水口。臨街樓前多人圍成半圓。 人數粗估 120–260 人，橋頭、岸階和門前成團。",
+    "focus": [
+      0.22,
+      0.82
+    ],
+    "crowd": "約 120–260 人，橋頭、岸階和門前成團",
+    "world": "city-short-crossing 及城門前道路，橋市端有沿岸商屋。",
+    "gaps": "水門、遠近雙橋與迎送人群不足。",
+    "next": "P2 先區分步行橋、遠橋與水口，再看臨街聚會點。",
+    "manualPages": "16",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "樓店與岸宅",
+        "status": "PARTIAL",
+        "note": "有一般店面，樓前人群弱"
+      },
+      {
+        "category": "建築群規模",
+        "label": "水門與外街組群",
+        "status": "MISSING",
+        "note": "未連成水陸雙入口"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "城前小橋",
+        "status": "PROXY",
+        "note": "僅簡化一處"
+      },
+      {
+        "category": "人群",
+        "label": "門前半圓人群",
+        "status": "MISSING",
+        "note": "缺專屬圍觀圈"
+      },
+      {
+        "category": "活動與職業",
+        "label": "門前活動",
+        "status": "UNCERTAIN",
+        "note": "可辨圍聚，無法確定表演內容"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "招牌與岸邊貨攤",
+        "status": "PARTIAL",
+        "note": "缺明確業態及接貨區"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "彩船、渡船與轎車",
+        "status": "MISSING",
+        "note": "缺轉乘組合"
+      },
+      {
+        "category": "環境與園林",
+        "label": "岸樹與院落",
+        "status": "PARTIAL",
+        "note": "雙岸錯落不足"
+      }
+    ]
+  },
+  {
+    "tile": 11,
+    "regions": [
+      "R3"
+    ],
+    "title": "城樓、城牆與門內院落",
+    "visible": "斜向城牆、券洞和重簷城樓高出街屋，旁有水口，進城後見瓦房圍院。馱畜與推車聚於狹口，外側有人俯身處理路面，遠處泊船。 人數粗估 70–150 人，門洞聚束，牆角與堤邊散開。",
+    "focus": [
+      0.75,
+      0.72
+    ],
+    "crowd": "約 70–150 人，門洞聚束，牆角與堤邊散開",
+    "world": "city-gate-and-tower、城牆模組與城內商街。",
+    "gaps": "沒有完整守城官廳場景，水陸穿牆關係簡化。",
+    "next": "P1 由入城者右側第一屋核對官廳，門洞保持暢通。",
+    "manualPages": "27",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "城樓立面",
+        "status": "COMPLETE",
+        "note": "重簷與拱洞足以辨識"
+      },
+      {
+        "category": "建築群規模",
+        "label": "牆內院落",
+        "status": "PARTIAL",
+        "note": "有街廓，官廳組群不足"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "城門通道",
+        "status": "PARTIAL",
+        "note": "有陸門，缺水口與碼頭組合"
+      },
+      {
+        "category": "人群",
+        "label": "入城人潮",
+        "status": "PARTIAL",
+        "note": "內街有行人，門外匯聚弱"
+      },
+      {
+        "category": "活動與職業",
+        "label": "路面作業",
+        "status": "MISSING",
+        "note": "缺工人與搬料小組"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "筐與鋪路材料",
+        "status": "MISSING",
+        "note": "缺工地物件，店貨不詳"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "馱畜車船",
+        "status": "MISSING",
+        "note": "缺此處入城運貨流"
+      },
+      {
+        "category": "環境與園林",
+        "label": "城垣外樹岸",
+        "status": "PARTIAL",
+        "note": "岸線層次薄"
+      },
+      {
+        "category": "代表場所",
+        "label": "守城官廳",
+        "status": "MISSING",
+        "note": "無指定官廳與辦公活動"
+      },
+      {
+        "category": "位置考證",
+        "label": "官廳對應戶",
+        "status": "UNCERTAIN",
+        "note": "手冊有方向線索，未核到單一立面"
+      }
+    ]
+  },
+  {
+    "tile": 12,
+    "regions": [
+      "R3"
+    ],
+    "title": "華門、府院與園池",
+    "visible": "彩色高門與直桿立於街邊，牆後多進瓦屋、曲廊、圓洞門、池塘、石山、橋亭相接。路上有轎、車、騎者及挑擔者，左下聚眾。 人數粗估 140–280 人，街口密，院內疏，門兩側聚集。",
+    "focus": [
+      0.26,
+      0.53
+    ],
+    "crowd": "約 140–280 人，街口密，院內疏，門兩側聚集",
+    "world": "city-residential-courtyard、側街及商店是壓縮類比。",
+    "gaps": "大型牌樓、連續多進院與園池缺失。",
+    "next": "P1 分開研究街門、首院、後園及沿牆街面。",
+    "manualPages": "18",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "府第入口牌樓",
+        "status": "MISSING",
+        "note": "缺此處獨立華門"
+      },
+      {
+        "category": "建築群規模",
+        "label": "大型住宅群",
+        "status": "PARTIAL",
+        "note": "僅一個縮小代表宅院"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "主街與支巷",
+        "status": "PARTIAL",
+        "note": "有繞道，缺府內橋廊序列"
+      },
+      {
+        "category": "人群",
+        "label": "街門人潮",
+        "status": "PARTIAL",
+        "note": "缺門側停駐及院內反差"
+      },
+      {
+        "category": "活動與職業",
+        "label": "迎送與抬轎",
+        "status": "MISSING",
+        "note": "缺門前分工"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "沿街食案與貨攤",
+        "status": "PARTIAL",
+        "note": "店屋具體，門邊陳列少"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "車轎與坐騎",
+        "status": "MISSING",
+        "note": "缺府前隊列"
+      },
+      {
+        "category": "環境與園林",
+        "label": "私園與假山池橋",
+        "status": "MISSING",
+        "note": "無完整組合"
+      },
+      {
+        "category": "位置考證",
+        "label": "狀元府邊界",
+        "status": "UNCERTAIN",
+        "note": "手冊記載府名，未確定整片宅園都屬同戶"
+      }
+    ]
+  },
+  {
+    "tile": 13,
+    "regions": [
+      "R3"
+    ],
+    "title": "牛車長隊、布棚與異式屋頂",
+    "visible": "多頭牛牽引大車，街旁有抬轎者、櫃檯和敞樓。後巷懸長藍布，牆後有青色奇石、廊屋及突出圓頂，空地有人舉長物。 人數粗估 100–240 人，車旁成列，櫃前與後巷分群。",
+    "focus": [
+      0.78,
+      0.26
+    ],
+    "crowd": "約 100–240 人，車旁成列，櫃前與後巷分群",
+    "world": "city-domed-pavilion、city-inn-proxy 與側街商屋已有正式外觀。",
+    "gaps": "缺屋頂曬布、門店商品及牛車隊列。",
+    "next": "P1 以長布、貨架和運貨大車建立可識別行業。",
+    "manualPages": "10、17",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "圓頂輪廓",
+        "status": "COMPLETE",
+        "note": "已有獨立異式外形，功能不作定論"
+      },
+      {
+        "category": "建築群規模",
+        "label": "高宅與敞樓",
+        "status": "PARTIAL",
+        "note": "代表建築有，缺連片深宅"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "主街後巷",
+        "status": "PARTIAL",
+        "note": "分層街路已具雛形"
+      },
+      {
+        "category": "人群",
+        "label": "街邊觀眾",
+        "status": "PARTIAL",
+        "note": "缺沿車隊讓道群"
+      },
+      {
+        "category": "活動與職業",
+        "label": "曬布與搬貨",
+        "status": "MISSING",
+        "note": "缺屋頂工作、店內外接手"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "染坊與布行陳列",
+        "status": "MISSING",
+        "note": "缺染布、布卷、樣布的差異"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "多牛牽車與轎隊",
+        "status": "MISSING",
+        "note": "無相應長隊"
+      },
+      {
+        "category": "環境與園林",
+        "label": "院後石景",
+        "status": "PARTIAL",
+        "note": "缺大尺度假山廊徑"
+      },
+      {
+        "category": "位置考證",
+        "label": "藍布店址",
+        "status": "UNCERTAIN",
+        "note": "手冊染坊使用屋頂曬架，單色布不足定位"
+      }
+    ]
+  },
+  {
+    "tile": 14,
+    "regions": [
+      "R3",
+      "R4"
+    ],
+    "title": "飯館街與後園",
+    "visible": "沿街有開棚桌案、門牌與多排屋脊。扁擔下懸平盒、布卷似的長貨，犬穿過人群，旁有牛車、騎者。屋後巷道通向池岸、樹林與水閣。 人數粗估 100–220 人，街側圍成小圈，擔隊斜列，池畔空疏。",
+    "focus": [
+      0.55,
+      0.7
+    ],
+    "crowd": "約 100–220 人，街側圍成小圈，擔隊斜列，池畔空疏",
+    "world": "城東商店、客店及住宅院牆，銜接松竹軒方向。",
+    "gaps": "商品識別弱，店裡外互動及池側深景不足。",
+    "next": "P1 先做食、布、雜貨三類店前群組，招牌須另核。",
+    "manualPages": "9–10、23",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "飯館與街店",
+        "status": "PARTIAL",
+        "note": "有商店外觀，業種單薄"
+      },
+      {
+        "category": "建築群規模",
+        "label": "連排屋與樓閣",
+        "status": "PARTIAL",
+        "note": "缺後排屋頂和池閣"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "大路轉窄巷",
+        "status": "PARTIAL",
+        "note": "主次路已有，後園聯繫弱"
+      },
+      {
+        "category": "人群",
+        "label": "店前停聚",
+        "status": "PARTIAL",
+        "note": "缺成圈顧客"
+      },
+      {
+        "category": "活動與職業",
+        "label": "傳菜、招徠與看熱鬧",
+        "status": "MISSING",
+        "note": "路人未分工"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "食案器皿與長貨",
+        "status": "MISSING",
+        "note": "缺成套陳設"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "牛車、犬與騎者",
+        "status": "MISSING",
+        "note": "缺穿插動線"
+      },
+      {
+        "category": "環境與園林",
+        "label": "池島與跨水小徑",
+        "status": "MISSING",
+        "note": "此處無庭園水系"
+      },
+      {
+        "category": "位置考證",
+        "label": "松竹軒店址",
+        "status": "UNCERTAIN",
+        "note": "候選區續至圖"
+      }
+    ]
+  },
+  {
+    "tile": 15,
+    "regions": [
+      "R4",
+      "R3"
+    ],
+    "title": "木橋與橋前鬧市",
+    "visible": "帶欄大木橋兩端起坡，橋下木撐落在石基上。對岸低屋沿水挑出，近岸有圓窗牆院、桌案、駱駝、車轎、聚眾的廣場和下網者。 人數粗估 90–200 人，橋坡兩頭與廣場成圈，河岸零星。",
+    "focus": [
+      0.2,
+      0.46
+    ],
+    "crowd": "約 90–200 人，橋坡兩頭與廣場成圈，河岸零星",
+    "world": "large-wooden-bridge、songzhu-hall-candidate 與兩岸商屋。",
+    "gaps": "屋後水巷、松竹軒攤群、橋頭駝隊與網漁待補。",
+    "next": "P1 以橋坡為錨，先核對掛畫牆再規劃攤群。",
+    "manualPages": "23–24",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "松竹軒候選外觀",
+        "status": "PARTIAL",
+        "note": "有獨立建築，店種線索不足"
+      },
+      {
+        "category": "建築群規模",
+        "label": "兩岸街屋",
+        "status": "PARTIAL",
+        "note": "缺長列挑臺與成片店院"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "大木橋主體",
+        "status": "COMPLETE",
+        "note": "有坡、欄、木支架與承臺"
+      },
+      {
+        "category": "人群",
+        "label": "橋頭人流",
+        "status": "PARTIAL",
+        "note": "岸上有行人，缺橋面與廣場聚集"
+      },
+      {
+        "category": "活動與職業",
+        "label": "捕魚及看攤",
+        "status": "MISSING",
+        "note": "缺下網、圍看書畫與議價"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "書畫、古玩及食案",
+        "status": "MISSING",
+        "note": "手冊提到前兩者，原圖確切攤位待核"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "駱駝、轎與車隊",
+        "status": "MISSING",
+        "note": "罕見駝隊缺席"
+      },
+      {
+        "category": "環境與園林",
+        "label": "河彎喬木",
+        "status": "PARTIAL",
+        "note": "缺遮掩兩岸的樹群"
+      },
+      {
+        "category": "位置考證",
+        "label": "松竹軒準確戶別",
+        "status": "UNCERTAIN",
+        "note": "圓窗院未能證明是松竹軒"
+      }
+    ]
+  },
+  {
+    "tile": 16,
+    "regions": [
+      "R4"
+    ],
+    "title": "水階、院門與沿岸店宅",
+    "visible": "前院大圓洞及岸階臨水，階旁有人挑物、俯身靠近盆桶，水上停篷船。對岸屋列、街門、擔販和車輛密接，林邊水面有鳥群，左下接小拱橋。 人數粗估 65–150 人，鋪前與階下兩帶，後方濕地疏。",
+    "focus": [
+      0.53,
+      0.74
+    ],
+    "crowd": "約 65–150 人，鋪前與階下兩帶，後方濕地疏",
+    "world": "waterside-school-candidate、bank-bathhouse-candidate、waterfront-low-arch 及岸邊泊船。",
+    "gaps": "缺識別學堂與浴堂的活動，未成挑水、洗衣或養鴨組。",
+    "next": "P2 依招牌、教習與水階姿勢分別核對，先保留候選。",
+    "manualPages": "11、13、18",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "學堂與澡堂戶別",
+        "status": "UNCERTAIN",
+        "note": "世界有候選屋，尚未將牌記鎖定至此圖"
+      },
+      {
+        "category": "建築群規模",
+        "label": "院門和店宅群",
+        "status": "PARTIAL",
+        "note": "街屋有，少通水層次"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "岸階與小橋",
+        "status": "PROXY",
+        "note": "有簡橋與碼頭，未還原家用水階"
+      },
+      {
+        "category": "人群",
+        "label": "街市與岸邊人群",
+        "status": "PARTIAL",
+        "note": "岸邊家務人少"
+      },
+      {
+        "category": "活動與職業",
+        "label": "挑水與洗衣",
+        "status": "MISSING",
+        "note": "姿勢提示，無對應作業組"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "桶盆、布與店貨",
+        "status": "MISSING",
+        "note": "缺取水器具和待洗衣物"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "篷船與載貨車",
+        "status": "PROXY",
+        "note": "有停舟，無成列車輛"
+      },
+      {
+        "category": "環境與園林",
+        "label": "濕地與林岸",
+        "status": "PARTIAL",
+        "note": "缺次級水面及鳥群"
+      },
+      {
+        "category": "用途考證",
+        "label": "養鴨",
+        "status": "UNCERTAIN",
+        "note": "不能由水鳥推定飼養關係"
+      },
+      {
+        "category": "場所活動",
+        "label": "教學與浴堂出入",
+        "status": "MISSING",
+        "note": "缺師生與浴後休息人物"
+      }
+    ]
+  },
+  {
+    "tile": 17,
+    "regions": [
+      "R4",
+      "R5"
+    ],
+    "title": "小拱橋與貨岸",
+    "visible": "右下接拱橋，岸階有人搬桶籃，篷舟貼岸。檐下有桌案和食客，街道人潮向左延伸。水汊漸寬，岸上可見持長竿者。 人數粗估 110–240 人，密集店簷和裝卸隊分居街岸。",
+    "focus": [
+      0.45,
+      0.68
+    ],
+    "crowd": "約 110–240 人，密集店簷和裝卸隊分居街岸",
+    "world": "waterfront-low-arch、eastern-bank-shop、waterfront-yard、working-waterfront-dock。",
+    "gaps": "小橋和碼頭隔開配置，少了岸店共用的一條搬貨線。",
+    "next": "P1 建立下船、搬貨、秤售與用餐四個停留點。",
+    "manualPages": "11、24",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "水邊店鋪",
+        "status": "PARTIAL",
+        "note": "有代表商屋，店口開放度弱"
+      },
+      {
+        "category": "建築群規模",
+        "label": "店後貨院",
+        "status": "PARTIAL",
+        "note": "簷廊長度與街巷不足"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "拱橋與碼頭",
+        "status": "PROXY",
+        "note": "兩者均為簡化替代"
+      },
+      {
+        "category": "人群",
+        "label": "食客與挑夫",
+        "status": "PARTIAL",
+        "note": "有通行者，缺落座及排隊"
+      },
+      {
+        "category": "活動與職業",
+        "label": "岸邊作業",
+        "status": "MISSING",
+        "note": "缺接桶與卸船，持竿用途待核"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "筐桶與食具",
+        "status": "PROXY",
+        "note": "貨堆粗略，餐食未分"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "篷舟與搬運",
+        "status": "PROXY",
+        "note": "荷船替代，未見相應人力運輸組"
+      },
+      {
+        "category": "環境與園林",
+        "label": "水汊低草",
+        "status": "PARTIAL",
+        "note": "缺灘岸遠近差"
+      }
+    ]
+  },
+  {
+    "tile": 18,
+    "regions": [
+      "R5",
+      "R4"
+    ],
+    "title": "牌樓外埠與園牆",
+    "visible": "右上高牌樓可見斜撐，牆外石階人群接駁貨船，擔子串成線。暖色長牆隔開湖面，牆內橋徑接水亭、院門與花木。 人數粗估 90–220 人，埠頭與入口密集，牆內陡疏。",
+    "focus": [
+      0.93,
+      0.36
+    ],
+    "crowd": "約 90–220 人，埠頭與入口密集，牆內陡疏",
+    "world": "garden-ceremonial-gateway、jinming-wall、湖岸與園路。",
+    "gaps": "外埠轉運和內園靜水之間缺鮮明反差。",
+    "next": "P1 保留牌樓，先安排外埠搬運帶及入園後第一眼湖景。",
+    "manualPages": "21",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "金明池入口牌樓",
+        "status": "COMPLETE",
+        "note": "立柱與斜撐輪廓充分"
+      },
+      {
+        "category": "建築群規模",
+        "label": "園門與水院",
+        "status": "PARTIAL",
+        "note": "長牆有，內側連庭不足"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "岸口和園路",
+        "status": "PARTIAL",
+        "note": "有門路與湖岸，缺外埠大階"
+      },
+      {
+        "category": "人群",
+        "label": "門內外人群",
+        "status": "PARTIAL",
+        "note": "園路有行人，外側缺隊列"
+      },
+      {
+        "category": "活動與職業",
+        "label": "卸船過門",
+        "status": "MISSING",
+        "note": "缺重複交接動作"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "擔箱與包件",
+        "status": "MISSING",
+        "note": "大宗貨物種類未建立，非攤售主場"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "成排艙船",
+        "status": "MISSING",
+        "note": "此處無貨船埠組"
+      },
+      {
+        "category": "環境與園林",
+        "label": "牆內湖景",
+        "status": "PARTIAL",
+        "note": "缺曲堤與花木遮顯"
+      }
+    ]
+  },
+  {
+    "tile": 19,
+    "regions": [
+      "R5"
+    ],
+    "title": "雙亭長堤與鹿苑",
+    "visible": "寬水面上有長堤、成對亭蓋與石階，岸邊花樹下有一群鹿，峭石旁立長腳鳥，空中有飛鳥，近岸廊下零星人物。 人數粗估 5–15 人，散於路上和亭廊，草地由鹿群占據。",
+    "focus": [
+      0.35,
+      0.84
+    ],
+    "crowd": "約 5–15 人，散於路上和亭廊，草地由鹿群占據",
+    "world": "jinming-garden-crossing、jinming-island-pavilion 與庭石、園樹。",
+    "gaps": "僅表現一座湖中亭，未建立鹿苑、飛鳥及雙亭長堤。",
+    "next": "P1 留出安靜草坡，核對鹿群、花樹、岩岸三者構圖。",
+    "manualPages": "21",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "湖中亭單體",
+        "status": "COMPLETE",
+        "note": "現有開敞亭可辨"
+      },
+      {
+        "category": "建築群規模",
+        "label": "雙亭與岸廊",
+        "status": "PARTIAL",
+        "note": "缺連續成組尺度"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "長堤與石階",
+        "status": "PARTIAL",
+        "note": "有短堤通島"
+      },
+      {
+        "category": "人群",
+        "label": "稀疏遊人",
+        "status": "PARTIAL",
+        "note": "人在主園路，少亭廊停留"
+      },
+      {
+        "category": "活動與職業",
+        "label": "賞景與觀鹿",
+        "status": "MISSING",
+        "note": "缺倚欄、指看小組"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "市集商品",
+        "status": "OUT OF SCOPE",
+        "note": "本段未見集中販售，維持清靜"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "鹿群與水鳥",
+        "status": "MISSING",
+        "note": "缺花下動物與飛鳥，無明確車隊"
+      },
+      {
+        "category": "環境與園林",
+        "label": "鹿苑",
+        "status": "MISSING",
+        "note": "草坡、桃花和峭石尚未組成此景"
+      }
+    ]
+  },
+  {
+    "tile": 20,
+    "regions": [
+      "R5"
+    ],
+    "title": "山石間的多層樓院",
+    "visible": "湖邊數層屋脊分踞平台，門庭與兩翼廊道相接，階梯穿過藍綠山石、松樹和花木。有人在樹下相聚，水面遠處透出島石。 人數粗估 15–35 人，院內、樹下和階上各成小群。",
+    "focus": [
+      0.65,
+      0.44
+    ],
+    "crowd": "約 15–35 人，院內、樹下和階上各成小群",
+    "world": "花園植石、觀景亭、宮殿側翼可類比部分外形。",
+    "gaps": "林間別院、高低平台間的樓廊序列缺失。",
+    "next": "P1 先用前院、側廊、遠閣三層視線評估建築規模。",
+    "manualPages": "21",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "高閣與門屋",
+        "status": "PARTIAL",
+        "note": "有相似亭屋，無精確對位"
+      },
+      {
+        "category": "建築群規模",
+        "label": "山石別院群",
+        "status": "MISSING",
+        "note": "無獨立階院與迴廊環抱"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "濱湖園徑",
+        "status": "PARTIAL",
+        "note": "有園路，缺連階小橋"
+      },
+      {
+        "category": "人群",
+        "label": "庭中小群",
+        "status": "PARTIAL",
+        "note": "缺停留與高低層分布"
+      },
+      {
+        "category": "活動與職業",
+        "label": "遊園休憩",
+        "status": "MISSING",
+        "note": "缺樹下相聚與廊下漫步"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "庭院陳設",
+        "status": "UNCERTAIN",
+        "note": "無明確店鋪，細小器物用途不清"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "車船貨運",
+        "status": "OUT OF SCOPE",
+        "note": "未見可辨運輸主題"
+      },
+      {
+        "category": "環境與園林",
+        "label": "奇石松林",
+        "status": "PARTIAL",
+        "note": "已有植石，缺峭壁與桃色花叢"
+      }
+    ]
+  },
+  {
+    "tile": 21,
+    "regions": [
+      "R5"
+    ],
+    "title": "宮臺、臨湖長廊與遊船",
+    "visible": "左上宮殿立於巨大石臺，拱孔、重欄、寬階連向水上長廊，右上彩船靠階，近處有持槳小舟和傘，遠岸樹後露出拱橋。 人數粗估 25–60 人，集中登船階、舟內及亭廊。",
+    "focus": [
+      0.6,
+      0.42
+    ],
+    "crowd": "約 25–60 人，集中登船階、舟內及亭廊",
+    "world": "garden-palace-central、garden-outlook-pavilion、jinming-pool-boat 和湖岸。",
+    "gaps": "殿臺未延伸成連續水廊，缺多船與登乘關係。",
+    "next": "P1 先檢查高臺臨水長度、泊船視點與人物比例。",
+    "manualPages": "21",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "宮殿與臨湖亭",
+        "status": "PARTIAL",
+        "note": "有主殿與亭的代表外觀"
+      },
+      {
+        "category": "建築群規模",
+        "label": "水上連廊與高臺群",
+        "status": "MISSING",
+        "note": "無連續拱基、疊欄與廊閣"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "湖與登船岸",
+        "status": "PARTIAL",
+        "note": "有湖面，少大階和遠橋"
+      },
+      {
+        "category": "人群",
+        "label": "舟上與臺階人群",
+        "status": "MISSING",
+        "note": "園路行人無法代替"
+      },
+      {
+        "category": "活動與職業",
+        "label": "登船遊湖",
+        "status": "MISSING",
+        "note": "缺登乘、執槳及持傘人物"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "傘具與舟具",
+        "status": "MISSING",
+        "note": "未見市集，船上陳設不足"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "彩船與敞舟",
+        "status": "PROXY",
+        "note": "僅一處裝飾船替代"
+      },
+      {
+        "category": "環境與園林",
+        "label": "柳岸與開水面",
+        "status": "PARTIAL",
+        "note": "缺遠岸深度"
+      },
+      {
+        "category": "身分考證",
+        "label": "船上人物身分",
+        "status": "UNCERTAIN",
+        "note": "手冊推測乘客，無法證實個人身分"
+      }
+    ]
+  },
+  {
+    "tile": 22,
+    "regions": [
+      "R5"
+    ],
+    "title": "宮閣、石峰與卷尾",
+    "visible": "多重宮頂與方形高樓跨平台延續前圖，山石、老松和院門分隔上下階道。人群在坡下與欄邊，左端畫內有落款與印章，畫外為織紋。 人數粗估 12–28 人，聚於坡腳與高臺，林石間留白。",
+    "focus": [
+      0.71,
+      0.16
+    ],
+    "crowd": "約 12–28 人，聚於坡腳與高臺，林石間留白",
+    "world": "主殿、側翼、南門與 garden-final-outlook 提供終景。",
+    "gaps": "現有建築集中一處，缺高閣、院門和巨石相互掩映的縱深。",
+    "next": "P1 從終點回望，保留跨圖 21–22 的高低輪廓。",
+    "manualPages": "21",
+    "items": [
+      {
+        "category": "建築外觀",
+        "label": "方閣與殿頂",
+        "status": "PARTIAL",
+        "note": "有雙層亭，量體與高差不足"
+      },
+      {
+        "category": "建築群規模",
+        "label": "皇家宮殿群",
+        "status": "PARTIAL",
+        "note": "主殿、翼、門只概括部分層次"
+      },
+      {
+        "category": "道路橋梁與水岸",
+        "label": "坡道與臺階",
+        "status": "PARTIAL",
+        "note": "已有終景平台，少繞院層次"
+      },
+      {
+        "category": "人群",
+        "label": "宮臺觀景群",
+        "status": "MISSING",
+        "note": "缺坡腳與高臺成組人物"
+      },
+      {
+        "category": "活動與職業",
+        "label": "登高與交談",
+        "status": "MISSING",
+        "note": "未見庭院休閒活動"
+      },
+      {
+        "category": "商店、商品與器物",
+        "label": "宮院物件",
+        "status": "UNCERTAIN",
+        "note": "無店鋪，細物難辨"
+      },
+      {
+        "category": "舟車與動物",
+        "label": "牲畜車船",
+        "status": "OUT OF SCOPE",
+        "note": "此處無明顯運輸主題"
+      },
+      {
+        "category": "環境與園林",
+        "label": "巨石古松",
+        "status": "PARTIAL",
+        "note": "有植石，缺巨峰屏障"
+      },
+      {
+        "category": "畫面邊界",
+        "label": "卷尾落款與裝裱",
+        "status": "OUT OF SCOPE",
+        "note": "保留畫面資訊，不設成世界地點"
+      }
+    ]
+  }
+]

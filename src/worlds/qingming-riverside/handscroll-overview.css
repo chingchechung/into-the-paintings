@@ -1,0 +1,80 @@
+#handscroll-overview {
+  position: absolute;
+  top: calc(100% - 2rem);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(70vw, 1120px);
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+}
+#handscroll-overview[data-size="compact"] { width: min(44vw, 760px); }
+.scroll-strip {
+  position: relative;
+  aspect-ratio: 65581 / 2036;
+  background: #dbc698 url('./handscroll-diagram.svg') center / 100% 100%;
+  box-shadow: 0 0 0 3px #192136, 0 0 0 4px #dbc798bc, 0 3px 12px #16132080;
+  border-radius: 2px;
+}
+.scroll-strip img { display: block; width: 100%; height: 100%; }
+.scroll-strip i {
+  position: absolute;
+  bottom: -3px;
+  height: 5px;
+  width: 1px;
+  background: #ffedbe;
+  box-shadow: 1px 0 #26243b;
+}
+.scroll-cursor {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+.scroll-window {
+  position: absolute;
+  left: 0;
+  top: -2px;
+  bottom: -2px;
+  border: 2px solid #ffdc75;
+  border-radius: 2px;
+  background: #ffee821c;
+  box-shadow: 0 0 0 1px #503b18, inset 0 0 0 1px #44270da8;
+}
+.scroll-window::after {
+  content: '';
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top: 7px solid #ffdc75;
+  filter: drop-shadow(0 1px 1px #261707);
+}
+.scroll-strip button {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 12px);
+  transform: translateY(-50%);
+  border-radius: 50%;
+  pointer-events: auto;
+  width: 1.9rem;
+  min-height: 1.9rem;
+  padding: 0;
+  font: 1.2rem/1 system-ui;
+  background: var(--glass);
+}
+.scroll-strip button:hover { border-color: var(--highlight); }
+.scroll-caption {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-top: 3px;
+  padding: .18rem .9rem .25rem;
+  border-radius: 0 0 .55rem .55rem;
+  background: var(--glass);
+  font-size: .85rem;
+  color: var(--highlight);
+  font-variant-numeric: tabular-nums;
+}
+.scroll-caption strong { color: #fff5de; font-weight: 500; letter-spacing: .12em; }
+.scroll-caption small { color: var(--muted); border-left: 1px solid var(--line); padding-left: .6rem; }

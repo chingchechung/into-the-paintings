@@ -19,6 +19,7 @@ import { landmarks } from './landmark-registry.js';
 import { bridgeModes, createBridgeAsset } from './bridge-asset.js';
 import { createRainbowBridge, deckHeight } from './bridge-prototype.js';
 import { createProxyBatch } from './greybox-parts.js';
+import { createHandscrollOverview } from './handscroll-overview.js';
 import { createHandscrollCells } from './handscroll-cells.js';
 import { createCityReach } from './handscroll-city.js';
 import { createEastReach } from './handscroll-east.js';
@@ -269,6 +270,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const moving = navigation.walk(seconds, forward, right, accelerated);
     cameraView.update(seconds, moving, reducedMotion.matches);
   }
+  const overview = createHandscrollOverview({ stage, canvas, lifecycle });
   const controls = createWorldControls({ stage, canvas, sizeFrame, learning, setStatus, restore });
 
   function readState() {
@@ -387,6 +389,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const walking = !controls.clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
     const nearest = markers.update({ camera, walking, reducedMotion: reducedMotion.matches, delta, quality });
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
+    overview.update(camera.position.x, camera.position.z);
     cells.update(camera.position.x);
     models.update(camera.position);
     buildings.update(camera.position,camera.getWorldDirection(forward));
