@@ -1,0 +1,190 @@
+// Local construction helpers for small painted props and costumed figures.
+// Metres, Y up, faces toward +Z. Bake rigid parts into a single vertex-colour
+// mesh. Repeated silhouettes use one indexed geometry and instance transforms.
+import {
+  BufferGeometry, Color, Float32BufferAttribute, Group, InstancedMesh, Matrix4,
+  Mesh, MeshBasicMaterial, MeshLambertMaterial, Object3D, Vector3,
+} from 'three';
+
+const tau = Math.PI*2;
+const up = new Vector3(0,1,0);
+const right = new Vector3(1,0,0);
+const colour = new Color();
+
+export function carving() {
+  const positions=[], colours=[], indices=[];
+  function vertex(x,y,z,c,light=1){
+    colour.set(c).multiplyScalar(light);
+    colours.push(colour.r,colour.g,colour.b);
+    return positions.push(x,y,z)/3-1;
+  }
+  function face(a,b,c,d){
+    indices.push(a,b,c);
+    if(d!==undefined) indices.push(a,c,d);
+  }
+  function panel(a,b,c,d,tint){
+    face(...[a,b,c,d].map(p=>vertex(...p,tint)));
+  }
+  function box(x,y,z,w,h,d,c,yaw=0){
+    const co=Math.cos(yaw), si=Math.sin(yaw);
+    const p=(a,b,e)=>[x+(a*w*co+e*d*si)/2,y+b*h/2,z+(e*d*co-a*w*si)/2];
+    const base=[p(-1,-1,-1),p(-1,-1,1),p(1,-1,1),p(1,-1,-1)];
+    const top=base.map(([a,b,e])=>[a,b+h,e]);
+    for(let i=0;i<4;i++){
+      const j=(i+1)%4;
+      panel(base[i],base[j],top[j],top[i],c);
+    }
+    panel(...top,c);
+    panel(...base.reverse(),c);
+  }
+  function band(a,b,n,caps){
+    for(let i=0;i<n;i++){
+      const j=(i+1)%n;
+      face(a+i,b+i,b+j,a+j);
+    }
+    if(caps) for(let i=1;i<n-1;i++){
+      face(a,a+i,a+i+1);
+      face(b,b+i+1,b+i);
+    }
+  }
+  // Each ring is [height, radius X, radius Z, optional forward offset].
+  function lathe(x,y,z,profile,c,n=8,pleats=0){
+    const start=positions.length/3;
+    for(const [h,w,d=w,offset=0] of profile){
+      for(let i=0;i<n;i++){
+        const a=tau*i/n, f=i%2?1-pleats:1;
+        vertex(x+w*Math.cos(a)*f,y+h,z+offset+d*Math.sin(a)*f,c,(i%2?1-pleats*2:1));
+      }
+    }
+    const end=start+(profile.length-1)*n;
+    for(let b=start;b<end;b+=n) band(b,b+n,n,false);
+    for(let i=1;i<n-1;i++){
+      face(start,start+i,start+i+1);
+      face(end,end+i+1,end+i);
+    }
+  }
+  function oval(x,y,z,w,h,d,c,n=8){
+    lathe(x,y,z,[[-h,.16*w,.16*d],[-h*.56,w*.84,d*.84],[h*.24,w,d],[h*.8,w*.62,d*.62],[h,w*.23,d*.23]],c,n);
+  }
+  function rod(from,to,r,c,tip=r,n=6){
+    const axis=new Vector3().subVectors(new Vector3(...to),new Vector3(...from)).normalize();
+    const u=new Vector3().crossVectors(axis,Math.abs(axis.y)<.9?up:right).normalize();
+    const v=new Vector3().crossVectors(u,axis);
+    const base=positions.length/3;
+    for(const [p,radius] of [[from,r],[to,tip]]){
+      for(let i=0;i<n;i++){
+        const a=tau*i/n, f=radius*Math.cos(a),g=radius*Math.sin(a);
+        vertex(p[0]+u.x*f+v.x*g,p[1]+u.y*f+v.y*g,p[2]+u.z*f+v.z*g,c);
+      }
+    }
+    band(base,base+n,n,true);
+  }
+  function finish(){
+    const geo=new BufferGeometry();
+    geo.setAttribute('position',new Float32BufferAttribute(positions,3));
+    geo.setAttribute('color',new Float32BufferAttribute(colours,3));
+    geo.setIndex(indices);
+    geo.computeVertexNormals();
+    geo.computeBoundingSphere();
+    return geo;
+  }
+  return {box,oval,lathe,rod,panel,finish};
+}
+
+export function createVillageLibrary(){
+  const material=new MeshLambertMaterial({vertexColors:true});
+  const wash=new MeshBasicMaterial({vertexColors:true,transparent:true,depthWrite:false});
+  const geometries=new Map(), batches=[];
+  const pose=new Object3D();
+  function geometry(key,build){
+    if(!geometries.has(key)){
+      const g=carving();
+      build(g);
+      geometries.set(key,g.finish());
+    }
+    return geometries.get(key);
+  }
+  function group(name,parent){
+    const node=new Group();
+    node.name=name;
+    parent.add(node);
+    return node;
+  }
+  function fixed(parent,key,build){
+    const mesh=new Mesh(geometry(key,build),material);
+    mesh.name=key;
+    parent.add(mesh);
+    batches.push(mesh);
+  }
+  function instances(parent,key,build,rows){
+    const mesh=new InstancedMesh(geometry(key,build),material,rows.length);
+    mesh.name=key;
+    rows.forEach(({x,y,z,yaw=0,scale=1,tint},i)=>{
+      pose.position.set(x,y,z);
+      pose.rotation.set(0,yaw,0);
+      if(Array.isArray(scale))pose.scale.set(...scale);
+      else pose.scale.setScalar(scale);
+      pose.updateMatrix();
+      mesh.setMatrixAt(i,pose.matrix);
+      if(tint!==undefined) mesh.setColorAt(i,colour.set(tint));
+    });
+    mesh.computeBoundingSphere();
+    batches.push(mesh);
+    parent.add(mesh);
+    return mesh;
+  }
+  // Vertex alpha on the ground only. The soft footprint follows the long
+  // axis of each cart, animal or bench without a bitmap or shadow camera.
+  function contacts(parent,key,y,rows){
+    const positions=[],colors=[],indices=[];
+    for(const {x,z,yaw=0,width=.69,depth=.44} of rows){
+      const start=positions.length/3;
+      positions.push(x,y,z);
+      colors.push(.065,.039,.021,.52);
+      for(let i=0;i<12;i++){
+        const a=tau*i/12,dx=width*.78*Math.sin(a),dz=depth*.8*Math.cos(a);
+        positions.push(x+dx*Math.cos(yaw)+dz*Math.sin(yaw),y,z+dz*Math.cos(yaw)-dx*Math.sin(yaw));
+        colors.push(.065,.039,.021,0);
+        indices.push(start,start+1+i,start+1+(i+1)%12);
+      }
+    }
+    const geo=new BufferGeometry();
+    geo.setAttribute('position',new Float32BufferAttribute(positions,3));
+    geo.setAttribute('color',new Float32BufferAttribute(colors,4));
+    geo.setIndex(indices);
+    geometries.set(key,geo);
+    const mesh=new Mesh(geo,wash);
+    mesh.name=key;
+    parent.add(mesh);
+    batches.push(mesh);
+  }
+  function stats(){
+    let bytes=0,triangles=0;
+    for(const geo of geometries.values()){
+      for(const a of [geo.index,...Object.values(geo.attributes)]) bytes+=a.array.byteLength;
+    }
+    for(const m of batches){
+      bytes+=(m.instanceMatrix?.array.byteLength??0)+(m.instanceColor?.array.byteLength??0);
+      triangles+=m.geometry.index.count/3*(m.count??1);
+    }
+    return {bytes,triangles,geometries:geometries.size,batches:batches.length};
+  }
+  function dispose(){
+    for(const m of batches){
+      m.removeFromParent();
+      if(m.isInstancedMesh) m.dispose();
+    }
+    for(const g of geometries.values())g.dispose();
+    material.dispose();
+    wash.dispose();
+    geometries.clear();
+    batches.length=0;
+  }
+  return {contacts,fixed,instances,group,stats,dispose};
+}
+
+const turn=new Matrix4(),nod=new Matrix4();
+export function aroundPivot(mesh,index,base,angle,pitch){
+  turn.makeRotationY(angle).multiply(nod.makeRotationX(pitch));
+  mesh.setMatrixAt(index,turn.premultiply(base));
+}

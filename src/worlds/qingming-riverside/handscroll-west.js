@@ -1,4 +1,5 @@
 import { BufferGeometry, Float32BufferAttribute, Mesh, MeshLambertMaterial } from 'three';
+import { createRuralScene } from './rural-scene.js';
 import { createProxyBatch } from './greybox-parts.js';
 
 const timber = 0x725342;
@@ -268,7 +269,8 @@ export function createWestReach({ groundY }) {
     return [mooredVessel(batch, -92, .0, 7.3, 2.36, true)];
   });
 
-  return { cells, footprints, landmarks, roads };
+  const rural = createRuralScene(cells, footprints, groundY);
+  return { cells, footprints, landmarks, roads, rural };
 }
 
 const hullMaterial = new MeshLambertMaterial({ color: 0x795437 });

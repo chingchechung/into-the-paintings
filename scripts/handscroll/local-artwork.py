@@ -1,15 +1,19 @@
 """Make an isolated local review site. Never write into final/ or a ZIP."""
 import json
+import sys
 from pathlib import Path
 from shutil import copytree
 from hashlib import sha256
 
-base = Path('.review-output/phase-12c4a').absolute()
+rural = '--rural' in sys.argv
+base = Path('.review-output/phase-12c4b' if rural else '.review-output/phase-12c4a').absolute()
+if rural:
+    copytree(base.parent/'phase-12c4a/artwork', base/'artwork')
 target = base/'local-review'
 assert target.resolve() == target and not target.exists()
 runtime = base/'final/static'
 inventory = json.loads((base/'final/runtime-inventory.json').read_bytes())
-assert len(inventory['files']) == 294
+assert len(inventory['files']) == (299 if rural else 294)
 for entry in inventory['files']:
     assert sha256((runtime/entry['path']).read_bytes()).hexdigest() == entry['sha256']
 data = (base/'artwork/4096.jpg').read_bytes()

@@ -1,0 +1,131 @@
+// Use a new output name for each sample. Never run timings concurrently.
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {chromium} from 'playwright-core';
+import {serveSite} from '../scripts/serve.mjs';
+import {inspect} from './visible-actors.mjs';
+
+const base='.review-output/phase-12c4b';
+const [run,root=base+'/final/static',mode='views',channel='chrome']=process.argv.slice(2);
+assert(/^[a-z0-9-]+$/.test(run)&&['views','perf','preview','front'].includes(mode));
+const dir=base+'/'+run;
+await mkdir(dir);
+const views=[
+  ['01',-249,25,-241,30,-.062],['02',-228.1,23,-224,31,.179],
+  ['03',-207,24,-203,29.7,-.016],['04',-168,30.2,-168,43,.032],
+  ['forward',-254,24,-229,26,0],['reverse',-219,24,-235,25,-.015],
+  ['bank',-233,24,-228,19,-.09],['yard',-190.8,33.9,-190,40,-.065],
+  ['approach',-187,33.9,-169,39,.016],['side',-177.6,33.9,-169,39,-.003],
+  ['aisle',-168,35.21,-168,41,.115],['departure',-157,27,-142,24,0],
+  ['C2'],['gate',85,-24,101,-24,0],['garden',386,24,399,24,0],
+];
+const perf=mode==='perf',viewport={width:1920,height:1080};
+const site=await serveSite({root,port:0,mount:'/teaching/r1/',quiet:true});
+const browser=await chromium.launch({channel,headless:!perf,args:perf?['--window-size=1920,1080']:[]});
+const report={root,run,viewport,channel,browser:browser.version(),utc:new Date().toISOString(),runs:[],loads:[],errors:[]};
+const save=()=>writeFile(dir+'/report.json',JSON.stringify(report,null,2));
+async function session(quality){
+  const p=await browser.newPage({viewport,deviceScaleFactor:1});
+  p.on('pageerror',e=>report.errors.push(e.message));
+  p.on('response',r=>{if(r.status()>=400)report.errors.push([r.status(),r.url()]);});
+  const state=()=>p.evaluate(()=>window.__skyReview.state());
+  const settle=async()=>{
+    await p.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
+    await p.waitForFunction(()=>{
+      const s=window.__skyReview.state();
+      return s.buildings.settled&&!s.landmarks.pending&&s.bridge.status==='ready';
+    });
+    await p.waitForTimeout(perf?600:135);
+  };
+  await p.addInitScript(()=>performance.setResourceTimingBufferSize(2000));
+  if(perf)await p.addInitScript(()=>{
+    // Include world update and submission. Count only rendered rAF callbacks,
+    // excluding intentional low-quality skips, without a synchronous GPU read.
+    const gl=WebGL2RenderingContext.prototype,clear=gl.clear,request=requestAnimationFrame;
+    let rendered=false;
+    gl.clear=function(mask){rendered=true;return clear.call(this,mask);};
+    window.frameTimes=[];
+    window.requestAnimationFrame=fn=>request.call(window,time=>{
+      rendered=false;
+      const start=performance.now();
+      fn(time);
+      if(rendered)window.frameTimes.push(performance.now()-start);
+    });
+  });
+  await p.goto(site.url+'?painting=qingming-riverside&review=1&quality='+quality+(perf?'':'&environment-motion=off'));
+  await p.locator('#stage[data-ready=true]').waitFor();
+  await p.evaluate(quality=>{
+    const q=document.getElementById('quality');
+    if(q.value!==quality){q.value=quality;q.dispatchEvent(new Event('change'));}
+    window.__skyReview.setCapture(true);
+  },quality);
+  await settle();
+  const s=await state();
+  assert.equal(s.population.count+s.population.configuredRegional,117);
+  assert.equal(s.quality,quality);
+  report.gpu=s.gpu;report.rural=s.rural;
+  report.loads.push({quality,first:s.firstRenderMs,assets:s.assetReadyMs,river:s.river,buildings:s.buildings,
+    ...await p.evaluate(()=>{
+      const files=[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')];
+      return {files:files.length,bodyBytes:files.reduce((n,f)=>n+f.decodedBodySize,0),lastResponse:Math.max(...files.map(f=>f.responseEnd))};
+    })});
+  const samples=perf?[views[0],views[2],views[3],['normal',-191,24,-154,24,0],['shift',-207,24,-153,24,0]]:mode==='front'?[['stage',-168,32,-168,43,-.03]]:views;
+  for(const [name,x,z,tx,tz,pitch] of samples){
+    await p.evaluate(({name,x,z,tx,tz,pitch,perf})=>{
+      const api=window.__skyReview;
+      if(!perf)api.setTime(6);
+      if(name==='C2')document.getElementById('restore').click();
+      else {
+        if(name!=='stage'&&api.state().cameraMode!=='WALKING_VIEW'){
+          api.stepCamera(.03,1);
+          api.stepCamera(1.6);
+          api.resumeCamera();
+        }
+        api.setGroundedPose({position:[x,0,z],yaw:Math.atan2(x-tx,z-tz),pitch});
+      }
+    },{name,x,z,tx,tz,pitch,perf});
+    await settle();
+    const a=await state();
+    const row={quality,name,pose:a.pose,fov:a.fov,region:a.handscroll.region,support:a.support,water:a.river.actualMode};
+    if(x!==undefined)assert(a.fov===(name==='stage'?50:62)&&Math.hypot(a.pose.position[0]-x,a.pose.position[2]-z)<.05,name);
+    assert.equal(row.water,quality==='review'?'b':'a');
+    assert.equal(a.buildings.selected,'lod0');
+    assert.equal(a.buildings.rebuilds.count,s.buildings.rebuilds.count);
+    assert(Object.values(a.buildings.placements).every(b=>b.activeLod===0&&!b.proxyVisible));
+    if(!perf){
+      if(quality==='review')await p.locator('#world').screenshot({path:dir+'/'+name+'.jpg',quality:94});
+      if(mode==='views'||mode==='front')row.count=await p.evaluate(inspect);
+      console.log(quality,name,row.count?.depthVisible,row.count?.groups.audience?.visible);
+    }else{
+      const walk=['normal','shift'].includes(name);
+      await p.locator('#world').focus();
+      if(name==='shift')await p.keyboard.down('Shift');
+      if(walk)await p.keyboard.down('w');
+      const b=await p.evaluate(async ms=>{
+        window.frameTimes=[];
+        const value=await window.__skyReview.measure(ms);
+        const t=window.frameTimes.sort((a,b)=>a-b);
+        value.timing.frameCPU={samples:t.length,p50Ms:t[Math.floor(t.length*.5)],p95Ms:t[Math.floor(t.length*.95)]};
+        return value;
+      },walk?8000:4000);
+      assert(b.timing.frameCPU.samples>10);
+      if(walk)await p.keyboard.up('w');
+      if(name==='shift')await p.keyboard.up('Shift');
+      const {timing,drawCallMedian,triangleMedian,gpuMedianMs,durationMs,pose,buildings,river}=b;
+      Object.assign(row,{timing,drawCallMedian,triangleMedian,gpuMedianMs,durationMs,end:pose,buildings,river});
+      console.log(quality,name,pose.position[0],drawCallMedian,timing.submittedIntervals);
+      assert.equal(timing.hiddenCallbacks,0);
+      if(walk)assert(pose.position[0]>x+8);
+    }
+    report.runs.push(row);
+    await save();
+  }
+  await p.close();
+}
+try{
+  for(const quality of mode==='preview'?['review']:['review','low'])await session(quality);
+  assert.deepEqual(report.errors,[]);
+}finally{
+  await save();
+  await browser.close();site.server.close();
+}
