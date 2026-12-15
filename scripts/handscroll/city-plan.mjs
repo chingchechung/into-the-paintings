@@ -14,6 +14,7 @@ function panel(x,y,s,ox,oz,w,h){
   const label=(a,b,t,size=16)=>parts.push(`<text text-anchor="middle" x="${X(a)}" y="${Y(b)}" font-size="${size}" stroke="#fff8e9" stroke-width="3" paint-order="stroke">${t}</text>`);
   const eye=(a,b)=>parts.push(`<circle cx="${X(a)}" cy="${Y(b)}" r="5" fill="#235891" stroke="#fff8e9"/>`);
   const newBuild=(...v)=>rect(...v,'#447d70'),activity=(...v)=>rect(...v,'#b85336');
+  parts.push(`<clipPath id="frame-${x}-${y}"><rect x="${x}" y="${y}" width="${s*w}" height="${s*h}"/></clipPath><g clip-path="url(#frame-${x}-${y})">`);
   rect(ox,oz,w,h,'#ede5cf');
   rect(ox,-51,w,h-(-51-oz),'#ded7ba');
   for(const o of original.footprints)if(o.x>=ox&&o.x<=ox+w&&o.z>=oz&&o.z<=oz+h&&o.halfWidth&&o.id!=='city-gate-vault')
@@ -41,6 +42,7 @@ function panel(x,y,s,ox,oz,w,h){
     rect(234.1,-76.4,5.42,6.04,'#78aead');
     for(const a of [[233,-45],[233,-54],[244,-57],[244,-63],[231.9,-65],[237,-69],[253,-73]])eye(...a);
   }
+  parts.push('</g>');
   return {line,label,eye,rect,activity};
 }
 const a=panel(54,125,6,46,-88,232,76);

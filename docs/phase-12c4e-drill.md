@@ -1,0 +1,7 @@
+# 09–10 · Reading the field from three sides
+
+The [source grouping](phase-12c4e-artwork.md) suggested three distances. From the approach, look between a tree and the edge of the enclosure for a gate with spectators. Just inside, compare a compact block of red with the more irregular silhouettes of mounted figures. Walk down the clear strip to see two stair runs, a raised viewing group and a separate open shelter, then turn back along the files.
+
+The [field builder](../src/worlds/qingming-riverside/city-field.js) puts 42 standing figures into two blocks of three rows of seven. Two instanced silhouettes have different arm positions. Their spacing varies by centimetres and the group breaks across a transverse gap. Six static horses face inward in staggered pairs, leaving space around the center sightline. Shared mounted poses have a separate saddle height. Color, flags, numbers and gestures are illustrative. The viewing platform has a fixed base and a separate collision envelope for each stair. Players can approach the steps and walk into the eastern pavilion. They cannot climb the dais.
+
+Twelve figures line the approach, 44 occupy the formation side, nine the mounted side and ten the platform and shelter. All 75 are static. No individual motion, pose switches or new simulation are required. [Geometry budget and sharing](phase-12c4e-assets.md) · [Route and seams](phase-12c4e-spatial.md) · [Performance](phase-12c4e-performance.md).
