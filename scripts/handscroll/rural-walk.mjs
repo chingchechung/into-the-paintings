@@ -4,10 +4,12 @@ import {serveSite} from '../serve.mjs';
 import assert from 'node:assert/strict';
 
 const [start='lane',channel='chrome',mode]=process.argv.slice(2);
-const points={lane:[-254,24,-Math.PI/2,0],stage:[-168,30.2,Math.PI,.032]};
+const riverside=['river','dock'].includes(start);
+const points={river:[-151.4,24,-Math.PI/2,0],dock:[-113,15.9,Math.atan2(3,7.4),-.08],lane:[-254,24,-Math.PI/2,0],stage:[-168,30.2,Math.PI,.032]};
 assert(Object.hasOwn(points,start)&&['chrome','msedge'].includes(channel));
 const check=mode==='--check';
-const site=await serveSite({root:'.review-output/phase-12c4b/local-review',port:0,quiet:true});
+const root=riverside?'.review-output/phase-12c4c/local-review':'.review-output/phase-12c4b/local-review';
+const site=await serveSite({root,port:0,quiet:true});
 let browser;
 try{
   browser=await chromium.launch({channel,headless:check});
@@ -24,7 +26,7 @@ try{
     document.getElementById('world').focus();
   },points[start]);
   await page.waitForSelector('#handscroll-overview[data-source=artwork]');
-  await page.waitForFunction(()=>window.__skyReview.state().handscroll.region==='R1');
+  await page.waitForFunction(r=>window.__skyReview.state().handscroll.region===r,riverside?'R2a':'R1');
   if(check){
     const [x,z]=points[start];
     await page.keyboard.down('w');

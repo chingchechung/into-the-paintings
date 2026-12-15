@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) merged into main at `5b7eb875dcd3e1762a2421eaa947cb5fdefa0beb`. The instructor accepted 12C.4A **14/14** and selected the wide handscroll locator, private 22-image atlas and continued Fixed LOD0. On 2026-12-15 (Asia/Taipei) the owner authorized [regional reconstruction of R1](docs/phase-12c4b-results.md) only. Retain the approved theater, H1, all routes and controls. [Gate 12C.4B](docs/phase-12c4b-instructor-review.md) awaits player-height review.
+**Current checkpoint.** [PR #21](https://github.com/chingchechung/into-the-paintings/pull/21) merged into main at `ee83a910afbc833ced0a71c9c4989610deb69132`. On 2026-12-15 (Asia/Taipei) the instructor confirmed [R1 acceptance, 18/18](docs/phase-12c4b-instructor-review.md) and authorized [R2a](docs/phase-12c4c-results.md) only. Work region by region, using the scroll's characteristic scenes and static elements first. Keep a shared actor and prop library, the private 22-plate atlas and a manual gate after each region. [Gate 12C.4C](docs/phase-12c4c-instructor-review.md) awaits walking review.
+
+**Gate 12C.4B history.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) established the accepted wide locator and comparison atlas. [R1 delivery](docs/phase-12c4b-results.md) covered 01–04 and retained the theater exterior.
 
 **Gate 12C.4A history.** [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) merged at `9ac19d0060719fee8aa8b8a502309f8231012ebb`. On 2026-12-15 (Asia/Taipei) the instructor retained the rural theater exterior and architectural style as the foundation and authorized [Phase 12C.4A](docs/phase-12c4a-results.md). Add the Qingming-only Handscroll Overview and reassess all 22 source images against the existing six regions. The local artwork version, atlas and all screenshots containing exhibition pixels stay in ignored `.review-output/phase-12c4a/`. Ship the original six-region diagram in the verification ZIP. Verify the exact file and rights before any future image substitution. No new models, people, merchandise, terrain or route changes. All expansion and density scenarios remain proposals. Stop for [instructor review](docs/phase-12c4a-instructor-review.md).
 
@@ -432,11 +434,15 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 
 | Order | Source tiles | Subject | Authorization |
 | --- | --- | --- | --- |
-| R1 | 01–04 | Fields, lane, village and theater | [Manual review pending](docs/phase-12c4b-instructor-review.md) |
-| R2a | 05–07 | Riverbank, landing and workshops | Future |
+| R1 | 01–04 | Fields, lane, village and theater | [Accepted 18/18](docs/phase-12c4b-instructor-review.md) |
+| R2a | 05–07 | Riverbank, landing and workshops | [Gate 12C.4C pending](docs/phase-12c4c-instructor-review.md) |
 | R2b | 08–09 | Rainbow Bridge and markets | Future |
 | R3 | 10–14 | Parade ground, gate streets and large residences | Future |
 | R4 | 15–17 | Large timber bridge and working waterfront | Future |
 | R5 | 18–22 | Deer park and palace gardens | Future |
 
-The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after R1.
+The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
+
+### Gate 12C.4C · Riverside passage
+
+Start on the quiet shoulder and look for dry storage and people moving tied loads. Follow the transfer from cart to landing and sail, then the sheltered raft opposite the tow line and finally the two-masted mooring beside the shops. Keep the 5 m lane and both approaches intact. Use the existing banks without expanding the river. Check the handoff at each end at both walking speeds and verify that activity is legible from the ground. Compare both water modes to PR #21 and PR #20. Keep 01–04 and 08–22 in the atlas. Only the instructor may approve this [walk](docs/phase-12c4c-instructor-review.md) and authorize further work.

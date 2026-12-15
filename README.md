@@ -40,7 +40,15 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## R2a · River traffic, landing and shopfronts
+
+After the theater, follow the near bank toward Rainbow Bridge. Turn off the lane toward the raised sail, walk out between the dock rails and look back at the carts. Return to the bank and follow the fence past the log raft. Look across to the towing party, then turn inland at the twin masts for the goods tables.
+
+For private review use `node scripts/handscroll/rural-walk.mjs river chrome` or `node scripts/handscroll/rural-walk.mjs dock msedge`. The normal start stays at C2 Refined. [Local start and review](docs/phase-12c4c-instructor-review.md) · [R2a results](docs/phase-12c4c-results.md) · [Artwork](docs/phase-12c4c-artwork.md) · [Shared assets](docs/phase-12c4c-assets.md) · [Performance](docs/phase-12c4c-performance.md) · [Plan](docs/research/qingming-riverside/phase-12c4c-r2a-layout.svg)
+
 ## R1 · Fields, village and theater
+
+The instructor accepted Gate 12C.4B **18/18**.
 
 Gate 12C.4A passed **14/14**. On the near bank, follow the road from Rainbow Bridge toward the rural end. Past the theater and farmhouse, look for the red chair, the small timber crossing, kites and two buffalo. Turn back along the lane to see the gathering form around the stage. Both loops are open. The center aisle leads up to the stage edge.
 

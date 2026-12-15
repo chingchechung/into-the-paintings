@@ -78,8 +78,8 @@ function verge(g,west,y){
   }
 }
 
-export function createRuralScene(cells,footprints,groundY){
-  const lib=createVillageLibrary(), {actors,props}=ruralLayout(), updates=[];
+export function createRuralScene(cells,footprints,groundY,lib=createVillageLibrary()){
+  const {actors,props}=ruralLayout(), updates=[];
   for(const [index,cell] of cells.slice(0,2).entries()){
     const west=index===0;
     const belongs=o=>west===(o.tile<3);

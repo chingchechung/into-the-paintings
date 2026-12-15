@@ -30,6 +30,19 @@ export async function inspect(){
   }
   const {renderer,camera,scene,group,draws,orig}=captured;
   renderer.renderBufferDirect=orig;
+  const meshes=[],materials=new Set(),textures=new Set(),geometries=new Set();
+  scene.traverse(m=>{
+    if(!m.isMesh)return;
+    meshes.push(m);
+    geometries.add(m.geometry);
+    for(const mat of [m.material].flat()){
+      materials.add(mat);
+      for(const slot of Object.values(mat))if(slot?.isTexture)textures.add(slot);
+    }
+  });
+  const instances=meshes.filter(m=>m.isInstancedMesh);
+  const resources={geometries:geometries.size,materials:materials.size,textures:textures.size,
+    instancedMeshes:instances.length,instances:instances.reduce((n,m)=>n+m.count,0)};
   const roster=window.__skyReview.state().population;
   const admitted=roster.visibleCount+roster.visibleRegional;
   const size=renderer.getDrawingBufferSize(new T.Vector2());
@@ -51,9 +64,9 @@ export async function inspect(){
         for(let i=0;i<m.count;i++)m.instanceColor.setXYZ(i,(i+1)/255,1,0);
         m.instanceColor.needsUpdate=true;
         m.material=ids;
-      }else if(m.userData.ruralActors){
+      }else if(m.userData.ruralActors||m.userData.riverActors){
         m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(3*m.count),3);
-        m.userData.ruralActors.forEach((row,i)=>{
+        (m.userData.ruralActors??m.userData.riverActors).forEach((row,i)=>{
           rural[row.id]=row;
           m.instanceColor.setXYZ(i,(admitted+row.id+1)/255,1,0);
         });
@@ -72,13 +85,13 @@ export async function inspect(){
     const groups={};
     for(let i=0;i<coverage.length;i++){
       const who=rural[i-admitted];
-      for(const key of who?[who.kind,who.role]:['dynamic']){
+      for(const key of who?[who.kind,who.role,who.region??'R1']:['dynamic']){
         const n=groups[key]??={visible:0,atLeast16px:0};
         if(coverage[i])n.visible++;
         if(coverage[i]>=16)n.atLeast16px++;
       }
     }
-    return {groups,admitted,core:roster.visibleCount,regional:roster.visibleRegional,draws,
+    return {resources,groups,admitted,core:roster.visibleCount,regional:roster.visibleRegional,draws,
       depthVisible:coverage.filter(n=>n>0).length,atLeast16px:coverage.filter(n=>n>=16).length,
       width:size.x,height:size.y,coverage};
   }finally{

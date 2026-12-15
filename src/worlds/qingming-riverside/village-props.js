@@ -2,14 +2,14 @@ const bark=0x634637, rim=0xa66c37, straw=0xd4ac64, cord=0x836038, bright=0xe6c67
 const red=0xb33528, gilt=0xebb04c, azure=0x355370, dark=0x3e3431;
 const sides=[-1,1];
 
-function basket(g,x=0,y=0,z=0,r=.249){
+export function basket(g,x=0,y=0,z=0,r=.249,produce=[0x89a151,0xca6836,0x89a151]){
   g.lathe(x,y,z,[[0,r*.76],[.26,r],[.36,r*.98]],straw,12,.075);
   for(const h of [.054,.239,.35]){
     const w=h<.1?r*.84:r;
     g.lathe(x,y,z,[[h,w],[h+.029,w]],cord,12);
   }
   g.lathe(x,y,z,[[.36,r*.91],[.378,r*.91]],bark,12);
-  for(let i=-1;i<=1;i++)g.oval(x+.1*i,y+.39,z-.033*i,.077,.062,.082,i===0?0xca6836:0x89a151,6);
+  for(let i=-1;i<=1;i++)g.oval(x+.1*i,y+.39,z-.033*i,.077,.062,.082,produce[i+1],6);
 }
 
 function buffalo(g){

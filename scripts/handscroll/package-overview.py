@@ -8,15 +8,20 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
-rural = '--rural' in sys.argv
-phase = 'phase-12c4b' if rural else 'phase-12c4a'
+riverside = '--riverside' in sys.argv
+rural = '--rural' in sys.argv or riverside
+phase = 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
 target = Path('.review-output', phase, 'final').absolute()
 name = f'into-the-paintings-{phase}-verification-web.zip'
 control = Path('.review-output/phase-12c4a/final' if rural else '.review-output/phase-12c3a/verification')
+if riverside:
+    control = Path('.review-output/phase-12c4b/final')
 inventory = control if rural else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if rural:
+if riverside:
+    assert baseline['zipSha256'] == 'c6576c0d83a92b628ed9b1e3db6cba86c4e91f5272a51cc2e5c90b288b360784'
+elif rural:
     assert baseline['zipSha256'] == '45ccde712c5be54459a691158e4812773257eaa136dec2e38ac50c8c3e60db37'
 if old.exists():
     assert digest(old.read_bytes()) == baseline['zipSha256']
@@ -27,10 +32,15 @@ additional = {source+'handscroll-'+p for p in
 if rural:
     additional = {source+p+'.js' for p in
                   ['rural-scene', 'rural-layout', 'village-actors', 'village-props', 'village-craft']}
-assert len(expected) == (294 if rural else 289) and not additional.intersection(expected)
+if riverside:
+    additional = {source+p+'.js' for p in
+                  ['quay-goods', 'river-moorings', 'riverside-layout', 'riverside-scene']}
+assert len(expected) == (299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
 if rural:
     changes.add(source+'handscroll-west.js')
+if riverside:
+    changes.update(source+p+'.js' for p in ['village-craft', 'village-props', 'village-actors', 'rural-scene', 'handscroll-cells'])
 expected.update(dict.fromkeys(additional))
 assert target.resolve() == target and not any(p.endswith(('.jpg', '.jpeg')) for p in expected)
 target.mkdir(parents=True, exist_ok=False)

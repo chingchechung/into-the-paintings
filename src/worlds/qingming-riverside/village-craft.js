@@ -79,6 +79,20 @@ export function carving() {
     }
     band(base,base+n,n,true);
   }
+  // Rigid subassemblies can be baked into one local batch. Normals are
+  // computed after assembly, including the forward lean of hauling poses.
+  function place({x=0,y=0,z=0,yaw=0,scale=1,pitch=0,pivot=0},build){
+    const start=positions.length;
+    build(api);
+    const c=Math.cos(yaw),s=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+    for(let i=start;i<positions.length;i+=3){
+      const u=positions[i],v=positions[i+1]-pivot,w=positions[i+2];
+      const forward=sp*v+cp*w;
+      positions[i]=x+scale*(c*u+s*forward);
+      positions[i+1]=y+scale*(cp*v-sp*w+pivot);
+      positions[i+2]=z+scale*(c*forward-s*u);
+    }
+  }
   function finish(){
     const geo=new BufferGeometry();
     geo.setAttribute('position',new Float32BufferAttribute(positions,3));
@@ -88,7 +102,8 @@ export function carving() {
     geo.computeBoundingSphere();
     return geo;
   }
-  return {box,oval,lathe,rod,panel,finish};
+  const api={box,oval,lathe,rod,panel,place,finish};
+  return api;
 }
 
 export function createVillageLibrary(){
@@ -159,15 +174,16 @@ export function createVillageLibrary(){
     batches.push(mesh);
   }
   function stats(){
-    let bytes=0,triangles=0;
+    let bytes=0,triangles=0,instances=0,instancedMeshes=0;
     for(const geo of geometries.values()){
       for(const a of [geo.index,...Object.values(geo.attributes)]) bytes+=a.array.byteLength;
     }
     for(const m of batches){
+      if(m.isInstancedMesh){instances+=m.count;instancedMeshes++;}
       bytes+=(m.instanceMatrix?.array.byteLength??0)+(m.instanceColor?.array.byteLength??0);
       triangles+=m.geometry.index.count/3*(m.count??1);
     }
-    return {bytes,triangles,geometries:geometries.size,batches:batches.length};
+    return {bytes,triangles,instances,instancedMeshes,geometries:geometries.size,batches:batches.length};
   }
   function dispose(){
     for(const m of batches){

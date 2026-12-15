@@ -5,7 +5,8 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {pixelDifference} from './compare-canvas.mjs';
 
-const base='.review-output/phase-12c4b';
+const riverside=process.argv.includes('--riverside');
+const base=riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
 const [channel='chrome',label='parity']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel)&&/^[a-z0-9-]+$/.test(label));
 const out=base+'/'+label+'-'+channel;
@@ -13,7 +14,8 @@ await mkdir(out);
 const browser=await chromium.launch({channel});
 const screens=new Map(),errors=[],report={errors,checks:[]};
 async function capture(which){
-  const root=(which==='r1'?base:'.review-output/phase-12c4a')+'/final/static';
+  const control=riverside?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+  const root=(which==='control'||which==='repeat'?control:base)+'/final/static';
   const site=await serveSite({root,port:0,mount:'/nested/view/',quiet:true});
   const p=await browser.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1});
   p.on('pageerror',e=>errors.push(e.message));
@@ -29,38 +31,40 @@ async function capture(which){
       await p.waitForTimeout(250);
     };
     await settle();
-    const cases=[['C2'],['R2a',-116,24],['R3',90,-24],['R4',337,24],['R5',386,24]];
-    for(const [name,x,z] of cases){
-      await p.evaluate(({name,x,z})=>{
+    const west=riverside?[['theater',-168,30.2,Math.PI],['farm',-190.8,33.9,-Math.PI+.13]]:[['R2a',-116,24]];
+    const cases=[['C2'],...west,['R3',90,-24],['R4',337,24],['R5',386,24]];
+    for(const [name,x,z,yaw=-Math.PI/2] of cases){
+      await p.evaluate(({name,x,z,yaw})=>{
         const api=window.__skyReview;
         api.setCapture(true);api.setTime(6);
-        if(name!=='C2')api.setGroundedPose({position:[x,0,z],yaw:-Math.PI/2,pitch:0});
-      },{name,x,z});
+        if(name!=='C2')api.setGroundedPose({position:[x,0,z],yaw,pitch:0});
+      },{name,x,z,yaw});
       await settle();
       const image=await p.locator('#world').screenshot({path:out+'/'+which+'-'+name+'.png'});
       if(which==='control')screens.set(name,image);
       else report.checks.push({which,name,...await pixelDifference(p,screens.get(name),image)});
     }
-    if(which==='r1'){
-      report.rotation=await p.evaluate(async()=>{
+    if(which==='r1'||which==='r2a'){
+      report.rotation=await p.evaluate(async riverside=>{
         const api=window.__skyReview,initial=api.state(),bad=[];
         api.setEnvironmentMotion(true);
         for(let i=0;i<48;i++){
-          api.setGroundedPose({position:[-168,0,31.2],yaw:i*Math.PI/6,pitch:-.03});
+          api.setGroundedPose({position:riverside?[-113,0,15.9]:[-168,0,31.2],yaw:i*Math.PI/6,pitch:-.03});
           await new Promise(requestAnimationFrame);
           const s=api.state();
-          if(s.rural.batches!==initial.rural.batches||s.rural.semi+s.rural.static!==48||
+          if((riverside&&(s.riverside.batches!==initial.riverside.batches||s.riverside.static+s.riverside.semi!==48))||
+            s.rural.batches!==initial.rural.batches||s.rural.semi+s.rural.static!==48||
             s.buildings.rebuilds.count!==initial.buildings.rebuilds.count||
             Object.values(s.buildings.placements).some(h=>h.activeLod!==0||h.proxyVisible))bad.push(i);
         }
         return {frames:48,bad};
-      });
+      },riverside);
       assert.deepEqual(report.rotation.bad,[]);
     }
   }finally{await p.close();site.server.close();}
 }
 try{
-  for(const sample of ['control','repeat','r1'])await capture(sample);
+  for(const sample of ['control','repeat',riverside?'r2a':'r1'])await capture(sample);
   console.log(report);
   assert.deepEqual(errors,[]);
   assert(report.checks.every(c=>c.meanRgb<.1));
