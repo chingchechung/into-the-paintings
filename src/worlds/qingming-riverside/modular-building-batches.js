@@ -16,7 +16,10 @@ export function bytesOf(g) {
 export function proxyFilter(group, specs) {
   const batches = [], singles = [], counts = new Map(specs.map(s=>[s.id,0]));
   group.traverse(mesh=>{
-    if (counts.has(mesh.userData.owner)) singles.push(mesh);
+    if (counts.has(mesh.userData.owner)) {
+      singles.push(mesh);
+      counts.set(mesh.userData.owner,counts.get(mesh.userData.owner)+1);
+    }
     const rows = mesh.userData.owners;
     if (!rows?.some(id=>counts.has(id))) return;
     for (const id of rows) if (counts.has(id)) counts.set(id,counts.get(id)+1);

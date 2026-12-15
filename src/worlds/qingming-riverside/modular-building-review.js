@@ -1,11 +1,12 @@
 import { Frustum, Matrix4 } from 'three';
-import { buildings } from './modular-building-registry.js';
+import { structures as buildings, ordinaryBuildings, additions } from './architecture-catalog.js';
 import { buildingPolicies } from './modular-building-assets.js';
 
 const title = mode=>mode==='auto' ? 'Automatic' : 'Fixed '+mode.toUpperCase();
 function status(s) {
-  const progress = s.ready+'/'+buildings.length;
-  if (s.settled) return title(s.selected)+' · '+progress+(s.selected==='auto'?' settled':' ready');
+  const mixed = s.selected!=='lod0'?' · '+s.singleReady+'/'+additions.length+' LOD0 only':'';
+  const progress = s.ordinaryReady+'/'+ordinaryBuildings.length+' ordinary · theater '+(s.theaterReady?'ready':'pending')+mixed;
+  if (s.settled) return title(s.selected)+' · '+progress+' · '+s.ready+'/'+buildings.length+(s.selected==='auto'?' settled':' ready');
   const jobs = s.busy+Number(s.far.busy);
   const phase = jobs ? jobs+' loading' : failures(s).length ? 'check errors' : 'assembling';
   return title(s.selected)+' · '+progress+' · '+phase;
@@ -61,7 +62,7 @@ export function addBuildingReview(panel,manager,setPose) {
     lod.title = lod.disabled ? 'Choose Automatic to override one building' : 'Individual building detail';
     lod.value = lod.disabled ? s.selected : p.mode;
     strategy.value = s.strategy;
-    const label = [p.status,p.proxyVisible?'proxy':'LOD'+p.activeLod,s.batches+' batches',
+    const label = [p.levels?'LOD0 only':'LOD0–3',p.status,p.proxyVisible?'proxy':'LOD'+p.activeLod,s.batches+' batches',
       s.instances+' instances',c.uniqueTextures+'/6 maps',c.keys.length+' keys',
       ((c.sourceBytes+c.mergedBytes+s.far.sourceBytes)/1048576).toFixed(1)+' MiB',s.rebuilds.lastMs.toFixed(2)+' ms'].join(' · ');
     if (info.textContent!==label) info.textContent = label;

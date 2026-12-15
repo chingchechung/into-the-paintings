@@ -90,7 +90,7 @@ def build(k, c, lod):
     if lod < 2:
         k.box('Stone lip', STONE, (0,.194,0), (w+.15,.04,d+.15), .87)
     if compact:
-        k.roof('Cottage', TILE, (0,eave,0), w+.89,d+.94,h-eave,w*.67,
+        k.roof('Cottage', TILE, (0,eave,0), w+c.get('roof_pad', .89),d+.94,h-eave,w*.67,
                lift=.055, ribs=round(w/.31), tone=clay)
     else:
         _gable(k, lod, w/2+.49, d/2+.55, end, front, eave, h, clay, w+(.66 if store else .90))

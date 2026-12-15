@@ -12,6 +12,7 @@ import { createLandmarkAssets, modes } from './landmark-assets.js';
 import { Vector3 } from 'three';
 import { bands, anticipation } from './modular-building-policy.js';
 import { loadFar } from './modular-building-far.js';
+import { structures } from './architecture-catalog.js';
 import { createBuildingAssets } from './modular-building-assets.js';
 import { addBuildingReview } from './modular-building-review.js';
 import { landmarks } from './landmark-registry.js';
@@ -138,6 +139,9 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   const population = createPopulationPrototype({ deckHeight, groundY, regionalTracks });
   const reaches = [createWestReach({ groundY }), createCityReach({ groundY }), createEastReach({ groundY })];
   const terrain = createHandscrollTerrain();
+  // Keep the market's stalls, banners, quays and trees on the original core.
+  const marketCell = terrain.cells.find(c=>c.id==='land-4');
+  for (const site of architecture.shopsBySite) marketCell.group.add(site.proxy);
   const rainbow = [landscape.group, architecture.group, bridge.group];
   const cells = createHandscrollCells([...terrain.cells, ...reaches.flatMap((reach) => reach.cells)], rainbow);
   scene.add(...rainbow, river.group, population.group, cells.group);
@@ -180,7 +184,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   const models = createLandmarkAssets({ lifecycle, cells,
     proxies: Object.assign({}, ...reaches.map(reach => reach.proxies)) });
   const forward = new Vector3();
-  const buildings = createBuildingAssets({lifecycle,cells,reaches,policy:{bands,anticipation,loadFar},
+  const buildings = createBuildingAssets({lifecycle,cells,reaches:[...reaches,terrain],catalog:structures,policy:{bands,anticipation,loadFar},
     initialPolicy:review ? params.get('building-lod') : undefined});
   let buildingReview, diagnosticTimer;
   let refreshLandmarks, lastInspection = -Infinity;

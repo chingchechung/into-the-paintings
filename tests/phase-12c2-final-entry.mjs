@@ -7,8 +7,11 @@ import {chromium} from 'playwright-core';
 import {serveSite} from '../scripts/serve.mjs';
 import {ordinaryEntryFiles} from './landmark-paths.mjs';
 
-const root='.review-output/phase-12c2/final/verification/static';
-const output='docs/evidence/phase-12c2/final';
+const remaining=process.argv.includes('--remaining');
+const count=remaining?56:34;
+const triangles=remaining?103460+JSON.parse(await readFile('docs/evidence/phase-12c3a/validation.json')).triangles:103460;
+const root=remaining?'.review-output/phase-12c3a/verification/static':'.review-output/phase-12c2/final/verification/static';
+const output=remaining?'docs/evidence/phase-12c3a':'docs/evidence/phase-12c2/final';
 const script='src/worlds/qingming-riverside/visual-prototype.js';
 const lines=(await readFile(root+'/'+script,'utf8')).split('\n');
 const lineNumber=lines.findIndex(s=>s.trim()==='if (!firstRender) {');
@@ -16,13 +19,13 @@ assert(lineNumber>0);
 const site=await serveSite({root,port:0,mount:'/school/paintings/',quiet:true});
 const entry=site.url+'?painting=qingming-riverside';
 const expected=ordinaryEntryFiles(root);
-assert.equal(expected.length,40);
+assert.equal(expected.length,count+6);
 await mkdir(output,{recursive:true});
 
-function sample(s){
+function sample(s,count,triangles){
   const b=s.buildings, hosts=Object.values(b.placements);
   const t=window.finalTrace??={frames:0,changes:0,violations:0,qualities:{},supports:[],landmarks:{},water:[],
-    minInCells:34,maxInCells:0};
+    minInCells:count,maxInCells:0};
   t.latest={selected:b.selected,ready:b.ready,settled:b.settled,errors:b.errors,peak:b.peak,started:b.started,
     active:b.activeCount,triangles:b.triangles,maps:b.cache.uniqueTextures,refs:b.cache.refs,
     batches:b.batches,builds:b.rebuilds.count,quality:s.quality,pose:s.pose,pending:b.pending,busy:b.busy,
@@ -43,9 +46,10 @@ function sample(s){
   const levels=hosts.map(p=>p.activeLod);
   t.changes+=levels.filter((level,i)=>t.previous && level!==t.previous[i]).length;
   t.previous=levels;
-  if(!b.settled || b.ready!==34 || hosts.length!==34 || b.selected!=='lod0' || b.errors.length ||
-    b.started!==34 || b.rebuilds.count!==t.initial.builds || b.cache.refs!==34 ||
-    b.cache.uniqueTextures!==6 || b.triangles!==103460 || b.peak>2 || s.contextLost ||
+  if(!b.settled || b.ready!==count || hosts.length!==count ||
+    (count===56 && (b.ordinaryReady!==55 || !b.theaterReady || b.singleReady!==22)) || b.selected!=='lod0' || b.errors.length ||
+    b.started!==count || b.rebuilds.count!==t.initial.builds || b.cache.refs!==count ||
+    b.cache.uniqueTextures!==6 || b.triangles!==triangles || b.peak>2 || s.contextLost ||
     hosts.some(p=>p.activeLod!==0 || p.desiredLod!==0 || p.visibleModels!==1 || p.proxyVisible)) t.violations++;
 }
 async function observe(browser,query,missing=false){
@@ -53,7 +57,7 @@ async function observe(browser,query,missing=false){
   const client=await page.context().newCDPSession(page);
   await client.send('Debugger.enable');
   await client.send('Debugger.setBreakpointByUrl',{url:site.url+script,lineNumber,
-    condition:'(('+sample.toString()+')(readState()),false)'});
+    condition:'(('+sample.toString()+')(readState(),'+count+','+triangles+'),false)'});
   const files=[],errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{
@@ -61,15 +65,15 @@ async function observe(browser,query,missing=false){
     const path=r.url().slice(site.url.length);
     if(path.includes('/ordinary/')||path.endsWith('building-far.bin'))files.push(path);
   });
-  if(missing) await page.route('**/ordinary/city-shop-189-lod0.glb',r=>r.fulfill({status:404,body:'absent'}));
+  if(missing) await page.route(remaining?'**/ordinary/rainbow-near-west-17-lod0.glb':'**/ordinary/city-shop-189-lod0.glb',r=>r.fulfill({status:404,body:'absent'}));
   assert((await page.goto(entry+query)).ok());
   await page.locator('#stage[data-ready=true]').waitFor();
   assert.equal(await page.evaluate(()=>typeof window.__skyReview),'undefined');
   assert.equal(await page.locator('#qingming-building-policy,#qingming-building-lod').count(),0);
-  await page.waitForFunction(missing=>{
+  await page.waitForFunction(({missing,count})=>{
     const b=window.finalTrace?.latest;
-    return b && (missing ? !b.pending && !b.busy && b.errors.length && b.ready===33 : b.settled);
-  },missing,{timeout:20000});
+    return b && (missing ? !b.pending && !b.busy && b.errors.length && b.ready===count-1 : b.settled);
+  },{missing,count},{timeout:20000});
   assert.deepEqual(files.slice().sort(),expected);
   return {page,files,errors};
 }
@@ -111,7 +115,7 @@ async function run(channel){
     const t=report.walk=await page.evaluate(()=>window.finalTrace);
     assert.equal(t.changes,0);
     assert.equal(t.violations,0);
-    assert.equal(t.initial.builds,8);
+    assert.equal(t.initial.builds,remaining?9:8);
     assert(t.qualities.review && t.qualities.low && t.minInCells<t.maxInCells);
     assert(t.supports.includes('bridge-deck') && t.supports.includes('gate-crossing'));
     assert.deepEqual(t.water,['b','a']);
@@ -131,7 +135,7 @@ async function run(channel){
 
     const fault=await observe(browser,'',true);
     const failed=report.fallback=await fault.page.evaluate(()=>window.finalTrace.latest);
-    assert.equal(failed.active,33);
+    assert.equal(failed.active,count-1);
     assert.equal(failed.proxies,1);
     assert.equal(failed.errors.length,1);
     assert(!failed.settled);
@@ -145,5 +149,6 @@ async function run(channel){
   }
 }
 try {
-  for(const channel of process.argv.length>2?process.argv.slice(2):['chrome','msedge'])await run(channel);
+  const channels=process.argv.slice(2).filter(x=>x!=='--remaining');
+  for(const channel of channels.length?channels:['chrome','msedge'])await run(channel);
 } finally {site.server.close();}

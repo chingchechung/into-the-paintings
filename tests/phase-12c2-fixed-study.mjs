@@ -9,12 +9,23 @@ import {auditFrame} from './phase-12c2-pass-audit.mjs';
 import {routePoints,regionAt} from '../src/worlds/qingming-riverside/handscroll-layout.js';
 import {buildings} from '../src/worlds/qingming-riverside/modular-building-registry.js';
 
-const [study='views',display='headed',...targets]=process.argv.slice(2);
+const args=process.argv.slice(2);
+const revision=args[0]==='--remaining'?args.splice(0,2)[1]:null;
+if(revision) assert(['before','after'].includes(revision));
+const [study='views',display='headed',...targets]=args;
 const modes=['auto','lod0','lod1','lod2','lod3'];
 const totals=[103460,36196,13930,9270];
 const viewport={width:1920,height:1080};
-const root='.review-output/phase-12c2/fixed-lod-study/verification/static';
-const dir='docs/evidence/phase-12c2/fixed-lod-study/'+study+'-'+display;
+const root=revision==='before'?'.review-output/phase-12c2/final/verification/static':
+  revision==='after'?'.review-output/phase-12c3a/verification/static':'.review-output/phase-12c2/fixed-lod-study/verification/static';
+const hosts=revision==='after'?(await import('../src/worlds/qingming-riverside/architecture-catalog.js')).structures:buildings;
+const count=hosts.length;
+if(revision==='after'){
+  assert.equal(count,56);
+  const report=JSON.parse(await (await import('node:fs/promises')).readFile('docs/evidence/phase-12c3a/validation.json'));
+  totals[0]+=report.triangles;
+}
+const dir=revision?'docs/evidence/phase-12c3a/performance/'+revision:'docs/evidence/phase-12c2/fixed-lod-study/'+study+'-'+display;
 const frames=p=>p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
 const snap=p=>p.evaluate(()=>window.__skyReview.state());
 const pick=(obj,keys)=>Object.fromEntries(keys.split(' ').map(k=>[k,obj[k]]));
@@ -34,11 +45,11 @@ function check(s,mode) {
   assert.equal(b.selected,mode);
   assert(b.peak<=2 && !b.errors.length && !b.far.error);
   const all=Object.values(b.placements);
-  assert.equal(all.length,34);
+  assert.equal(all.length,count);
   assert(all.every(p=>p.visibleModels+Number(p.proxyVisible)===1));
   if(mode!=='auto'){
     assert.equal(b.triangles,totals[mode.at(-1)]);
-    assert(b.settled && b.ready===34 && all.every(p=>p.activeLod===Number(mode.at(-1))));
+    assert(b.settled && b.ready===count && all.every(p=>p.activeLod===Number(mode.at(-1))));
   }
 }
 function timing(m) {
@@ -101,18 +112,20 @@ async function enter(p,r) {
   const files=r.startup.files.map(f=>f.name);
   assert.equal(files.length,new Set(files).size);
   if (['lod0','lod1','lod2'].includes(mode)) {
-    assert.equal(files.length,40);
+    assert.equal(files.length,count+6);
     assert.equal(files.filter(n=>n.endsWith('.png')).length,6);
-    for(const b of buildings) assert(files.includes(b.files[mode.at(-1)].file));
+    for(const b of hosts) assert(files.includes(b.files[mode.at(-1)].file));
     assert.equal(s.buildings.cache.uniqueImages,6);
-    assert.equal(s.buildings.cache.refs,34);
+    assert.equal(s.buildings.cache.refs,count);
   } else assert.deepEqual(files,['building-far.bin']);
-  if(mode!=='auto') assert.equal(r.startup.builds.length,new Set(buildings.map(p=>p.cell)).size);
+  if(mode!=='auto') assert.equal(r.startup.builds.length,new Set(hosts.map(p=>p.cell)).size);
 }
 async function views(p,r) {
   const east=-Math.PI/2;
   const poses=[['C2'],['riverside',[-143,24,east]],['gate',[85,-24,east]],
     ['street',[151,-24,east]],['reverse',[189,-24,-east]],['side',[151,-40,east]]];
+  if(revision) poses.push(['near',[-14,23.4,-.68]],['far',[0,-22,-1.35]],['deck',[0,0,-.4]],
+    ['theater',[-168,32,Math.PI]],['waterfront',[337,24,Math.PI]]);
   for(const quality of ['review','low']) for (const [name,position] of poses) {
     if(position) await pose(p,position,quality);
     else {
@@ -304,7 +317,25 @@ async function pictures(p,r) {
   } else assert(shots.every(s=>Object.values(s.levels).every(n=>n===Number(r.mode.at(-1)))));
   r.tests.push(...shots);
 }
-const studies={views,gate,swap:gate,dense,repeat:dense,long,pictures};
+async function bridgeWalk(p,r){
+  await pose(p,[-46,22.5,-Math.PI/2],'review','near-bank');
+  const route=[[-34,22.5],[-27,24],[0,24],[0,-24],[30,-24]];
+  await walk(p,r,'outbound',route,false,30000);
+  await walk(p,r,'return',[[0,-24],[0,24],[-27,24],[-34,22.5],[-46,22.5]],false,30000);
+  for(const yaw of [0,Math.PI,Math.PI/2,-Math.PI/2,0]){
+    await p.evaluate(y=>window.__skyReview.orient(y,-.05),yaw);
+    await frames(p);
+    check(await snap(p),r.mode);
+  }
+  await p.evaluate(()=>document.getElementById('restore').click());
+  const warm=await settle(p);
+  check(warm,r.mode);
+  assert.equal(warm.cameraMode,'PAINTING_VIEW');
+  assert.equal(warm.buildings.started,r.initial.started);
+  assert.equal(warm.buildings.rebuilds.count,r.initial.rebuilds.count);
+  r.warmReturn=resources(warm);
+}
+const studies={views,gate,swap:gate,dense,repeat:dense,long,pictures,bridgeWalk};
 await mkdir(dir,{recursive:true});
 const site=await serveSite({root,port:0,mount:'/study/qingming/',quiet:true});
 const browser=await chromium.launch({channel:'chrome',headless:display!=='headed'});
@@ -329,7 +360,7 @@ try {
     } catch(error) {r.failure=error.message;throw error;}
     finally{
       r.finishedUTC=new Date().toISOString();
-      await writeFile(dir+'/'+mode+'.json',JSON.stringify(r,null,2)+'\n');
+      await writeFile(dir+'/'+(revision?study:mode)+'.json',JSON.stringify(r,null,2)+'\n');
       await p.close();
     }
   }

@@ -6147,5 +6147,47 @@
         ]
       }
     ]
+  },
+  "remainingProduction": {
+    "gate": "12C.3A",
+    "approvedBaseline": "2926ed8c1bd02410a4a8b10badbf01a080b71b12",
+    "ordinaryTotal": 55,
+    "specialistTotal": 1,
+    "levels": [
+      0
+    ],
+    "catalog": "src/worlds/qingming-riverside/architecture-catalog.js",
+    "editable": "blender/worlds/qingming-riverside/remaining/",
+    "generator": "blender/worlds/qingming-riverside/scripts/remaining_architecture.py",
+    "contract": "Each ID has one -lod0.blend and one -lod0.glb. Use ordinaryProduction.directory and the same six maps. Previous class templates and deferred placements are historical.",
+    "specification": "docs/evidence/phase-12c3a/ownership.json",
+    "validation": "docs/evidence/phase-12c3a/validation.json",
+    "sources": "docs/evidence/phase-12c3a/sources.json",
+    "ordinary": [
+      "far-bank-long-house",
+      "rainbow-near-west-34",
+      "rainbow-near-west-17",
+      "rainbow-near-east-17",
+      "rainbow-near-east-30",
+      "rainbow-far-west-36",
+      "rainbow-far-west-22",
+      "rainbow-far-west-8p6",
+      "rainbow-far-east-10",
+      "rainbow-far-east-26p8",
+      "rainbow-far-east-42",
+      "rainbow-far-east-28",
+      "side-shop-151",
+      "side-shop-166",
+      "side-shop-181",
+      "side-shop-207",
+      "side-shop-222",
+      "waterside-school-candidate",
+      "bank-bathhouse-candidate",
+      "waterfront-yard",
+      "overbank-timber-house"
+    ],
+    "specialists": [
+      "rural-theater"
+    ]
   }
 }

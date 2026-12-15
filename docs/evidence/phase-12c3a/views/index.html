@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清明上河圖｜建築對照圖錄</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e8;color:#262e2a;font:16px/1.6 system-ui,sans-serif}
+main{max-width:2048px;margin:auto;padding:2vw}header,nav,footer,section{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+h1{font:600 clamp(22px,2vw,36px)/1.3 "Microsoft JhengHei",serif;margin:.3em auto .3em 0}
+small{color:#8a432c;font-weight:650;letter-spacing:.08em}p{margin:.5em 0}
+select,button{font:inherit;background:#fffaf2;color:inherit;border:1px solid #948b76;padding:6px 11px;border-radius:4px;max-width:100%}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{color:white;background:#2b544c}
+button:disabled{opacity:.45}nav{border-block:1px solid #c6bdab;padding:14px 0}
+section{align-items:flex-start;margin:1em 0}figure{margin:0;flex:1 1 320px;min-width:0}
+img{width:100%;display:block;background:#d2d5cc;cursor:zoom-in}figcaption{font-weight:600;padding:.4em 0}
+output{font:14px/1.7 Consolas,monospace;overflow-wrap:anywhere}footer{justify-content:space-between}
+[hidden]{display:none!important}a{color:#235147}
+</style>
+<main>
+<small>走進名畫　／　清院本　　12C.3A</small>
+<header><h1>建築對照圖錄</h1><span>Chrome 實景 · L2 日光 · Water B · 時刻 6</span></header>
+<nav aria-label="選擇圖像">
+<select id="group" aria-label="區域"><option value="">全卷</option><option value="scene">構圖與街景</option>
+<option>R1</option><option>R2a</option><option>R2b</option><option>R3</option><option>R4</option>
+<option value="bridge">虹橋行走</option><option value="street">商街行走</option></select>
+<button id="prev" aria-label="上一張">←</button><select id="pick" aria-label="鏡位"></select><button id="next" aria-label="下一張">→</button>
+<button id="sample">顯示試作</button><button id="play" hidden>連播</button></nav>
+<section id="frames"></section>
+<footer><output id="pose"></output><span>點圖開啟原尺寸 · 左右鍵切換</span></footer>
+<p id="note"></p>
+</main>
+<script src="data.js"></script>
+<script>
+const by=id=>document.getElementById(id);
+const group=by('group'),pick=by('pick'),frames=by('frames'),sample=by('sample'),play=by('play');
+let list,study=false,timer;
+function figure(title,path) {
+  const fig=document.createElement('figure'),link=document.createElement('a'),img=new Image();
+  const text=document.createElement('figcaption');
+  text.textContent=title;
+  link.href=img.src=path+'.jpg';link.target='_blank';link.rel='noopener';
+  img.alt=title+' '+path;
+  link.append(img);fig.append(text,link);frames.append(fig);
+}
+function show(){
+  const r=list[pick.selectedIndex];
+  frames.replaceChildren();
+  sample.hidden=!!r.place;
+  sample.disabled=!gallery.samples.includes(r.id);
+  const early=study&&!sample.disabled;
+  sample.setAttribute('aria-pressed',String(early));
+  sample.textContent=early?'回到正式模型':'顯示試作';
+  play.hidden=!r.place;
+  if(r.place)figure('行走 '+(pick.selectedIndex+1)+' / '+list.length+'　'+r.active+' 個 LOD0 · 累計重建 '+r.rebuilds,'motion/'+r.id);
+  else {
+    figure('前　PR #18','before/'+r.id);
+    figure(early?'試作　六個代表樣本':'後　12C.3A', (early?'samples/':'after/')+r.id);
+  }
+  const p=r.pose;
+  by('pose').textContent='XYZ ['+p.position.map(v=>v.toFixed(3)).join(', ')+']　yaw '+p.yaw.toFixed(4)+'　pitch '+p.pitch.toFixed(4)+
+    (r.viewport?'　FOV '+r.fov+'°　'+r.viewport.width+' × '+r.viewport.height:'　'+Math.round(r.ms)+' ms');
+  by('note').textContent=r.place?'W 鍵實際行走取樣。連播依序展示影格，播放間隔不代表遊戲幀率。':
+    '左右兩圖使用相同鏡位與中等人流。eye 是眼高視角，部分全景從高處拍攝。backdrop 為保留的構圖屋頂。';
+}
+function stop(){clearInterval(timer);timer=null;play.textContent='連播';}
+function move(d){pick.selectedIndex=(pick.selectedIndex+d+list.length)%list.length;show();}
+function select(){
+  stop();
+  const g=group.value;
+  list=['bridge','street'].includes(g)?gallery.motion.filter(s=>s.place===g):
+    gallery.shots.filter((s,i)=>!g||s.region===g||(g==='scene'&&i<15));
+  pick.replaceChildren(...list.map(r=>new Option((r.region||r.place)+'　'+r.id,r.id)));
+  pick.selectedIndex=0;show();
+}
+by('prev').onclick=()=>move(-1);by('next').onclick=()=>move(1);
+group.onchange=select;pick.onchange=show;sample.onclick=()=>{study=!study;show();};
+play.onclick=()=>{if(timer)return stop();timer=setInterval(()=>move(1),390);play.textContent='暫停';};
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowRight','ArrowLeft'].includes(e.key))move(e.key==='ArrowRight'?1:-1);};
+select();
+</script>
+</html>

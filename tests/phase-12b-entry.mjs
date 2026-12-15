@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
-import { ordinaryEntryFiles } from './landmark-paths.mjs';
+import { ordinaryEntryFiles, awaitOrdinaryEntry } from './landmark-paths.mjs';
 import { serveSite } from '../scripts/serve.mjs';
 
 const [root,output] = process.argv.slice(2);
@@ -28,6 +28,7 @@ try {
           if(!query) await page.waitForFunction(()=>performance.getEntriesByType('resource')
             .some(r=>r.name.endsWith('/assets/models/church.glb')));
           else await page.locator('#stage[data-bridge-state="ready"][data-bridge-lod="0"]').waitFor();
+          if(query)await awaitOrdinaryEntry(page,root);
           await page.waitForLoadState('networkidle');
         };
         await page.goto(site.url+query);

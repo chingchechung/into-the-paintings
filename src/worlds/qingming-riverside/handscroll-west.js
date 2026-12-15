@@ -131,6 +131,7 @@ export function createWestReach({ groundY }) {
     const depth = 7.8;
     patch(-169.5, 34.7, 20.5, 11.8, 0xb4a17c, .016);
     patch(-177, 36.2, 7.2, 8.0, 0xb8a888, .02);
+    batch.tag('rural-theater');
     batch.box(x, deck - .14, z, width, .28, depth, warmPlank);
     for (const px of [-6.15, -2.13, 2.13, 6.15]) {
       for (const pz of [-3.55, 3.55]) {
@@ -145,6 +146,7 @@ export function createWestReach({ groundY }) {
       batch.box(x + side * 4.32, deck + .31, z - 3.93, 4.13, .12, .13, 0x496a53);
       batch.box(x + side * 3.11, deck + 1.93, z - 3.44, .22, 2.01, .15, 0xa27251);
     }
+    batch.tag(null);
     obstacle('rural-stage-deck', x, z, width, depth, y, deck + 1.08);
     envelope('rural-theater', 'R1', x, y, z, width + .91, 6.08, depth + .83, 'Covered raised theater beside an open gathering area', {
       pivot: 'Platform center projected to bank ground',

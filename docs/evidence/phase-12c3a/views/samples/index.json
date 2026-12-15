@@ -1,0 +1,596 @@
+[
+  {
+    "id": "C2-1250",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1250,
+      "height": 1000
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "C2-1920",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -22.6,
+        4.521078860522236,
+        23.4
+      ],
+      "yaw": -0.8032534085370009,
+      "pitch": -0.06841714989587996
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "near-bank",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -4,
+        2.86,
+        22
+      ],
+      "yaw": 2.1451011569695986,
+      "pitch": 0.056241213511567356
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "far-bank",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -3,
+        2.86,
+        -17
+      ],
+      "yaw": -0.982793723247329,
+      "pitch": 0.052647821692728906
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "deck",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        0,
+        7.4,
+        3
+      ],
+      "yaw": 0,
+      "pitch": -0.1409937124831242
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "deck-shops",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        0,
+        7.4,
+        -3
+      ],
+      "yaw": 0.6747409422235527,
+      "pitch": -0.13657731723266436
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "waterline",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        24,
+        0.85,
+        1
+      ],
+      "yaw": 0.3805063771123649,
+      "pitch": 0.09718294339460506
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "across",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        22,
+        2.86,
+        -17
+      ],
+      "yaw": 2.8822609091891085,
+      "pitch": 0.022483561204687443
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "backdrop-16",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        6,
+        12,
+        -42
+      ],
+      "yaw": -0.6947382761967033,
+      "pitch": -0.4733183317139262
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "backdrop-28",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        39,
+        12,
+        -47
+      ],
+      "yaw": 0.8329812666744317,
+      "pitch": -0.4936907009133585
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "riverside",
+    "region": "R2a",
+    "pose": {
+      "position": [
+        -112,
+        5,
+        -10
+      ],
+      "yaw": 1.0014831356942346,
+      "pitch": -0.06728001134079058
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "side-lane",
+    "region": "R3",
+    "pose": {
+      "position": [
+        144,
+        2.86,
+        -40
+      ],
+      "yaw": -1.4056476493802699,
+      "pitch": 0.03861455804502971
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "yard",
+    "region": "R4",
+    "pose": {
+      "position": [
+        327,
+        4,
+        18
+      ],
+      "yaw": -2.178598322908857,
+      "pitch": -0.03567638644652721
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "north-wharf",
+    "region": "R4",
+    "pose": {
+      "position": [
+        342,
+        8.8,
+        -18
+      ],
+      "yaw": 0.10487693873023389,
+      "pitch": -0.24614865706480304
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "audience",
+    "region": "R1",
+    "pose": {
+      "position": [
+        -154,
+        2.86,
+        28
+      ],
+      "yaw": 2.356194490192345,
+      "pitch": 0.05751519097953839
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "far-bank-long-house",
+    "region": "R2a",
+    "pose": {
+      "position": [
+        -129.04999999999998,
+        5.37434,
+        -10.25
+      ],
+      "yaw": 0.33817655232294297,
+      "pitch": -0.11221904530470937
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "far-bank-long-house-eye",
+    "region": "R2a",
+    "pose": {
+      "position": [
+        -136.39999999999998,
+        2.86,
+        -15.4
+      ],
+      "yaw": -0.39922076957525104,
+      "pitch": 0.12579663327885132
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rainbow-near-west-17",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -19.604,
+        4.567,
+        24.132
+      ],
+      "yaw": -2.8172101188950913,
+      "pitch": -0.1546888989455033
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rainbow-near-west-17-eye",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        -18.512,
+        2.86,
+        24.200000000000003
+      ],
+      "yaw": -2.9095964419214373,
+      "pitch": 0.05885672925311404
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rainbow-far-east-10",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        5,
+        9.6138,
+        -16.414
+      ],
+      "yaw": -0.4398063249863271,
+      "pitch": -0.39724376730664945
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rainbow-far-east-10-eye",
+    "region": "R2b",
+    "pose": {
+      "position": [
+        4.6,
+        2.86,
+        -22.7
+      ],
+      "yaw": -1.092443895416239,
+      "pitch": 0.2479641329808719
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "side-shop-166",
+    "region": "R3",
+    "pose": {
+      "position": [
+        168.821,
+        10.8596,
+        -37.65
+      ],
+      "yaw": 0.40778990085227573,
+      "pitch": -0.7581843541432792
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "side-shop-166-eye",
+    "region": "R3",
+    "pose": {
+      "position": [
+        164.362,
+        2.86,
+        -39.63
+      ],
+      "yaw": -0.48344700156720066,
+      "pitch": 0.32815679576500223
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "waterside-school-candidate",
+    "region": "R4",
+    "pose": {
+      "position": [
+        337.72,
+        5.7706100000000005,
+        -24.71
+      ],
+      "yaw": 0.32550196397197195,
+      "pitch": -0.14758611862456686
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "waterside-school-candidate-eye",
+    "region": "R4",
+    "pose": {
+      "position": [
+        331.84,
+        2.86,
+        -27.550000000000004
+      ],
+      "yaw": -0.3254958552364816,
+      "pitch": 0.16423331675423966
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rural-theater",
+    "region": "R1",
+    "pose": {
+      "position": [
+        -172.03,
+        5.6992,
+        29.690000000000005
+      ],
+      "yaw": -2.8105585462727043,
+      "pitch": -0.13644614495813573
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  },
+  {
+    "id": "rural-theater-eye",
+    "region": "R1",
+    "pose": {
+      "position": [
+        -170.34,
+        2.86,
+        33.300000000000004
+      ],
+      "yaw": -2.791066386011124,
+      "pitch": 0.15660864764853305
+    },
+    "fov": 50,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "time": 6,
+    "style": "l2",
+    "water": "b",
+    "population": "medium"
+  }
+]

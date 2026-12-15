@@ -10,7 +10,7 @@ function record(log,event) {
   if (log.length>2048) log.splice(0,256);
 }
 
-export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources,policy,initialPolicy}) {
+export function createBuildingAssets({lifecycle,cells,reaches,resources=createResources,policy,initialPolicy,catalog=buildings}) {
   const controller = new AbortController(), {signal} = controller;
   const pool = resources(signal), stock = createStock(), cache = new Map(), zones = [];
   const loads = [], callbacks = [], migrations = [], errors = [];
@@ -35,8 +35,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     });
   }
   if (selected==='auto' || selected==='lod3') ensureFar();
-  for (const id of new Set(buildings.map(p=>p.cell))) {
-    const specs = buildings.filter(p=>p.cell===id);
+  for (const id of new Set(catalog.map(p=>p.cell))) {
+    const specs = catalog.filter(p=>p.cell===id);
     const {group} = reaches.flatMap(r=>r.cells).find(c=>c.id===id);
     zones.push({id,group,filter:proxyFilter(group,specs),built:null,queued:null,signature:'',
       entries:specs.map(spec=>({spec,group,range:policy?.bands(spec),mode:'auto',desired:null,active:null,next:null}))});
@@ -119,9 +119,12 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       const dx = x-position.x, dz = z-position.z, previous = e.distance;
       const d = e.distance = Math.hypot(dx,dz);
       const mode = selected==='auto' ? e.mode : selected;
-      const auto = mode==='auto';
+      // Resolve the request before queue, cache, hysteresis or batch selection.
+      // A deliberate proxy inspection still works on a single-level host.
+      const fixedSource = e.spec.levels?.length===1 && mode!=='proxy';
+      const auto = !fixedSource && mode==='auto';
       const jump = Math.abs(previous-d)>12;
-      let level = auto ? detail(jump ? null : e.desired,d,e.range) : mode==='proxy' ? null : Number(mode.at(-1));
+      let level = fixedSource ? 0 : auto ? detail(jump ? null : e.desired,d,e.range) : mode==='proxy' ? null : Number(mode.at(-1));
       const silhouette = far?.entries.get(e.spec.id);
       if (level===3 && !silhouette && !farBusy) level = null;
       if (auto && level===null && silhouette && e.group.visible) level = 3;
@@ -187,6 +190,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
 
   function state() {
     const placements = {};
+    let ordinaryReady = 0, singleReady = 0, theaterReady = false;
     let ready = 0, activeCount = 0, inCells = 0, cellBatches = 0;
     const fixed = selected!=='auto', target = fixed ? Number(selected.at(-1)) : null;
     let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, instanceBytes = 0, pending = Number(farBusy);
@@ -209,13 +213,20 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
           activeCount++;
           if (z.group.visible) inCells++;
         }
-        if (fixed ? active?.lod===target : status==='proxy' || (status==='ready' && item===active)) ready++;
-        placements[spec.id] = {mode,status,activeLod:active?.lod??null,desiredLod:desired,
+        const single = spec.levels?.length===1;
+        if (fixed ? active?.lod===(single?0:target) : status==='proxy' || (status==='ready' && item===active)) {
+          ready++;
+          if (spec.type!=='stage') ordinaryReady++;
+        }
+        if (single && active?.lod===0) singleReady++;
+        if (spec.type==='stage') theaterReady = active?.lod===0;
+        placements[spec.id] = {mode,status,levels:spec.levels,activeLod:active?.lod??null,desiredLod:desired,
           proxyVisible:!active,visibleModels:active?1:0,reflective:!!active && b.group.children[0].layers.isEnabled(2)};
       }
     }
     const settled = !selectionPending && !pending && !busy && ready===entries.length;
-    return {selected,ready,settled,activeCount,inCells,cellBatches,strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
+    return {selected,ready,settled,singleReady,theaterReady,
+      ordinaryReady,activeCount,inCells,cellBatches,strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
       far:{readyMs:farReadyMs,busy:farBusy,error:farError,hosts:far?.entries.size??0,sourceBytes:far?.sourceBytes??0},
       cache:{...stock.state(),...pool.state(),keys:[...cache.keys()],mergedBytes,instanceBytes,
         recentBytes:recent ? recent.mergedBytes+recent.instanceBytes : 0}};

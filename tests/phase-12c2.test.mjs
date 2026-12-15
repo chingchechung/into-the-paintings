@@ -1,3 +1,4 @@
+import { additions } from '../src/worlds/qingming-riverside/architecture-catalog.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile,readdir } from 'node:fs/promises';
@@ -44,7 +45,7 @@ test('validated editable sources, production geometry, local dependencies and ZI
   const runtime = new Map(receipt.files.map(r=>[r.path,r.sha256]));
   const expected = [...maps,...buildings.flatMap(p=>p.files)];
   assert.equal(expected.length,108);
-  assert.deepEqual((await readdir(directory)).sort(),expected.map(f=>f.file).sort());
+  assert.deepEqual((await readdir(directory)).sort(),[...expected,...additions.flatMap(p=>p.files)].map(f=>f.file).sort());
   for (const file of expected) assert.equal(runtime.get(directory+file.file),file.sha256);
   assert.deepEqual([...runtime.keys()].filter(k=>k.startsWith('assignments/')),['assignments/manifest.json']);
   assert.equal(runtime.size,262);

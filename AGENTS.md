@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.2 FINALIZATION.** The instructor accepted **7/7** Fixed LOD0 checks on 2026-12-14 (Asia/Taipei) at `b4837572e62d06cc3139b259fff415bed602c92e` and selected it for all 34 ordinary buildings in both Review and Low. The original Gate 12C.2 **19/19** stands. [Final verification](docs/phase-12c2-final.md) · [PR #18](https://github.com/chingchechung/into-the-paintings/pull/18). Preserve the existing models, cell and frustum culling, shared resources, fallback and the separate policies of all 12 major landmarks. Automatic and fixed LOD1–3 are engineering comparisons only. No cross-fade, merge, release, deployment or Phase 12C.3A.
+**CURRENT SCOPE — PHASE 12C.3A.** The instructor authorized the remaining architecture on 2026-12-14 (Asia/Taipei) after [PR #18](https://github.com/chingchechung/into-the-paintings/pull/18) merged at `2926ed8c1bd02410a4a8b10badbf01a080b71b12`. [Phase 12C.3A](docs/phase-12c3a-results.md) adds 21 ordinary buildings and an independent rural theater to the original 34. Keep all 56 structures at Fixed LOD0 in both qualities. Only the original 34 have alternative assets. Preserve all 12 major landmark policies, actors, routes, 20 cells, coursework, Starry Night and both composition roofs. No prop, crossing or environmental work. Stop for [instructor review](docs/phase-12c3a-instructor-review.md).
+
+**Historical Gate 12C.2.** The instructor accepted **7/7** Fixed LOD0 checks on 2026-12-14 (Asia/Taipei) at `b4837572e62d06cc3139b259fff415bed602c92e` and selected it for all 34 ordinary buildings in both Review and Low. The original Gate 12C.2 **19/19** stands. [Final verification](docs/phase-12c2-final.md) · [PR #18](https://github.com/chingchechung/into-the-paintings/pull/18). Preserve the existing models, cell and frustum culling, shared resources, fallback and the separate policies of all 12 major landmarks. Automatic and fixed LOD1–3 are engineering comparisons only. No cross-fade, merge, release, deployment or Phase 12C.3A.
 
 **Previous refinement.** The instructor accepted Gate 12C.2 **19/19** on 2026-12-14 (Asia/Taipei) at `372362a43e9763827c6f3fbb0f018c2b5bf1bfdd`. The additional report of conspicuous distant proxy swaps during approach requires a focused LOD refinement on [draft PR #18](https://github.com/chingchechung/into-the-paintings/pull/18). The subsequent fixed-detail decision supersedes the proposed switching strategy. Priority for 12C.3A is the remaining 21 buildings and rural theater, with two C2 backdrop roofs reviewed separately. Planning only.
 
@@ -124,7 +126,11 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.2
+## 10. Gate 12C.3A
+
+Use `feature/phase-12c3a-remaining-architecture` and one draft PR to main. Preserve accepted archives and isolate new outputs in `.review-output/phase-12c3a/`. Check the 55 ordinary placements separately from the individual theater. Keep the far library at 34 entries. Require zero ordinary substitutions or batch rebuilds during post-ready production walks. No merge, deployment, release, tags or work on 12C.3B.
+
+### Archived Gate 12C.2 instructions
 
 [Review checklist](docs/phase-12c2-instructor-review.md) · [Delivery and verification](docs/phase-12c2-results.md). Keep the ordinary GLB/PNG set together. Continue to require embedded maps for all protected landmark files. [LOD transition evidence and costs](docs/phase-12c2-lod-transition-refinement.md). Keep the far binary and its generated index together with their 34 verified source placements. The original gate passed. Fixed LOD0 is the accepted production default. Stop at PR #18 for manual merge.
 
