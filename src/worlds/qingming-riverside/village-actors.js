@@ -5,6 +5,9 @@ import { aroundPivot } from './village-craft.js';
 const ink=0x352f33, skin=0xd89c70, silk=0xf1ddae, ochre=0xc69346, wood=0x834933, red=0xb63429;
 // Coat, lower garment, headwear, arm gesture. Feet are fixed even on animated figures.
 const dress={
+  vendor:[0x807054,0x3e4849,'cap','offer'],buyer:[0x477579,0x684236,'bun','receive'],
+  diner:[0x7f805d,ink,'cap','eat'],boatman:[0x5a7478,ink,'bun','pole'],
+  boxes:[0x86553e,ink,'cap','boxes'],
   sitter:[0x526f80,ink,'cap','rest'], bench:[0x965645,0x473d43,'bun','rest'],
   indigo:[0x3d6175,0x4c4958,'cap','fold'], sage:[0x748471,0x485044,'cap','back'],
   plum:[0x855769,0x4b4650,'bun','fold'], rust:[0xb47344,0x3c5259,'bun','talk'],
@@ -88,6 +91,9 @@ function costume(g,look,sit,mount){
     for(const s of [-1,1]){
       const far=s===1;
       const [x,y,z]=({
+        offer:[.164,1.072,.412],receive:far?[.173,1.018,.396]:[.128,1.066,.29],
+        eat:far?[.09,1.39,.207]:[.034,1.22,.289],pole:far?[.22,1.34,.39]:[-.22,.862,.29],
+        boxes:far?[.165,1.366,.37]:[.224,.93,.13],
         yoke:far?[.165,1.366,.37]:[.224,.93,.13],sack:far?[.195,1.482,-.256]:[.25,.92,.28],
         box:[.294,1.009,.324],push:[.254,1.027,.369],tool:far?[.19,1.28,.33]:[.19,.895,.448],
         rope:far?[.236,1.38,.32]:[-.2,1.346,.49],
@@ -103,6 +109,25 @@ function costume(g,look,sit,mount){
       g.rod(end,end.map((v,i)=>v+.14*(elbow[i]-v)),stage?.171:.094,trim,stage?.164:.094);
       g.oval(end[0],end[1],end[2]+.04,.056,.066,.068,skin,6);
       if(stage)g.rod(end,[end[0]+s*.05,end[1]-.38,end[2]+.07],.118,silk,.072);
+    }
+    if(pose==='offer'||pose==='eat'){
+      const h=pose==='eat'?.871:1.113,z=pose==='eat'?.351:.454;
+      g.lathe(0,h,z,[[0,.064],[.092,.133],[.113,.131]],0xe3dbc1,9);
+      g.lathe(0,h+.113,z,[[0,.114],[.008,.114]],0x955836,9);
+    }
+    if(pose==='pole')g.rod([.22,.26,-.37],[.22,1.668,.627],.025,wood);
+    if(pose==='boxes'){
+      g.rod([.17,1.347,-.938],[.17,1.347,.938],.029,wood);
+      for(const s of [-1,1]){
+        const z=.866*s;
+        for(const side of [-1,1]){
+          g.rod([.17,1.342,z],[.17+side*.2,.61,z],.014,ink);
+          g.box(.17+side*.174,.428,z,.031,.401,.417,ink);
+        }
+        g.box(.17,.425,z,.492,.381,.402,0xb17952);
+        g.box(.17,.592,z,.51,.051,.427,0x773831);
+        g.box(.417,.494,z,.016,.069,.092,ochre);
+      }
     }
     if(pose==='yoke'){
       g.rod([.17,1.344,-.998],[.17,1.344,.998],.023,ochre);
@@ -145,15 +170,15 @@ function lean(look){
   return 0;
 }
 
-export function dressActors(lib,parent,actors){
-  const parts=new Map(), motion=[];
+export function actorParts(actors){
+  const parts=new Map();
   function add(key,row,build){
     if(!parts.has(key))parts.set(key,{rows:[],build});
     parts.get(key).rows.push(row);
   }
   for(const row of actors){
     const {look,kind}=row,hat=dress[look][2],mount=['herder','rider'].includes(look);
-    const sit=mount||['sitter','bench','music','percussion'].includes(look);
+    const sit=mount||['sitter','bench','music','percussion','diner'].includes(look);
     const tilt=lean(look),pivot=sit?1.03:1.4;
     const forward=(pivot-.66)*Math.sin(tilt)*row.scale[2];
     const rise=tilt?.66+(pivot-.66)*Math.cos(tilt):pivot;
@@ -161,9 +186,14 @@ export function dressActors(lib,parent,actors){
     add('head-'+hat+'-'+kind,{...row,x:row.x+Math.sin(row.yaw)*forward,
       z:row.z+Math.cos(row.yaw)*forward,y:row.y+rise*row.scale[1]},g=>head(g,hat,.13));
   }
+  return parts;
+}
+
+export function dressActors(lib,parent,actors,parts=actorParts(actors)){
+  const motion=[];
   for(const [key,{rows,build}] of parts){
     const mesh=lib.instances(parent,key,build,rows);
-    const keyName=rows[0].region==='R2a'?'riverActors':'ruralActors';
+    const keyName=rows[0].region==='R2b'?'marketActors':rows[0].region==='R2a'?'riverActors':'ruralActors';
     mesh.userData[keyName]=rows.map(({id,kind,role,region})=>({id,kind,role,region}));
     if(key.endsWith('-semi')){
       mesh.boundingSphere.radius+=.15;

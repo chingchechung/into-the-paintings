@@ -50,6 +50,8 @@ export async function inspect(){
   const background=scene.background,cache=[];
   const ids=new T.MeshBasicMaterial({toneMapped:false,fog:false});
   const occluder=new T.MeshBasicMaterial({color:0,toneMapped:false,fog:false,side:T.DoubleSide});
+  const baked=new T.MeshBasicMaterial({vertexColors:true,toneMapped:false,fog:false});
+  const savedColors=[];
   let matched=0;
   const rural=[];
   try{
@@ -64,11 +66,25 @@ export async function inspect(){
         for(let i=0;i<m.count;i++)m.instanceColor.setXYZ(i,(i+1)/255,1,0);
         m.instanceColor.needsUpdate=true;
         m.material=ids;
-      }else if(m.userData.ruralActors||m.userData.riverActors){
-        m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(3*m.count),3);
-        (m.userData.ruralActors??m.userData.riverActors).forEach((row,i)=>{
+      }else if(m.userData.marketSpans){
+        // One solid mesh can contain many independent people. Mark their
+        // original vertex spans in the untimed pass. R+B carry a 16-bit ID.
+        const geo=m.geometry;
+        savedColors.push([geo,geo.attributes.color]);
+        const colors=new T.Float32BufferAttribute(new Float32Array(geo.attributes.position.count*3),3);
+        for(const {row,first,end} of m.userData.marketSpans){
           rural[row.id]=row;
-          m.instanceColor.setXYZ(i,(admitted+row.id+1)/255,1,0);
+          const id=admitted+row.id+1;
+          for(let index=first;index<end;index++)colors.setXYZ(index,(id&255)/255,1,(id>>8)/255);
+        }
+        geo.setAttribute('color',colors);
+        m.material=baked;
+      }else if(m.userData.ruralActors||m.userData.riverActors||m.userData.marketActors){
+        m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(3*m.count),3);
+        (m.userData.ruralActors??m.userData.riverActors??m.userData.marketActors).forEach((row,i)=>{
+          rural[row.id]=row;
+          const id=admitted+row.id+1;
+          m.instanceColor.setXYZ(i,(id&255)/255,1,(id>>8)/255);
         });
         m.material=ids;
       }else m.material=occluder;
@@ -80,7 +96,8 @@ export async function inspect(){
     renderer.readRenderTargetPixels(target,0,0,size.x,size.y,pixels);
     const coverage=Array(admitted+rural.length).fill(0);
     for(let i=0;i<pixels.length;i+=4){
-      if(pixels[i+1]===255&&pixels[i+2]===0&&pixels[i]>0&&pixels[i]<=coverage.length)coverage[pixels[i]-1]++;
+      const id=pixels[i]+256*pixels[i+2];
+      if(pixels[i+1]===255&&id>0&&id<=coverage.length)coverage[id-1]++;
     }
     const groups={};
     for(let i=0;i<coverage.length;i++){
@@ -98,6 +115,7 @@ export async function inspect(){
     renderer.setRenderTarget(null);
     scene.background=background;
     for(const [m,material,c] of cache){m.material=material;if(m.isInstancedMesh)m.instanceColor=c;}
-    target.dispose();ids.dispose();occluder.dispose();
+    for(const [geo,color] of savedColors)geo.setAttribute('color',color);
+    target.dispose();ids.dispose();baked.dispose();occluder.dispose();
   }
 }

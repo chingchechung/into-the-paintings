@@ -93,6 +93,25 @@ export function carving() {
       positions[i+2]=z+scale*(c*forward-s*u);
     }
   }
+  // Stamp a reusable pose into a local batch. Ground correction fades
+  // through the calves, leaving torsos, heads and hand-held goods rigid.
+  function stamp(source,{x,y,z,yaw=0,scale=1,tint=0xffffff},support){
+    const first=positions.length/3;
+    const {position,color}=source.attributes;
+    const [sx,sy,sz]=Array.isArray(scale)?scale:[scale,scale,scale];
+    const c=Math.cos(yaw),s=Math.sin(yaw);
+    colour.set(tint);
+    for(let i=0;i<position.count;i++){
+      const u=position.getX(i)*sx,v=position.getY(i)*sy,w=position.getZ(i)*sz;
+      const px=x+c*u+s*w,pz=z+c*w-s*u;
+      const blend=Math.max(0,Math.min(1,(.51-v)/.39));
+      const rise=support&&blend?(support(px,pz)-y)*blend:0;
+      positions.push(px,y+v+rise,pz);
+      colours.push(colour.r*color.getX(i),colour.g*color.getY(i),colour.b*color.getZ(i));
+    }
+    for(const i of source.index.array)indices.push(first+i);
+    return {first,end:positions.length/3};
+  }
   function finish(){
     const geo=new BufferGeometry();
     geo.setAttribute('position',new Float32BufferAttribute(positions,3));
@@ -102,7 +121,7 @@ export function carving() {
     geo.computeBoundingSphere();
     return geo;
   }
-  const api={box,oval,lathe,rod,panel,place,finish};
+  const api={box,oval,lathe,rod,panel,place,stamp,finish};
   return api;
 }
 
@@ -130,6 +149,7 @@ export function createVillageLibrary(){
     mesh.name=key;
     parent.add(mesh);
     batches.push(mesh);
+    return mesh;
   }
   function instances(parent,key,build,rows){
     const mesh=new InstancedMesh(geometry(key,build),material,rows.length);
@@ -152,13 +172,14 @@ export function createVillageLibrary(){
   // axis of each cart, animal or bench without a bitmap or shadow camera.
   function contacts(parent,key,y,rows){
     const positions=[],colors=[],indices=[];
-    for(const {x,z,yaw=0,width=.69,depth=.44} of rows){
+    for(const {x,z,yaw=0,width=.69,depth=.44,support} of rows){
       const start=positions.length/3;
-      positions.push(x,y,z);
+      positions.push(x,support?support(x,z)+y:y,z);
       colors.push(.065,.039,.021,.52);
       for(let i=0;i<12;i++){
         const a=tau*i/12,dx=width*.78*Math.sin(a),dz=depth*.8*Math.cos(a);
-        positions.push(x+dx*Math.cos(yaw)+dz*Math.sin(yaw),y,z+dz*Math.cos(yaw)-dx*Math.sin(yaw));
+        const px=x+dx*Math.cos(yaw)+dz*Math.sin(yaw),pz=z+dz*Math.cos(yaw)-dx*Math.sin(yaw);
+        positions.push(px,support?support(px,pz)+y:y,pz);
         colors.push(.065,.039,.021,0);
         indices.push(start,start+1+i,start+1+(i+1)%12);
       }
@@ -172,6 +193,7 @@ export function createVillageLibrary(){
     mesh.name=key;
     parent.add(mesh);
     batches.push(mesh);
+    return mesh;
   }
   function stats(){
     let bytes=0,triangles=0,instances=0,instancedMeshes=0;

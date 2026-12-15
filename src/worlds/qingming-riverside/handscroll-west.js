@@ -277,7 +277,7 @@ export function createWestReach({ groundY }) {
   const rural = createRuralScene(cells, footprints, groundY, library);
   const {static: fixed, semi} = rural.state();
   const riverside = createRiversideScene(cells, footprints, library, fixed + semi);
-  return { cells, footprints, landmarks, roads, rural, riverside };
+  return { cells, footprints, landmarks, roads, rural, riverside, library };
 }
 
 const hullMaterial = new MeshLambertMaterial({ color: 0x795437 });

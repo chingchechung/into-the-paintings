@@ -25,6 +25,7 @@ import { createCityReach } from './handscroll-city.js';
 import { createEastReach } from './handscroll-east.js';
 import { createHandscrollWalkingSurface, poolBounds, questionSites, regionAt, regionalTracks, riverReach, routeStation } from './handscroll-layout.js';
 import { coreHalfWidth, createHandscrollTerrain } from './handscroll-terrain.js';
+import { createMarketScene } from './market-scene.js';
 import { createWestReach } from './handscroll-west.js';
 import { createRiversideLandscape, groundY } from './landscape-prototype.js';
 import { createPopulationPrototype } from './population-prototype.js';
@@ -143,6 +144,11 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   // Keep the market's stalls, banners, quays and trees on the original core.
   const marketCell = terrain.cells.find(c=>c.id==='land-4');
   for (const site of architecture.shopsBySite) marketCell.group.add(site.proxy);
+  const west = reaches[0];
+  const firstId = [west.rural.state(), west.riverside.state()].reduce((n, s) => n + s.static + s.semi, 0);
+  const market = createMarketScene({cell: marketCell, library: west.library, boats: river.boats,
+    bridge, architecture, firstId});
+  architecture.footprints.push(...market.footprints);
   const rainbow = [landscape.group, architecture.group, bridge.group];
   const cells = createHandscrollCells([...terrain.cells, ...reaches.flatMap((reach) => reach.cells)], rainbow);
   scene.add(...rainbow, river.group, population.group, cells.group);
@@ -288,7 +294,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
       bridge: bridgeAsset.state(), landmarks: models.state(), buildings: buildings.state(),
       river: river.state(), population: population.state(), rural: reaches[0].rural.state(),
-      riverside: reaches[0].riverside.state(),
+      riverside: reaches[0].riverside.state(), market: market.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
   }
@@ -398,6 +404,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     population.update(time, camera, quality);
     reaches[0].rural.update(time, camera.position.x);
     reaches[0].riverside.update(time);
+    market.update(time);
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
     if (bridge.group.visible) {

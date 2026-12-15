@@ -8,6 +8,7 @@ param(
     [switch]$Overview,
     [switch]$Rural,
     [switch]$Riverside,
+    [switch]$Market,
     [switch]$Final
 )
 $ErrorActionPreference = 'Stop'
@@ -15,6 +16,7 @@ $base = '.review-output/phase-12c2/verification'
 if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
 if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verification' }
 if ($Final) { $base = '.review-output/phase-12c2/final/verification' }
+if ($Market) { $base = '.review-output/phase-12c4d/final' }
 if ($Riverside) { $base = '.review-output/phase-12c4c/final' }
 if ($Rural) { $base = '.review-output/phase-12c4b/final' }
 if ($Overview) { $base = '.review-output/phase-12c4a/final' }

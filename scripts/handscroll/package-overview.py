@@ -8,18 +8,25 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
-riverside = '--riverside' in sys.argv
+market = '--market' in sys.argv
+trial = market and '--sparse' in sys.argv
+riverside = '--riverside' in sys.argv or market
 rural = '--rural' in sys.argv or riverside
-phase = 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
-target = Path('.review-output', phase, 'final').absolute()
-name = f'into-the-paintings-{phase}-verification-web.zip'
+phase = 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
+target = Path('.review-output', phase, 'density-a' if trial else 'final').absolute()
+suffix = '-a' if trial else ''
+name = f'into-the-paintings-{phase}{suffix}-verification-web.zip'
 control = Path('.review-output/phase-12c4a/final' if rural else '.review-output/phase-12c3a/verification')
 if riverside:
     control = Path('.review-output/phase-12c4b/final')
+if market:
+    control = Path('.review-output/phase-12c4c/final')
 inventory = control if rural else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if riverside:
+if market:
+    assert baseline['zipSha256'] == 'c3874dd74dbc958fe4ea2538cc38b927834fcf880dc35eb144ccd87c75fa6cd8'
+elif riverside:
     assert baseline['zipSha256'] == 'c6576c0d83a92b628ed9b1e3db6cba86c4e91f5272a51cc2e5c90b288b360784'
 elif rural:
     assert baseline['zipSha256'] == '45ccde712c5be54459a691158e4812773257eaa136dec2e38ac50c8c3e60db37'
@@ -35,11 +42,15 @@ if rural:
 if riverside:
     additional = {source+p+'.js' for p in
                   ['quay-goods', 'river-moorings', 'riverside-layout', 'riverside-scene']}
-assert len(expected) == (299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
+if market:
+    additional = {source+p+'.js' for p in ['market-scene', 'market-layout', 'market-goods']}
+assert len(expected) == (303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
 if rural:
     changes.add(source+'handscroll-west.js')
-if riverside:
+if market:
+    changes.update(source+p+'.js' for p in ['village-actors', 'village-craft'])
+elif riverside:
     changes.update(source+p+'.js' for p in ['village-craft', 'village-props', 'village-actors', 'rural-scene', 'handscroll-cells'])
 expected.update(dict.fromkeys(additional))
 assert target.resolve() == target and not any(p.endswith(('.jpg', '.jpeg')) for p in expected)
@@ -55,6 +66,11 @@ for folder in (target, target/'repeat'):
     for path, sha in expected.items():
         file = site/path
         data = file.read_bytes()
+        if trial and path == source+'market-layout.js':
+            # Only the private contrast build selects the smaller roster.
+            flag = b"export const marketDensity = 'B';"
+            assert data.count(flag) == 1
+            data = data.replace(flag, flag.replace(b"'B'", b"'A'"))
         if path in changes:
             assert b'research-data/' not in data and b'data:image' not in data
             file.write_bytes(data.replace(b'\r\n', b'\n'))
