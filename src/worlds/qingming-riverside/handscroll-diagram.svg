@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 38" preserveAspectRatio="none">
+  <title>六區示意，右起鄉野風光、河岸聚落、虹橋市集、城門與商業街、松竹軒與大木橋、金明池與皇家園林</title>
+  <defs>
+    <linearGradient id="silk" x2="0" y2="1">
+      <stop stop-color="#dec28d"/><stop offset=".48" stop-color="#fff0ca"/><stop offset="1" stop-color="#b8975a"/>
+    </linearGradient>
+    <g id="hall">
+      <path fill="#a84f32" d="M-12 0v-10h24V0z"/>
+      <path stroke="#efc380" stroke-width="2" d="M-9 0v-9m6 0v9M3 0v-9m6 0v9"/>
+      <path fill="currentColor" d="M-19-11Q-12-9-7-17H7Q12-9 19-11L15-8H-15Z"/>
+      <path fill="none" stroke="#6b3c2b" d="M-16-8H16M-14 0H14"/>
+    </g>
+    <g id="village" color="#485557">
+      <use xlink:href="#hall" transform="translate(0 -3) scale(.83 .71)"/>
+      <use xlink:href="#hall" transform="translate(-14 1) scale(.55)"/>
+      <use xlink:href="#hall" transform="translate(14) scale(.64 .5)"/>
+    </g>
+    <g id="grove">
+      <path stroke="#543e2e" d="M-5 0l1-11M2 0l-1-13m4 13 2-9"/>
+      <path fill="#4e735c" d="M0-20q-10 6-4 12t7-2q4-4-3-10"/>
+      <path fill="#31584e" d="M-6-14q-8 9 1 10t-1-10M8-11q-9 4-4 8t4-8"/>
+    </g>
+    <g id="barge">
+      <path fill="#733c2d" d="M-13-4Q-9-1 13-4L8 0H-8Z"/>
+      <path fill="#dda453" stroke="#604535" d="M-5-3v-1q0-5 10-3l1 4z"/>
+    </g>
+    <g id="tower">
+      <use xlink:href="#hall" y="-10" transform="scale(.72 .9)"/>
+      <use xlink:href="#hall"/>
+    </g>
+    <g id="street">
+      <use xlink:href="#village" x="14" y="-8"/>
+      <use xlink:href="#village" x="40" y="-4"/>
+      <use xlink:href="#grove" x="18"/>
+      <use xlink:href="#village" x="-6"/>
+      <use xlink:href="#village" x="37" y="5"/>
+    </g>
+  </defs>
+  <path fill="url(#silk)" d="M0 0h1200v38H0z"/>
+  <circle cx="1156" cy="9" r="6" fill="#ce7147"/>
+  <path fill="#8f9f80" d="M0 8l18 7 9-8 17 7 21-5 43 6 13-6 17 4 7-7 20 9 67-3 21-7 16 7 7-2 28 8 37-12 33 9 25-6 8 2 14-5 40 9 21-8 45 9 64-5 47 5 20-11 33 10 46-5 21 9 64-6 39-7 40 5 15-4 48 10 35-10 15 7 20-4 18 4 17-10 33 10 17-2 8 5 33-7 12 4 15-6 22 8 41-7v24H0Z"/>
+  <path fill="#517a70" d="M0 23L89 9l28 14 54-11 28 10 30-8 20 7 53-8 48 6 61-6 30 5 57-6 16 5 76-8 39 10 30-6 37 6 56-5 45 4 19-6 37 7 33-9 36 11 39-7 38 6 55-5 60 6 31-6 44 1v20H0Z"/>
+  <path fill="#e8ce94" d="M0 22q153-1 270-3t202 4l158-7 142 5 108-5 116 4 204-4v22H0Z"/>
+  <path fill="#74a5a1" d="M94 33Q165 20 251 29L241 38H102ZM284 38q53-14 84-14t74 14ZM668 38Q692 20 763 23T920 17Q986 16 1010 38ZM1084 38Q1120 32 1147 19L1162 18Q1133 34 1122 38Z"/>
+  <path fill="none" stroke="#fff1c9" d="M125 34h32m-18-3h24m34 4h31m125-2h22m17-3h31m258 6q36-10 57-9m9 5 87-3m-12 4h70m35-9 29 2m-4 4 33 1"/>
+  <g color="#b3682e">
+    <use xlink:href="#tower" x="18" y="28"/><use xlink:href="#grove" x="40" y="29"/>
+    <use xlink:href="#hall" x="83" y="24"/><use xlink:href="#tower" x="57" y="31"/>
+    <use xlink:href="#grove" x="103" y="28"/><use xlink:href="#hall" x="123" y="25"/>
+  </g>
+  <g color="#284653">
+    <use xlink:href="#hall" transform="translate(171 29) scale(.75)"/><use xlink:href="#tower" x="197" y="27"/>
+    <use xlink:href="#grove" x="219" y="29"/><use xlink:href="#barge" x="222" y="37"/>
+    <use xlink:href="#tower" x="264" y="29"/><use xlink:href="#grove" x="282" y="28"/>
+    <use xlink:href="#village" x="309" y="25"/><use xlink:href="#grove" x="335" y="22"/>
+    <use xlink:href="#village" x="355" y="22"/><use xlink:href="#hall" x="422" y="26"/>
+    <use xlink:href="#street" x="462" y="27"/><use xlink:href="#street" x="526" y="28"/>
+    <path fill="#344c4d" d="M500 16q10-24 21 0z"/>
+    <use xlink:href="#street" x="590" y="27"/><use xlink:href="#tower" x="648" y="25"/>
+    <path fill="#716557" d="M620 24h54v9h-20q-6-13-12 0h-22z"/>
+    <use xlink:href="#grove" x="689" y="32"/><use xlink:href="#village" x="719" y="22"/>
+    <use xlink:href="#barge" x="735" y="35"/><use xlink:href="#village" x="760" y="23"/>
+    <use xlink:href="#village" x="827" y="24"/><use xlink:href="#grove" x="849" y="24"/>
+    <use xlink:href="#barge" x="867" y="34"/><use xlink:href="#village" x="886" y="19"/>
+    <use xlink:href="#barge" x="921" y="32"/><use xlink:href="#village" x="947" y="20"/>
+    <use xlink:href="#grove" x="967" y="19"/><use xlink:href="#village" x="995" y="31"/>
+    <use xlink:href="#tower" x="1022" y="27"/><use xlink:href="#grove" x="1045" y="30"/>
+    <use xlink:href="#village" x="1075" y="25"/><use xlink:href="#grove" x="1100" y="25"/>
+    <use xlink:href="#grove" x="1176" y="29"/>
+  </g>
+  <path fill="none" stroke="#75402b" stroke-width="2" d="M367 31l11-9h26l12 10m-33-10v12m16-12v12M1117 27h23"/>
+  <path fill="#b94b2d" stroke="#653b2c" d="M765 33Q795-6 825 33h-6q-24-26-48 0z"/>
+  <path fill="none" stroke="#7e362b" stroke-width="1.5" d="M765 28Q795-12 825 28m-48-12v6m8-11v5m10-8v5m10-2v5m8 0v6"/>
+  <path fill="#31584e" d="M0 34l29-6 43 7 19-3 32 6H0ZM244 38l6-6 23 2 12-5 33 9ZM413 38l39-7 29 3 61-5 43 6 28-3 21 6ZM955 38l33-9 12 6 55-3 32 6ZM1142 38l32-8 26 2v6Z"/>
+</svg>

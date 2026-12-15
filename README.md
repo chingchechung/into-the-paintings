@@ -40,7 +40,13 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
-## Phase 12C.3A architecture review
+## Handscroll Overview · Qingming Riverside
+
+Open [Qingming Riverside](http://127.0.0.1:8080/?painting=qingming-riverside) directly or use Painting Selection. The gold window tracks your approximate position from the countryside on the right toward the palace gardens on the left. The strip lets mouse drags through. Hide it with **×**, restore it under **Settings → Handscroll Overview**, or use Clean View temporarily. Original Painting View returns to Rainbow Bridge.
+
+The ordinary build uses an original six-region diagram. The owner’s exhibition images, local thumbnail and offline comparison atlas are for private review only. No external image service is required. [Instructor launch instructions and checklist](docs/phase-12c4a-instructor-review.md) · [Phase results](docs/phase-12c4a-results.md) · [Artwork coverage](docs/phase-12c4a-artwork-coverage.md) · [Proposed sites](docs/phase-12c4a-spatial-expansion-options.md)
+
+## Historical Phase 12C.3A architecture review
 
 The Qingming world uses **55 ordinary exteriors and one rural stage** at Fixed LOD0. Keep the 124 GLBs in `ordinary/` with the six shared PNGs. The earlier 34 retain all engineering alternatives, including the separate far library. The additional 22 each have one level and remain at LOD0 in comparison modes. Landmark selection remains independent.
 

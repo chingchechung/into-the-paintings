@@ -11,6 +11,8 @@ const mediaTypes = {
   '.json': 'application/json; charset=utf-8',
   '.webp': 'image/webp',
   '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.svg': 'image/svg+xml',
   '.glb': 'model/gltf-binary',
   '.bin': 'application/octet-stream',
 };
