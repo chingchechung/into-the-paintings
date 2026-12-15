@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint.** [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) merged at `9ac19d0060719fee8aa8b8a502309f8231012ebb`. On 2026-12-15 (Asia/Taipei) the instructor retained the rural theater exterior and architectural style as the foundation and authorized [Phase 12C.4A](docs/phase-12c4a-results.md). Add the Qingming-only Handscroll Overview and reassess all 22 source images against the existing six regions. The local artwork version, atlas and all screenshots containing exhibition pixels stay in ignored `.review-output/phase-12c4a/`. Ship the original six-region diagram in the verification ZIP. Verify the exact file and rights before any future image substitution. No new models, people, merchandise, terrain or route changes. All expansion and density scenarios remain proposals. Stop for [instructor review](docs/phase-12c4a-instructor-review.md).
+**Current checkpoint.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) merged into main at `5b7eb875dcd3e1762a2421eaa947cb5fdefa0beb`. The instructor accepted 12C.4A **14/14** and selected the wide handscroll locator, private 22-image atlas and continued Fixed LOD0. On 2026-12-15 (Asia/Taipei) the owner authorized [regional reconstruction of R1](docs/phase-12c4b-results.md) only. Retain the approved theater, H1, all routes and controls. [Gate 12C.4B](docs/phase-12c4b-instructor-review.md) awaits player-height review.
+
+**Gate 12C.4A history.** [PR #19](https://github.com/chingchechung/into-the-paintings/pull/19) merged at `9ac19d0060719fee8aa8b8a502309f8231012ebb`. On 2026-12-15 (Asia/Taipei) the instructor retained the rural theater exterior and architectural style as the foundation and authorized [Phase 12C.4A](docs/phase-12c4a-results.md). Add the Qingming-only Handscroll Overview and reassess all 22 source images against the existing six regions. The local artwork version, atlas and all screenshots containing exhibition pixels stay in ignored `.review-output/phase-12c4a/`. Ship the original six-region diagram in the verification ZIP. Verify the exact file and rights before any future image substitution. No new models, people, merchandise, terrain or route changes. All expansion and density scenarios remain proposals. Stop for [instructor review](docs/phase-12c4a-instructor-review.md).
 
 **Previous checkpoint.** The instructor authorized the remaining architecture on 2026-12-14 (Asia/Taipei) after [PR #18](https://github.com/chingchechung/into-the-paintings/pull/18) merged at `2926ed8c1bd02410a4a8b10badbf01a080b71b12`. [Phase 12C.3A](docs/phase-12c3a-results.md) adds 21 ordinary buildings and an independent rural theater to the original 34. Keep all 56 structures at Fixed LOD0 in both qualities. Only the original 34 have alternative assets. Preserve all 12 major landmark policies, actors, routes, 20 cells, coursework, Starry Night and both composition roofs. No prop, crossing or environmental work. Stop for [instructor review](docs/phase-12c3a-instructor-review.md).
 
@@ -423,3 +425,18 @@ Phase 12C.2 delivers the 34 registered ordinary hosts, resource and placement ch
 ### Gate 12C.4A · Handscroll and coverage review
 
 Review the normal-entry diagram and the isolated local thumbnail, right-to-left movement, position at crossings and side paths, Settings, Clean View, Fullscreen, return, switching and unchanged canvas. Inspect the 22-image [matrix](docs/phase-12c4a-artwork-coverage.md) and local atlas. Decide on the [site options](docs/phase-12c4a-spatial-expansion-options.md), [crowd trials](docs/phase-12c4a-population-strategy.md) and [object families](docs/phase-12c4a-prop-library-plan.md) separately. No scenario, asset count, historical site attribution or performance target is approved by this review request.
+
+### Gate 12C.4B · Regional Scene Reconstruction
+
+The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking height, integrating representative buildings, paths and open space, daily objects, the activities and distribution of people and correspondence to the actual scroll. Add reusable assets as each scene calls for them.
+
+| Order | Source tiles | Subject | Authorization |
+| --- | --- | --- | --- |
+| R1 | 01–04 | Fields, lane, village and theater | [Manual review pending](docs/phase-12c4b-instructor-review.md) |
+| R2a | 05–07 | Riverbank, landing and workshops | Future |
+| R2b | 08–09 | Rainbow Bridge and markets | Future |
+| R3 | 10–14 | Parade ground, gate streets and large residences | Future |
+| R4 | 15–17 | Large timber bridge and working waterfront | Future |
+| R5 | 18–22 | Deer park and palace gardens | Future |
+
+The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after R1.
