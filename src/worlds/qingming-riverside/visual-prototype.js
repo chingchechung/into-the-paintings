@@ -288,6 +288,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
       allocations: { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures },
       bridge: bridgeAsset.state(), landmarks: models.state(), buildings: buildings.state(),
       river: river.state(), population: population.state(), rural: reaches[0].rural.state(),
+      riverside: reaches[0].riverside.state(),
       firstRenderMs: firstRender?.at ?? null, firstSubmitMs: firstRender?.submit ?? null, assetReadyMs: assetReady,
     };
   }
@@ -390,12 +391,13 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const nearest = markers.update({ camera, walking, reducedMotion: reducedMotion.matches, delta, quality });
     learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
     overview.update(camera.position.x, camera.position.z);
-    cells.update(camera.position.x);
+    cells.update(camera.position.x, camera.position.z);
     models.update(camera.position);
     buildings.update(camera.position,camera.getWorldDirection(forward));
     const actorStart = performance.now();
     population.update(time, camera, quality);
     reaches[0].rural.update(time, camera.position.x);
+    reaches[0].riverside.update(time);
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
     if (bridge.group.visible) {

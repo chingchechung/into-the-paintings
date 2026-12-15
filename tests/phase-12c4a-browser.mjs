@@ -9,7 +9,8 @@ import {routePoints} from '../src/worlds/qingming-riverside/handscroll-layout.js
 import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscroll-mapping.js';
 import {walkingSpeed} from '../src/world/walking.js';
 
-const base=process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const riverside=process.argv.includes('--riverside');
+const base=riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;
@@ -201,7 +202,7 @@ async function review(p){
   assert.equal((await checkMap(p)).region,'R2b');
   await traverse(p,false,rebuilds);
   await traverse(p,true,rebuilds);
-  if(process.argv.includes('--rural')){
+  if(riverside||process.argv.includes('--rural')){
     for(const [x,z] of [[-249,30],[-224,33.9],[-192,25.6],[-190.2,38],[-168,31],[-168,39.2],[-157,33.9]]){
       await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
       await wait(p);
@@ -209,6 +210,16 @@ async function review(p){
       checkBuildings(await state(p),rebuilds);
     }
     report.checks.push('Seven R1 waypoints including the front aisle');
+  }
+  if(riverside){
+    for(const [x,z] of [[-151.4,24],[-137,24],[-113,15.9],[-113,8.49],[-109.02,13.45],
+      [-100.55,-17.2],[-86.4,28],[-78.23,21.45],[-72.5,24],[-53,24]]){
+      await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
+      await wait(p);
+      assert.equal((await checkMap(p)).region,'R2a');
+      checkBuildings(await state(p),rebuilds);
+    }
+    report.checks.push('Ten R2a waypoints including pier, raft and towpath');
   }
   for(const [x,z] of [[-113,10.5],[-12,-23],[12,24],[243,-39],[238,-38],[300,11],[320,0],[439,40],[439,46],[484,24]]){
     await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);

@@ -1,3 +1,4 @@
+import { basket } from './village-props.js';
 import { Matrix4 } from 'three';
 import { aroundPivot } from './village-craft.js';
 
@@ -15,6 +16,10 @@ const dress={
   banner:[0xbc663c,ink,'cap','flag'], lead:[0x9f2724,0xce8532,'crown','perform'],
   dan:[0x3c9292,0xca5052,'flower','dance'], music:[0x60637c,ink,'cap','play'],
   percussion:[0x784638,ink,'cap','beat'],
+  porter:[0x547689,ink,'bun','yoke'], sackman:[0x767a5e,ink,'cap','sack'],
+  crate:[0x9d6441,ink,'cap','box'],push:[0x657b88,ink,'bun','push'],
+  pull:[0x8a5937,ink,'hat','rope'], pullBlue:[0x486d7b,ink,'bun','rope'],
+  haul:[0x697555,ink,'hat','push'], tool:[0x517880,ink,'cap','tool'],
 };
 
 function head(g,hat,h){
@@ -64,53 +69,80 @@ function costume(g,look,sit,mount){
     g.oval(s*k,.065,toe+.043,.084,.065,.146,ink);
     g.box(s*k,.015,toe+.035,.131,.028,.192,0x473932);
   }
-  const trim=stage?0xf5c659:silk;
-  g.lathe(0,dy,0,[[hem,.294,.235],[.955,.194,.146],[1.25,.222,.154],
-    [1.343,.233,.131],[1.405,.103,.088]],coat,12,.09);
-  g.lathe(0,dy,0,[[hem,.301,.241],[hem+.04,.296,.234]],stage?ochre:trouser,12,.08);
-  g.lathe(0,dy,0,[[.955,.204,.15],[1.028,.203,.156]],stage?ochre:ink,10);
-  if(!sit){
-    g.rod([-.11,.977,-.13],[-.137,hem+.061,-.184],.014,trouser,.018);
-    g.rod([-.085,.977,-.135],[-.05,hem+.148,-.206],.012,trouser,.014);
-  }
-  g.rod([-.1,1.395+dy,.075],[.105,1.166+dy,.14],.021,trim);
-  g.rod([.1,1.396+dy,.075],[0,1.262+dy,.15],.02,trim);
-  if(stage){
-    for(const s of [-1,1])g.rod([s*.072,.96,.135],[s*.13,.22,.199],.023,trim);
-    g.oval(0,1.116,.15,.076,.069,.02,ochre);
-  }
-  for(const s of [-1,1]){
-    const far=s===1;
-    const [x,y,z]=({
-      rest:[.157,.93,.36],ride:[.12,.94,.33],fold:[-.03,1.03+(.06*s),.227],back:[.05,.89,-.229],
-      talk:far?[.31,1.274,.32]:[.212,.83,.1],point:far?[.094,1.69,.49]:[.184,1.08,.275],
-      carry:[.15,1.32,.276],play:[.17,1.385,.194],beat:[.23,1.21,.32],
-      dig:[.17+s*.12,1.14+s*.19,.235],flag:far?[.346,1.246,.185]:[.22,.868,.084],
-      dance:far?[.69,1.42,.113]:[.09,1.26,.261],perform:far?[.3,1.1,.261]:[.6,1.56,.252],
-    })[pose];
-    const end=[x*s,y+dy,z],elbow=[s*(stage?.414:.287),dy+.983+(y-.85)*.32,z*.41];
-    g.rod([s*.171,1.275+dy,0],elbow,.108,coat,.095);
-    g.rod(elbow,end,.097,coat,stage?.169:.092,8);
-    g.rod(end,end.map((v,i)=>v+.14*(elbow[i]-v)),stage?.171:.094,trim,stage?.164:.094);
-    g.oval(end[0],end[1],end[2]+.04,.056,.066,.068,skin,6);
-    if(stage)g.rod(end,[end[0]+s*.05,end[1]-.38,end[2]+.07],.118,silk,.072);
-  }
-  if(pose==='play')g.rod([-.31,1.385+dy,.207],[.47,1.385+dy,.207],.018,ochre);
-  if(pose==='beat'){
-    g.lathe(0,dy,.36,[[.78,.23],[.93,.253],[1.05,.23]],red,12);
-    g.lathe(0,dy,.36,[[1.045,.235],[1.072,.235]],silk,12);
-    for(const s of [-1,1])g.rod([s*.255,1.26+dy,.32],[s*.075,1.09+dy,.421],.015,wood);
-  }
-  if(pose==='dig'){
-    g.rod([-.58,.082,.27],[.45,1.479,.27],.022,wood);
-    g.box(-.57,.078,.34,.188,.139,.038,ink);
-  }
-  if(pose==='flag'){
-    g.rod([.35,.37,.22],[.35,3.24,.22],.026,wood);
-    g.box(.35,2.57,0,.039,1.03,.54,red);
-    for(const h of [2.11,2.98])g.box(.35,h,0,.049,.042,.555,ochre);
-    g.oval(.35,3.26,.22,.081,.104,.081,ochre);
-  }
+  g.place({pitch:lean(look),pivot:.66},()=>{
+    const trim=stage?0xf5c659:silk;
+    g.lathe(0,dy,0,[[hem,.294,.235],[.955,.194,.146],[1.25,.222,.154],
+      [1.343,.233,.131],[1.405,.103,.088]],coat,12,.09);
+    g.lathe(0,dy,0,[[hem,.301,.241],[hem+.04,.296,.234]],stage?ochre:trouser,12,.08);
+    g.lathe(0,dy,0,[[.955,.204,.15],[1.028,.203,.156]],stage?ochre:ink,10);
+    if(!sit){
+      g.rod([-.11,.977,-.13],[-.137,hem+.061,-.184],.014,trouser,.018);
+      g.rod([-.085,.977,-.135],[-.05,hem+.148,-.206],.012,trouser,.014);
+    }
+    g.rod([-.1,1.395+dy,.075],[.105,1.166+dy,.14],.021,trim);
+    g.rod([.1,1.396+dy,.075],[0,1.262+dy,.15],.02,trim);
+    if(stage){
+      for(const s of [-1,1])g.rod([s*.072,.96,.135],[s*.13,.22,.199],.023,trim);
+      g.oval(0,1.116,.15,.076,.069,.02,ochre);
+    }
+    for(const s of [-1,1]){
+      const far=s===1;
+      const [x,y,z]=({
+        yoke:far?[.165,1.366,.37]:[.224,.93,.13],sack:far?[.195,1.482,-.256]:[.25,.92,.28],
+        box:[.294,1.009,.324],push:[.254,1.027,.369],tool:far?[.19,1.28,.33]:[.19,.895,.448],
+        rope:far?[.236,1.38,.32]:[-.2,1.346,.49],
+        rest:[.157,.93,.36],ride:[.12,.94,.33],fold:[-.03,1.03+(.06*s),.227],back:[.05,.89,-.229],
+        talk:far?[.31,1.274,.32]:[.212,.83,.1],point:far?[.094,1.69,.49]:[.184,1.08,.275],
+        carry:[.15,1.32,.276],play:[.17,1.385,.194],beat:[.23,1.21,.32],
+        dig:[.17+s*.12,1.14+s*.19,.235],flag:far?[.346,1.246,.185]:[.22,.868,.084],
+        dance:far?[.69,1.42,.113]:[.09,1.26,.261],perform:far?[.3,1.1,.261]:[.6,1.56,.252],
+      })[pose];
+      const end=[x*s,y+dy,z],elbow=[s*(stage?.414:.287),dy+.983+(y-.85)*.32,z*.41];
+      g.rod([s*.171,1.275+dy,0],elbow,.108,coat,.095);
+      g.rod(elbow,end,.097,coat,stage?.169:.092,8);
+      g.rod(end,end.map((v,i)=>v+.14*(elbow[i]-v)),stage?.171:.094,trim,stage?.164:.094);
+      g.oval(end[0],end[1],end[2]+.04,.056,.066,.068,skin,6);
+      if(stage)g.rod(end,[end[0]+s*.05,end[1]-.38,end[2]+.07],.118,silk,.072);
+    }
+    if(pose==='yoke'){
+      g.rod([.17,1.344,-.998],[.17,1.344,.998],.023,ochre);
+      for(const s of [-1,1]){
+        for(const side of [-1,1])g.rod([.17,1.343,s*.89],[.17+side*.185,.724,s*.89],.011,wood);
+        basket(g,.17,.38,s*.89,.205);
+      }
+    }
+    if(pose==='sack'){
+      g.oval(0,1.385,-.319,.422,.255,.223,0xd9b679);
+      g.rod([0,1.57,-.319],[0,1.705,-.33],.046,silk,.084);
+    }
+    if(pose==='box'){
+      g.box(0,1.007,.393,.547,.382,.419,0xb57f4c);
+      for(const s of [-1,1])g.box(.191*s,1.007,.393,.034,.401,.446,wood);
+    }
+    if(pose==='tool')g.rod([.19,1.335,.323],[.159,.94,.621],.032,wood,.049);
+    if(pose==='play')g.rod([-.31,1.385+dy,.207],[.47,1.385+dy,.207],.018,ochre);
+    if(pose==='beat'){
+      g.lathe(0,dy,.36,[[.78,.23],[.93,.253],[1.05,.23]],red,12);
+      g.lathe(0,dy,.36,[[1.045,.235],[1.072,.235]],silk,12);
+      for(const s of [-1,1])g.rod([s*.255,1.26+dy,.32],[s*.075,1.09+dy,.421],.015,wood);
+    }
+    if(pose==='dig'){
+      g.rod([-.58,.082,.27],[.45,1.479,.27],.022,wood);
+      g.box(-.57,.078,.34,.188,.139,.038,ink);
+    }
+    if(pose==='flag'){
+      g.rod([.35,.37,.22],[.35,3.24,.22],.026,wood);
+      g.box(.35,2.57,0,.039,1.03,.54,red);
+      for(const h of [2.11,2.98])g.box(.35,h,0,.049,.042,.555,ochre);
+      g.oval(.35,3.26,.22,.081,.104,.081,ochre);
+    }
+  });
+}
+
+function lean(look){
+  if(look==='pull'||look==='pullBlue')return .55;
+  if(look==='sackman'||look==='push'||look==='haul'||look==='tool')return .23;
+  return 0;
 }
 
 export function dressActors(lib,parent,actors){
@@ -122,13 +154,17 @@ export function dressActors(lib,parent,actors){
   for(const row of actors){
     const {look,kind}=row,hat=dress[look][2],mount=['herder','rider'].includes(look);
     const sit=mount||['sitter','bench','music','percussion'].includes(look);
-    const pivot=sit?1.03:1.4;
+    const tilt=lean(look),pivot=sit?1.03:1.4;
+    const forward=(pivot-.66)*Math.sin(tilt)*row.scale[2];
+    const rise=tilt?.66+(pivot-.66)*Math.cos(tilt):pivot;
     add('costume-'+look,row,g=>costume(g,look,sit,mount));
-    add('head-'+hat+'-'+kind,{...row,y:row.y+pivot*row.scale[1]},g=>head(g,hat,.13));
+    add('head-'+hat+'-'+kind,{...row,x:row.x+Math.sin(row.yaw)*forward,
+      z:row.z+Math.cos(row.yaw)*forward,y:row.y+rise*row.scale[1]},g=>head(g,hat,.13));
   }
   for(const [key,{rows,build}] of parts){
     const mesh=lib.instances(parent,key,build,rows);
-    mesh.userData.ruralActors=rows.map(({id,kind,role})=>({id,kind,role}));
+    const keyName=rows[0].region==='R2a'?'riverActors':'ruralActors';
+    mesh.userData[keyName]=rows.map(({id,kind,role,region})=>({id,kind,role,region}));
     if(key.endsWith('-semi')){
       mesh.boundingSphere.radius+=.15;
       rows.forEach(({id},i)=>{

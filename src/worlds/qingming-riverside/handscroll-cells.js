@@ -7,19 +7,22 @@ export function createHandscrollCells(cells, rainbow) {
     group.add(contents);
     const meshes = [];
     contents.traverse((object) => { if (object.isMesh) meshes.push(object); });
-    return { id, centerX, halfSpan, contents, meshes, reflective: false };
+    return { id, centerX, halfSpan, contents, meshes, reflective: false, bank: 0, hasBank: meshes.some(mesh => mesh.userData.bankSide) };
   });
-  function update(x) {
+  function update(x, z = 0) {
+    const bank = Math.abs(z) > 15 ? Math.sign(z) : 0;
     const coreVisible = Math.abs(x) < 246;
     for (const object of rainbow) object.visible = coreVisible;
     for (const entry of entries) {
       const distance = Math.max(0, Math.abs(x - entry.centerX) - entry.halfSpan);
       entry.contents.visible = distance < 154;
       const reflective = distance < 106;
-      if (entry.reflective === reflective) continue;
+      const side = reflective && entry.hasBank ? bank : 0;
+      if (entry.reflective === reflective && entry.bank === side) continue;
+      entry.bank = side;
       entry.reflective = reflective;
       for (const mesh of entry.meshes) {
-        if (reflective) mesh.layers.enable(2);
+        if (reflective && (!side || mesh.userData.bankSide !== side)) mesh.layers.enable(2);
         else mesh.layers.disable(2);
       }
     }

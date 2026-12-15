@@ -1,4 +1,7 @@
 import { BufferGeometry, Float32BufferAttribute, Mesh, MeshLambertMaterial } from 'three';
+import { createVillageLibrary } from './village-craft.js';
+import { createRiversideScene } from './riverside-scene.js';
+import { riverCraft } from './riverside-layout.js';
 import { createRuralScene } from './rural-scene.js';
 import { createProxyBatch } from './greybox-parts.js';
 
@@ -240,7 +243,7 @@ export function createWestReach({ groundY }) {
       pivot: 'Center on river surface', collision: 'Decorative boat outside walking supports',
       sightlines: 'Visible from dock and its quay approach',
     });
-    return [mooredVessel(batch, -124, 8.1, 9.4, 2.9, true), mooredVessel(batch, -138, -8.8, 6.3, 2.3, false)];
+    return riverCraft.slice(0,2).map(spec=>mooredVessel(batch,spec));
   });
 
   cell('R2a · Fenced river lane and shop fronts', -81, () => {
@@ -266,16 +269,20 @@ export function createWestReach({ groundY }) {
         batch.crown(x, y + .16, z, .82, .44, .53, foliage[i % foliage.length]);
       }
     }
-    return [mooredVessel(batch, -92, .0, 7.3, 2.36, true)];
+    return riverCraft.slice(2).map(spec=>mooredVessel(batch,spec));
   });
 
-  const rural = createRuralScene(cells, footprints, groundY);
-  return { cells, footprints, landmarks, roads, rural };
+  // Both regions share one cache and the existing teardown owner.
+  const library = createVillageLibrary();
+  const rural = createRuralScene(cells, footprints, groundY, library);
+  const {static: fixed, semi} = rural.state();
+  const riverside = createRiversideScene(cells, footprints, library, fixed + semi);
+  return { cells, footprints, landmarks, roads, rural, riverside };
 }
 
 const hullMaterial = new MeshLambertMaterial({ color: 0x795437 });
 
-function mooredVessel(batch, x, z, length, width, covered) {
+function mooredVessel(batch, {x,z,length,width,covered}) {
   const shape = [[-.50, .22], [-.40, .62], [-.27, .94], [0, 1], [.26, .94], [.40, .62], [.50, .16]];
   const vertices = [];
   const triangle = (a, b, c) => vertices.push(...a, ...b, ...c);
