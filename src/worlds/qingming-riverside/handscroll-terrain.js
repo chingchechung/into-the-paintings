@@ -4,6 +4,7 @@ import {
   flatBank, handscrollLimits, handscrollSupports, poolBounds, primaryRoads, riverReach, terraceHeight,
 } from './handscroll-layout.js';
 
+import {cityGrounds} from './handscroll-layout.js';
 export const coreHalfWidth = 86;
 const soil = new MeshLambertMaterial({ color: 0xa5a176 });
 const stone = new MeshLambertMaterial({ color: 0x998d73 });
@@ -98,6 +99,7 @@ export function createHandscrollTerrain() {
             if (x >= end) continue;
             const edge = side > 0 && x >= 370 ? 70 : 51;
             const z = side * (edge + depth + Math.sin(x * .24) * .85);
+            if (cityGrounds.some(p=>x>=p.minX&&x<=p.maxX&&z>=p.minZ&&z<=p.maxZ)) continue;
             views.tree(x, 1.18, z, size + Math.sin(x * .38) * .6, tint);
           }
         }

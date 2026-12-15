@@ -82,6 +82,10 @@ export const regionalTracks = Object.freeze([
   { region: 'R5', min: 395, max: 452, center: 25.5, radius: 1, speed: .82, count: 9 },
 ]);
 
+export const cityGrounds = [
+  {id:'drill-ground',minX:55,maxX:89,minZ:-79,maxZ:-51,bank:'far-inland'},
+  {id:'estate-garden',minX:229,maxX:258,minZ:-79,maxZ:-51,bank:'city-inland'},
+];
 const constantGround = () => flatBank;
 const rainbowHeight = (_x, z) => deckHeight(z);
 const woodHeight = (_x, z) => timberHeight(z);
@@ -110,6 +114,7 @@ export function handscrollSupports(dockSupports = []) {
   patch('city-bank', 99, maxX, -34, -21);
   patch('far-inland', minX, 93, -51, -34);
   patch('city-inland', 99, maxX, -51, -34);
+  for (const p of cityGrounds) patch(p.id,p.minX,p.maxX,p.minZ,p.maxZ,constantGround,[p.bank]);
 
   patch('near-west-quay', minX, -rainbow, 13, 21);
   patch('near-east-quay', rainbow, west, 13, 21);

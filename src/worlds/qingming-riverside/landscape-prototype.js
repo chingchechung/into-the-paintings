@@ -128,6 +128,17 @@ export function createRiversideLandscape(scene, { width = 220 } = {}) {
   const hills = new MeshLambertMaterial({ color: 0x899875 });
   for (const [x, z, w, h] of [[-90, -87, 44, 13], [-40, -82, 48, 11], [13, -93, 58, 15], [64, -86, 51, 12], [100, -84, 36, 9]]) {
     const hill = new Mesh(new IcosahedronGeometry(1, 2), hills);
+    // Cut back only the foot of the two backdrop hills at the field.
+    // Keep their height and the skyline behind the palisade.
+    if (x >= 64) {
+      const points = hill.geometry.attributes.position;
+      for (let i=0;i<points.count;i++) {
+        const worldX=x+w*points.getX(i);
+        if (worldX>=46&&worldX<=99&&points.getZ(i)>0)
+          points.setZ(i,points.getZ(i)*.21);
+      }
+      hill.geometry.computeVertexNormals();
+    }
     hill.position.set(x, -7, z);
     hill.scale.set(w, h, 21);
     group.add(hill);

@@ -1,3 +1,4 @@
+import {overlap} from './footprint-overlap.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {Group,Scene,Vector3} from 'three';
@@ -22,16 +23,6 @@ function fixture(density){
   return {market,river,cell,library,surface};
 }
 
-// Body-level SAT. Overhead cloth stays above walking clearance.
-function overlap(a,b){
- const dx=a.x-b.x,dz=a.z-b.z;
- const axes=o=>[[Math.cos(o.yaw),-Math.sin(o.yaw)],[Math.sin(o.yaw),Math.cos(o.yaw)]];
- if(a.radius&&b.radius)return a.radius+b.radius>Math.hypot(dx,dz);
- if(b.radius)return overlap(b,a);
- if(a.radius)return Math.hypot(...axes(b).map(([x,z],i)=>Math.max(0,Math.abs(x*dx+z*dz)-(i?b.halfDepth:b.halfWidth))))<a.radius;
- const project=(o,x,z)=>axes(o).reduce((n,[c,s],i)=>n+(i?o.halfDepth:o.halfWidth)*Math.abs(x*c+z*s),0);
- return [...axes(a),...axes(b)].every(([x,z])=>Math.abs(dx*x+dz*z)<project(a,x,z)+project(b,x,z));
-}
 // Expand the four existing mover paths around the outside of the turns.
 const lanes=[[-30.6,-5.6,18.8,1.68],[5.6,22.1,19.6,1.9],[-31,-5.6,-16.5,.72],[5.6,30,-16.9,.95]].map(([lo,hi,z,r])=>({id:'track',x:(lo+hi)/2,z,yaw:0,halfWidth:(hi-lo)/2+.33,halfDepth:r+.33}));
 const vendors=[[-12,24.4],[7.5,25],[-6.4,27.3],[12.2,28.3],[25,24.4],[-9,-22.75],[8,-20.25],[-17,-18.2],[21,-18.8]].map(([x,z])=>({x,z,id:'vendor',radius:.31}));
