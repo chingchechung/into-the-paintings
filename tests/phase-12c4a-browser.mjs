@@ -9,8 +9,9 @@ import {routePoints} from '../src/worlds/qingming-riverside/handscroll-layout.js
 import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscroll-mapping.js';
 import {walkingSpeed} from '../src/world/walking.js';
 
-const riverside=process.argv.includes('--riverside');
-const base=riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const market=process.argv.includes('--market');
+const riverside=market||process.argv.includes('--riverside');
+const base=market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;
@@ -220,6 +221,15 @@ async function review(p){
       checkBuildings(await state(p),rebuilds);
     }
     report.checks.push('Ten R2a waypoints including pier, raft and towpath');
+  }
+  if(market){
+    for(const [x,z] of [[-44,22.5],[-19.4,18.5],[-12,22.3],[0,23],[0,12],[0,0],[0,-11],[0,-24],[14,-23.9],[36,-24]]){
+      await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
+      await wait(p);
+      assert.equal((await checkMap(p)).region,'R2b');
+      checkBuildings(await state(p),rebuilds);
+    }
+    report.checks.push('Ten R2b waypoints from the approach to the bend');
   }
   for(const [x,z] of [[-113,10.5],[-12,-23],[12,24],[243,-39],[238,-38],[300,11],[320,0],[439,40],[439,46],[484,24]]){
     await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);

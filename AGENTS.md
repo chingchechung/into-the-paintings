@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.4C.** [PR #21](https://github.com/chingchechung/into-the-paintings/pull/21) merged into main at `ee83a910afbc833ced0a71c9c4989610deb69132`. On 2026-12-15 (Asia/Taipei) the instructor confirmed [R1 acceptance, 18/18](docs/phase-12c4b-instructor-review.md) and authorized [R2a](docs/phase-12c4c-results.md) only. Work region by region, using the scroll's characteristic scenes and static elements first. Keep a shared actor and prop library, the private 22-plate atlas and a manual gate after each region. [Gate 12C.4C](docs/phase-12c4c-instructor-review.md) awaits walking review.
+**CURRENT SCOPE — PHASE 12C.4D.** [PR #22](https://github.com/chingchechung/into-the-paintings/pull/22) merged into main at `434bd2423d533df505a62cba3d9702fa6e90e499`. On 2026-12-15 (Asia/Taipei) the instructor confirmed [R1](docs/phase-12c4b-instructor-review.md) and [R2a](docs/phase-12c4c-instructor-review.md) **18/18 each**. [R2b](docs/phase-12c4d-results.md) covers the Rainbow Bridge market in 08 and part of 09. Preserve the drill ground and gate-facing subjects for R3. [Gate 12C.4D](docs/phase-12c4d-instructor-review.md) awaits walking review and a density decision.
 
 **Gate 12C.4B history.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) established the accepted wide locator and comparison atlas. [R1 delivery](docs/phase-12c4b-results.md) covered 01–04 and retained the theater exterior.
 
@@ -132,7 +132,11 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.4C
+## 10. Gate 12C.4D
+
+Use `feature/phase-12c4d-r2b-rainbow-bridge-market-reconstruction` and one draft PR. Only dress the existing bridge, banks, shopfronts and boats in the market. Preserve 117 dynamic, 27 semi-static and 69 static actors, C2 Refined, the 20 cells, fixed ordinary models, individual landmark policies, navigation, education and Starry Night. Compare fixed density builds in both water modes against PR #22 and retain #20 and #21 controls. No live density selector. Keep all private evidence and builds in ignored `.review-output/phase-12c4d/`. No merge, release, tag, deployment or R3 work.
+
+### Archived Gate 12C.4C instructions
 
 Use `feature/phase-12c4c-r2a-regional-scene-reconstruction` with one draft PR. Only dress the settlement, dock and river in 05–07. Preserve the 117 movers, 48 R1 actors, Fixed LOD0, independent major landmarks, Water B/A, 20 cells, original navigation and learning, Starry Night and earlier archives. Keep private images, comparisons and builds under ignored `.review-output/phase-12c4c/`. Check the three walk builds and both presets separately. Do not merge, publish, deploy, tag or proceed to R2b.
 

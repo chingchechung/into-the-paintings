@@ -40,7 +40,17 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## R2b · Rainbow Bridge market
+
+Look across the arch from C2 Refined, then walk past the flower cart, follow the sloping counters and look back at the boats. The two parasols are in the open space between the near-bank shops. Across the bridge the awning and hand-carried loads lead toward the quieter exit.
+
+**Density B is proposed for review.** The normal build has one fixed arrangement. The two local sites compare the same walk at different crowd densities. After preparing the [private review sites](docs/phase-12c4d-instructor-review.md), use `node scripts/handscroll/market-walk.mjs near chrome B`. Substitute `deck`, `far` or `C2` for the starting point and `A` for the lighter trial.
+
+[Results](docs/phase-12c4d-results.md) · [Artwork](docs/phase-12c4d-artwork.md) · [Plan](docs/research/qingming-riverside/phase-12c4d-market.svg) · [Density](docs/phase-12c4d-density.md) · [Shared assets](docs/phase-12c4d-assets.md) · [Performance](docs/phase-12c4d-performance.md)
+
 ## R2a · River traffic, landing and shopfronts
+
+The instructor accepted Gate 12C.4C **18/18**.
 
 After the theater, follow the near bank toward Rainbow Bridge. Turn off the lane toward the raised sail, walk out between the dock rails and look back at the carts. Return to the bank and follow the fence past the log raft. Look across to the towing party, then turn inland at the twin masts for the goods tables.
 

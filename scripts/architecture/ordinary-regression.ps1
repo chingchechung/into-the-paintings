@@ -8,6 +8,7 @@ param(
     [switch]$Overview,
     [switch]$Rural,
     [switch]$Riverside,
+    [switch]$Market,
     [switch]$Final
 )
 $ErrorActionPreference = 'Stop'
@@ -15,6 +16,7 @@ $base = '.review-output/phase-12c2/verification'
 if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
 if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verification' }
 if ($Final) { $base = '.review-output/phase-12c2/final/verification' }
+if ($Market) { $base = '.review-output/phase-12c4d/final' }
 if ($Riverside) { $base = '.review-output/phase-12c4c/final' }
 if ($Rural) { $base = '.review-output/phase-12c4b/final' }
 if ($Overview) { $base = '.review-output/phase-12c4a/final' }
@@ -72,8 +74,10 @@ foreach ($browser in 'chrome','msedge') {
         '--root',$site,'--output',"$output/bridge",'--browser',$browser)
     Invoke-OrdinaryRegression "smoke-$browser" @('tests/phase-11b-browser.mjs',
         '--root',$site,'--output',"$output/smoke",'--browser',$browser)
-    Invoke-OrdinaryRegression "canonical-$browser" @('tests/phase-11c-refinement.mjs',
+    $composition = @('tests/phase-11c-refinement.mjs',
         '--root',$site,'--baseline',"$control/static",'--output',"$output/canonical",'--browser',$browser)
+    if ($Market) { $composition += @('--market-baseline','.review-output/phase-12c4c/final/static') }
+    Invoke-OrdinaryRegression "canonical-$browser" $composition
 }
 # Probe the accepted isolated gallery without loading it in an ordinary page.
 Invoke-OrdinaryRegression 'gallery-chrome' @('tests/phase-12c1-gallery.mjs','chrome',"$output/gallery",'check')

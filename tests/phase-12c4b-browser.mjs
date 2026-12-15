@@ -5,13 +5,16 @@ import {chromium} from 'playwright-core';
 import {serveSite} from '../scripts/serve.mjs';
 import {inspect} from './visible-actors.mjs';
 
+import {marketViews,marketSamples,probeMarket} from './market-probes.mjs';
+
+const market=process.argv.includes('--market');
 const riverside=process.argv.includes('--riverside');
-const base=riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
+const base=market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
 const [run,root=base+'/final/static',mode='views',channel='chrome']=process.argv.slice(2).filter(v=>!v.startsWith('--'));
 assert(/^[a-z0-9-]+$/.test(run)&&['views','perf','preview','front'].includes(mode));
 const dir=base+'/'+run;
 await mkdir(dir);
-const views=riverside?[
+const views=market?marketViews:riverside?[
   ['05',-113,15.9,-116,8.5,-.08],['06',-106.4,13.53,-103,7,-.045],
   ['07',-79.6,17,-75,10,-.035],['transfer',-110.54,14.19,-116,10.38,-.007],
   ['raft',-109.02,13.45,-102,9.3,-.185],['berth',-78.23,21.45,-82,8.5,.008],
@@ -34,6 +37,8 @@ const views=riverside?[
   ['aisle',-168,35.21,-168,41,.115],['departure',-157,27,-142,24,0],
   ['C2'],['gate',85,-24,101,-24,0],['garden',386,24,399,24,0],
 ];
+const repeat=market&&mode==='perf'&&process.argv.includes('--repeat-walk');
+const incline=market&&mode==='perf'&&process.argv.includes('--low-incline');
 const perf=mode==='perf',viewport={width:1920,height:1080};
 const site=await serveSite({root,port:0,mount:'/teaching/r1/',quiet:true});
 const browser=await chromium.launch({channel,headless:!perf,args:perf?['--window-size=1920,1080']:[]});
@@ -78,15 +83,20 @@ async function session(quality){
   const s=await state();
   assert.equal(s.population.count+s.population.configuredRegional,117);
   assert.equal(s.quality,quality);
-  report.gpu=s.gpu;report.rural=s.rural;report.riverside=s.riverside;
+  report.gpu=s.gpu;report.rural=s.rural;report.riverside=s.riverside;report.market=s.market;
   report.loads.push({quality,first:s.firstRenderMs,assets:s.assetReadyMs,river:s.river,buildings:s.buildings,
     ...await p.evaluate(()=>{
       const files=[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')];
       return {files:files.length,bodyBytes:files.reduce((n,f)=>n+f.decodedBodySize,0),lastResponse:Math.max(...files.map(f=>f.responseEnd))};
     })});
-  const samples=perf&&riverside?[views[0],views[1],views[2],views.find(v=>v[0]==='shop'),
+  // Separate reverse-order Review sample for the newly visible raft sightline
+  // and the long walk. The default matrix still covers both qualities.
+  const samples=incline?Array(3).fill(views.find(v=>v[0]==='up')):repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
+    market&&perf?marketSamples:perf&&riverside?[views[0],views[1],views[2],views.find(v=>v[0]==='shop'),
     ['normal',-164,24,-43,24,0],['shift',-164,24,-43,24,0]]:perf?[views[0],views[2],views[3],['normal',-191,24,-154,24,0],['shift',-207,24,-153,24,0]]:mode==='front'?[['stage',-168,32,-168,43,-.03]]:views;
-  for(const [name,x,z,tx,tz,pitch] of samples){
+  const includeRaft=market&&perf&&!repeat&&quality==='review'&&process.argv.includes('--raft');
+  const poses=includeRaft?[...samples,views.find(v=>v[0]==='raft')]:samples;
+  for(const [name,x,z,tx,tz,pitch] of poses){
     await p.evaluate(({name,x,z,tx,tz,pitch,perf})=>{
       const api=window.__skyReview;
       if(!perf)api.setTime(6);
@@ -111,13 +121,13 @@ async function session(quality){
     if(!perf){
       if(quality==='review')await p.locator('#world').screenshot({path:dir+'/'+name+'.jpg',quality:94});
       if(mode==='views'||mode==='front')row.count=await p.evaluate(inspect);
-      console.log(quality,name,row.count?.depthVisible,row.count?.groups[riverside?'R2a':'audience']?.visible);
+      console.log(quality,name,row.count?.depthVisible,row.count?.groups[market?'R2b':riverside?'R2a':'audience']?.visible);
     }else{
       const walk=['normal','shift'].includes(name);
       await p.locator('#world').focus();
       if(name==='shift')await p.keyboard.down('Shift');
       if(walk)await p.keyboard.down('w');
-      const b=await p.evaluate(async ms=>{
+      const b=market?await p.evaluate(probeMarket,name):await p.evaluate(async ms=>{
         window.frameTimes=[];
         const value=await window.__skyReview.measure(ms);
         const t=window.frameTimes.sort((a,b)=>a-b);
@@ -131,7 +141,10 @@ async function session(quality){
       Object.assign(row,{timing,drawCallMedian,triangleMedian,gpuMedianMs,durationMs,end:pose,buildings,river});
       console.log(quality,name,pose.position[0],drawCallMedian,timing.submittedIntervals);
       assert.equal(timing.hiddenCallbacks,0);
-      if(walk)assert(pose.position[0]>(riverside?-52:x+8));
+      if(walk&&market){
+        assert.equal(timing.visited.length,6);
+        assert(pose.position[0]>52&&Math.abs(pose.position[2]+24)<.2,JSON.stringify(pose));
+      }else if(walk)assert(pose.position[0]>(riverside?-52:x+8));
       assert.equal(buildings.rebuilds.count,s.buildings.rebuilds.count);
       assert(Object.values(buildings.placements).every(p=>p.activeLod===0));
     }
@@ -141,7 +154,7 @@ async function session(quality){
   await p.close();
 }
 try{
-  for(const quality of mode==='preview'?['review']:['review','low'])await session(quality);
+  for(const quality of incline?['low']:repeat||mode==='preview'?['review']:['review','low'])await session(quality);
   assert.deepEqual(report.errors,[]);
 }finally{
   await save();

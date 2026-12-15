@@ -1,6 +1,6 @@
 # Phase 12C.4C · R2a riverside reconstruction
 
-**Gate open for instructor review.** The instructor accepted 12C.4B **18/18**. [PR #21](https://github.com/chingchechung/into-the-paintings/pull/21) merged on 2026-12-15 at 13:07:23 Asia/Taipei, head `fe2f744a6bd45a333b84c78fd0f62bb4c788c93c`. Branch `feature/phase-12c4c-r2a-regional-scene-reconstruction` starts at the updated main `ee83a910afbc833ced0a71c9c4989610deb69132`. Implementation and verification tools are in `0dee17c79891e3ae38d018c63e2c9ac7051e433a`. The handoff commit adds the original schematic and records the review evidence.
+**Gate 12C.4C accepted 18/18.** [PR #22](https://github.com/chingchechung/into-the-paintings/pull/22) merged at `434bd2423d533df505a62cba3d9702fa6e90e499` on 2026-12-15 (Asia/Taipei). The instructor accepted 12C.4B **18/18**. [PR #21](https://github.com/chingchechung/into-the-paintings/pull/21) merged on 2026-12-15 at 13:07:23 Asia/Taipei, head `fe2f744a6bd45a333b84c78fd0f62bb4c788c93c`. Branch `feature/phase-12c4c-r2a-regional-scene-reconstruction` starts at the updated main `ee83a910afbc833ced0a71c9c4989610deb69132`. Implementation and verification tools are in `0dee17c79891e3ae38d018c63e2c9ac7051e433a`. The handoff commit adds the original schematic and records the review evidence.
 
 [教師快速啟動與驗收表](phase-12c4c-instructor-review.md) · [Artwork correspondence](phase-12c4c-artwork.md) · [Shared resources](phase-12c4c-assets.md) · [Measurements](phase-12c4c-performance.md) · [D91 and D92](decision-log.md)
 
