@@ -1,6 +1,8 @@
 # Gate 12C.4E · The field, city and estate
 
-**Manual acceptance pending.** The instructor confirmed R1 and R2a at 18/18 each and the market at 19/19, adopting density B. The development base is [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23), merge `db2a254e2929f446d639b33f996455e05eb7ae82` from `5079db6d7a12568361346058c8b0e393f9cc192d`. Work on `feature/phase-12c4e-r3-city-regional-scene-reconstruction` uses implementation commit `f03980cf0876c0b9dec7cc4a5b82324131f2e75c`. Date of engineering checks is 2026-12-15 Asia/Taipei.
+**Accepted 20/20 on 2026-12-16 (Asia/Taipei).** See the [six-rider follow-up](phase-12c4e-cavalry.md) for the current verification site, roster and comparison. This page preserves the accepted static-field evidence at `ee0fc47c758cceaf188cdee2abee209e01898ea4`.
+
+ The instructor confirmed R1 and R2a at 18/18 each and the market at 19/19, adopting density B. The development base is [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23), merge `db2a254e2929f446d639b33f996455e05eb7ae82` from `5079db6d7a12568361346058c8b0e393f9cc192d`. Work on `feature/phase-12c4e-r3-city-regional-scene-reconstruction` uses implementation commit `f03980cf0876c0b9dec7cc4a5b82324131f2e75c`. Date of engineering checks is 2026-12-15 Asia/Taipei.
 
 [Teacher walkthrough](phase-12c4e-instructor-review.md) · [Artwork and gaps](phase-12c4e-artwork.md) · [Plan and terrain](phase-12c4e-spatial.md) · [Field](phase-12c4e-drill.md) · [Compound](phase-12c4e-estate.md) · [Shared library](phase-12c4e-assets.md) · [Timing and visibility tables](phase-12c4e-performance.md)
 

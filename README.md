@@ -42,9 +42,9 @@ The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.
 
 ## R3 · Field, gate street and garden
 
-Follow the path at the tree before the short bridge. Inside the city, turn into the lane between the shops and take the west side of the old courtyard to the painted gate. Both paths return to the main route. [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) awaits instructor review. The clean site uses the wide schematic map. The full artwork and atlas stay on the research machine.
+Follow the path at the tree before the short bridge. Inside the city, turn into the lane between the shops and take the west side of the old courtyard to the painted gate. Both paths return to the main route. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) 20/20. Two trios now ride short return paths on the east side of the field. [Motion, clearance and cost](docs/phase-12c4e-cavalry.md). The clean site uses the wide schematic map. The full artwork and atlas stay on the research machine.
 
-Use `node scripts/handscroll/city-walk.mjs field chrome` on the prepared local review site. Other starts are `gate`, `shops`, `entry`, `court`, `gallery` and `C2`. [Results](docs/phase-12c4e-results.md) · [Artwork](docs/phase-12c4e-artwork.md) · [Site plan](docs/research/qingming-riverside/phase-12c4e-city.svg) · [Measured costs](docs/phase-12c4e-performance.md)
+Use `node scripts/handscroll/city-walk.mjs cavalry chrome` on the prepared local review site. Other starts are `field`, `gate`, `shops`, `entry`, `court`, `gallery` and `C2`. [Results](docs/phase-12c4e-results.md) · [Artwork](docs/phase-12c4e-artwork.md) · [Site plan](docs/research/qingming-riverside/phase-12c4e-city.svg) · [Measured costs](docs/phase-12c4e-performance.md)
 
 ## R2b · Rainbow Bridge market
 

@@ -1,5 +1,7 @@
 # R3 · Rendering and traversal costs
 
+These are the accepted static-field measurements. See the [mounted circuit comparison](phase-12c4e-cavalry.md) for the pre-merge follow-up against this build.
+
 The opening C2 frame remains close to the accepted composition but costs more to submit. In Review, PR #23 and R3 drew 328 and 377 calls respectively. Triangles rose from 642,688 to **931,758**. The main pass added 29 calls and 171,112 triangles. The 640 × 360 reflection added 20 calls and 117,958 triangles. GPU medians were 13.72 and 13.85 ms, while callback CPU p95 rose from 3.9 to 8.2 ms. These measurements are specific to this run.
 
 In the unchanged opposite-bank view, both builds submitted 498 calls and 848,760 triangles. The PR #23 archive's [earlier measurements](phase-12c4d-performance.md) gave 527 calls and 868,512 triangles here. Those historical values remain alongside the fresh control because the sessions did not have identical rendering costs. The current uphill view includes the field in the frustum and submits its 79,504 triangles twice with Water B. The raft looking back toward the bridge had unchanged median main and reflection triangle counts. The new compound contributed real rendering costs in the void that formerly lay outside the walking limits. The house and field have no animated pose updates.
