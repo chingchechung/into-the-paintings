@@ -2,14 +2,16 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../serve.mjs';
+import {gardenViews} from '../../tests/garden-probes.mjs';
 import {waterfrontViews} from '../../tests/waterfront-probes.mjs';
 import {cavalryView,cityViews} from '../../tests/city-probes.mjs';
 
-const waterfront=process.argv.includes('--waterfront');
-const [start=waterfront?'approach':'field',channel='chrome']=process.argv.slice(2).filter(v=>!v.startsWith('--'));
+const garden=process.argv.includes('--garden');
+const waterfront=garden||process.argv.includes('--waterfront');
+const [start=garden?'gateway':waterfront?'approach':'field',channel='chrome']=process.argv.slice(2).filter(v=>!v.startsWith('--'));
 const check=process.argv.includes('--check');
-const base=waterfront?'.review-output/phase-12c4f/':'.review-output/phase-12c4e/cavalry/';
-assert((waterfront?waterfrontViews.some(([name])=>name===start):['cavalry','field','gate','shops','entry','court','gallery','C2'].includes(start))&&['chrome','msedge'].includes(channel));
+const base=garden?'.review-output/phase-12c4g/':waterfront?'.review-output/phase-12c4f/':'.review-output/phase-12c4e/cavalry/';
+assert((waterfront?(garden?gardenViews:waterfrontViews).some(([name])=>name===start):['cavalry','field','gate','shops','entry','court','gallery','C2'].includes(start))&&['chrome','msedge'].includes(channel));
 const density='B';
 const root=base+'local-review';
 const site=await serveSite({root,port:0,quiet:true});
@@ -21,7 +23,7 @@ try{
   await page.waitForSelector('#handscroll-overview[data-source=artwork]');
   if(start!=='C2'){
     await page.waitForFunction(()=>window.__skyReview?.state().buildings.settled);
-    const pose=!waterfront&&start==='cavalry'?cavalryView:(waterfront?waterfrontViews:cityViews).find(([n])=>n===start);
+    const pose=!waterfront&&start==='cavalry'?cavalryView:(garden?gardenViews:waterfront?waterfrontViews:cityViews).find(([n])=>n===start);
     const actual=await page.evaluate(([,x,z,tx,tz,pitch])=>{
       const api=window.__skyReview;
       api.stepCamera(.03,1);
@@ -35,7 +37,7 @@ try{
     assert.equal(actual,density);
     if(check){
       await page.keyboard.down('w');
-      const region=waterfront&&start!=='fromcity'?'R4':'R3';
+      const region=garden?({seam:'R4',landing:'R4',riders:'R3'}[start]??'R5'):waterfront&&start!=='fromcity'?'R4':'R3';
       await page.waitForFunction(({pose:[,x,z],region})=>{
         const s=window.__skyReview.state(),[a,,b]=s.pose.position;
         return s.fov===62&&s.handscroll.region===region&&Math.hypot(x-a,z-b)>.22;

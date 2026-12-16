@@ -5,16 +5,18 @@ import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../scripts/serve.mjs';
+import {gardenPaths} from './garden-probes.mjs';
 import {routePoints} from '../src/worlds/qingming-riverside/handscroll-layout.js';
 import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscroll-mapping.js';
 import {walkingSpeed} from '../src/world/walking.js';
 
 const cavalry=process.argv.includes('--cavalry');
-const waterfront=process.argv.includes('--waterfront');
+const garden=process.argv.includes('--garden');
+const waterfront=garden||process.argv.includes('--waterfront');
 const city=waterfront||cavalry||process.argv.includes('--city');
 const market=city||process.argv.includes('--market');
 const riverside=market||process.argv.includes('--riverside');
-const base=waterfront?'.review-output/phase-12c4f':cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const base=garden?'.review-output/phase-12c4g':waterfront?'.review-output/phase-12c4f':cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;
@@ -167,8 +169,14 @@ async function traverse(p,reverse,rebuilds,branch='',path=routePoints){
   }
   const surfaces=new Set(samples.map(s=>s.support));
   if(branch){
-    assert(surfaces.has(branch)&&surfaces.has(branch==='drill-ground'?'far-inland':'city-inland'));
-    assert(samples.every(s=>s.region==='R3'));
+    const needed={
+      'drill-ground':['drill-ground','far-inland'], 'estate-garden':['estate-garden','city-inland'],
+      'garden-courts':['pool-backwalk','garden-court-rise','garden-courts'],
+      'garden-twins':['pool-west','garden-dam-rise','garden-twins'],
+      tower:['garden-courts'],east:['garden-bank','pool-east'],island:['pool-causeway','pool-island'],
+    };
+    assert(needed[branch].every(id=>surfaces.has(id)),[branch,...surfaces].join());
+    assert(samples.every(s=>s.region===(gardenPaths[branch]?'R5':'R3')));
     report.checks.push({branch,reverse,samples:samples.length,maxError:Math.max(...samples.map(s=>s.error))});
     return;
   }
@@ -254,6 +262,18 @@ async function review(p){
       checkBuildings(await state(p),rebuilds);
     }
     report.checks.push('Twelve R3 map positions including both lateral seams');
+  }
+  if(garden){
+    for(const reverse of [false,true])for(const [branch,path] of Object.entries(gardenPaths)){
+      if(branch!=='promenade')await traverse(p,reverse,rebuilds,branch,path);
+    }
+    for(const [x,z] of [[386,24],[398,46],[419,49],[439,47],[427,74],[427,88],[454,82],[465,41],[487,24]]){
+      await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
+      await wait(p);
+      assert.equal((await checkMap(p)).region,'R5');
+      checkBuildings(await state(p),rebuilds);
+    }
+    report.checks.push('Nine R5 positions and five reversible walks');
   }
   if(waterfront){
     for(const [x,z] of [[273,-24],[303,-25],[320,-20],[320,0],[320,20],[330,25],[353,22.7],[362,15.6],[366,24]]){

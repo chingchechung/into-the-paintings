@@ -9,7 +9,7 @@ import { serveSite } from '../scripts/serve.mjs';
 
 const { values } = parseArgs({ options: {
   root: { type: 'string' }, baseline: { type: 'string' }, output: { type: 'string' },
-  browser: { type: 'string' }, 'city-baseline': {type:'boolean'}, 'waterfront-baseline': {type:'boolean'}, 'market-baseline': { type: 'string' },
+  browser: { type: 'string' }, 'city-baseline': {type:'boolean'}, 'garden-baseline': {type:'boolean'}, 'waterfront-baseline': {type:'boolean'}, 'market-baseline': { type: 'string' },
 } });
 assert(values.root && values.baseline && values.output, 'Supply the isolated site, verified reviewed extraction and evidence output.');
 const mount = '/review/phase-11c/refinement/';
@@ -169,7 +169,13 @@ async function run(channel, site, baseline) {
       assert.deepEqual(historical.pose, reference.pose);
       if(values['city-baseline']){
         assert.equal(historical.market.density,'B');
-        if(values['waterfront-baseline']){
+        if(values['garden-baseline']){
+          assert.equal(historical.garden,undefined);
+          assert.deepEqual(reference.waterfront,historical.waterfront);
+          assert.equal(reference.city.dynamic,6);
+          assert.equal(reference.garden.static,84);
+          assert.equal(reference.garden.semi,7);
+        }else if(values['waterfront-baseline']){
           assert.equal(historical.waterfront,undefined);
           assert.equal(historical.city.dynamic,6);
           assert.equal(reference.city.dynamic,6);

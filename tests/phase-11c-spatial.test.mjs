@@ -31,10 +31,15 @@ test('Phase 11C preserves the accepted roads, crossings, support heights and por
   const roads = [...primaryRoads, ...reaches.flatMap((reach) => reach.roads)];
   const geometry = ({ id, points }) => ({ id, points });
   assert.deepEqual(roads.map(geometry), acceptedRoadNetwork.roads.map(geometry));
-  // Keep the exact archived 11C arrays and specify the two additions separately.
+  // Keep the exact archived 11C arrays and specify the R3 and R5 additions separately.
   const branches = [
+    {from:'pool-west',to:'garden-dam-rise',axis:'x',at:405,min:47,max:51},
+    {from:'pool-east',to:'garden-court-rise',axis:'z',at:70,min:462,max:470},
+    {from:'pool-backwalk',to:'garden-court-rise',axis:'z',at:70,min:405,max:462},
     {from:'far-inland',to:'drill-ground',axis:'z',at:-51,min:55,max:89},
     {from:'city-inland',to:'estate-garden',axis:'z',at:-51,min:229,max:258},
+    {from:'garden-court-rise',to:'garden-courts',axis:'z',at:76,min:405,max:470},
+    {from:'garden-dam-rise',to:'garden-twins',axis:'x',at:410,min:47,max:51},
   ];
   const added = id => branches.some(b=>b.to===id);
   assert.deepEqual(walking.transitions.filter(t=>!added(t.to)), acceptedLayout.transitions);
@@ -46,9 +51,14 @@ test('Phase 11C preserves the accepted roads, crossings, support heights and por
     cornerY: [[minX, minZ], [minX, maxZ], [maxX, minZ], [maxX, maxZ]].map(([x, z]) => round(heightAt(x, z))),
   }));
   assert.deepEqual(groundProfiles.filter(p=>!added(p.id)), acceptedLayout.supports);
-  assert.deepEqual(groundProfiles.filter(p=>added(p.id)),branches.map(b=>({
+  assert.deepEqual(groundProfiles.filter(p=>added(p.id)),[...branches.filter(b=>b.at===-51).map(b=>({
     id:b.to,minX:b.min,maxX:b.max,minZ:-79,maxZ:-51,centerY:1.2,cornerY:[1.2,1.2,1.2,1.2],
-  })));
+  })),
+    {id:'garden-court-rise',minX:405,maxX:470,minZ:70,maxZ:76,centerY:1.8,cornerY:[1.2,2.4,1.2,2.4]},
+    {id:'garden-courts',minX:405,maxX:470,minZ:76,maxZ:105,centerY:2.4,cornerY:[2.4,2.4,2.4,2.4]},
+    {id:'garden-dam-rise',minX:405,maxX:410,minZ:47,maxZ:51,centerY:1.65,cornerY:[1.2,1.2,2.1,2.1]},
+    {id:'garden-twins',minX:410,maxX:423,minZ:47,maxZ:51,centerY:2.1,cornerY:[2.1,2.1,2.1,2.1]},
+  ]);
 });
 
 test('moved proxy bodies, obstacles and landmark envelopes agree on the same placement', () => {
@@ -87,7 +97,7 @@ test('moved proxy bodies, obstacles and landmark envelopes agree on the same pla
   }
 });
 
-test('backland has visible terrain without adding supports, even across the core cell boundary', () => {
+test('backland has visible terrain and only the two mapped garden paths gain support', () => {
   const terrain = createHandscrollTerrain();
   const meshes = terrain.cells.flatMap(({ group }) => {
     group.updateMatrixWorld(true);
@@ -95,12 +105,16 @@ test('backland has visible terrain without adding supports, even across the core
   });
   const down = new Vector3(0, -1, 0);
   const surfaceAt = (x, z) => new Raycaster(new Vector3(x, 30, z), down).intersectObjects(meshes, false)[0]?.point.y;
-  for (const [x, z] of [[-280, 24], [0, -75], [496, 42], [465, 74], [458, 105]]) {
+  for (const [x, z] of [[-280, 24], [0, -75], [496, 42], [471, 74], [458, 105], [465, 106]]) {
     assert(Number.isFinite(surfaceAt(x, z)), `${x}, ${z}`);
     assert.equal(walking.place(x, z), null);
   }
   assert(Math.abs(surfaceAt(85.9, 78) - surfaceAt(86.1, 78)) <= .025);
   assert.equal(walking.place(425, 48), null);
+  for(const [x,z,h] of [[465,74,2],[435,95,2.4],[407,49,1.56],[412,49,2.1]]){
+    assert(Math.abs(surfaceAt(x,z)-h)<1e-5);
+    assert(Math.abs(walking.place(x,z)-h)<1e-5);
+  }
 });
 
 test('outer tree instances have finite metre-scale transforms outside walking supports', () => {

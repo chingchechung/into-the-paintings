@@ -4,7 +4,7 @@ import {
   flatBank, handscrollLimits, handscrollSupports, poolBounds, primaryRoads, riverReach, terraceHeight,
 } from './handscroll-layout.js';
 
-import {cityGrounds} from './handscroll-layout.js';
+import {cityGrounds,courtBounds} from './handscroll-layout.js';
 export const coreHalfWidth = 86;
 const soil = new MeshLambertMaterial({ color: 0xa5a176 });
 const stone = new MeshLambertMaterial({ color: 0x998d73 });
@@ -41,7 +41,7 @@ function roadPiece(start, end, width, material, height) {
 }
 
 function outerRelief(start, end, side) {
-  const zOrigin = side < 0 ? 80 : 86;
+  const zOrigin = side < 0 ? 80 : start >= 381 ? 106 : 86;
   const columns = Math.ceil((end - start) / 14);
   const offsets = [0, 10, 23, 38];
   const positions = [];
@@ -84,14 +84,14 @@ export function createHandscrollTerrain() {
         const a = Math.max(start, patch.minX), b = Math.min(end, patch.maxX);
         if (b <= a) continue;
         group.add(slab(a, b, patch.minZ, patch.maxZ, patch.heightAt, patch.id.startsWith('garden-ramp')
-          || patch.id === 'garden-terrace' ? stone : soil));
+          || patch.id === 'garden-terrace' || patch.id.startsWith('garden-dam') || patch.id === 'garden-twins' ? stone : soil));
       }
       for (const side of [-1, 1]) {
         const endOfQuay = Math.min(end, riverReach.maxX);
         if (endOfQuay > start) views.box((start + endOfQuay) / 2, .275, side * 13.53,
           endOfQuay - start, 1.85, 1.1, 0x998d73);
         group.add(slab(start, end, side > 0 ? (start < 370 ? 51 : 70) : -80,
-          side > 0 ? 86 : -51, () => 1.18, extended));
+          side > 0 ? (start >= 381 ? 106 : 86) : -51, () => 1.18, extended));
         group.add(outerRelief(start, end, side));
         for (let center = start + 8; center < end; center += 23) {
           for (const [offset, depth, size, tint] of [[0, 3.2, 4.3, 0x7d8f61], [4.1, 7.8, 5.5, 0x87936a]]) {
@@ -99,6 +99,7 @@ export function createHandscrollTerrain() {
             if (x >= end) continue;
             const edge = side > 0 && x >= 370 ? 70 : 51;
             const z = side * (edge + depth + Math.sin(x * .24) * .85);
+            if (side>0 && x>=courtBounds.minX-2 && x<=courtBounds.maxX+2 && z>=70) continue;
             if (cityGrounds.some(p=>x>=p.minX&&x<=p.maxX&&z>=p.minZ&&z<=p.maxZ)) continue;
             views.tree(x, 1.18, z, size + Math.sin(x * .38) * .6, tint);
           }
@@ -121,7 +122,7 @@ export function createHandscrollTerrain() {
     }
     if (end === maxX) {
       group.add(slab(maxX, maxX + 24, -80, 86, () => 1.18, extended));
-      for (const [x, z, h] of [[497, 26, 5.2], [507, 29, 7.2], [503, 43, 6.6],
+      for (const [x, z, h] of [[498, 39, 5.2], [507, 29, 7.2], [503, 43, 6.6],
         [499, 55, 6.7], [507, 65, 5.4], [505, -41, 5.0]]) views.tree(x, 1.18, z, h, 0x76896a);
     }
     if (start >= riverReach.maxX || end > riverReach.maxX) {

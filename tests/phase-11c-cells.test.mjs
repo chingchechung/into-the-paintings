@@ -26,7 +26,9 @@ test('visual cell boxes are finite, local to their reach and compatible with the
     assert([...box.min.toArray(), ...box.max.toArray()].every(Number.isFinite), id);
     assert(box.min.x >= -295 && box.max.x <= 520, `${id} has a vertex outside the backdrop bounds`);
     assert(box.min.y >= -2 && box.max.y <= 26, `${id} exceeds the local scenery height envelope`);
-    assert(box.min.z >= -126 && box.max.z <= 129, `${id} exceeds the outer relief envelope`);
+    const extended = id === 'land-9' || id === 'land-10';
+    if (extended) assert.equal(box.max.z,144); // rear court edge + 1 m margin + 38 m relief
+    assert(box.min.z >= -126 && box.max.z <= (extended ? 144 : 129), `${id} exceeds the outer relief envelope`);
     return { id, group, box };
   });
   for (let x = handscrollLimits.minX; x <= handscrollLimits.maxX; x += .5) {
