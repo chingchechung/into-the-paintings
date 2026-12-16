@@ -1,6 +1,6 @@
 # Gate 12C.4E · Six mounted figures
 
-**2026-12-16 Asia/Taipei.** The instructor accepted [R3](phase-12c4e-instructor-review.md) 20/20 at `ee0fc47c758cceaf188cdee2abee209e01898ea4`. [Implementation](https://github.com/chingchechung/into-the-paintings/commit/e25a5c2e73d728a3dd8aa77008533d8f2ceb462e) changes the existing six mounts on [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24). The motion awaits instructor review.
+**2026-12-16 Asia/Taipei.** The instructor accepted [R3](phase-12c4e-instructor-review.md) 20/20 at `ee0fc47c758cceaf188cdee2abee209e01898ea4`. [Implementation](https://github.com/chingchechung/into-the-paintings/commit/e25a5c2e73d728a3dd8aa77008533d8f2ceb462e) changes the existing six mounts on [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24). The instructor accepted the two moving trios 8/8 on 2026-12-16 (Asia/Taipei).
 
 ## Route and animation
 

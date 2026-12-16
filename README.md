@@ -40,9 +40,15 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## R4 · Timber crossing and working waterfront
+
+Follow the camels to the hanging pictures, then turn onto the timber bridge. Look toward the covered passenger boat for the circular opening and stone steps. Beyond the low crossing, follow the tables to the freight boat. [Gate 12C.4F review guide](docs/phase-12c4f-instructor-review.md) · [Scene and checks](docs/phase-12c4f-results.md) · [Scroll evidence](docs/phase-12c4f-artwork.md) · [Plan](docs/research/qingming-riverside/phase-12c4f-waterfront.svg) · [Costs](docs/phase-12c4f-performance.md)
+
+On the prepared research machine, run `node scripts/handscroll/city-walk.mjs approach chrome --waterfront`. Other R4 starts include `crest`, `scrolls`, `moon`, `landing`, `fromcity` and `exit`. Keep the reference images and comparison atlas local. The verification ZIP includes the schematic map.
+
 ## R3 · Field, gate street and garden
 
-Follow the path at the tree before the short bridge. Inside the city, turn into the lane between the shops and take the west side of the old courtyard to the painted gate. Both paths return to the main route. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) 20/20. Two trios now ride short return paths on the east side of the field. [Motion, clearance and cost](docs/phase-12c4e-cavalry.md). The clean site uses the wide schematic map. The full artwork and atlas stay on the research machine.
+Follow the path at the tree before the short bridge. Inside the city, turn into the lane between the shops and take the west side of the old courtyard to the painted gate. Both paths return to the main route. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) 20/20 and the cavalry supplement 8/8. Two trios now ride short return paths on the east side of the field. [Motion, clearance and cost](docs/phase-12c4e-cavalry.md). The clean site uses the wide schematic map. The full artwork and atlas stay on the research machine.
 
 Use `node scripts/handscroll/city-walk.mjs cavalry chrome` on the prepared local review site. Other starts are `field`, `gate`, `shops`, `entry`, `court`, `gallery` and `C2`. [Results](docs/phase-12c4e-results.md) · [Artwork](docs/phase-12c4e-artwork.md) · [Site plan](docs/research/qingming-riverside/phase-12c4e-city.svg) · [Measured costs](docs/phase-12c4e-performance.md)
 
