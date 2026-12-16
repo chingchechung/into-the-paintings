@@ -1,0 +1,25 @@
+# R4 · Reading the two banks
+
+2026-12-16 Asia/Taipei. Primary evidence is the instructor's local National Palace Museum Qing court scroll, 1736, `research-data/qingming-riverside/npm-original/img3_15.jpg` through `img3_17.jpg`. Full-tile previews include both adjacent sheets. Fourteen original-resolution windows are specified in pixels from the top left in the [local gallery builder](../scripts/handscroll/waterfront-gallery.mjs). See the [file register](research/qingming-riverside/phase-12c4a-tiles.json), [rights limits](phase-12c4a-source-rights.md), [earlier matrix](phase-12c4a-artwork-coverage.md), [spatial proposal](research/qingming-riverside/03-spatial-world-layout.md) and [museum selection](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988). The 4A plates retained in the R3 gallery and the new player-height captures of PR #24 provide the comparison. Person ranges below are earlier visual estimates across entire sheets. They overlap at seams.
+
+## 15 · From the open street to the timber crossing
+
+* Windows 0–4. The descending eaves and shop displays from 14 open into a broad irregular square. A stepped display of tall paintings and rolls is beside a lower table of vessels, a high circular grille and a tree. Two loaded camels, a lead figure and a ring of spectators interrupt the through traffic. A second compound shows crossed timbers, pale walls and a small round opening. An open lift net reaches out from the wooded bank. Across the channel a low red-railed row stands on posts.
+* Roughly 90–200 figures. Dark caps, tawny hats, dusty blue, russet and long pale coats mix with short working clothes. Loads, a wheeled cart and watchers concentrate at the ends and crown of the timber bridge. Many intervals along the water are empty.
+* In the accepted world the reviewed timber landmark, Songzhu candidate, warehouse and workshop already anchor this bank. The forward ramp and the empty ground beside the hall each showed **zero people** in the PR #24 player-height depth pass. The gap is the sequence from display wall to crowd, laden traffic, net and raised deck. Keep the hall and build the display in its own frontage. 松竹軒 remains a candidate. A wall full of pictures does not establish its address or historical ownership.
+
+## 16 · Water stairs and a framed view
+
+* Windows 5–8. The conspicuous circular opening frames a seated figure and a blue shade. A deep screen, crossed balcony rail, stone courses, two flights to the water, a person stooping over a vessel, a suspended pair of buckets, a cooking vessel and an occupied covered boat create several levels. The street behind has propped shutters, a two-storey frontage, trees framing a cart and small tables. A short arched crossing cuts into the left margin.
+* Roughly 65–150 figures. The line on the upper road is denser than the water steps. A person in green leans on the low wall. A blue-clad person crouches by a pot. The passenger group stands and sits under and beside the blue-edged canopy.
+* Existing school and bathhouse candidates are independent timber hosts set back from the water. Neither name is confirmed visually. From the timber ramp the bare revetment previously lacked the deep round aperture, the line of sight down the stairs and the occupied vessel. Keep the two existing hosts. Group a lower window court, screen, water carriers and canopy on the river edge. The step uses and passenger purpose are interpretations.
+
+## 17 · Working edges before the garden wall
+
+* Windows 9–13. The short bridge continues from 16. Several roofs overlap behind the bank. A latticed room with green X rails, a pebble base and reed enclosure faces the water. A second structure has a mat-covered roof, low veranda, diners, tabletops and red rail. A tarped hull carries a roof load and long poles. Another has a high basket, stacked red boxes, several jars and a seated figure. The farther street has small groups under awnings, bamboo, animals, a cart and individual carriers.
+* Roughly 110–240 figures, including background traffic toward 18. Workers in pale trousers and short green or blue coats brace against poles or lift loads. Seated customers form several small groups. Keep the open channel between these activities. The exact cargo, occupation and business names are uncertain.
+* PR #24 has the low crossing, a shop, an existing yard and a dock west of the timber span. The landing view has background pedestrians but the opposite gallery and the near hull view have no sustained activity. Place a second work sequence beside the existing low crossing. Retain the earlier dock, the clear view along the road to 18 and the accepted garden approach. No gate, garden wall, crowd or boat is added in R5.
+
+## Reconstruction boundaries
+
+The bridge retains its orientation and profiled deck. Narrative neighbors are compressed along the existing banks. The new painted motifs are original procedural shapes. No pixels, text facsimiles or names from the exhibition are embedded. Room depths, colors, counts, identities, poses and distances are artistic judgments. Gallery comparisons stay on the research machine.

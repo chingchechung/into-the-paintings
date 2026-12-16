@@ -10,6 +10,7 @@ param(
     [switch]$Riverside,
     [switch]$City,
     [switch]$Cavalry,
+    [switch]$Waterfront,
     [switch]$Market,
     [switch]$Final
 )
@@ -20,6 +21,7 @@ if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verificati
 if ($Final) { $base = '.review-output/phase-12c2/final/verification' }
 if ($City) { $base = '.review-output/phase-12c4e/final' }
 if ($Cavalry) { $base = '.review-output/phase-12c4e/cavalry/final' }
+if ($Waterfront) { $base = '.review-output/phase-12c4f/final' }
 if ($Market) { $base = '.review-output/phase-12c4d/final' }
 if ($Riverside) { $base = '.review-output/phase-12c4c/final' }
 if ($Rural) { $base = '.review-output/phase-12c4b/final' }
@@ -83,6 +85,10 @@ foreach ($browser in 'chrome','msedge') {
     if ($City -or $Cavalry) {
         $composition[4] = '.review-output/phase-12c4d/final/static'
         $composition += '--city-baseline'
+    }
+    if ($Waterfront) {
+        $composition[4] = '.review-output/phase-12c4e/cavalry/final/static'
+        $composition += @('--city-baseline','--waterfront-baseline')
     }
     if ($Market) { $composition += @('--market-baseline','.review-output/phase-12c4c/final/static') }
     Invoke-OrdinaryRegression "canonical-$browser" $composition

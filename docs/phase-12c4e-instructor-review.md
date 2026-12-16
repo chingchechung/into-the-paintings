@@ -10,7 +10,7 @@
 - 沿中央走道走向觀禮臺，確認 42 名列隊步兵保持靜止。走入騎隊前方時，全隊會暫停，讓開後從原位續行。
 - 分別以 Review 水面 B 與 Low 水面 A 檢視。試著暫停並恢復環境動態，轉頭再看騎隊。
 
-補充動態仍待教師檢視。[效能與驗證紀錄](phase-12c4e-cavalry.md) · 本機影片 `.review-output/phase-12c4e/cavalry/film/r3-cavalry.mp4` · 連續截圖 `.review-output/phase-12c4e/cavalry/all-six-chrome/index.html`。
+**2026-12-16（Asia/Taipei）教師確認補充動態 8/8 PASS，接受兩組各三騎的配置。** [效能與驗證紀錄](phase-12c4e-cavalry.md) · 本機影片 `.review-output/phase-12c4e/cavalry/film/r3-cavalry.mp4` · 連續截圖 `.review-output/phase-12c4e/cavalry/all-six-chrome/index.html`。
 
 ## 原版驗收路線
 

@@ -9,7 +9,7 @@ import { serveSite } from '../scripts/serve.mjs';
 
 const { values } = parseArgs({ options: {
   root: { type: 'string' }, baseline: { type: 'string' }, output: { type: 'string' },
-  browser: { type: 'string' }, 'city-baseline': {type:'boolean'}, 'market-baseline': { type: 'string' },
+  browser: { type: 'string' }, 'city-baseline': {type:'boolean'}, 'waterfront-baseline': {type:'boolean'}, 'market-baseline': { type: 'string' },
 } });
 assert(values.root && values.baseline && values.output, 'Supply the isolated site, verified reviewed extraction and evidence output.');
 const mount = '/review/phase-11c/refinement/';
@@ -169,7 +169,12 @@ async function run(channel, site, baseline) {
       assert.deepEqual(historical.pose, reference.pose);
       if(values['city-baseline']){
         assert.equal(historical.market.density,'B');
-        assert.equal(historical.city,undefined);
+        if(values['waterfront-baseline']){
+          assert.equal(historical.waterfront,undefined);
+          assert.equal(historical.city.dynamic,6);
+          assert.equal(reference.city.dynamic,6);
+          assert.equal(reference.waterfront.static,108);
+        }else assert.equal(historical.city,undefined);
         assert.equal(reference.market.density,'B');
         assert(reference.city.static>0);
       }

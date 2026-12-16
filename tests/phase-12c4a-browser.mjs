@@ -10,10 +10,11 @@ import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscr
 import {walkingSpeed} from '../src/world/walking.js';
 
 const cavalry=process.argv.includes('--cavalry');
-const city=cavalry||process.argv.includes('--city');
+const waterfront=process.argv.includes('--waterfront');
+const city=waterfront||cavalry||process.argv.includes('--city');
 const market=city||process.argv.includes('--market');
 const riverside=market||process.argv.includes('--riverside');
-const base=cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const base=waterfront?'.review-output/phase-12c4f':cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;
@@ -253,6 +254,15 @@ async function review(p){
       checkBuildings(await state(p),rebuilds);
     }
     report.checks.push('Twelve R3 map positions including both lateral seams');
+  }
+  if(waterfront){
+    for(const [x,z] of [[273,-24],[303,-25],[320,-20],[320,0],[320,20],[330,25],[353,22.7],[362,15.6],[366,24]]){
+      await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
+      await wait(p);
+      assert.equal((await checkMap(p)).region,'R4');
+      checkBuildings(await state(p),rebuilds);
+    }
+    report.checks.push('Nine R4 positions including the deck, Q04 and landing');
   }
   for(const [x,z] of [[-113,10.5],[-12,-23],[12,24],[243,-39],[238,-38],[300,11],[320,0],[439,40],[439,46],[484,24]]){
     await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
