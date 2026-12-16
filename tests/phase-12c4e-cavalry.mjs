@@ -7,7 +7,7 @@ import {cavalryView} from './city-probes.mjs';
 import {inspect} from './visible-actors.mjs';
 import {cavalryPeriod} from '../src/worlds/qingming-riverside/city-cavalry.js';
 
-const base='.review-output/phase-12c4e/cavalry';
+const base=process.argv.includes('--waterfront')?'.review-output/phase-12c4f':'.review-output/phase-12c4e/cavalry';
 const [channel='chrome',run='sequence',root=base+'/final/static']=process.argv.slice(2);
 assert(/^[a-z0-9-]+$/.test(run));
 const out=base+'/'+run;

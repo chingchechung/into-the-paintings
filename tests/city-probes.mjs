@@ -45,16 +45,17 @@ export const citySamples=[...cityViews.slice(0,11),...cityViews.slice(27,30),cav
   walk('through',32,294,69),
   ['long',-164,24,-52,24,0,134,false],['sprint',-164,24,-52,24,0,89,true]];
 
-export async function probeCity({name,seconds}){
+export async function probeCity({name,seconds,waterfront}){
   const api=window.__skyReview,full=['sprint','long'].includes(name);
-  const path=[[-52,24],[-46,22.5],[-34,22.5],[-27,24],[0,24],[0,-24],[320,-24]];
+  const path=waterfront?[[320,-24],[320,24],[369,24],[320,24],[320,-24],[271,-24],
+    [320,-24],[320,24],[369,24],[320,24],[320,-24]]:[[-52,24],[-46,22.5],[-34,22.5],[-27,24],[0,24],[0,-24],[320,-24]];
   const start=performance.now(),visited=[],regions=[],supports=[];
   let id;
   function follow(now){
     const s=api.state(),[x,,z]=s.pose.position;
     if(regions.at(-1)!==s.handscroll.region)regions.push(s.handscroll.region);
     if(supports.at(-1)!==s.support.supportId)supports.push(s.support.supportId);
-    if(full){
+    if(full||(waterfront&&seconds)){
       if(path.length>1&&Math.hypot(x-path[0][0],z-path[0][1])<.36)visited.push(path.shift());
       api.orient(Math.atan2(x-path[0][0],z-path[0][1]),-.035);
     }else if(name==='turn')api.orient((now-start)*Math.PI/720,-.04+.13*Math.sin((now-start)/480));

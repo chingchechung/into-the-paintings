@@ -2,12 +2,14 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../serve.mjs';
+import {waterfrontViews} from '../../tests/waterfront-probes.mjs';
 import {cavalryView,cityViews} from '../../tests/city-probes.mjs';
 
-const [start='field',channel='chrome']=process.argv.slice(2);
+const waterfront=process.argv.includes('--waterfront');
+const [start=waterfront?'approach':'field',channel='chrome']=process.argv.slice(2).filter(v=>!v.startsWith('--'));
 const check=process.argv.includes('--check');
-const base='.review-output/phase-12c4e/cavalry/';
-assert(['cavalry','field','gate','shops','entry','court','gallery','C2'].includes(start)&&['chrome','msedge'].includes(channel));
+const base=waterfront?'.review-output/phase-12c4f/':'.review-output/phase-12c4e/cavalry/';
+assert((waterfront?waterfrontViews.some(([name])=>name===start):['cavalry','field','gate','shops','entry','court','gallery','C2'].includes(start))&&['chrome','msedge'].includes(channel));
 const density='B';
 const root=base+'local-review';
 const site=await serveSite({root,port:0,quiet:true});
@@ -19,7 +21,7 @@ try{
   await page.waitForSelector('#handscroll-overview[data-source=artwork]');
   if(start!=='C2'){
     await page.waitForFunction(()=>window.__skyReview?.state().buildings.settled);
-    const pose=start==='cavalry'?cavalryView:cityViews.find(([n])=>n===start);
+    const pose=!waterfront&&start==='cavalry'?cavalryView:(waterfront?waterfrontViews:cityViews).find(([n])=>n===start);
     const actual=await page.evaluate(([,x,z,tx,tz,pitch])=>{
       const api=window.__skyReview;
       api.stepCamera(.03,1);
@@ -33,10 +35,11 @@ try{
     assert.equal(actual,density);
     if(check){
       await page.keyboard.down('w');
-      await page.waitForFunction(([,x,z])=>{
+      const region=waterfront&&start!=='fromcity'?'R4':'R3';
+      await page.waitForFunction(({pose:[,x,z],region})=>{
         const s=window.__skyReview.state(),[a,,b]=s.pose.position;
-        return s.fov===62&&s.handscroll.region==='R3'&&Math.hypot(x-a,z-b)>.22;
-      },pose);
+        return s.fov===62&&s.handscroll.region===region&&Math.hypot(x-a,z-b)>.22;
+      },{pose,region});
       await page.keyboard.up('w');
     }
   }else if(check)assert(await page.evaluate(()=>!window.__skyReview));
