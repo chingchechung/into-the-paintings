@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.4F.** On 2026-12-16 (Asia/Taipei) the instructor accepted [R3](docs/phase-12c4e-instructor-review.md) **20/20** and the [two mounted trios](docs/phase-12c4e-cavalry.md) **8/8**. [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. [R4](docs/phase-12c4f-results.md) covers the existing timber crossing and working banks in 15–17. [Gate 12C.4F](docs/phase-12c4f-instructor-review.md) awaits instructor review.
+**CURRENT SCOPE — PHASE 12C.4G.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. Stop for [manual review](docs/phase-12c4g-instructor-review.md).
+
+**Gate 12C.4F history.** On 2026-12-16 (Asia/Taipei) the instructor accepted [R3](docs/phase-12c4e-instructor-review.md) **20/20** and the [two mounted trios](docs/phase-12c4e-cavalry.md) **8/8**. [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. [R4](docs/phase-12c4f-results.md) covers the existing timber crossing and working banks in 15–17. [Gate 12C.4F](docs/phase-12c4f-instructor-review.md) passed 20/20.
 
 **Regional history.** On 2026-12-15 (Asia/Taipei) the instructor confirmed R1 and R2a at 18/18 each and R2b at **19/19 with B adopted**. [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23) merged at `db2a254e2929f446d639b33f996455e05eb7ae82`. [R3](docs/phase-12c4e-results.md) covers the field in 09 and 10–14 up to the eastern street exit. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) **20/20** on 2026-12-16 (Asia/Taipei).
 
@@ -134,7 +136,11 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.4F
+## 10. Gate 12C.4G
+
+Work on `feature/phase-12c4g-r5-garden-palace-reconstruction` and a single draft PR. Preserve the first 17 plates, 609 people, 20 visibility cells, island route, Q05, terrace and existing art. Limit new ground to the [garden plan](docs/research/qingming-riverside/phase-12c4g-garden.svg). Keep 56 Fixed LOD0 buildings and independent landmark policies. Require both water presets, mounted groups, education, locator, lifecycle and Starry Night regression. Keep all private evidence and the local site in ignored `.review-output/phase-12c4g/`. Compare against PR #25. Stop for instructor review. No merge, tag, release, deployment or Gate 12C.5.
+
+### Archived Gate 12C.4F
 
 Use `feature/phase-12c4f-r4-regional-scene-reconstruction` and one draft PR. Keep all work in 15–17 on [the two banks](docs/research/qingming-riverside/phase-12c4f-waterfront.svg). Preserve the 495 accepted actors, both crossing models, supports, C2 Refined with market B, 56 Fixed LOD0 buildings, 12 independent landmarks, 20 cells, learning and Starry Night. Compare with the intact PR #24 cavalry ZIP. Retain pixel thresholds and earlier evidence. Confine verification sites and the private atlas to ignored `.review-output/phase-12c4f/`. Stop at instructor review. No merge, tag, release, deployment, R5 or whole-world optimization.
 

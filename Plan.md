@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint.** On 2026-12-16 (Asia/Taipei) the instructor accepted [R3](docs/phase-12c4e-instructor-review.md) **20/20** and the [two mounted trios](docs/phase-12c4e-cavalry.md) **8/8**. [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. [R4](docs/phase-12c4f-results.md) covers the existing timber crossing and working banks in 15–17. [Gate 12C.4F](docs/phase-12c4f-instructor-review.md) awaits instructor review.
+**Current checkpoint · Gate 12C.4G.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. Stop for [manual review](docs/phase-12c4g-instructor-review.md).
+
+**Gate 12C.4F history.** On 2026-12-16 (Asia/Taipei) the instructor accepted [R3](docs/phase-12c4e-instructor-review.md) **20/20** and the [two mounted trios](docs/phase-12c4e-cavalry.md) **8/8**. [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. [R4](docs/phase-12c4f-results.md) covers the existing timber crossing and working banks in 15–17. [Gate 12C.4F](docs/phase-12c4f-instructor-review.md) passed 20/20.
 
 **Regional history.** On 2026-12-15 (Asia/Taipei) the instructor confirmed R1 and R2a at 18/18 each and R2b at **19/19 with B adopted**. [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23) merged at `db2a254e2929f446d639b33f996455e05eb7ae82`. [R3](docs/phase-12c4e-results.md) covers the field in 09 and 10–14 up to the eastern street exit. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) **20/20** on 2026-12-16 (Asia/Taipei).
 
@@ -440,10 +442,14 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 | R2a | 05–07 | Riverbank, landing and workshops | [Accepted 18/18](docs/phase-12c4c-instructor-review.md) |
 | R2b | 08–09 | Rainbow Bridge and markets | [Accepted 19/19 · B](docs/phase-12c4d-instructor-review.md) |
 | R3 | 09 seam and 10–14 | Parade ground, gate streets and large residences | [Accepted 20/20 · riders 8/8](docs/phase-12c4e-instructor-review.md) |
-| R4 | 15–17 | Large timber bridge and working waterfront | [Review pending](docs/phase-12c4f-instructor-review.md) |
-| R5 | 18–22 | Deer park and palace gardens | Future |
+| R4 | 15–17 | Large timber bridge and working waterfront | [Accepted 20/20](docs/phase-12c4f-instructor-review.md) |
+| R5 | 18–22 | Deer park and palace gardens | [Review pending](docs/phase-12c4g-instructor-review.md) |
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
+
+### Gate 12C.4G · Gardens and palace courts
+
+Keep the 840.344 m promenade, the island and terrace walks, the 609 figures and all accepted architecture. Follow [the five plates](docs/phase-12c4g-artwork.md) from the last transfer through deer and paired pavilions to the two courts, then return to the eastern outlook. Add a west spur and a court behind the pond within [the mapped bounds](docs/research/qingming-riverside/phase-12c4g-garden.svg). Verify both water modes against PR #25. Keep all 22 comparisons local. Only the instructor can accept the new scenes. Gate 12C.5 remains outside scope.
 
 ### Gate 12C.4F · Timber bridge and work along the two banks
 
