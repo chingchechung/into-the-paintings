@@ -2,12 +2,12 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright-core';
 import {serveSite} from '../serve.mjs';
-import {cityViews} from '../../tests/city-probes.mjs';
+import {cavalryView,cityViews} from '../../tests/city-probes.mjs';
 
 const [start='field',channel='chrome']=process.argv.slice(2);
 const check=process.argv.includes('--check');
-const base='.review-output/phase-12c4e/';
-assert(['field','gate','shops','entry','court','gallery','C2'].includes(start)&&['chrome','msedge'].includes(channel));
+const base='.review-output/phase-12c4e/cavalry/';
+assert(['cavalry','field','gate','shops','entry','court','gallery','C2'].includes(start)&&['chrome','msedge'].includes(channel));
 const density='B';
 const root=base+'local-review';
 const site=await serveSite({root,port:0,quiet:true});
@@ -19,7 +19,7 @@ try{
   await page.waitForSelector('#handscroll-overview[data-source=artwork]');
   if(start!=='C2'){
     await page.waitForFunction(()=>window.__skyReview?.state().buildings.settled);
-    const pose=cityViews.find(([n])=>n===start);
+    const pose=start==='cavalry'?cavalryView:cityViews.find(([n])=>n===start);
     const actual=await page.evaluate(([,x,z,tx,tz,pitch])=>{
       const api=window.__skyReview;
       api.stepCamera(.03,1);

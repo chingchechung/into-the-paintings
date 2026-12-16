@@ -9,6 +9,7 @@ param(
     [switch]$Rural,
     [switch]$Riverside,
     [switch]$City,
+    [switch]$Cavalry,
     [switch]$Market,
     [switch]$Final
 )
@@ -18,6 +19,7 @@ if ($Refinement) { $base = '.review-output/phase-12c2/refinement/verification' }
 if ($FixedStudy) { $base = '.review-output/phase-12c2/fixed-lod-study/verification' }
 if ($Final) { $base = '.review-output/phase-12c2/final/verification' }
 if ($City) { $base = '.review-output/phase-12c4e/final' }
+if ($Cavalry) { $base = '.review-output/phase-12c4e/cavalry/final' }
 if ($Market) { $base = '.review-output/phase-12c4d/final' }
 if ($Riverside) { $base = '.review-output/phase-12c4c/final' }
 if ($Rural) { $base = '.review-output/phase-12c4b/final' }
@@ -78,7 +80,7 @@ foreach ($browser in 'chrome','msedge') {
         '--root',$site,'--output',"$output/smoke",'--browser',$browser)
     $composition = @('tests/phase-11c-refinement.mjs',
         '--root',$site,'--baseline',"$control/static",'--output',"$output/canonical",'--browser',$browser)
-    if ($City) {
+    if ($City -or $Cavalry) {
         $composition[4] = '.review-output/phase-12c4d/final/static'
         $composition += '--city-baseline'
     }

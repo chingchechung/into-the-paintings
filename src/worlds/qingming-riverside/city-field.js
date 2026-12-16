@@ -21,27 +21,6 @@ function uniform(g,fold){
   g.lathe(0,0,0,[[1.564,.205],[1.614,.211],[1.68,.13]],ink);
   g.lathe(0,0,0,[[1.611,.204],[1.744,.051],[1.786,.024]],red);
 }
-function horse(g){
-  const clay=0x935538;
-  g.lathe(0,0,0,[[.747,.2,.61],[1.064,.366,.911],[1.303,.32,.831],[1.405,.142,.682]],clay);
-  for(const s of sides){
-    for(const l of sides){
-      const knee=[s*.198,.506,l*.603+s*.115];
-      g.rod([s*.179,1.089,l*.57],knee,.153,clay,.068);
-      g.rod(knee,[s*.198,.09,l*.61+s*.131],.068,ink,.047);
-      g.box(s*.198,.056,l*.61+s*.131,.137,.112,.174,ink);
-    }
-    g.rod([s*.07,1.87,1.02],[s*.112,2.053,1.056],.048,clay,.018);
-    g.oval(.143*s,1.755,1.128,.032,.042,.039,ink,5);
-    g.rod([s*.12,1.47,1.344],[s*.241,1.16,.605],.022,gold);
-  }
-  g.rod([0,1.159,.555],[0,1.796,.986],.314,clay,.176);
-  g.rod([0,1.834,.997],[0,1.451,1.406],.191,clay,.121);
-  g.oval(0,1.457,1.4,.128,.096,.137,ink);
-  g.rod([0,1.824,.908],[0,1.326,.327],.132,ink,.096);
-  g.rod([0,1.245,-.827],[-.118,.36,-1.106],.078,ink,.112);
-  g.oval(0,1.325,0,.395,.125,.425,0x9b2c20);
-}
 function streamer(g,tint){
   g.rod([0,0,0],[0,4.53,0],.052,ink,.036);
   g.oval(0,4.54,0,.084,.156,.084,gold);
@@ -99,13 +78,8 @@ export function field(sector){
     person('drummer',64,-58.52,-2.89);
     person('banner',57.82,-58.97,-.23);
   });
-  sector('riders',82,({item,person})=>{
-    for(let i=0;i<6;i++){
-      const x=78.56+(i%2)*3.87+.28*Math.sin(i),z=-69.77+Math.floor(i/2)*3.67+i%2;
-      const yaw=-1.28+.24*Math.cos(i);
-      item('horse',x,z,.923,3,yaw,horse);
-      person(i%3?'herder':'rider',x,z,yaw,.93,.974);
-    }
+  sector('riders',82,({item,person,cavalry})=>{
+    cavalry();
     for(const z of [-58,-64,-70])item('ochre',86,z,.19,.19,.22,g=>streamer(g,0xd09132));
     person('banner',78.33,-58.89,-1.24);
     person('sage',81.23,-58.43,-2.32);

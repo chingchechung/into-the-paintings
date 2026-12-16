@@ -38,7 +38,8 @@ export const cityViews=[
   ['meal',208.36,-24.29,213,-28.4,-0.046],
 ];
 const walk=(name,x,end,seconds,shift=false)=>[name,x,-24,end,-24,0,seconds,shift];
-export const citySamples=[...cityViews.slice(0,11),...cityViews.slice(27,30),
+export const cavalryView=['cavalry',71.5,-66.5,80,-66.5,-.035];
+export const citySamples=[...cityViews.slice(0,11),...cityViews.slice(27,30),cavalryView,
   walk('enter',85,123,10),walk('return',126,88,10),
   walk('street',119,235,30.5),walk('fast',119,235,20.4,true),
   walk('through',32,294,69),
@@ -62,7 +63,7 @@ export async function probeCity({name,seconds}){
   if(seconds||name==='turn')id=requestAnimationFrame(follow);
   window.frameTimes=[];
   try{
-    const b=await api.measure(seconds?seconds*1000:name==='turn'?5760:3500);
+    const b=await api.measure(seconds?seconds*1000:name==='turn'?5760:name==='cavalry'?20000:3500);
     const arr=window.frameTimes.sort((a,b)=>a-b);
     Object.assign(b.timing,{visited,regions,supports,frameCPU:{samples:arr.length,
       p50Ms:arr[Math.floor(arr.length*.5)],p95Ms:arr[Math.floor(arr.length*.95)]}});

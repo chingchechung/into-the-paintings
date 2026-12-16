@@ -9,10 +9,11 @@ import {routePoints} from '../src/worlds/qingming-riverside/handscroll-layout.js
 import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscroll-mapping.js';
 import {walkingSpeed} from '../src/world/walking.js';
 
-const city=process.argv.includes('--city');
+const cavalry=process.argv.includes('--cavalry');
+const city=cavalry||process.argv.includes('--city');
 const market=city||process.argv.includes('--market');
 const riverside=market||process.argv.includes('--riverside');
-const base=city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const base=cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;

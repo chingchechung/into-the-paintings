@@ -112,6 +112,7 @@ const authoredFiles = [
   'src/worlds/qingming-riverside/city-scenes.js',
   'src/worlds/qingming-riverside/city-craft.js',
   'src/worlds/qingming-riverside/city-field.js',
+  'src/worlds/qingming-riverside/city-cavalry.js',
   'src/worlds/qingming-riverside/city-estate.js',
   'src/worlds/qingming-riverside/city-street.js',
   'src/worlds/qingming-riverside/quay-goods.js',

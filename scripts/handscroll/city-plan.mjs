@@ -28,7 +28,13 @@ function panel(x,y,s,ox,oz,w,h){
     newBuild(56,-52,9,2);
     newBuild(69,-52,19,2);
     for(const z of [-70,-64])for(let i=0;i<3;i++)activity(57.5,z+i*1.52,8,.65);
-    for(let i=0;i<6;i++)activity(77+(i%2)*3.87,-70.3+Math.floor(i/2)*3.67+i%2,3,1.1);
+    // The two trios occupy opposite legs of one east-field circuit.
+    parts.push(`<rect x="${X(77)}" y="${Y(-72.5)}" width="${6*s}" height="${12*s}" rx="${3*s}" fill="none" stroke="#b85336" stroke-width="${.44*s}"/>`);
+    for(const x of [77,83]){
+      const sign=x===77?-1:1;
+      parts.push(`<path d="M${X(x-.65)} ${Y(-66.5-sign*.7)} l${s*.65} ${sign*s*1.4} l${s*.65} ${-sign*s*1.4}" fill="none" stroke="#b85336" stroke-width="${s*.42}"/>`);
+    }
+    eye(71.5,-66.5);
     for(const a of [[67,-54],[61,-57],[68,-64],[74,-71],[84,-54]])eye(...a);
   }
   if(ox+w>250){

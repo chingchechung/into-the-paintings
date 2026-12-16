@@ -5,10 +5,11 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {pixelDifference} from './compare-canvas.mjs';
 
-const city=process.argv.includes('--city');
+const cavalry=process.argv.includes('--cavalry');
+const city=cavalry||process.argv.includes('--city');
 const market=city||process.argv.includes('--market');
 const riverside=process.argv.includes('--riverside');
-const base=city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
+const base=cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
 const [channel='chrome',label='parity']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel)&&/^[a-z0-9-]+$/.test(label));
 const out=base+'/'+label+'-'+channel;
@@ -16,7 +17,7 @@ await mkdir(out);
 const browser=await chromium.launch({channel});
 const screens=new Map(),errors=[],report={errors,checks:[]};
 async function capture(which){
-  const control=city?'.review-output/phase-12c4d':market?'.review-output/phase-12c4c':riverside?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+  const control=cavalry?'.review-output/phase-12c4e':city?'.review-output/phase-12c4d':market?'.review-output/phase-12c4c':riverside?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
   const root=(which==='control'||which==='repeat'?control:base)+'/final/static';
   const site=await serveSite({root,port:0,mount:'/nested/view/',quiet:true});
   const p=await browser.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1});

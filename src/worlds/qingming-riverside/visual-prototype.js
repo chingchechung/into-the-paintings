@@ -150,7 +150,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   const market = createMarketScene({cell: marketCell, library: west.library, boats: river.boats,
     bridge, architecture, firstId});
   architecture.footprints.push(...market.footprints);
-  const city = createCityScenes(reaches[1],west.library,firstId+market.state().static+market.state().semi);
+  const {updateCavalry,...city} = createCityScenes(reaches[1],west.library,firstId+market.state().static+market.state().semi);
   const rainbow = [landscape.group, architecture.group, bridge.group];
   const cells = createHandscrollCells([...terrain.cells, ...reaches.flatMap((reach) => reach.cells)], rainbow);
   scene.add(...rainbow, river.group, population.group, cells.group);
@@ -407,6 +407,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     reaches[0].rural.update(time, camera.position.x);
     reaches[0].riverside.update(time);
     market.update(time);
+    updateCavalry(time, camera.position);
     const actorElapsed = performance.now() - actorStart;
     river.update(time);
     if (bridge.group.visible) {
