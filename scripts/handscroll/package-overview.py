@@ -8,23 +8,35 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
-market = '--market' in sys.argv
+cavalry = '--cavalry' in sys.argv
+city = cavalry or '--city' in sys.argv
+market = '--market' in sys.argv and not city
 trial = market and '--sparse' in sys.argv
 riverside = '--riverside' in sys.argv or market
-rural = '--rural' in sys.argv or riverside
-phase = 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
+rural = '--rural' in sys.argv or riverside or city
+phase = 'phase-12c4e' if city else 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
 target = Path('.review-output', phase, 'density-a' if trial else 'final').absolute()
-suffix = '-a' if trial else ''
+if cavalry:
+    target = target.parent/'cavalry'/'final'
+suffix = '-cavalry' if cavalry else '-a' if trial else ''
 name = f'into-the-paintings-{phase}{suffix}-verification-web.zip'
 control = Path('.review-output/phase-12c4a/final' if rural else '.review-output/phase-12c3a/verification')
 if riverside:
     control = Path('.review-output/phase-12c4b/final')
 if market:
     control = Path('.review-output/phase-12c4c/final')
+if city:
+    control = Path('.review-output/phase-12c4d/final')
+if cavalry:
+    control = target.parents[1]/'final'
 inventory = control if rural else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if market:
+if cavalry:
+    assert old.is_file() and baseline['zipSha256'] == '4661c75885b8b903bdf10a6ad539bbc06a86bc6fc39bd17dfe71339e0d8ac3cc'
+elif city:
+    assert baseline['zipSha256'] == '577d71c48e74856d253fa9900a8315c862ad961b71339a624a8c4908876a23c0'
+elif market:
     assert baseline['zipSha256'] == 'c3874dd74dbc958fe4ea2538cc38b927834fcf880dc35eb144ccd87c75fa6cd8'
 elif riverside:
     assert baseline['zipSha256'] == 'c6576c0d83a92b628ed9b1e3db6cba86c4e91f5272a51cc2e5c90b288b360784'
@@ -44,9 +56,17 @@ if riverside:
                   ['quay-goods', 'river-moorings', 'riverside-layout', 'riverside-scene']}
 if market:
     additional = {source+p+'.js' for p in ['market-scene', 'market-layout', 'market-goods']}
-assert len(expected) == (303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
+if city:
+    additional = {source+'city-'+p+'.js' for p in ['scenes','craft','field','street','estate']}
+if cavalry:
+    additional = {source+'city-cavalry.js'}
+assert len(expected) == (311 if cavalry else 306 if city else 303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
-if rural:
+if cavalry:
+    changes.update(source+p+'.js' for p in ['city-scenes','city-field','walking-surfaces','village-craft'])
+elif city:
+    changes.update(source+p+'.js' for p in ['handscroll-layout','handscroll-mapping','handscroll-terrain','landscape-prototype','market-scene'])
+elif rural:
     changes.add(source+'handscroll-west.js')
 if market:
     changes.update(source+p+'.js' for p in ['village-actors', 'village-craft'])

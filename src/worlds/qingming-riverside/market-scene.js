@@ -56,7 +56,7 @@ function obstacles(actors,items){
 
 // Preserve vertex positions and the full village costume silhouettes. Only
 // pack normalized normals and dyes in large, immutable market batches.
-function pack(geo){
+export function pack(geo){
   for(const [key,scale,Attribute] of [['normal',127,Int8BufferAttribute],['color',255,Uint8BufferAttribute]]){
     const values=geo.attributes[key].array;
     geo.setAttribute(key,new Attribute(values.map(v=>Math.round(v*scale)),3,true));

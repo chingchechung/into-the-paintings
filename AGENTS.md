@@ -11,7 +11,7 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.4D.** [PR #22](https://github.com/chingchechung/into-the-paintings/pull/22) merged into main at `434bd2423d533df505a62cba3d9702fa6e90e499`. On 2026-12-15 (Asia/Taipei) the instructor confirmed [R1](docs/phase-12c4b-instructor-review.md) and [R2a](docs/phase-12c4c-instructor-review.md) **18/18 each**. [R2b](docs/phase-12c4d-results.md) covers the Rainbow Bridge market in 08 and part of 09. Preserve the drill ground and gate-facing subjects for R3. [Gate 12C.4D](docs/phase-12c4d-instructor-review.md) awaits walking review and a density decision.
+**CURRENT SCOPE — PHASE 12C.4E.** On 2026-12-15 (Asia/Taipei) the instructor confirmed R1 and R2a at 18/18 each and R2b at **19/19 with B adopted**. [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23) merged at `db2a254e2929f446d639b33f996455e05eb7ae82`. [R3](docs/phase-12c4e-results.md) covers the field in 09 and 10–14 up to the eastern street exit. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) **20/20** on 2026-12-16 (Asia/Taipei). Only the [six mounted figures](docs/phase-12c4e-cavalry.md) change before the instructor merges [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24).
 
 **Gate 12C.4B history.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) established the accepted wide locator and comparison atlas. [R1 delivery](docs/phase-12c4b-results.md) covered 01–04 and retained the theater exterior.
 
@@ -132,7 +132,11 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.4D
+## 10. Gate 12C.4E
+
+Use `feature/phase-12c4e-r3-city-regional-scene-reconstruction` and the existing draft PR #24. The current follow-up covers the six riders only. Keep all 495 people, including the 42 static figures in the ranks. Compare the moving trios with the intact accepted R3 archive and isolate new evidence under `.review-output/phase-12c4e/cavalry/`. Limit the two lateral sites to the [R3 drawing](docs/research/qingming-riverside/phase-12c4e-city.svg). Keep the 349 accepted actors and the market B, 56 Fixed LOD0 buildings, 12 independent landmarks, 20 cells, original route, learning and Starry Night. Check both qualities against the intact PR #23 B archive. Retain earlier evidence. Re-run the complete regression on the final candidate with the same Chrome pixel tolerance. Keep private evidence in ignored `.review-output/phase-12c4e/`. Stop before merge, release, tag, deployment or R4/R5 work.
+
+### Archived Gate 12C.4D instructions
 
 Use `feature/phase-12c4d-r2b-rainbow-bridge-market-reconstruction` and one draft PR. Only dress the existing bridge, banks, shopfronts and boats in the market. Preserve 117 dynamic, 27 semi-static and 69 static actors, C2 Refined, the 20 cells, fixed ordinary models, individual landmark policies, navigation, education and Starry Night. Compare fixed density builds in both water modes against PR #22 and retain #20 and #21 controls. No live density selector. Keep all private evidence and builds in ignored `.review-output/phase-12c4d/`. No merge, release, tag, deployment or R3 work.
 

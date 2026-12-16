@@ -9,9 +9,11 @@ import {routePoints} from '../src/worlds/qingming-riverside/handscroll-layout.js
 import {anchors,courtyard,locate} from '../src/worlds/qingming-riverside/handscroll-mapping.js';
 import {walkingSpeed} from '../src/world/walking.js';
 
-const market=process.argv.includes('--market');
+const cavalry=process.argv.includes('--cavalry');
+const city=cavalry||process.argv.includes('--city');
+const market=city||process.argv.includes('--market');
 const riverside=market||process.argv.includes('--riverside');
-const base=market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
+const base=cavalry?'.review-output/phase-12c4e/cavalry':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':process.argv.includes('--rural')?'.review-output/phase-12c4b':'.review-output/phase-12c4a';
 const [channel='chrome',run='check']=process.argv.slice(2);
 assert(['chrome','msedge'].includes(channel) && /^[a-z0-9-]+$/.test(run));
 const dir=base+'/'+run+'-'+channel;
@@ -124,8 +126,8 @@ async function checkMap(p){
   assert(Math.abs(t.left-sample.left)<.000001 && Math.abs(t.right-t.left-sample.width)<.000001,JSON.stringify(sample));
   return sample;
 }
-async function traverse(p,reverse,rebuilds){
-  const points=reverse?routePoints.toReversed():routePoints;
+async function traverse(p,reverse,rebuilds,branch='',path=routePoints){
+  const points=reverse?path.toReversed():path;
   const samples=await p.evaluate(async ({points,speed,reverse})=>{
     const api=window.__skyReview;
     const [x0,z0]=points[0];
@@ -152,17 +154,23 @@ async function traverse(p,reverse,rebuilds){
     }
     return data;
   },{points,speed:walkingSpeed(reverse),reverse});
-  await writeFile(dir+(reverse?'/return.json':'/out.json'),JSON.stringify(samples));
+  await writeFile(dir+'/'+branch+(reverse?'return.json':'out.json'),JSON.stringify(samples));
   let prev;
   for(const s of samples){
     const t=locate(s.wx,s.wz);
     assert(s.error<1e-5 && s.region===t.region && Math.abs(t.left-s.u)<1e-6 &&
       Math.abs(t.right-t.left-s.w)<1e-6,JSON.stringify(s));
     assert(s.ready===56 && s.fixed && s.rebuilds===rebuilds);
-    if(prev) assert((s.u-prev.u)*(reverse?1:-1)>=-1e-6);
+    if(prev&&!branch) assert((s.u-prev.u)*(reverse?1:-1)>=-1e-6);
     prev=s;
   }
   const surfaces=new Set(samples.map(s=>s.support));
+  if(branch){
+    assert(surfaces.has(branch)&&surfaces.has(branch==='drill-ground'?'far-inland':'city-inland'));
+    assert(samples.every(s=>s.region==='R3'));
+    report.checks.push({branch,reverse,samples:samples.length,maxError:Math.max(...samples.map(s=>s.error))});
+    return;
+  }
   assert(surfaces.has('bridge-deck') && surfaces.has('timber-deck'));
   assert.equal(new Set(samples.map(s=>s.region)).size,6);
   report.checks.push({reverse,samples:samples.length,maxError:Math.max(...samples.map(s=>s.error))});
@@ -230,6 +238,21 @@ async function review(p){
       checkBuildings(await state(p),rebuilds);
     }
     report.checks.push('Ten R2b waypoints from the approach to the bend');
+  }
+  if(city){
+    for(const reverse of [false,true]){
+      await traverse(p,reverse,rebuilds,'drill-ground',[[67,-24],[67,-57],[70,-62],[70,-71]]);
+      await traverse(p,reverse,rebuilds,'estate-garden',[[231,-24],[231,-40],[233,-40],[233,-55],
+        [244,-56],[244,-69],[244,-56],[231.9,-56],[231.9,-75]]);
+    }
+    for(const [x,z] of [[67,-50],[67,-53.6],[61.6,-57.3],[70,-62],[99.8,-24],[148,-24],
+      [233,-43.1],[233,-55],[244,-63.3],[231.9,-66],[237,-69],[254,-71]]){
+      await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);
+      await wait(p);
+      assert.equal((await checkMap(p)).region,'R3');
+      checkBuildings(await state(p),rebuilds);
+    }
+    report.checks.push('Twelve R3 map positions including both lateral seams');
   }
   for(const [x,z] of [[-113,10.5],[-12,-23],[12,24],[243,-39],[238,-38],[300,11],[320,0],[439,40],[439,46],[484,24]]){
     await p.evaluate(([x,z])=>window.__skyReview.setGroundedPose({position:[x,0,z],yaw:0,pitch:0}),[x,z]);

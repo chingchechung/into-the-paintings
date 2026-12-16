@@ -39,6 +39,8 @@ function hitsObstacle(x, z, footY, obstacle) {
     const nearestZ = Math.max(0, Math.abs(localZ) - obstacle.halfDepth);
     if (nearestX * nearestX + nearestZ * nearestZ >= radius * radius) return false;
   }
+  // A moving group can refine its fixed swept bound without rebuilding the grid.
+  if (obstacle.overlapsPlayer && !obstacle.overlapsPlayer(x, z, radius)) return false;
   const bottom = typeof obstacle.minY === 'function' ? obstacle.minY(x, z) : obstacle.minY ?? -Infinity;
   const top = typeof obstacle.maxY === 'function' ? obstacle.maxY(x, z) : obstacle.maxY ?? Infinity;
   return footY + walkingBodyHeight > bottom + epsilon && footY < top - epsilon;

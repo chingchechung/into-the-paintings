@@ -106,7 +106,15 @@ export function locate(x,z) {
   const a=anchors[i-1], b=anchors[i];
   const t=clamp((station-a.station)/(b.station-a.station));
   const branch=smooth((-z-26)/14)*smooth(1-Math.abs(x-courtyard.world[0])/36);
-  const edge=k=>mix(mix(a.range[k],b.range[k],t),courtyard.range[k],branch);
+  // The field belongs to the upper part of 09, above the market. The
+  // estate moves through 12 into the pool and corridor on 13–14.
+  const field=smooth((-z-34)/21)*smooth((x-52)/4)*smooth((97-x)/8);
+  const estate=smooth((-z-46)/11)*smooth(1-Math.max(229-x,x-258,0)/12);
+  const garden=mix(artworkX(12,.28),artworkX(13,.14),smooth((-z-57)/16));
+  const edge=k=>{
+    const main=mix(mix(a.range[k],b.range[k],t),courtyard.range[k],branch);
+    return mix(mix(main,artworkX(9,.28)+(k-.5)*.058,field),garden+(k-.5)*.066,estate);
+  };
   const region=regionAt(x).id;
   return {region,name:sections.find(s=>s.id===region).name,station,left:edge(0),right:edge(1)};
 }

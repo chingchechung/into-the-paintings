@@ -31,14 +31,24 @@ test('Phase 11C preserves the accepted roads, crossings, support heights and por
   const roads = [...primaryRoads, ...reaches.flatMap((reach) => reach.roads)];
   const geometry = ({ id, points }) => ({ id, points });
   assert.deepEqual(roads.map(geometry), acceptedRoadNetwork.roads.map(geometry));
-  assert.deepEqual(walking.transitions, acceptedLayout.transitions);
+  // Keep the exact archived 11C arrays and specify the two additions separately.
+  const branches = [
+    {from:'far-inland',to:'drill-ground',axis:'z',at:-51,min:55,max:89},
+    {from:'city-inland',to:'estate-garden',axis:'z',at:-51,min:229,max:258},
+  ];
+  const added = id => branches.some(b=>b.to===id);
+  assert.deepEqual(walking.transitions.filter(t=>!added(t.to)), acceptedLayout.transitions);
+  assert.deepEqual(walking.transitions.filter(t=>added(t.to)), branches);
   const round = (x) => Number(x.toFixed(4));
   const groundProfiles = walking.supports.map(({ id, minX, maxX, minZ, maxZ, heightAt }) => ({
     id, minX, maxX, minZ, maxZ,
     centerY: round(heightAt((minX + maxX) / 2, (minZ + maxZ) / 2)),
     cornerY: [[minX, minZ], [minX, maxZ], [maxX, minZ], [maxX, maxZ]].map(([x, z]) => round(heightAt(x, z))),
   }));
-  assert.deepEqual(groundProfiles, acceptedLayout.supports);
+  assert.deepEqual(groundProfiles.filter(p=>!added(p.id)), acceptedLayout.supports);
+  assert.deepEqual(groundProfiles.filter(p=>added(p.id)),branches.map(b=>({
+    id:b.to,minX:b.min,maxX:b.max,minZ:-79,maxZ:-51,centerY:1.2,cornerY:[1.2,1.2,1.2,1.2],
+  })));
 });
 
 test('moved proxy bodies, obstacles and landmark envelopes agree on the same placement', () => {

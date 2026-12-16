@@ -6,7 +6,7 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint.** [PR #22](https://github.com/chingchechung/into-the-paintings/pull/22) merged into main at `434bd2423d533df505a62cba3d9702fa6e90e499`. On 2026-12-15 (Asia/Taipei) the instructor confirmed [R1](docs/phase-12c4b-instructor-review.md) and [R2a](docs/phase-12c4c-instructor-review.md) **18/18 each**. [R2b](docs/phase-12c4d-results.md) covers the Rainbow Bridge market in 08 and part of 09. Preserve the drill ground and gate-facing subjects for R3. [Gate 12C.4D](docs/phase-12c4d-instructor-review.md) awaits walking review and a density decision.
+**Current checkpoint.** On 2026-12-15 (Asia/Taipei) the instructor confirmed R1 and R2a at 18/18 each and R2b at **19/19 with B adopted**. [PR #23](https://github.com/chingchechung/into-the-paintings/pull/23) merged at `db2a254e2929f446d639b33f996455e05eb7ae82`. [R3](docs/phase-12c4e-results.md) covers the field in 09 and 10–14 up to the eastern street exit. The instructor accepted [Gate 12C.4E](docs/phase-12c4e-instructor-review.md) **20/20** on 2026-12-16 (Asia/Taipei). Only the [six mounted figures](docs/phase-12c4e-cavalry.md) change before the instructor merges [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24).
 
 **Gate 12C.4B history.** [PR #20](https://github.com/chingchechung/into-the-paintings/pull/20) established the accepted wide locator and comparison atlas. [R1 delivery](docs/phase-12c4b-results.md) covered 01–04 and retained the theater exterior.
 
@@ -436,14 +436,20 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 | --- | --- | --- | --- |
 | R1 | 01–04 | Fields, lane, village and theater | [Accepted 18/18](docs/phase-12c4b-instructor-review.md) |
 | R2a | 05–07 | Riverbank, landing and workshops | [Accepted 18/18](docs/phase-12c4c-instructor-review.md) |
-| R2b | 08–09 | Rainbow Bridge and markets | [Gate 12C.4D pending](docs/phase-12c4d-instructor-review.md) |
-| R3 | 09 seam and 10–14 | Parade ground, gate streets and large residences | Future |
+| R2b | 08–09 | Rainbow Bridge and markets | [Accepted 19/19 · B](docs/phase-12c4d-instructor-review.md) |
+| R3 | 09 seam and 10–14 | Parade ground, gate streets and large residences | [Accepted 20/20 · rider follow-up](docs/phase-12c4e-instructor-review.md) |
 | R4 | 15–17 | Large timber bridge and working waterfront | Future |
 | R5 | 18–22 | Deer park and palace gardens | Future |
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
 
-### Gate 12C.4D · Rainbow Bridge markets
+### Gate 12C.4E · Two side paths and the gate street (accepted 20/20)
+
+The instructor requested a short return circuit for the six mounted figures. Preserve the 42 stationary ranks, central walking space and total of 495 people. Verify clearance through both turns and compare both presets with the accepted static field. The supplemental motion is pending instructor review.
+
+Keep the original 840.344 m route and the accepted market B. On 09–14, lead the walker into an open field past the ordered files, across the short bridge and through the vault into the commercial streets. Connect the existing residential lane to the formal entrance, inner court and pool walk. Both branches are within the 4A study areas. [Drawing](docs/research/qingming-riverside/phase-12c4e-city.svg) · [Costs](docs/phase-12c4e-performance.md) · [Manual review](docs/phase-12c4e-instructor-review.md). No work east of R3.
+
+### Gate 12C.4D · Rainbow Bridge markets (accepted 19/19 with B)
 
 Read the uphill counters and the opposite bank from the unchanged C2 camera. Follow the flower cart, the paired box loads and bridge displays to the onlookers and the shaded service area. Judge the two fixed [density builds](docs/phase-12c4d-density.md) from both directions and compare the [costs](docs/phase-12c4d-performance.md) on long walks. Keep image 09’s drill ground, training and gate-facing work outside R2b. Replace only 08 and 09 in the local atlas. Stop for [instructor review](docs/phase-12c4d-instructor-review.md).
 

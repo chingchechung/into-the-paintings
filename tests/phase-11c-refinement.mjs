@@ -9,7 +9,7 @@ import { serveSite } from '../scripts/serve.mjs';
 
 const { values } = parseArgs({ options: {
   root: { type: 'string' }, baseline: { type: 'string' }, output: { type: 'string' },
-  browser: { type: 'string' }, 'market-baseline': { type: 'string' },
+  browser: { type: 'string' }, 'city-baseline': {type:'boolean'}, 'market-baseline': { type: 'string' },
 } });
 assert(values.root && values.baseline && values.output, 'Supply the isolated site, verified reviewed extraction and evidence output.');
 const mount = '/review/phase-11c/refinement/';
@@ -115,7 +115,7 @@ async function run(channel, site, baseline) {
       // Recreate the historical shells for the historical pixel check.
       // Keep the current market in both ordinary and explicit captures above.
       let comparable=ordinary,exteriors=ordinary;
-      if(site.root){
+      if(site.root&&!values['city-baseline']){
         if(marketBaseline){
           assert.equal(reference.market.density,'B');
           // The 12B.2 reference predates the market. Isolate just these new
@@ -167,10 +167,19 @@ async function run(channel, site, baseline) {
       await settle(page);
       const historical = await state(page);
       assert.deepEqual(historical.pose, reference.pose);
+      if(values['city-baseline']){
+        assert.equal(historical.market.density,'B');
+        assert.equal(historical.city,undefined);
+        assert.equal(reference.market.density,'B');
+        assert(reference.city.static>0);
+      }
       const ordinaryToExplicit = await pixelDifference(page, ordinary, explicit);
       const previous=await canvas(page);
       const ordinaryToReviewed = await pixelDifference(page, ordinary, previous);
       const shellsToReviewed = await pixelDifference(page, comparable, previous);
+      if(values['city-baseline']){
+        assert(ordinaryToReviewed.meanRgb<.1 && ordinaryToReviewed.changedPixels<width*height*.05);
+      }
       // Historical mode keeps its original full-frame check. The separate
       // market comparison uses the unmodified, accepted PR #22 extraction.
       let marketDelta=null,backgroundDelta=null,exteriorDelta=ordinaryToReviewed;
@@ -189,7 +198,7 @@ async function run(channel, site, baseline) {
       console.log({width,ordinaryToExplicit,ordinaryToReviewed,shellsToReviewed,backgroundDelta,marketDelta,exteriorDelta});
       assert(ordinaryToExplicit.meanRgb < .1 && shellsToReviewed.meanRgb < .1,
         'Ordinary and explicit must agree, as must the reviewed and restored historical shells.');
-      if(site.root){
+      if(site.root&&!values['city-baseline']){
         // Bound the two independent changes at the original threshold apiece.
         // Keep the aggregate delta in the report for comparison with 12B.2.
         for(const delta of [exteriorDelta,marketDelta].filter(Boolean)){
@@ -280,6 +289,7 @@ await mkdir(values.output, { recursive: true });
 const site = await serveSite({ port: 0, root: values.root, mount, quiet: true });
 if(ordinaryEntryFiles(values.root).length===62)site.root=values.root;
 const baseline = await serveSite({ port: 0, root: values.baseline, mount, quiet: true });
+if(values['city-baseline'])baseline.root=values.baseline;
 const priorRoot=values['market-baseline'];
 const marketBaseline=priorRoot?await serveSite({port:0,root:priorRoot,mount,quiet:true}):null;
 if(marketBaseline)marketBaseline.root=priorRoot;

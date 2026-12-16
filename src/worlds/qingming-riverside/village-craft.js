@@ -170,7 +170,7 @@ export function createVillageLibrary(){
   }
   // Vertex alpha on the ground only. The soft footprint follows the long
   // axis of each cart, animal or bench without a bitmap or shadow camera.
-  function contacts(parent,key,y,rows){
+  function contacts(parent,key,y,rows,count){
     const positions=[],colors=[],indices=[];
     for(const {x,z,yaw=0,width=.69,depth=.44,support} of rows){
       const start=positions.length/3;
@@ -189,7 +189,7 @@ export function createVillageLibrary(){
     geo.setAttribute('color',new Float32BufferAttribute(colors,4));
     geo.setIndex(indices);
     geometries.set(key,geo);
-    const mesh=new Mesh(geo,wash);
+    const mesh=count?new InstancedMesh(geo,wash,count):new Mesh(geo,wash);
     mesh.name=key;
     parent.add(mesh);
     batches.push(mesh);
