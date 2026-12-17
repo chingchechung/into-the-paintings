@@ -1,6 +1,16 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
+## Gate 12C.5A · Full World Visual Review Gallery
+
+The instructor accepted R5 **20/20**, completing the 22 regional plates. Follow the [matrix](docs/phase-12c5a-matrix.md) from the first field to the last pavilion. This pass adds three small groups of field and roadside details and blends two dirt-road joins. All 700 people and the original route remain in place.
+
+[繁體中文驗收表及圖廊](docs/phase-12c5a-instructor-review.md) · [Seven transitions and changes](docs/phase-12c5a-integration.md) · [Checks and ZIP](docs/phase-12c5a-results.md) · [Future optimization candidates](docs/phase-12c5b-optimization-candidates.md)
+
+On the prepared machine run `node scripts/serve.mjs 8080 / .review-output/phase-12c5a/final/static`. In an existing browser visit [Qingming](http://127.0.0.1:8080/?painting=qingming-riverside). Open `.review-output/phase-12c5a/gallery/index.html` as a local file to compare the historical screenshots and six new geometry studies. The studies and live display require separate review. Keep research files private.
+
+**Browser launchers and automated tests below are historical instructions.** Use only the server and browser-free checks for this gate. New browser automation needs prior instructor approval.
+
 ## Launch the immersive world
 
 Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root.
@@ -46,7 +56,7 @@ Walk under the red arch, skirt the planted rock and turn through the green gate 
 
 [繁體中文驗收與快速入口](docs/phase-12c4g-instructor-review.md) · [Changes and checks](docs/phase-12c4g-results.md) · [Reading the painting](docs/phase-12c4g-artwork.md) · [Plan and paths](docs/research/qingming-riverside/phase-12c4g-garden.svg) · [Inventory](docs/phase-12c4g-assets.md) · [Costs](docs/phase-12c4g-performance.md)
 
-On the prepared research computer, run `node scripts/handscroll/city-walk.mjs entry chrome --garden` from the project root. The ordinary build above uses the independent wide locator diagram. Keep the local research site, all reference images and the comparison atlas private.
+Use the current [manual instructions](docs/phase-12c5a-instructor-review.md) to visit the palace. The ordinary build uses the independent diagram. Keep the research site, all reference images and the comparison atlas private.
 
 ## R4 · Timber crossing and working waterfront
 

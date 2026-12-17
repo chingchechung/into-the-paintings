@@ -1,8 +1,8 @@
 # Gate 12C.4G · Garden and palace reconstruction
 
-2026-12-17 Asia/Taipei · **Instructor review pending** · [Start and review in 繁體中文](phase-12c4g-instructor-review.md) · [Plates 18–22](phase-12c4g-artwork.md) · [Assets](phase-12c4g-assets.md) · [Performance](phase-12c4g-performance.md)
+2026-12-17 Asia/Taipei · **Instructor accepted 20/20** · [Start and review in 繁體中文](phase-12c4g-instructor-review.md) · [Plates 18–22](phase-12c4g-artwork.md) · [Assets](phase-12c4g-assets.md) · [Performance](phase-12c4g-performance.md)
 
-The instructor accepted R3 20/20, its two mounted trios 8/8 and R4 20/20, including responsiveness in both presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. The new branch `feature/phase-12c4g-r5-garden-palace-reconstruction` starts there. Runtime and test commit `52bd4ff9fcea7422eee228866ec1a572fcb24902`. See [D101–D102](decision-log.md). This gate ends with a draft PR and local evidence. No deployment, release, merge or Gate 12C.5 work.
+The instructor accepted R3 20/20, its two mounted trios 8/8 and R4 20/20, including responsiveness in both presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. The new branch `feature/phase-12c4g-r5-garden-palace-reconstruction` starts there. Runtime and test commit `52bd4ff9fcea7422eee228866ec1a572fcb24902`. See [D101–D102](decision-log.md). [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a` after the regional review.
 
 ## Walk and composition
 
@@ -49,6 +49,8 @@ Executed on Windows in Chrome 159.0.8154.58 and Edge 159.0.4402.55. Evidence fro
 * All 19 names in the [start guide](phase-12c4g-instructor-review.md) passed `city-walk.mjs` with `--garden --check` in each browser. Each walking entry starts in the intended region and moved more than 0.22 m on W. C2 starts without the review interface.
 
 ### Commands and output names
+
+Historical evidence only. Follow the [current manual guide](phase-12c5a-instructor-review.md) during 5A. Do not run the browser commands below.
 
 These commands ran from the repository root. The gallery and paired builds are one-time generators that protect existing outputs. For a fresh run prepare the earlier accepted local archives, private originals and artwork folders first. Choose unused evidence names for repeat probes. The public site builds without these private inputs using the [standard instructions](../README.md).
 
