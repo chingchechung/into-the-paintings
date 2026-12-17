@@ -8,18 +8,20 @@ import {inspect} from './visible-actors.mjs';
 import {marketViews,marketSamples,probeMarket} from './market-probes.mjs';
 
 import {cityViews,citySamples,probeCity} from './city-probes.mjs';
+import {gardenSamples,gardenViews,gardenEye} from './garden-probes.mjs';
 import {waterfrontSamples,waterfrontViews} from './waterfront-probes.mjs';
 const waterfront=process.argv.includes('--waterfront');
-const city=waterfront||process.argv.includes('--city');
+const garden=process.argv.includes('--garden');
+const city=garden||waterfront||process.argv.includes('--city');
 const subset=process.argv.find(v=>v.startsWith('--only='))?.slice(7).split(',');
 const market=process.argv.includes('--market');
 const riverside=process.argv.includes('--riverside');
-const base=waterfront?'.review-output/phase-12c4f':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
+const base=garden?'.review-output/phase-12c4g':waterfront?'.review-output/phase-12c4f':city?'.review-output/phase-12c4e':market?'.review-output/phase-12c4d':riverside?'.review-output/phase-12c4c':'.review-output/phase-12c4b';
 const [run,root=base+'/final/static',mode='views',channel='chrome']=process.argv.slice(2).filter(v=>!v.startsWith('--'));
 assert(/^[a-z0-9-]+$/.test(run)&&['views','perf','preview','front'].includes(mode));
 const dir=base+'/'+run;
 await mkdir(dir);
-const views=waterfront?waterfrontViews:city?cityViews:market?marketViews:riverside?[
+const views=garden?gardenViews:waterfront?waterfrontViews:city?cityViews:market?marketViews:riverside?[
   ['05',-113,15.9,-116,8.5,-.08],['06',-106.4,13.53,-103,7,-.045],
   ['07',-79.6,17,-75,10,-.035],['transfer',-110.54,14.19,-116,10.38,-.007],
   ['raft',-109.02,13.45,-102,9.3,-.185],['berth',-78.23,21.45,-82,8.5,.008],
@@ -88,7 +90,7 @@ async function session(quality){
   const s=await state();
   assert.equal(s.population.count+s.population.configuredRegional,117);
   assert.equal(s.quality,quality);
-  report.gpu=s.gpu;report.rural=s.rural;report.riverside=s.riverside;report.market=s.market;report.city=s.city;report.waterfront=s.waterfront;
+  report.gpu=s.gpu;report.rural=s.rural;report.riverside=s.riverside;report.market=s.market;report.city=s.city;report.waterfront=s.waterfront;report.garden=s.garden;
   report.loads.push({quality,first:s.firstRenderMs,assets:s.assetReadyMs,river:s.river,buildings:s.buildings,
     ...await p.evaluate(()=>{
       const files=[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')];
@@ -96,13 +98,13 @@ async function session(quality){
     })});
   // Separate reverse-order Review sample for the newly visible raft sightline
   // and the long walk. The default matrix still covers both qualities.
-  const samples=city?(perf?(waterfront?waterfrontSamples:citySamples):views).filter(([n])=>!subset||subset.includes(n)):incline?Array(3).fill(views.find(v=>v[0]==='up')):repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
+  const samples=city?(perf?(garden?gardenSamples:waterfront?waterfrontSamples:citySamples):views).filter(([n])=>!subset||subset.includes(n)):incline?Array(3).fill(views.find(v=>v[0]==='up')):repeat?[views[0],views.find(v=>v[0]==='raft'),marketSamples.find(v=>v[0]==='normal')]:
     market&&perf?marketSamples:perf&&riverside?[views[0],views[1],views[2],views.find(v=>v[0]==='shop'),
     ['normal',-164,24,-43,24,0],['shift',-164,24,-43,24,0]]:perf?[views[0],views[2],views[3],['normal',-191,24,-154,24,0],['shift',-207,24,-153,24,0]]:mode==='front'?[['stage',-168,32,-168,43,-.03]]:views;
   const includeRaft=market&&perf&&!repeat&&quality==='review'&&process.argv.includes('--raft');
   const poses=includeRaft?[...samples,views.find(v=>v[0]==='raft')]:samples;
   for(const [name,x,z,tx,tz,pitch,seconds,fast] of poses){
-    await p.evaluate(({name,x,z,tx,tz,pitch,perf,city})=>{
+    await p.evaluate(({name,x,z,tx,tz,pitch,perf,city,eye})=>{
       const api=window.__skyReview;
       if(!perf)api.setTime(6);
       if(name==='C2')document.getElementById('restore').click();
@@ -112,14 +114,15 @@ async function session(quality){
           api.stepCamera(1.6);
           api.resumeCamera();
         }
-        if(city&&z< -51&&!api.state().city)api.setPose({position:[x,2.86,z],yaw:Math.atan2(x-tx,z-tz),pitch});
+        if(eye!==null)api.setPose({position:[x,eye,z],yaw:Math.atan2(x-tx,z-tz),pitch});
+        else if(city&&z< -51&&!api.state().city)api.setPose({position:[x,2.86,z],yaw:Math.atan2(x-tx,z-tz),pitch});
         else api.setGroundedPose({position:[x,0,z],yaw:Math.atan2(x-tx,z-tz),pitch});
       }
-    },{name,x,z,tx,tz,pitch,perf,city});
+    },{name,x,z,tx,tz,pitch,perf,city,eye:garden&&!s.garden?gardenEye(x,z):null});
     await settle();
     const a=await state();
     const row={quality,name,pose:a.pose,fov:a.fov,region:a.handscroll.region,support:a.support,allocations:a.allocations,water:a.river.actualMode};
-    if(city&&a.city&&x!==undefined)assert(a.support.supportId,name);
+    if(city&&a.city&&x!==undefined&&(!garden||s.garden||gardenEye(x,z)===null))assert(a.support.supportId,name);
     if(x!==undefined)assert(a.fov===(name==='stage'?50:62)&&Math.hypot(a.pose.position[0]-x,a.pose.position[2]-z)<.05,name);
     assert.equal(row.water,quality==='review'?'b':'a');
     assert.equal(a.buildings.selected,'lod0');
@@ -128,14 +131,14 @@ async function session(quality){
     if(!perf){
       if(quality==='review')await p.locator('#world').screenshot({path:dir+'/'+name+'.jpg',quality:94});
       if(mode==='views'||mode==='front')row.count=await p.evaluate(inspect);
-      console.log(quality,name,row.count?.depthVisible,row.count?.groups[waterfront?'R4':city?'R3':market?'R2b':riverside?'R2a':'audience']?.visible);
+      console.log(quality,name,row.count?.depthVisible,row.count?.groups[garden?'R5':waterfront?'R4':city?'R3':market?'R2b':riverside?'R2a':'audience']?.visible);
     }else{
       const sprint=city?fast:name==='shift';
       const walk=city?!!seconds:['normal','shift'].includes(name);
       await p.locator('#world').focus();
       if(sprint)await p.keyboard.down('Shift');
       if(walk)await p.keyboard.down('w');
-      const b=city?await p.evaluate(probeCity,{name,seconds,waterfront}):market?await p.evaluate(probeMarket,name):await p.evaluate(async ms=>{
+      const b=city?await p.evaluate(probeCity,{name,seconds,waterfront,garden}):market?await p.evaluate(probeMarket,name):await p.evaluate(async ms=>{
         window.frameTimes=[];
         const value=await window.__skyReview.measure(ms);
         const t=window.frameTimes.sort((a,b)=>a-b);
@@ -149,7 +152,10 @@ async function session(quality){
       Object.assign(row,{timing,drawCallMedian,triangleMedian,gpuMedianMs,durationMs,end:pose,buildings,river});
       console.log(quality,name,pose.position[0],drawCallMedian,timing.submittedIntervals);
       assert.equal(timing.hiddenCallbacks,0);
-      if(waterfront&&walk){
+      if(garden&&walk){
+        assert(timing.visited.length>=2);
+        assert(['garden-ramp','garden-terrace','garden-bank'].every(id=>timing.supports.includes(id)));
+      }else if(waterfront&&walk){
         assert(timing.visited.length>=7,JSON.stringify(timing.visited));
         assert(timing.supports.includes('timber-deck')&&timing.supports.includes('waterfront-crossing'));
       }else if(city&&walk){

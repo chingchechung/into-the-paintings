@@ -1,6 +1,6 @@
 # Gate 12C.4F · Large timber bridge and working waterfront
 
-2026-12-16 Asia/Taipei. [Manual review pending](phase-12c4f-instructor-review.md) · [Reading 15–17](phase-12c4f-artwork.md) · [Inventory](phase-12c4f-assets.md) · [Costs](phase-12c4f-performance.md)
+2026-12-16 Asia/Taipei. [Instructor accepted 20/20 · recorded 2026-12-17](phase-12c4f-instructor-review.md) · [Reading 15–17](phase-12c4f-artwork.md) · [Inventory](phase-12c4f-assets.md) · [Costs](phase-12c4f-performance.md)
 
 Branch `feature/phase-12c4f-r4-regional-scene-reconstruction` from [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. Implementation `bc88d2d32e8e86fdb1c4568e46f70f276d427263`. The instructor accepted the previous R3 at 20/20 and the mounted trios at 8/8. Decisions D99 and D100 in the [log](decision-log.md) distinguish those results from this new candidate.
 

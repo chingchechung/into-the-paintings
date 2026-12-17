@@ -66,13 +66,13 @@ export async function inspect(){
         for(let i=0;i<m.count;i++)m.instanceColor.setXYZ(i,(i+1)/255,1,0);
         m.instanceColor.needsUpdate=true;
         m.material=ids;
-      }else if(m.userData.marketSpans||m.userData.citySpans||m.userData.waterfrontSpans){
+      }else if(m.userData.marketSpans||m.userData.citySpans||m.userData.waterfrontSpans||m.userData.gardenSpans){
         // One solid mesh can contain many independent people. Mark their
         // original vertex spans in the untimed pass. R+B carry a 16-bit ID.
         const geo=m.geometry;
         savedColors.push([geo,geo.attributes.color]);
         const colors=new T.Float32BufferAttribute(new Float32Array(geo.attributes.position.count*3),3);
-        for(const {row,first,end} of m.userData.marketSpans??m.userData.citySpans??m.userData.waterfrontSpans){
+        for(const {row,first,end} of m.userData.marketSpans??m.userData.citySpans??m.userData.waterfrontSpans??m.userData.gardenSpans){
           rural[row.id]=row;
           const id=admitted+row.id+1;
           for(let index=first;index<end;index++)colors.setXYZ(index,(id&255)/255,1,(id>>8)/255);

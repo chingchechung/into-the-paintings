@@ -111,9 +111,17 @@ export function locate(x,z) {
   const field=smooth((-z-34)/21)*smooth((x-52)/4)*smooth((97-x)/8);
   const estate=smooth((-z-46)/11)*smooth(1-Math.max(229-x,x-258,0)/12);
   const garden=mix(artworkX(12,.28),artworkX(13,.14),smooth((-z-57)/16));
+  // The lawn and two roofed bays belong to 19. Walk behind the pool
+  // through the painted courts without disturbing main-road anchors.
+  const lawn=smooth((x-367)/10)*smooth((435-x)/11)*smooth((z-34)/12);
+  const palace=smooth((z-55)/17)*smooth((x-397)/12);
+  const pond=mix(artworkX(19,.35),artworkX(19,.58),smooth((x-392)/19));
+  const inner=mix(artworkX(20,.61),artworkX(21,.22),smooth((x-423)/30));
+  const rear=mix(inner,Math.max(.0305,artworkX(22,.69)),smooth((x-439)/17)*smooth((z-78)/16));
   const edge=k=>{
     const main=mix(mix(a.range[k],b.range[k],t),courtyard.range[k],branch);
-    return mix(mix(main,artworkX(9,.28)+(k-.5)*.058,field),garden+(k-.5)*.066,estate);
+    const leftBank=mix(mix(main,artworkX(9,.28)+(k-.5)*.058,field),garden+(k-.5)*.066,estate);
+    return mix(mix(leftBank,pond+(k-.5)*.066,lawn),rear+(k-.5)*.061,palace);
   };
   const region=regionAt(x).id;
   return {region,name:sections.find(s=>s.id===region).name,station,left:edge(0),right:edge(1)};

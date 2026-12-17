@@ -86,6 +86,10 @@ export const cityGrounds = [
   {id:'drill-ground',minX:55,maxX:89,minZ:-79,maxZ:-51,bank:'far-inland'},
   {id:'estate-garden',minX:229,maxX:258,minZ:-79,maxZ:-51,bank:'city-inland'},
 ];
+// Two optional branches off the existing west bank and backwalk.
+export const courtBounds = Object.freeze({minX:405,maxX:470,minZ:70,maxZ:105});
+export const courtHeight = (_,z) => flatBank + .2 * Math.max(0,Math.min(6,z-70));
+export const damHeight = x => flatBank + .18 * Math.max(0,Math.min(5,x-405));
 const constantGround = () => flatBank;
 const rainbowHeight = (_x, z) => deckHeight(z);
 const woodHeight = (_x, z) => timberHeight(z);
@@ -137,6 +141,11 @@ export function handscrollSupports(dockSupports = []) {
   patch('garden-terrace', 473, maxX, 20, 31, terraceHeight, ['garden-ramp']);
   patch('pool-causeway', 437, 441, 34, 43, constantGround, ['garden-bank', 'pool-island']);
   patch('pool-island', 433, 445, 43, 51, constantGround, ['pool-causeway']);
+  patch('garden-court-rise',courtBounds.minX,courtBounds.maxX,70,76,courtHeight,
+    ['pool-backwalk','pool-east','garden-courts']);
+  patch('garden-courts',courtBounds.minX,courtBounds.maxX,76,courtBounds.maxZ,courtHeight,['garden-court-rise']);
+  patch('garden-dam-rise',405,410,47,51,damHeight,['pool-west','garden-twins']);
+  patch('garden-twins',410,423,47,51,damHeight,['garden-dam-rise']);
   patch('west-dock', -116, -110, 8, 13, constantGround, ['near-west-quay']);
   patch('waterfront-dock', 298, 302, 9.4, 13, constantGround, ['near-east-quay']);
   for (const { bankId, ...dock } of dockSupports) supports.push({ ...dock, linked: [bankId] });

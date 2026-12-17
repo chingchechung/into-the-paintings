@@ -40,6 +40,14 @@ The Phase 11B verification ZIP, checksum and runtime inventory are in the ignore
 
 The Gate 10 refinement ZIP, checksum and runtime inventory are in the ignored `.review-output/phase-10/refinement/zip/` directory. The earlier reviewed ZIP is under `.review-output/phase-10-package/`. Both use the empty bootstrap assignment manifest. The official website archive is available from the released v1.0.0 tag. [Refinement archive and checks](docs/evidence/phase-10/refinement/README.md) · [v1.0.0 Release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [部署指南](docs/deployment.md) · [教師操作](docs/phase-6-teacher-publishing.md)
 
+## R5 · From the last landing to the palace courts
+
+Walk under the red arch, skirt the planted rock and turn through the green gate toward the deer. The twin pavilions form a short out-and-back walk. Follow the bank behind the pond to the inner gate. Cross the east gallery to see the high pavilion, then return to the original promenade and climb to the outlook near Q05.
+
+[繁體中文驗收與快速入口](docs/phase-12c4g-instructor-review.md) · [Changes and checks](docs/phase-12c4g-results.md) · [Reading the painting](docs/phase-12c4g-artwork.md) · [Plan and paths](docs/research/qingming-riverside/phase-12c4g-garden.svg) · [Inventory](docs/phase-12c4g-assets.md) · [Costs](docs/phase-12c4g-performance.md)
+
+On the prepared research computer, run `node scripts/handscroll/city-walk.mjs entry chrome --garden` from the project root. The ordinary build above uses the independent wide locator diagram. Keep the local research site, all reference images and the comparison atlas private.
+
 ## R4 · Timber crossing and working waterfront
 
 Follow the camels to the hanging pictures, then turn onto the timber bridge. Look toward the covered passenger boat for the circular opening and stone steps. Beyond the low crossing, follow the tables to the freight boat. [Gate 12C.4F review guide](docs/phase-12c4f-instructor-review.md) · [Scene and checks](docs/phase-12c4f-results.md) · [Scroll evidence](docs/phase-12c4f-artwork.md) · [Plan](docs/research/qingming-riverside/phase-12c4f-waterfront.svg) · [Costs](docs/phase-12c4f-performance.md)

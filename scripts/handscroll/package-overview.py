@@ -8,14 +8,15 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
+garden = '--garden' in sys.argv
 waterfront = '--waterfront' in sys.argv
 cavalry = '--cavalry' in sys.argv
-city = waterfront or cavalry or '--city' in sys.argv
+city = garden or waterfront or cavalry or '--city' in sys.argv
 market = '--market' in sys.argv and not city
 trial = market and '--sparse' in sys.argv
 riverside = '--riverside' in sys.argv or market
 rural = '--rural' in sys.argv or riverside or city
-phase = 'phase-12c4f' if waterfront else 'phase-12c4e' if city else 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
+phase = 'phase-12c4g' if garden else 'phase-12c4f' if waterfront else 'phase-12c4e' if city else 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
 target = Path('.review-output', phase, 'density-a' if trial else 'final').absolute()
 if cavalry:
     target = target.parent/'cavalry'/'final'
@@ -32,10 +33,14 @@ if cavalry:
     control = target.parents[1]/'final'
 if waterfront:
     control = target.parents[1]/'phase-12c4e/cavalry/final'
+if garden:
+    control = target.parents[1]/'phase-12c4f/final'
 inventory = control if rural else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if waterfront:
+if garden:
+    assert old.is_file() and baseline['zipSha256'] == '1255c0c75e542063904de6bb6e3f4219af0199d2e584a363291945dce2dddf6f'
+elif waterfront:
     assert old.is_file() and baseline['zipSha256'] == 'f230b47fe06ce290a59a4ae7f15674e96b034ee63e03bfbefcf21b909d36fbee'
 elif cavalry:
     assert old.is_file() and baseline['zipSha256'] == '4661c75885b8b903bdf10a6ad539bbc06a86bc6fc39bd17dfe71339e0d8ac3cc'
@@ -67,9 +72,13 @@ if cavalry:
     additional = {source+'city-cavalry.js'}
 if waterfront:
     additional = {source+'waterfront-'+p+'.js' for p in ['layout', 'scene', 'buildings', 'craft']}
-assert len(expected) == (312 if waterfront else 311 if cavalry else 306 if city else 303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
+if garden:
+    additional = {source+'garden-'+p+'.js' for p in ['layout', 'scene', 'architecture', 'landscape', 'deer']}
+assert len(expected) == (316 if garden else 312 if waterfront else 311 if cavalry else 306 if city else 303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
-if cavalry:
+if garden:
+    changes.update(source+p+'.js' for p in ['handscroll-layout','handscroll-mapping','handscroll-terrain'])
+elif cavalry:
     changes.update(source+p+'.js' for p in ['city-scenes','city-field','walking-surfaces','village-craft'])
 elif city and not waterfront:
     changes.update(source+p+'.js' for p in ['handscroll-layout','handscroll-mapping','handscroll-terrain','landscape-prototype','market-scene'])
