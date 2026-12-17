@@ -34,6 +34,7 @@ import { createRiversideLandscape, groundY } from './landscape-prototype.js';
 import { createPopulationPrototype } from './population-prototype.js';
 import { createRiverPrototype } from './river-prototype.js';
 import { createQingmingMarkerOptions } from './walking-markers.js';
+import { ruyiMarkerStyle } from './ground-motif.js';
 
 export function bankPose(x, z, [targetX, targetY, targetZ]) {
   const y = groundY(x, z) + PLAYER.eyeHeight;
@@ -128,6 +129,13 @@ function createSupportOverlay(walkingSurface) {
   return new LineSegments(geometry, new LineBasicMaterial({ vertexColors: true }));
 }
 
+// Arrows and the ground ornament share the existing view and input gate.
+export function updatePracticeMarkers(markers, learning, clean, cameraMode, camera, reducedMotion, delta, quality) {
+  const walking = !clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
+  const nearest = markers.update({ camera, walking, reducedMotion, delta, quality });
+  learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
+}
+
 export function mountWorld({ lifecycle, params, setStatus }) {
   const started = performance.now();
   const $ = (id) => document.getElementById(id);
@@ -183,7 +191,10 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     },
   });
   const cameraView = createCameraView(camera, requested, { fov: 62, transitionSeconds: 1.5 });
-  const markers = createMarkerDisplay(scene, createQingmingMarkerOptions(walkingSurface, questionSites));
+  const markers = createMarkerDisplay(scene, {
+    ...createQingmingMarkerOptions(walkingSurface, questionSites),
+    ...ruyiMarkerStyle(walkingSurface, landscape.nearPaving, lifecycle),
+  });
   const learning = createLearning({ canvas, setInputEnabled: navigation.setEnabled, onMarkers: markers.setAttempt });
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const resize = createFrameSizer(renderer, camera, stage, $('viewport'));
@@ -402,9 +413,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     }
     if (!manualCamera) cameraView.update(elapsed, moving, reducedMotion.matches);
     const { cameraMode } = cameraView.state();
-    const walking = !controls.clean && learning.walkingMarkers && cameraMode !== CAMERA_MODE.PAINTING_VIEW;
-    const nearest = markers.update({ camera, walking, reducedMotion: reducedMotion.matches, delta, quality });
-    learning.setNearest(cameraMode === CAMERA_MODE.WALKING_VIEW ? nearest : null);
+    updatePracticeMarkers(markers, learning, controls.clean, cameraMode, camera, reducedMotion.matches, delta, quality);
     overview.update(camera.position.x, camera.position.z);
     cells.update(camera.position.x, camera.position.z);
     models.update(camera.position);
@@ -508,7 +517,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     if (!lifecycle.active) return;
     contextLost = true;
     navigation.setEnabled(false);
-    setStatus('The graphics context stopped. Reload to restart the prototype.', true);
+    setStatus('The graphics context stopped. Reload to restart the painting.', true);
   });
   lifecycle.onStop(() => {
     cancelAnimationFrame(animationFrame);
@@ -521,7 +530,7 @@ export function mountWorld({ lifecycle, params, setStatus }) {
   if (review) {
     const panel = $('qingming-review');
     const legend = document.createElement('legend');
-    legend.textContent = 'Qingming prototype comparison';
+    legend.textContent = 'Qingming comparison';
     panel.append(legend);
     for (const [key, choices] of Object.entries(reviewOptions)) {
       const label = document.createElement('label');

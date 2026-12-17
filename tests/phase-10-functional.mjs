@@ -414,7 +414,8 @@ async function run(channel) {
     const observed = watch(page);
     assert((await page.goto(site.url + '?painting=qingming-riverside')).ok());
     await ready(page);
-    assert.equal(await byId(page, 'world-subtitle').innerText(), 'Development visual prototype');
+    assert.equal(await byId(page, 'world-subtitle').innerText(), '1736');
+    assert.equal(await byId(page, 'world-title').innerText(), '清明上河圖（清院本）');
     assert.equal(await byId(page, 'stage').getAttribute('data-backend'), 'WebGL 2');
     assert.equal(await page.evaluate(() => typeof window.__skyReview), 'undefined');
     await settings(page).click();

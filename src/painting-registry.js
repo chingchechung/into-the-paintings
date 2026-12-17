@@ -18,7 +18,6 @@ export const paintings = Object.freeze({
     museum: 'National Palace Museum, Taipei',
     museumUrl: 'https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988',
     backends: ['webgl2'],
-    developmentLabel: 'Development visual prototype',
     load: () => import('./worlds/qingming-riverside/visual-prototype.js'),
   }),
 });

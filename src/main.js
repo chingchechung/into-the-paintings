@@ -36,7 +36,7 @@ for (const entry of Object.values(paintings)) {
   const label = document.createElement('strong');
   label.textContent = entry.title;
   const details = document.createElement('span');
-  details.textContent = [entry.titleZh, entry.artist, entry.year, entry.developmentLabel]
+  details.textContent = [entry.titleZh, entry.artist, entry.year]
     .filter(Boolean).join(' · ');
   button.append(label, details);
   if (entry === painting) {
@@ -58,15 +58,16 @@ const museum = $('museum-link');
 museum.href = painting.museumUrl;
 $('museum-name').textContent = 'Original at ' + painting.museum;
 selection.setAttribute('aria-description', 'Current painting: ' + painting.title);
-if (painting.developmentLabel) {
-  document.title = painting.titleZh + ' · ' + painting.developmentLabel;
+if (painting.id === 'qingming-riverside') {
+  document.title = painting.titleZh + ' · ' + painting.title;
   $('world-title').textContent = painting.titleZh;
-  $('world-subtitle').textContent = painting.developmentLabel;
-  $('world-description').textContent = painting.title + ' · ' + painting.year;
+  $('world-title').lang = 'zh-Hant';
+  $('world-subtitle').textContent = String(painting.year);
+  $('world-description').textContent = painting.title;
   $('world-description').hidden = false;
-  stage.setAttribute('aria-label', painting.title + ' development visual prototype');
-  $('world').setAttribute('aria-label', 'Rainbow Bridge and riverbank. Drag to look around. WASD or arrow keys to walk. Hold Shift to speed up.');
-  setStatus('Loading the Qingming Riverside visual prototype…');
+  stage.setAttribute('aria-label', document.title);
+  $('world').setAttribute('aria-label', painting.title + '. Rainbow Bridge and riverbank. Drag to look around. WASD or arrow keys to walk. Hold Shift to speed up.');
+  setStatus('Loading ' + painting.title + '…');
 }
 
 try {
