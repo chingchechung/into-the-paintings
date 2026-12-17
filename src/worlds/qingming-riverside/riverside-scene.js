@@ -1,4 +1,5 @@
 import { dressActors } from './village-actors.js';
+import { vergeClump } from './village-craft.js';
 import { quayGoods } from './quay-goods.js';
 import { fitVessel, raft, rigging, towRope } from './river-moorings.js';
 import { riverCraft, riversideLayout } from './riverside-layout.js';
@@ -39,6 +40,14 @@ function sector({x,z}){
   return 'berth';
 }
 function bankside(g,zone){
+  // 04 → 05. Follow the willows toward the stacked reeds, leaving the
+  // loading apron and the step from the theatre loop open.
+  if(zone==='stores'){
+    for(const [x,z,length,h] of [
+      [-151.35,19.83,2.6,.57],[-147.74,20.12,1.56,.43],[-143.7,16.31,2.12,.66],
+      [-150.4,28.5,1.96,.42],[-147.8,29.15,2.32,.63],[-144.7,28.35,1.28,.38],
+    ])g.place({y:1.2},bed=>vergeClump(bed,x,z,length,h,true));
+  }
   const clumps={
     stores:[[-147.4,17],[-143,18.3],[-141,30.68],[-129,30.55],[-138,14.04]],
     landing:[[-123,14.1],[-109,29.25],[-107,20.79]],

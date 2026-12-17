@@ -34,9 +34,36 @@ function kite(g,hand,top,wing,color){
   }
 }
 
+// Plate 01. Connect the short existing ridges behind the oxen with three
+// inset beds. The muted silt colour suggests moisture without another water pass.
+function fieldBeds(g,y){
+  for(const [x,z,width,depth,soil] of [
+    [-241.04,28.6,2.12,1.00,0x92946a],
+    [-234.23,29.89,3.16,2.78,0x879162],
+    [-229.46,30.24,3.36,2.84,0x999458],
+  ]){
+    g.box(x,y-.013,z,width,.052,depth,soil);
+    for(const side of [-1,1]){
+      g.box(x,y+.017,z+side*depth/2,width+.16,.075,.125,0xb6a16c);
+      g.box(x+side*width/2,y+.015,z,.13,.068,depth-.12,0xa99a63);
+    }
+    for(let j=0;j<Math.floor(depth/.45);j++){
+      for(let i=0;i<Math.floor(width/.41);i++){
+        const u=x-width/2+.29+.41*i+.041*Math.cos(j*3+i);
+        const v=z-depth/2+.29+.45*j+.035*Math.sin(i*5);
+        const h=.17+.095*Math.cos(i*3+j)**2;
+        for(const s of [-1,1]){
+          g.rod([u,y,v],[u+s*.097,y+h+s*.031,v+.055*s],.037,leaves[(i+2*j+s+5)%5],.003,3);
+        }
+      }
+    }
+  }
+}
+
 // One rigid batch per existing R1 cell. Low relief and foliage are permeable.
 function verge(g,west,y){
   if(west){
+    fieldBeds(g,y);
     kite(g,[-220.998,y+1.43,30.59],[-225,8.73,40],.57,0xbc5553);
     kite(g,[-222.07,y+.89,29.87],[-229,9.65,41],.92,0x474444);
     for(const x of [-245,-239,-232]){

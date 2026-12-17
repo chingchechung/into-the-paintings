@@ -11,6 +11,25 @@ const up = new Vector3(0,1,0);
 const right = new Vector3(1,0,0);
 const colour = new Color();
 
+// Soft roadside planting baked into the owner's existing static mesh.
+// Offsets are local to ground level. Gaps in the seed heads keep the edge broken.
+export function vergeClump(g,x,z,length,height,seedHeads=false){
+  const blades=[0x647546,0x849055,0x9b9c62,0x748148];
+  const count=Math.ceil(length/.32);
+  for(let i=0;i<count;i++){
+    const t=(i+.5)/count, u=x+(t-.5)*length, v=z+.17*Math.sin(i*2+x);
+    const h=height*(.49+.34*Math.sin(t*Math.PI)+.17*Math.cos(i*4+z));
+    g.oval(u,.036,v,.34,h*.45,.28,blades[i%4],5);
+    for(const side of [-1,1]){
+      const tip=[u+side*.19,h*(side<0?.78:1),v+.14*Math.sin(i+side)];
+      g.rod([u,0,v],tip,.059,blades[(i+side+4)%4],.004,3);
+      if(seedHeads&&side>0&&i%3!==1){
+        g.rod(tip,[tip[0]+.051,h+.127,tip[2]],.031,0xc3a566,.012,4);
+      }
+    }
+  }
+}
+
 export function carving() {
   const positions=[], colours=[], indices=[];
   function vertex(x,y,z,c,light=1){

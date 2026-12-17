@@ -1,4 +1,4 @@
-import { BufferGeometry, Float32BufferAttribute, Group, Mesh, MeshLambertMaterial } from 'three';
+import { BufferGeometry, Color, Float32BufferAttribute, Group, Mesh, MeshLambertMaterial } from 'three';
 import { createProxyBatch } from './greybox-parts.js';
 import {
   flatBank, handscrollLimits, handscrollSupports, poolBounds, primaryRoads, riverReach, terraceHeight,
@@ -12,6 +12,7 @@ const revetment = 0x998d73;
 const distantSoil = new MeshLambertMaterial({ color: 0x8e916d });
 const roadColors = { R1: 0xab9268, R2a: 0xbcaa7c, R2b: 0xbfac88, R3: 0xbeb092, R4: 0xbfac88, R5: 0xc4ae86 };
 const pavement = Object.fromEntries(Object.entries(roadColors).map(([id, color]) => [id, new MeshLambertMaterial({ color })]));
+const vergePavement = new MeshLambertMaterial({ vertexColors: true });
 const ditches = [[-218, -212, 21, 51, false], [93, 99, -51, -21, true], [344, 348, 21, 51, false]];
 
 function slab(minX, maxX, minZ, maxZ, height, material) {
@@ -24,20 +25,47 @@ function slab(minX, maxX, minZ, maxZ, height, material) {
   return new Mesh(geometry, material);
 }
 
-function roadPiece(start, end, width, material, height) {
+// Widen the painted strip on the narrow side of each junction. Both joins
+// are straight and level. No change to supports, route stations or tracks.
+function joinedStrip(start, end, road, neighbor, atStart) {
+  const seam = atStart ? start : end;
+  const interior = atStart ? end : start;
+  const inset = [seam[0] + (atStart ? 5 : -5), seam[1]];
+  const rows = [[seam, neighbor], [inset, road], [interior, road]];
+  if (!atStart) rows.reverse();
+  const vertices = [], colors = [];
+  for (const [[x, z], { width, region }] of rows) {
+    const tint = new Color(roadColors[region]);
+    for (const side of [-1, 1]) {
+      vertices.push(x, flatBank + .025, z + side * width / 2);
+      colors.push(tint.r, tint.g, tint.b);
+    }
+  }
+  const geo = new BufferGeometry();
+  geo.setAttribute('position', new Float32BufferAttribute(vertices, 3));
+  geo.setAttribute('color', new Float32BufferAttribute(colors, 3));
+  geo.setIndex([0, 1, 2, 2, 1, 3, 2, 3, 4, 4, 3, 5]);
+  geo.computeVertexNormals();
+  return new Mesh(geo, vergePavement);
+}
+
+function roadPiece(start, end, road) {
   const [x0, z0] = start, [x1, z1] = end;
+  if (road.region === 'R1' && x1 === -152) return joinedStrip(start, end, road, primaryRoads.find(r => r.region === 'R2a'), false);
+  if (road.region === 'R4' && x0 === 272) return joinedStrip(start, end, road, primaryRoads.find(r => r.region === 'R3'), true);
+  const { width } = road;
   const length = Math.hypot(x1 - x0, z1 - z0);
   const offsetX = (z1 - z0) * width / (2 * length);
   const offsetZ = -(x1 - x0) * width / (2 * length);
   const positions = [
     [x0 + offsetX, z0 + offsetZ], [x1 + offsetX, z1 + offsetZ],
     [x1 - offsetX, z1 - offsetZ], [x0 - offsetX, z0 - offsetZ],
-  ].flatMap(([x, z]) => [x, height(x, z) + .025, z]);
+  ].flatMap(([x, z]) => [x, flatBank + .025, z]);
   const geo = new BufferGeometry();
   geo.setAttribute('position', new Float32BufferAttribute(positions, 3));
   geo.setIndex([0, 2, 1, 0, 3, 2]);
   geo.computeVertexNormals();
-  return new Mesh(geo, material);
+  return new Mesh(geo, pavement[road.region]);
 }
 
 function outerRelief(start, end, side) {
@@ -162,8 +190,7 @@ export function createHandscrollTerrain() {
         const clip = (x) => za + (zb - za) * (x - a) / (b - a);
         let cursor = x0;
         function lay(to) {
-          if (to > cursor) group.add(roadPiece([cursor, clip(cursor)], [to, clip(to)],
-            road.width, pavement[road.region], () => flatBank));
+          if (to > cursor) group.add(roadPiece([cursor, clip(cursor)], [to, clip(to)], road));
         }
         for (const [cutStart, cutEnd, minZ, maxZ] of ditches) {
           if (cutEnd <= cursor || cutStart >= x1 || za < minZ || za > maxZ) continue;
@@ -181,6 +208,7 @@ export function createHandscrollTerrain() {
     setStyle(style) {
       soil.color.set(style === 'l2' ? 0xa5a176 : 0xb0aa82);
       const blend = style === 'l2' ? 1 : .92;
+      vergePavement.color.setScalar(blend);
       for (const [id, material] of Object.entries(pavement)) material.color.set(roadColors[id]).multiplyScalar(blend);
     },
   };
