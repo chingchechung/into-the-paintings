@@ -402,7 +402,10 @@ function createFlags(materials, batch, footprints) {
   const mesh = new Mesh(geometry, materials.rust);
   mesh.name = 'Four small market banners';
 
+  let lastTime;
   function update(time) {
+    if (time === lastTime) return;
+    lastTime = time;
     for (const [index, [x, z]] of locations.entries()) {
       for (let i = 0; i < span; i += 1) {
         const t = i / (span - 1);

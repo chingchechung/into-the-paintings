@@ -1,4 +1,4 @@
-import {Int8BufferAttribute,Uint8BufferAttribute} from 'three';
+import {BufferAttribute} from 'three';
 import {actorParts,dressActors} from './village-actors.js';
 import {carving} from './village-craft.js';
 import {deckHeight} from './bridge-prototype.js';
@@ -57,9 +57,11 @@ function obstacles(actors,items){
 // Preserve vertex positions and the full village costume silhouettes. Only
 // pack normalized normals and dyes in large, immutable market batches.
 export function pack(geo){
-  for(const [key,scale,Attribute] of [['normal',127,Int8BufferAttribute],['color',255,Uint8BufferAttribute]]){
+  for(const [key,scale,Stream] of [['normal',127,Int8Array],['color',255,Uint8Array]]){
     const values=geo.attributes[key].array;
-    geo.setAttribute(key,new Attribute(values.map(v=>Math.round(v*scale)),3,true));
+    const packed=new Stream(values.length);
+    for(let i=0;i<values.length;i++)packed[i]=Math.round(values[i]*scale);
+    geo.setAttribute(key,new BufferAttribute(packed,3,true));
   }
 }
 

@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.5A.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. Stop for [manual acceptance](docs/phase-12c5a-instructor-review.md).
+**CURRENT SCOPE — PHASE 12C.5B.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) awaits [manual review](docs/phase-12c5b-instructor-review.md).
+
+**Gate 12C.5A history.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. The instructor accepted all 20 checks.
 
 **Gate 12C.4G history.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. The instructor accepted all 20 checks.
 
@@ -138,7 +140,13 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.5A
+## 10. Gate 12C.5B
+
+Use `feature/phase-12c5b-full-world-performance-optimization`. Retain the accepted PR #27 verification site and ZIP. Keep new verification evidence in ignored `.review-output/phase-12c5b/`. Preserve 700 people (123 dynamic, 52 semi-static, 525 static), all animations, 20 visibility cells, the entire 840.344 m walk and branches, C2 Refined, market B, 56 Fixed LOD0 placements in both presets, all 12 landmark policies, L2, Water B and A, learning and Starry Night.
+
+Require independent conservative camera decisions. Keep model detail, resolution, mirror fidelity and animation rates. Compare resource evidence with the diagram control. Separate offline counts from live measurements. Preserve both incident reports. Do not change security, profiles or QA architecture, reproduce lockouts or automatically retry browser starts. Before any new browser automation, propose purpose, method and launch count and wait for teacher approval. Stop after one draft PR for manual review. No merge, tag, release, deployment or later phase.
+
+### Archived Gate 12C.5A
 
 Work on `feature/phase-12c5a-full-world-visual-integration`. Keep the [22-plate matrix](docs/phase-12c5a-matrix.md), seven transitions and three [local changes](docs/phase-12c5a-integration.md) together. Preserve 700 people, deer and riders, C2 Refined with market B, 56 Fixed LOD0 placements, all routes, 20 cells, both water presets, locator, teaching and Starry Night. Keep the gallery, studies, private site, logs and ZIP under ignored `.review-output/phase-12c5a/`. Preserve the 4G atlas and both local incident reports.
 

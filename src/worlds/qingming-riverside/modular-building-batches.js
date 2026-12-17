@@ -96,7 +96,7 @@ export function createStock() {
 
 // The exporter and the registry pin a single indexed layout. Copy streams
 // directly, including normalized Uint16 color and four-component tangents.
-function join(parts) {
+function join(parts,shareVertices) {
   const vertices = parts.reduce((n,p)=>n+p.g.attributes.position.count,0);
   const size = parts.reduce((n,p)=>n+p.g.index.count,0);
   const result = new BufferGeometry();
@@ -111,7 +111,15 @@ function join(parts) {
     result.boundingSphere.union(g.boundingSphere);
     for (const name in result.attributes) {
       const src = g.attributes[name];
-      result.attributes[name].array.set(src.array,offset*src.itemSize);
+      const dst = result.attributes[name].array;
+      const start = offset*src.itemSize;
+      dst.set(src.array,start);
+      // The cache keeps the baked parts for inspection and reassembly.
+      // Immutable, non-interleaved streams can point into the joined array.
+      // Keep their original Attribute identities and unshifted local indices.
+      if (shareVertices && src.array.constructor===dst.constructor && !src.isInterleavedBufferAttribute) {
+        src.array = dst.subarray(start,start+src.array.length);
+      }
     }
     const src = g.index.array;
     for (let j=0; j<src.length; j++) indices[cursor++] = offset+src[j];
@@ -120,7 +128,7 @@ function join(parts) {
   return result;
 }
 
-export function assemble(active,strategy) {
+export function assemble(active,strategy,shareVertices=false) {
   const group = new Group(), buckets = new Map();
   const individual = spec=>strategy==='individual' || (strategy==='auto' && spec.policy==='individual');
   let members = 0;
@@ -136,7 +144,7 @@ export function assemble(active,strategy) {
       buckets.get(key).parts.push(part);
     }
   }
-  let mergedBytes = 0, instanceBytes = 0, instances = 0, triangles = 0;
+  let mergedBytes = 0, sharedVertexBytes = 0, instanceBytes = 0, instances = 0, triangles = 0;
   for (const {material,instanced,parts} of buckets.values()) {
     let mesh;
     if (instanced) {
@@ -150,14 +158,20 @@ export function assemble(active,strategy) {
       instanceBytes += mesh.instanceMatrix.array.byteLength+mesh.instanceColor.array.byteLength;
     } else {
       const owned = parts.length>1;
-      mesh = new Mesh(owned ? join(parts) : parts[0].g,material);
+      mesh = new Mesh(owned ? join(parts,shareVertices) : parts[0].g,material);
       mesh.userData.owned = owned;
+      mesh.userData.worldBatch = true;
+      if (owned && shareVertices) for (const {g} of parts) {
+        for (const [key,a] of Object.entries(g.attributes)) {
+          if (a.array.buffer===mesh.geometry.attributes[key].array.buffer) sharedVertexBytes+=a.array.byteLength;
+        }
+      }
       if (owned) mergedBytes += bytesOf(mesh.geometry);
     }
     triangles += mesh.geometry.index.count/3*(instanced ? parts.length : 1);
     group.add(mesh);
   }
-  return {group,mergedBytes,instanceBytes,instances,triangles,batches:group.children.length,
+  return {group,mergedBytes,sharedVertexBytes,instanceBytes,instances,triangles,batches:group.children.length,
     dispose() {
       for (const mesh of group.children) {
         if (mesh.isInstancedMesh) mesh.dispose();

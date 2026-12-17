@@ -1,13 +1,28 @@
-import { Group } from 'three';
+import { Frustum, Group, Matrix4 } from 'three';
+
+// Opt in only rigid cell batches. The cargo and skiff roots are outside
+// these cells. Animated heads, cavalry, deer and landmark LODs stay untagged.
+function register(batch, mesh) {
+  if (!mesh.userData.worldBatch) return;
+  const shape = mesh.isInstancedMesh ? mesh : mesh.geometry;
+  if (!shape.boundingBox) shape.computeBoundingBox();
+  mesh.updateWorldMatrix(true, false);
+  const box = shape.boundingBox.clone().applyMatrix4(mesh.matrixWorld).expandByScalar(.1);
+  batch.push({mesh, box, version: mesh.instanceMatrix?.version});
+}
 
 export function createHandscrollCells(cells, rainbow) {
   const group = new Group();
   group.name = 'Handscroll landscape cells';
   const entries = cells.map(({ id, centerX, halfSpan = 40, group: contents }) => {
     group.add(contents);
-    const meshes = [];
-    contents.traverse((object) => { if (object.isMesh) meshes.push(object); });
-    return { id, centerX, halfSpan, contents, meshes, reflective: false, bank: 0, hasBank: meshes.some(mesh => mesh.userData.bankSide) };
+    const meshes = [], rigid = [];
+    contents.traverse(object => {
+      if (!object.isMesh) return;
+      meshes.push(object);
+      register(rigid, object);
+    });
+    return { id, centerX, halfSpan, contents, meshes, rigid, reflective: false, bank: 0, hasBank: meshes.some(mesh => mesh.userData.bankSide) };
   });
   function update(x, z = 0) {
     const bank = Math.abs(z) > 15 ? Math.sign(z) : 0;
@@ -43,11 +58,35 @@ export function createHandscrollCells(cells, rainbow) {
       mesh.layers[entry.reflective ? 'enable' : 'disable'](2);
       added.add(mesh);
       entry.meshes.push(mesh);
+      register(entry.rigid, mesh);
     });
     return () => {
       entry.contents.remove(model);
       entry.meshes = entry.meshes.filter(mesh => !added.has(mesh));
+      entry.rigid = entry.rigid.filter(row => !added.has(row.mesh));
     };
   }
-  return { group, update, state, attach };
+  const projection = new Matrix4(), frustum = new Frustum(), hidden = [];
+  // Both cameras have their own up-to-date matrices at submission. Never
+  // propagate a main-camera decision into the oblique mirror or vice versa.
+  function render(renderer, scene, camera, water) {
+    frustum.setFromProjectionMatrix(projection.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+    try {
+      for (const entry of entries) {
+        if (!entry.contents.visible) continue;
+        for (const {mesh, box, version} of entry.rigid) {
+          if (!mesh.visible || !camera.layers.test(mesh.layers) || !mesh.frustumCulled ||
+              mesh.children.length || mesh.instanceMatrix?.version !== version) continue;
+          if (frustum.intersectsBox(box) && (!water || water.accepts(box))) continue;
+          hidden.push(mesh);
+          mesh.visible = false;
+        }
+      }
+      renderer.render(scene, camera);
+    } finally {
+      for (const mesh of hidden) mesh.visible = true;
+      hidden.length = 0;
+    }
+  }
+  return { group, update, state, attach, render };
 }

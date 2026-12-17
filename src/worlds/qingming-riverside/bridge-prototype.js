@@ -230,6 +230,7 @@ export function createRainbowBridge(createMarketStalls) {
       minY: base - .02, maxY: base + 3.535 });
   }
 
+  let lastFlagTime;
   return {
     group, footprints,
     setProceduralVisible(visible) {
@@ -246,6 +247,8 @@ export function createRainbowBridge(createMarketStalls) {
       bannerMaterial.color.set(rich ? 0xa14939 : 0x8e5948);
     },
     update(time) {
+      if (lastFlagTime === time) return;
+      lastFlagTime = time;
       for (const [index, positions] of flags.entries()) {
         for (let vertex = 0; vertex < positions.count; vertex += 1) {
           const x = positions.getX(vertex);

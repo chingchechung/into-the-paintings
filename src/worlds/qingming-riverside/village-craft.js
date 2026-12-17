@@ -165,6 +165,7 @@ export function createVillageLibrary(){
   }
   function fixed(parent,key,build){
     const mesh=new Mesh(geometry(key,build),material);
+    mesh.userData.worldBatch=true;
     mesh.name=key;
     parent.add(mesh);
     batches.push(mesh);
@@ -209,6 +210,7 @@ export function createVillageLibrary(){
     geo.setIndex(indices);
     geometries.set(key,geo);
     const mesh=count?new InstancedMesh(geo,wash,count):new Mesh(geo,wash);
+    if(!count)mesh.userData.worldBatch=true;
     mesh.name=key;
     parent.add(mesh);
     batches.push(mesh);
