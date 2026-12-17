@@ -1,12 +1,13 @@
 {
   "name": "into-the-paintings",
-  "version": "1.0.0",
+  "version": "1.1.0-rc1",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
     "build": "node scripts/build.mjs",
     "package": "node scripts/package.mjs",
+    "verify:rc1": "node tests/phase-15-rc1.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test tests/*.test.mjs",
