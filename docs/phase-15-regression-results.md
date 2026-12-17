@@ -1,10 +1,10 @@
 # Phase 15｜v1.1.0 RC1 回歸驗證
 
-> 下列結果保留 RC1 測試當時的狀態。[教師回報](phase-15-rc1-instructor-review.md) 為 Chrome 16/20 PASS、0 FAIL、4 項待驗。另見 [RC2 回歸](phase-15-rc2-regression-results.md)。
+> 下列保留 RC1 離線測試當時的狀態。[RC1 教師回報](phase-15-rc1-instructor-review.md) 為 Chrome 16/20 PASS、0 FAIL。其餘四項已在 [RC2 人工驗收](phase-15-rc2-instructor-review.md) 通過。另見 [RC2 回歸](phase-15-rc2-regression-results.md)。
 
 2026-12-17（Asia/Taipei）｜[需求對照](phase-15-requirements-coverage.md) · [封裝稽核](phase-15-rc1-packaging-audit.md) · [教師驗收](phase-15-rc1-instructor-review.md)
 
-**本輪離線驗證完成，人工驗收待辦。** 分支 `feature/phase-15-v1.1.0-release-candidate`，合併基準 `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`，封裝與新增測試提交 `74f059eee1c3dca4bfb2aae692e01d24130b17b8`。變更限版本資料、封裝及其雜湊基準、測試與文件。無 Runtime、課程契約、美術、畫質或瀏覽器 QA 變更。
+**RC1 離線驗證完成。** 分支 `feature/phase-15-v1.1.0-release-candidate`，合併基準 `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`，封裝與新增測試提交 `74f059eee1c3dca4bfb2aae692e01d24130b17b8`。變更限版本資料、封裝及其雜湊基準、測試與文件。無 Runtime、課程契約、美術、畫質或瀏覽器 QA 變更。
 
 ## 本輪執行結果
 

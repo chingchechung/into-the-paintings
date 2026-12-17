@@ -1,13 +1,15 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Phase 15 · Into the Paintings v1.1.0 RC2
+## Phase 15 · v1.1.0 final release candidate (RC2)
 
-[Draft PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) adds original gold and jade ground ornaments at the five approved sites and uses **清明上河圖（清院本）** / **Along the River During the Qingming Festival — Qing Court Version**. RC1 Chrome review stands at **16/20 PASS, 0 FAIL**. File-based practice, dialog behavior, Form gating and prolonged use remain open. RC2 awaits instructor review.
+The instructor accepted RC2 on desktop Chrome on 2026-12-18 (Asia/Taipei). **12/12 passed, zero failed, zero pending** in a session provisionally recorded as 10 minutes. This covers the four remaining RC1 checks and existing teacher export compatibility. The original gold and jade cloud and ruyi markers are approved at the five existing sites in **清明上河圖（清院本）** / **Along the River During the Qingming Festival — Qing Court Version**. The public development label is retired.
+
+[PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) awaits final review. Campus staging and course migration remain unverified. [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) remains the published version.
 
 [教師驗收與三個入口](docs/phase-15-rc2-instructor-review.md) · [離線回歸](docs/phase-15-rc2-regression-results.md) · [封裝稽核](docs/phase-15-rc2-packaging-audit.md) · [部署與回退](docs/deployment.md) · [發布核對](docs/release-checklist.md) · [發布說明草稿](docs/v1.1.0-release-notes-draft.md) · [RC1 紀錄](docs/phase-15-rc1-instructor-review.md)
 
-On a fresh checkout use `npm.cmd ci`, `npm.cmd run package:rc2` and `npm.cmd run verify:rc2`. The ZIP in `.review-output/phase-15/rc2/` contains 322 files and an empty course list. Use `-- --repeat` with the packaging command for new builds alongside existing output. On the prepared machine serve the existing extraction below. Use an already open browser. All historical browser commands require separate instructor authorization.
+Use the frozen `.review-output/phase-15/rc2/into-the-paintings-v1.1.0-rc2-web.zip` or its existing `static/` extraction. The ZIP contains 322 files and an empty course list. Its SHA-256 is `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. See the package audit for the original build steps. Keep teacher exports in an isolated copy. Use an already open browser. Historical browser commands require separate instructor authorization.
 
 On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`.
 
@@ -197,4 +199,4 @@ Open **Digital Electronics** to select a published assignment or **Synthetic pra
 
 **Pure art exploration** hides the learning markers and retains the practice attempt. Question and explanation videos are available from their World practice dialogs. The published JSON contains answers and is suited to practice. The existing Maze Lab Python editor exports the same unit files and manifest. Stage and validate exports separately from the development build. [Student workflow](docs/phase-6-learning-workflow.md) · [Teacher publishing](docs/phase-6-teacher-publishing.md) · [Gate 6 retest](docs/phase-6-instructor-review.md)
 
-Run `npm.cmd run verify:rc2` on the packaged candidate for offline file-based practice checks. Browser automation requires separate prior authorization. Use `python -X utf8 tools/validate_assignments.py PATH` for read-only checks of an individual file or a manifest and its neighbouring exports. [Public contract](docs/phase-6-assignment-compatibility.md) · [Phase 6 refinement](docs/phase-6-refinement.md)
+[RC2 verification](docs/phase-15-rc2-regression-results.md) used a separate synthetic course site for file-based practice checks. Browser automation requires separate prior authorization. Use `python -X utf8 tools/validate_assignments.py PATH` for read-only checks of an individual file or a manifest and its neighbouring exports. [Public contract](docs/phase-6-assignment-compatibility.md) · [Phase 6 refinement](docs/phase-6-refinement.md)

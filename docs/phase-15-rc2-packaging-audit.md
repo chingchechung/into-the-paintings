@@ -2,6 +2,12 @@
 
 2026-12-18（Asia/Taipei）｜[程式與封裝版本](https://github.com/chingchechung/into-the-paintings/commit/88843deaf7f8d0b840e963445c9438632d3fe91f) · [回歸](phase-15-rc2-regression-results.md) · [教師驗收](phase-15-rc2-instructor-review.md) · [部署與回退](deployment.md)
 
+## 驗收後凍結
+
+2026-12-18（Asia/Taipei）教師以 Chrome [驗收 12/12 通過](phase-15-rc2-instructor-review.md)。[驗收提交](https://github.com/chingchechung/into-the-paintings/commit/2417a59e905d8213457639bd10319172edb8ecc3) `2417a59e905d8213457639bd10319172edb8ecc3` 的 RC2 為 v1.1.0 最終發布候選版本。保留 `1.1.0-rc2` 版本、原 ZIP、校驗檔、清單與解壓站。校內部署與正式發布尚未確認。
+
+本次從專案根目錄以 `python -B -` 唯讀檢查，exit 0。原 ZIP 的 SHA-256 和長度均與教師指定雜湊及封裝紀錄相符。以 `git show` 讀出驗收提交的原始雜湊與五筆差異，核對 ZIP CRC、全路徑及檔數、`SHA256SUMS.txt`、`runtime-inventory.json`、逐檔 SHA-256、解壓目錄及空白課程清單，**322/322 一致**。另核對 RC1 的 321 檔與 PR #28、v1.0.0 的原 ZIP 大小及雜湊。再以部署指南的 PowerShell 校驗段讀取現有 `static/`，322 個檔案均相符，exit 0。未重新解壓、建置、覆寫或部署，也未執行瀏覽器自動化。
+
 ## 封存結果
 
 | 項目 | 實測 |
@@ -28,9 +34,9 @@
 
 194 個 assets、114 個 src、9 個 vendor、3 個 HTML、第三方聲明及空白清單。Three.js r187、MIT 聲明、IGN 標示、星夜、六區 SVG 與其餘資源保留。`assignments/` 唯一檔案為 `manifest.json`，內容 `{"schemaVersion":1,"units":[]}`。無試題、答案、備份、研究圖像、圖錄、測試、調查報告或開發工具。圖紋無外部圖檔。隔離站 `.review-output/phase-15/rc2-courses-5FFAbU/` 只在 assignments 內有差異，不列入 ZIP。
 
-## 核驗步驟
+## 原封裝與核驗步驟（歷史紀錄）
 
-在全新工作區先安裝鎖定依賴。現有機器請跳過首次建立，保留原檔。
+以下為凍結前使用的流程。現行候選包直接依[部署指南](deployment.md)唯讀核對，無須重新封裝。
 
 ```powershell
 npm.cmd run package:rc2

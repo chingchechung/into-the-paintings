@@ -1,20 +1,24 @@
-# v1.1.0 RC2 發布前核對
+# v1.1.0 發布前核對｜最終候選 RC2
 
-## 本機準備
+**2026-12-18（Asia/Taipei）已完成本機驗收及候選包凍結。** [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) 送交最終審查。校內驗證與正式發布分開記錄。
 
-- [x] [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) 已合併，5B 教師驗收 20/20，保留原寬版六區示意圖與封存基準。
-- [x] [Phase 13、14 需求與缺口](phase-15-requirements-coverage.md) 已逐項比對。
-- [x] [RC1 人工紀錄](phase-15-rc1-instructor-review.md) 已登錄 Chrome 16/20 PASS、0 FAIL、4 待驗。依教師決定補清明祥雲如意、固定五處題點並移除開發版字樣。
-- [x] [RC2 封裝](phase-15-rc2-packaging-audit.md) 兩次獨立 ZIP 相同。核對 RC1 差異、逐檔雜湊、CRC、授權標示、空白清單及回退包。
-- [x] [本輪離線測試](phase-15-rc2-regression-results.md) 包括兩個 HTTP 掛載、兩世界控制器、獨立檔案式課程及錯誤復原。
-- [x] 準備 [學校站移轉及回退](deployment.md) 與 [候選發布說明](v1.1.0-release-notes-draft.md)。
+## 已完成
 
-## 仍須確認
+- [x] [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) 已合併，5B 教師驗收 20/20。[Phase 13、14 需求對照](phase-15-requirements-coverage.md) 已更新。
+- [x] [RC1](phase-15-rc1-instructor-review.md) 原紀錄為 Chrome 16/20 PASS、0 FAIL。第 11、15、16、19 項均在 RC2 通過。
+- [x] [RC2 教師本機驗收](phase-15-rc2-instructor-review.md) Chrome 12/12 PASS、0 FAIL、0 待驗，時長暫記 10 分鐘。確認既有教師課程匯出檔相容。
+- [x] 採用清明祥雲如意圖紋、保留 Q01–Q05 原位置及正式雙語名稱，移除開發版字樣。
+- [x] [離線回歸](phase-15-rc2-regression-results.md) 已涵蓋根目錄、巢狀路徑、兩畫學習流程、檔案式課程與錯誤復原。凍結時未重跑瀏覽器。
+- [x] [RC2 原包](phase-15-rc2-packaging-audit.md) 與驗收版一致，322/322 檔核對成功。保留原 ZIP、逐檔清單、空白 manifest、RC1、PR #28 與 v1.0.0。
+- [x] [發布說明草稿](v1.1.0-release-notes-draft.md) 及[獨立測試站、課程移轉與回退步驟](deployment.md) 已備妥。
 
-- [ ] 教師完成 [RC2 人工驗收](phase-15-rc2-instructor-review.md)，核對圖紋與正式名稱、RC1 四項待驗及部署準備。記錄實測瀏覽器。
-- [ ] 確認實際教師課程可安全移轉，保留舊站與清單。
-- [ ] 獲准後才在獨立學校測試目錄驗證 HTTPS、MIME、權限、現有課程與回退。不要覆寫正式清單。
-- [ ] 教師決定是否合併及何時授權正式版本。未授權前不得修改版本為穩定版、建立 tag、發布或部署。
+## 等待教師與校方另行確認
+
+- [ ] 教師最終審查 PR #29 並決定是否合併。
+- [ ] 獲准後備份 v1.0.0 全站及成套課程，確認還原路徑。建立隔離測試站，核對空站、HTTPS、MIME、404、權限及快取。
+- [ ] 以核准課程副本在校內測試站驗證移轉，確認兩畫讀取、影片與表單門檻。保留正式站原清單。
+- [ ] 教師另行授權正式版本、標籤與發布後，才核對正式成品與最終發布說明。候選包雜湊僅適用 RC2。
+- [ ] 正式網站切換須另獲批准，確認舊站、最新課程備份、切換後驗證及回退責任人。
 
 ## v1.0.0 歷史紀錄
 

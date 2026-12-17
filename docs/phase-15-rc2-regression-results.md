@@ -2,7 +2,7 @@
 
 2026-12-18（Asia/Taipei）｜RC1 `269ae4820a976787abd86d9df93166bdbac515d1` → RC2 程式 `88843deaf7f8d0b840e963445c9438632d3fe91f` · [稽核與逐檔差異](phase-15-rc2-packaging-audit.md) · [人工驗收](phase-15-rc2-instructor-review.md)
 
-[教師 Chrome 回報](phase-15-rc1-instructor-review.md) 僅適用 RC1。16/20 PASS、0 FAIL，第 11、15、16、19 項待驗。RC2 尚無人工成績。這次使用 Node、Python 與本機 HTTP，未啟動任何瀏覽器。
+[教師本機 Chrome 驗收](phase-15-rc2-instructor-review.md) **12/12 PASS、0 FAIL、0 待驗**，時長暫記 10 分鐘。[RC1](phase-15-rc1-instructor-review.md) 原第 11、15、16、19 項均於 RC2 通過。以下為候選封裝時的 Node、Python 與本機 HTTP 結果。此次凍結僅做[唯讀核對](phase-15-rc2-packaging-audit.md)，未重跑瀏覽器或功能測試。
 
 ## 實作與檢查範圍
 
@@ -59,4 +59,4 @@ node scripts/handscroll/geometry-audit.mjs .review-output/phase-15/rc2/static
 
 ## 未執行與限制
 
-未執行 Chrome、Edge、Playwright 或其他瀏覽器自動化。舊測試的正式標題期望已同步，未執行這些瀏覽器腳本。未更動 Windows 政策、個人設定檔、帳號鎖定調查紀錄或啟動策略。尚待實機確認兩畫質辨識度、低角度接地與遮擋、環境開關、長時間操作、切畫與 GPU 資源。未開外部影片或表單、未送單、未驗證校內網站、實際教師課程或 TLS。
+未執行 Chrome、Edge、Playwright 或其他瀏覽器自動化。舊測試的標題期望已同步，未執行這些瀏覽器腳本。未更動 Windows 政策、個人設定檔、帳號鎖定調查紀錄或啟動策略。教師另行確認圖紋、操作、換畫及既有教師匯出檔相容性。沒有新增 GPU 量測、Edge 人工結果、真實表單送單、校內網站或 TLS 實測紀錄。
