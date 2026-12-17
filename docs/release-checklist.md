@@ -1,17 +1,18 @@
-# v1.1.0 RC1 發布前核對
+# v1.1.0 RC2 發布前核對
 
 ## 本機準備
 
-- [x] [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) 已合併，5B 教師驗收 20/20，保留原寬版六區示意圖與兩畫執行檔。
+- [x] [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) 已合併，5B 教師驗收 20/20，保留原寬版六區示意圖與封存基準。
 - [x] [Phase 13、14 需求與缺口](phase-15-requirements-coverage.md) 已逐項比對。
-- [x] [封裝](phase-15-rc1-packaging-audit.md) 可重建，兩次獨立 ZIP 與 #28 相同。驗證逐檔、CRC、授權、空白作業清單及回退包。
-- [x] [本輪離線測試](phase-15-regression-results.md) 包括兩個 HTTP 掛載、兩世界控制器、獨立檔案式課程及錯誤復原。
+- [x] [RC1 人工紀錄](phase-15-rc1-instructor-review.md) 已登錄 Chrome 16/20 PASS、0 FAIL、4 待驗。依教師決定補清明祥雲如意、固定五處題點並移除開發版字樣。
+- [x] [RC2 封裝](phase-15-rc2-packaging-audit.md) 兩次獨立 ZIP 相同。核對 RC1 差異、逐檔雜湊、CRC、授權標示、空白清單及回退包。
+- [x] [本輪離線測試](phase-15-rc2-regression-results.md) 包括兩個 HTTP 掛載、兩世界控制器、獨立檔案式課程及錯誤復原。
 - [x] 準備 [學校站移轉及回退](deployment.md) 與 [候選發布說明](v1.1.0-release-notes-draft.md)。
 
 ## 仍須確認
 
-- [ ] 教師完成 [RC1 人工驗收](phase-15-rc1-instructor-review.md)，分別記錄 Chrome 與 Edge 使用狀態，核對 WebGL 2、兩畫、課程、長時間操作及歷史導覽。
-- [ ] 教師裁定清明地面圖紋、題點與開發版標題。若改動執行內容，另建候選版本，重新審查差異及完整核驗。
+- [ ] 教師完成 [RC2 人工驗收](phase-15-rc2-instructor-review.md)，核對圖紋與正式名稱、RC1 四項待驗及部署準備。記錄實測瀏覽器。
+- [ ] 確認實際教師課程可安全移轉，保留舊站與清單。
 - [ ] 獲准後才在獨立學校測試目錄驗證 HTTPS、MIME、權限、現有課程與回退。不要覆寫正式清單。
 - [ ] 教師決定是否合併及何時授權正式版本。未授權前不得修改版本為穩定版、建立 tag、發布或部署。
 

@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 15.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
+**CURRENT SCOPE — PHASE 15.** **v1.1.0 RC2** · 2026-12-18 (Asia/Taipei). The instructor reported [RC1 Chrome](docs/phase-15-rc1-instructor-review.md) **16/20 PASS, 0 FAIL, four pending**. Retain Q01–Q05. Add Qingming cloud and ruyi ground markers and remove public development labels. [Verification](docs/phase-15-rc2-regression-results.md) · [Package audit](docs/phase-15-rc2-packaging-audit.md) · [Pending instructor review](docs/phase-15-rc2-instructor-review.md).
+
+**RC1 baseline.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
 
 **Gate 12C.5B history.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) passed [manual review](docs/phase-12c5b-instructor-review.md).
 
@@ -142,7 +144,13 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 15
+## 10. Phase 15 · v1.1.0 RC2
+
+Continue `feature/phase-15-v1.1.0-release-candidate` on [draft PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). Scope is limited to the original Qingming ground design and production titles. Use the existing marker controller and per-site supports. Keep the 2.65 m interaction gate, learning contract, Starry Night, the diagram, art and #28 optimizations unchanged. Verify `.review-output/phase-15/rc2/static/` with `npm.cmd run verify:rc2`. Use `npm.cmd run package:rc2` for fresh output or append `-- --repeat` to build in a new sibling. Only ignored `rc2-courses-*` copies receive synthetic assignments. Preserve RC1 and all earlier packages, private research, backups and both incident reports. No real submission.
+
+Use offline tests. No browser automation without prior instructor authorization for the specific method and launch count. No OS, profile or QA architecture changes, lockout reproduction or launch retries. Keep manual checks pending until reported. Stop at RC2 review. No merge, tag, release or deployment.
+
+### Archived Phase 15 · RC1
 
 Use `feature/phase-15-v1.1.0-release-candidate` and one draft PR. Keep production code, assets, assignment contract, diagram and dependencies frozen at #28. Preserve all rollback archives, teacher data, private research and both incident reports. Use `npm.cmd run package` only for a fresh RC1 directory. Use `-- --repeat` for additional clean pairs. Validate the actual extraction under `.review-output/phase-15/rc1/static/`. Only isolated, ignored siblings may receive synthetic course files. Keep private courses and real Form submissions out of verification.
 

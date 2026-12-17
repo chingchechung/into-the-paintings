@@ -1,5 +1,7 @@
 # v1.1.0 RC1 封裝稽核
 
+> 這是 RC1 歷史稽核。重建原包請在獨立的 `269ae4820a976787abd86d9df93166bdbac515d1` 版本執行原流程。現行分支仍可用 `npm.cmd run verify:rc1` 驗證保留的原包與解壓站。新包另見 [RC2 稽核](phase-15-rc2-packaging-audit.md)。
+
 2026-12-17（Asia/Taipei）｜[本輪回歸](phase-15-regression-results.md) · [人工驗收](phase-15-rc1-instructor-review.md) · [部署與回退](deployment.md)
 
 ## 驗證身分

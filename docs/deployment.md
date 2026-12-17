@@ -1,22 +1,22 @@
-# 靜態網站部署與回退｜v1.1.0 RC1
+# 靜態網站部署與回退｜v1.1.0 RC2
 
-**目前只做本機驗證。** 學校站仍由教師與管理員決定是否及何時變更。原 v1.0.0 正式站、課程清單與私下備份應完整保留。**不可把 RC1 直接解壓到現行網站，也不可用 RC1 空白 manifest 覆蓋現行課程清單。**
+**目前只做本機驗證。** RC1 解壓站、ZIP 及[原始校驗值](phase-15-rc1-packaging-audit.md)留存。RC2 的合成課程副本只供本機驗收。 學校站仍由教師與管理員決定是否及何時變更。原 v1.0.0 正式站、課程清單與私下備份應完整保留。**不可把 RC2 直接解壓到現行網站，也不可用 RC2 空白 manifest 覆蓋現行課程清單。**
 
-[封裝稽核](phase-15-rc1-packaging-audit.md) · [本機三個入口](phase-15-rc1-instructor-review.md) · [課程發布](phase-6-teacher-publishing.md) · [發布核對](release-checklist.md)
+[封裝稽核](phase-15-rc2-packaging-audit.md) · [本機三個入口](phase-15-rc2-instructor-review.md) · [課程發布](phase-6-teacher-publishing.md) · [發布核對](release-checklist.md)
 
 ## 1　先核對並解壓
 
-專案根目錄可直接使用下列 PowerShell。收到獨立 ZIP 與側錄時，把 $dir 改成它們的目錄。校驗成功才解壓。若只需使用已核對的 `rc1/static/`，執行到「另行解壓」之前即可。
+專案根目錄可直接使用下列 PowerShell。收到獨立 ZIP 與側錄時，把 $dir 改成它們的目錄。校驗成功才解壓。若只需使用已核對的 `rc2/static/`，執行到「另行解壓」之前即可。
 
 ```powershell
 Set-Location C:\Codex_program\into-the-paintings
-$dir = '.review-output/phase-15/rc1'
-$name = 'into-the-paintings-v1.1.0-rc1-web.zip'
+$dir = '.review-output/phase-15/rc2'
+$name = 'into-the-paintings-v1.1.0-rc2-web.zip'
 $zip = Join-Path $dir $name
-$expected = 'f2df10f0fc472885f76b64e28a3afac8caa5052fb0887bb3ec44ccc8abc38211'
+$expected = '4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b'
 $sum = Get-Content -LiteralPath (Join-Path $dir 'SHA256SUMS.txt') -TotalCount 1 -ErrorAction Stop
 if ($sum -ne "$expected  $name") { throw 'Wrong checksum file or ZIP name' }
-if ((Get-Item -LiteralPath $zip -ErrorAction Stop).Length -ne 20184799) { throw 'Wrong ZIP size' }
+if ((Get-Item -LiteralPath $zip -ErrorAction Stop).Length -ne 20188213) { throw 'Wrong ZIP size' }
 if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expected) { throw 'Wrong SHA-256' }
 
 # 另行解壓到全新目錄。已有同名目錄時停止。
@@ -26,15 +26,15 @@ Expand-Archive -LiteralPath $zip -DestinationPath $site -ErrorAction Stop
 if (!(Test-Path -LiteralPath (Join-Path $site 'index.html') -PathType Leaf)) { throw 'Missing entry' }
 ```
 
-已解壓站共 321 個檔案。保留根目錄的三份 HTML、`src/`、`vendor/`、`assets/`、`assignments/manifest.json` 和 `THIRD_PARTY_NOTICES.txt`。壓縮檔、清單側錄、測試紀錄及工具放在網站之外。驗證本機巢狀路徑時執行以下指令，再把 [測試網址](http://127.0.0.1:8081/course/digital-electronics/into-the-paintings/) 貼進既有瀏覽器。
+已解壓站共 322 個檔案。保留根目錄的三份 HTML、`src/`、`vendor/`、`assets/`、`assignments/manifest.json` 和 `THIRD_PARTY_NOTICES.txt`。壓縮檔、清單側錄、測試紀錄及工具放在網站之外。驗證本機巢狀路徑時執行以下指令，再把 [測試網址](http://127.0.0.1:8091/course/digital-electronics/into-the-paintings/) 貼進既有瀏覽器。
 
 ```powershell
-node scripts/serve.mjs 8081 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc1/static
+node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc2/static
 ```
 
 ## 2　日後獲准才準備學校測試站
 
-使用獨立測試路徑，例如 `/course/digital-electronics/into-the-paintings-rc1/`。不得指向正式站的實體目錄、共享作業目錄或其連結。先限制測試站的使用對象。只放經核對的解壓內容，保留相對目錄及大小寫。入口使用尾斜線，保留 `?painting=starry-night` 或 `?painting=qingming-riverside`。伺服器只須提供靜態 HTTP(S)，不需要 Node、Python、資料庫或外部 CDN。正式操作需瀏覽器支援 WebGL 2。
+使用獨立測試路徑，例如 `/course/digital-electronics/into-the-paintings-rc2/`。不得指向正式站的實體目錄、共享作業目錄或其連結。先限制測試站的使用對象。只放經核對的解壓內容，保留相對目錄及大小寫。入口使用尾斜線，保留 `?painting=starry-night` 或 `?painting=qingming-riverside`。伺服器只須提供靜態 HTTP(S)，不需要 Node、Python、資料庫或外部 CDN。正式操作需瀏覽器支援 WebGL 2。
 
 管理員可對照以下既有 Apache 2.4 範例檢查測試目錄。依校方現有存取規則處理 HTTPS 及授權，不要放寬權限。不要把遺失的模型、JS 或 JSON 改寫成首頁。
 
@@ -68,7 +68,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Invalid published assignment set' }
 
 4. 只把清單中核准公開的 `Sxx.json` 複製至獨立測試站的 `assignments/`。確認每個單元皆可讀後，最後才把成套清單放到**測試站**的 `assignments/manifest.json`。再次驗證。日後更新一樣先在新目錄備妥整批單元與清單，避免混版。未發布草稿、備份、個資及合成測試站不得上傳。公開 JSON 含答案，只適合作為練習。
 5. 兩幅畫共用同一目錄。選 Digital Electronics → Refresh list，選取單元後按 Start assignment。以兩種名畫核對題數、影片連結、重試、進度及表單門檻。僅在獲授權的真實課程測試中驗證外部服務，本次不送出表單。
-6. 先完成 [人工驗收](phase-15-rc1-instructor-review.md) 和校內測試。正式替換需教師另行批准。屆時以完整已驗證目錄切換，避免原地覆蓋及混合新舊快取。
+6. 先完成 [人工驗收](phase-15-rc2-instructor-review.md) 和校內測試。正式替換需教師另行批准。屆時以完整已驗證目錄切換，避免原地覆蓋及混合新舊快取。
 
 ## 4　排錯與回退
 
@@ -80,4 +80,4 @@ if ($LASTEXITCODE -ne 0) { throw 'Invalid published assignment set' }
 | 影片或表單未開 | 先區分示範與發布單元。確認所有題目通過，另查服務權限、網址與校網限制 |
 | 倒影或流暢度異常 | 記錄畫質、視角、瀏覽器、裝置、操作及 Settings 診斷。Low 與倒影目標不可用時採 Water A |
 
-測試站有問題時停止切換，原站照常使用。若日後正式切換後需回退，由管理員依原有流程把站點指回保留的 v1.0.0 目錄及其相符課程版本，核對快取、首頁、課程清單和單元載入。切換後若有教師更新，先私下備份並核對差異，避免遺失。保留問題版本供調查。若需重建，使用 [v1.0.0 正式包](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) 及 [已記錄的雜湊](phase-15-rc1-packaging-audit.md)，另行復原教師課程。舊版空白清單也不能用來復原正式課程。
+測試站有問題時停止切換，原站照常使用。若日後正式切換後需回退，由管理員依原有流程把站點指回保留的 v1.0.0 目錄及其相符課程版本，核對快取、首頁、課程清單和單元載入。切換後若有教師更新，先私下備份並核對差異，避免遺失。保留問題版本供調查。若需重建，使用 [v1.0.0 正式包](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) 及 [已記錄的雜湊](phase-15-rc2-packaging-audit.md)，另行復原教師課程。舊版空白清單也不能用來復原正式課程。

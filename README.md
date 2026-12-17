@@ -1,21 +1,15 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Phase 15 · Into the Paintings v1.1.0 RC1
+## Phase 15 · Into the Paintings v1.1.0 RC2
+
+[Draft PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) adds original gold and jade ground ornaments at the five approved sites and uses **清明上河圖（清院本）** / **Along the River During the Qingming Festival — Qing Court Version**. RC1 Chrome review stands at **16/20 PASS, 0 FAIL**. File-based practice, dialog behavior, Form gating and prolonged use remain open. RC2 awaits instructor review.
+
+[教師驗收與三個入口](docs/phase-15-rc2-instructor-review.md) · [離線回歸](docs/phase-15-rc2-regression-results.md) · [封裝稽核](docs/phase-15-rc2-packaging-audit.md) · [部署與回退](docs/deployment.md) · [發布核對](docs/release-checklist.md) · [發布說明草稿](docs/v1.1.0-release-notes-draft.md) · [RC1 紀錄](docs/phase-15-rc1-instructor-review.md)
+
+On a fresh checkout use `npm.cmd ci`, `npm.cmd run package:rc2` and `npm.cmd run verify:rc2`. The ZIP in `.review-output/phase-15/rc2/` contains 322 files and an empty course list. Use `-- --repeat` with the packaging command for new builds alongside existing output. On the prepared machine serve the existing extraction below. Use an already open browser. All historical browser commands require separate instructor authorization.
 
 On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`.
-
-RC1 has the exact same 321 runtime files and ZIP bytes as #28. **Awaiting instructor acceptance.** The standard is the wide diagram. The research gallery stays local. This package contains only an empty assignments manifest. Keep the previous site and its teaching exports separate.
-
-[教師驗收與課程副本](docs/phase-15-rc1-instructor-review.md) · [需求對照](docs/phase-15-requirements-coverage.md) · [回歸紀錄](docs/phase-15-regression-results.md) · [封裝校驗](docs/phase-15-rc1-packaging-audit.md) · [部署與回退](docs/deployment.md) · [發布草稿](docs/v1.1.0-release-notes-draft.md)
-
-On the prepared machine use the extracted RC1. Paste the [entry URL](http://127.0.0.1:8080/) into an existing browser.
-
-```powershell
-node scripts/serve.mjs 8080 / .review-output/phase-15/rc1/static
-```
-
-On a new checkout install locked dependencies with `npm.cmd ci`, then run `npm.cmd run package` and `npm.cmd run verify:rc1`. Packaging requires Python. Existing RC1 output is protected. Use `npm.cmd run package -- --repeat` for another pair of builds. The deployed site only needs static hosting.
 
 ## Gate 12C.5B · Full-world performance and resources (accepted)
 
@@ -37,31 +31,31 @@ The PR #27 control is the diagram build at `.review-output/phase-12c5a/final/sta
 
 The following historical instructions are subject to the current browser restrictions.
 
-## Launch the immersive world from RC1
+## Launch the immersive world from RC2
 
 Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root.
 
 ```powershell
-node scripts/serve.mjs 8080 / .review-output/phase-15/rc1/static
+node scripts/serve.mjs 8090 / .review-output/phase-15/rc2/static
 ```
 
-The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8080](http://localhost:8080/).
+The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8090](http://localhost:8090/).
 
-The bottom toolbar contains **Painting Selection**, **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. The default entry selects Starry Night. Qingming Riverside (清明上河圖（清院本）) follows the accepted 840.344 m main route from the rural end through the docks, Rainbow Bridge, city gate and commercial streets, timber bridge and waterfront, and Jinming Pool gardens. Five temporary question pockets span the route. Both paintings use the same assignment directory. Switching paintings starts a fresh attempt. Original Painting View, Clean View and Settings preserve the attempt in the current document. [Explicit Starry Night](http://localhost:8080/?painting=starry-night) · [Qingming Riverside](http://localhost:8080/?painting=qingming-riverside) · [Gate 11C checklist](docs/phase-11c-instructor-review.md)
+The bottom toolbar contains **Painting Selection**, **Original Painting View**, **Digital Electronics** with its practice progress count, and **Settings**. The default entry selects Starry Night. Qingming Riverside (清明上河圖（清院本）) follows the accepted 840.344 m main route from the rural end through the docks, Rainbow Bridge, city gate and commercial streets, timber bridge and waterfront, and Jinming Pool gardens. Five fixed question sites span the route. Both paintings use the same assignment directory. Switching paintings starts a fresh attempt. Original Painting View, Clean View and Settings preserve the attempt in the current document. [Explicit Starry Night](http://localhost:8090/?painting=starry-night) · [Qingming Riverside](http://localhost:8090/?painting=qingming-riverside) · [Gate 11C checklist](docs/phase-11c-instructor-review.md)
 
 Starry Night Settings offers the fixed 1250 × 1000 frame, sky animation speed and freeze, independent environment motion, Review and Low quality, and diagnostics. **Environment sound** starts off. Enable it to hear the original wind, insects and foliage ambience, then set **Volume**. Use **Clean view** or **V** while the canvas is focused to hide the controls. **Show controls** or **V** restores them. Sky prototypes A and B and preset viewpoints are available to internal regression tests in review mode.
 
-Qingming opens at the instructor-selected **C2 Refined — Lower Framing**, with a 50° vertical lens, **L2 Natural Daylight**, **Water B Selective Scene Reflection**, 700 people across six regions (123 dynamic, 52 semi-static and 525 static) and an initial environment time of 6 seconds. The view includes the reviewed porter phase and far-bank roof and foliage groups. Low and an unavailable reflection target use Water A. Ordinary Settings offers the fixed frame, quality, diagnostics and environment motion. With `review=1`, **Composition** also offers the original C2. **Reset comparison** returns to C2 Refined and pauses the environment at 6 seconds. [Qingming review mode](http://localhost:8080/?painting=qingming-riverside&review=1) · [Low entry](http://localhost:8080/?painting=qingming-riverside&quality=low) · [Gate 11C selection and comparisons](docs/phase-11c-canonical-composition.md)
+Qingming opens at the instructor-selected **C2 Refined — Lower Framing**, with a 50° vertical lens, **L2 Natural Daylight**, **Water B Selective Scene Reflection**, 700 people across six regions (123 dynamic, 52 semi-static and 525 static) and an initial environment time of 6 seconds. The view includes the reviewed porter phase and far-bank roof and foliage groups. Low and an unavailable reflection target use Water A. Ordinary Settings offers the fixed frame, quality, diagnostics and environment motion. With `review=1`, **Composition** also offers the original C2. **Reset comparison** returns to C2 Refined and pauses the environment at 6 seconds. [Qingming review mode](http://localhost:8090/?painting=qingming-riverside&review=1) · [Low entry](http://localhost:8090/?painting=qingming-riverside&quality=low) · [Gate 11C selection and comparisons](docs/phase-11c-canonical-composition.md)
 
-The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8080/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8080/?frame=painting&motion=off) for direct visual comparison.
+The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8090/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8090/?frame=painting&motion=off) for direct visual comparison.
 
-## Serve RC1 in a nested directory
+## Serve RC2 in a nested directory
 
 ```powershell
-node scripts/serve.mjs 8080 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc1/static
+node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc2/static
 ```
 
-The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Keep temporary coursework in an isolated copy. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8080/course/digital-electronics/into-the-paintings/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
+The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Keep temporary coursework in an isolated copy. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8091/course/digital-electronics/into-the-paintings/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
 
 ## Local verification archives
 
@@ -77,7 +71,7 @@ Walk under the red arch, skirt the planted rock and turn through the green gate 
 
 [繁體中文驗收與快速入口](docs/phase-12c4g-instructor-review.md) · [Changes and checks](docs/phase-12c4g-results.md) · [Reading the painting](docs/phase-12c4g-artwork.md) · [Plan and paths](docs/research/qingming-riverside/phase-12c4g-garden.svg) · [Inventory](docs/phase-12c4g-assets.md) · [Costs](docs/phase-12c4g-performance.md)
 
-Use the current [manual instructions](docs/phase-15-rc1-instructor-review.md) to visit the palace. The ordinary build uses the independent diagram. Keep the research site, all reference images and the comparison atlas private.
+Use the current [manual instructions](docs/phase-15-rc2-instructor-review.md) to visit the palace. The ordinary build uses the independent diagram. Keep the research site, all reference images and the comparison atlas private.
 
 ## R4 · Timber crossing and working waterfront
 
@@ -199,8 +193,8 @@ Run `npm.cmd test` for unit tests. For the isolated site above, set `$env:PAINTI
 
 ## Digital Electronics practice
 
-Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows. Starry Night also shows its glowing ground circles, with Q01 10 m down the starting road. Approach a marker and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing all active questions in any order immediately unlocks the published unit's Form in the current dialog. It is also available when reviewing any question and in the assignment menu. Demo completion stays within the world.
+Open **Digital Electronics** to select a published assignment or **Synthetic practice demo**. The default manifest is empty. Choose the four-question v1 or five-question v2 demo to try practice without course files. Walk from the original view to reveal the golden arrows. Starry Night also shows its glowing ground circles, with Q01 10 m down the starting road. Qingming shows original cloud and ruyi medallions in gold, turning jade after a correct answer. Four-question units hide both Q05 marks. Approach a marker and press **X**, or select its nearby prompt. Each question accepts one selected answer. Passing all active questions in any order immediately unlocks the published unit's Form in the current dialog. It is also available when reviewing any question and in the assignment menu. Demo completion stays within the world.
 
 **Pure art exploration** hides the learning markers and retains the practice attempt. Question and explanation videos are available from their World practice dialogs. The published JSON contains answers and is suited to practice. The existing Maze Lab Python editor exports the same unit files and manifest. Stage and validate exports separately from the development build. [Student workflow](docs/phase-6-learning-workflow.md) · [Teacher publishing](docs/phase-6-teacher-publishing.md) · [Gate 6 retest](docs/phase-6-instructor-review.md)
 
-Run `npm.cmd run verify:rc1` on the packaged candidate for offline file-based practice checks. Browser automation requires separate prior authorization. Use `python -X utf8 tools/validate_assignments.py PATH` for read-only checks of an individual file or a manifest and its neighbouring exports. [Public contract](docs/phase-6-assignment-compatibility.md) · [Phase 6 refinement](docs/phase-6-refinement.md)
+Run `npm.cmd run verify:rc2` on the packaged candidate for offline file-based practice checks. Browser automation requires separate prior authorization. Use `python -X utf8 tools/validate_assignments.py PATH` for read-only checks of an individual file or a manifest and its neighbouring exports. [Public contract](docs/phase-6-assignment-compatibility.md) · [Phase 6 refinement](docs/phase-6-refinement.md)

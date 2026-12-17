@@ -1,5 +1,7 @@
 # Phase 15｜Phase 13、14 需求對照
 
+> 下表是 RC1 盤點。2026-12-18（Asia/Taipei）教師決定保留現行五處題點，補上祥雲如意圖紋及移除開發版標示。[RC2 回歸](phase-15-rc2-regression-results.md) 記錄修正與人工待驗範圍。
+
 依 [Plan 原規劃](../Plan.md) 的 13、14、15 三列逐項核對。基準為 [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) 合併點 `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`。區域驗收及 5B 的 20/20 有其各自範圍，沒有獨立 Gate 13 或 Gate 14 全數通過的紀錄。下表列出證據來源，執行數與限制另見 [本輪回歸](phase-15-regression-results.md)。
 
 ## Phase 13 環境與動態
