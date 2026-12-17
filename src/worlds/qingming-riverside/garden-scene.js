@@ -178,7 +178,10 @@ export function createGarden(reach,lib,firstId){
     mesh.userData.gardenSpans=spans;
     pack(mesh.geometry);
     if(heads.size)ticks.push(dressActors(lib,root,actors,heads));
-    for(const [key,rows] of groups)lib.instances(root,'r5-'+key,models[key],rows);
+    for(const [key,rows] of groups){
+      const scenery=lib.instances(root,'r5-'+key,models[key],rows);
+      scenery.userData.worldBatch=true;
+    }
     if(shadows.length)lib.contacts(root,'r5-shadows-'+name,.035,shadows);
     sectors[name]={people:actors.length,batches:root.children.length};
   }

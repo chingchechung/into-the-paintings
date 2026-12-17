@@ -83,7 +83,10 @@ export function createWaterfront(reach,lib,firstId){
       });
       pack(mesh.geometry);
     }
-    for(const [key,rows] of groups)lib.instances(root,'shore-'+key,parts[key],rows);
+    for(const [key,rows] of groups){
+      const scenery=lib.instances(root,'shore-'+key,parts[key],rows);
+      scenery.userData.worldBatch=true;
+    }
     if(marks.length)lib.contacts(root,'shore-contact-'+name,.012,marks);
     for(const mesh of root.children){
       const bound=mesh.isInstancedMesh?mesh:mesh.geometry;

@@ -8,7 +8,8 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
-integration = '--integration' in sys.argv
+optimization = '--optimization' in sys.argv
+integration = '--integration' in sys.argv or optimization
 garden = '--garden' in sys.argv
 waterfront = '--waterfront' in sys.argv
 cavalry = '--cavalry' in sys.argv
@@ -19,8 +20,8 @@ riverside = '--riverside' in sys.argv or market
 rural = '--rural' in sys.argv or riverside or city
 phase = 'phase-12c4g' if garden else 'phase-12c4f' if waterfront else 'phase-12c4e' if city else 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
 if integration:
-    assert sys.argv[1:] == ['--integration']
-    phase = 'phase-12c5a'
+    assert sys.argv[1:] == (['--optimization'] if optimization else ['--integration'])
+    phase = 'phase-12c5b' if optimization else 'phase-12c5a'
 target = Path('.review-output', phase, 'density-a' if trial else 'final').absolute()
 if cavalry:
     target = target.parent/'cavalry'/'final'
@@ -40,11 +41,13 @@ if waterfront:
 if garden:
     control = target.parents[1]/'phase-12c4f/final'
 if integration:
-    control = target.parents[1]/'phase-12c4g/final'
+    control = target.parents[1]/('phase-12c5a/final' if optimization else 'phase-12c4g/final')
 inventory = control if rural or integration else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if integration:
+if optimization:
+    assert old.is_file() and baseline['zipSha256'] == 'f529b42663b78b9b1891abd37b333da156f89868f72683226d052d659d0ca7da'
+elif integration:
     assert old.is_file() and baseline['zipSha256'] == 'e5ee466af58b4c76c3742c2eb669bec58883fc93a4b6986cc58b0e52795027d5'
 elif garden:
     assert old.is_file() and baseline['zipSha256'] == '1255c0c75e542063904de6bb6e3f4219af0199d2e584a363291945dce2dddf6f'
@@ -98,7 +101,13 @@ if market:
     changes.update(source+p+'.js' for p in ['village-actors', 'village-craft'])
 elif riverside:
     changes.update(source+p+'.js' for p in ['village-craft', 'village-props', 'village-actors', 'rural-scene', 'handscroll-cells'])
-if integration:
+if optimization:
+    changes = {source+p+'.js' for p in [
+        'architecture-prototype', 'bridge-prototype', 'garden-scene', 'handscroll-cells',
+        'market-scene', 'modular-building-assets', 'modular-building-batches',
+        'population-prototype', 'river-prototype', 'village-craft', 'visual-prototype', 'waterfront-scene',
+    ]}
+elif integration:
     changes = {source+p+'.js' for p in
                ['rural-scene', 'village-craft', 'riverside-scene', 'city-street', 'handscroll-terrain']}
 expected.update(dict.fromkeys(additional))

@@ -292,7 +292,7 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
     mesh.count = 0;
     mesh.frustumCulled = false;
     batch.add(mesh);
-    batches.set(name, { mesh, used: 0 });
+    batches.set(name, { mesh, used: 0, colors: [], dirtyColor: false, range: {start: 0, count: 0} });
   }
   const geometryBytes = Object.values(geometry).reduce((total, piece) => total + geometrySize(piece), 0);
   const instanceBytes = [...batches.values()].reduce((total, { mesh }) =>
@@ -301,7 +301,6 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
   const viewProjection = new Matrix4();
   const previousProjection = new Matrix4();
   const bound = new Sphere(new Vector3(), 1.16);
-  const tint = new Color();
   let density = 'sparse';
   let technique = 'batched';
   let compositionRefinement = false;
@@ -391,16 +390,31 @@ export function createPopulationPrototype({ deckHeight, groundY, vendorSites = d
       for (const part of actor.parts) {
         const bucket = batches.get(part.name);
         bucket.mesh.setMatrixAt(bucket.used, part.mesh.matrixWorld);
-        bucket.mesh.setColorAt(bucket.used, tint.set(part.color));
+        // Each material is an immutable palette entry. Compare the compacted
+        // slot, since the visible roster changes at frustum boundaries.
+        const color = part.mesh.material.color;
+        if (bucket.colors[bucket.used] !== color) {
+          bucket.colors[bucket.used] = color;
+          bucket.mesh.setColorAt(bucket.used, color);
+          bucket.dirtyColor = true;
+        }
         bucket.used += 1;
       }
     }
     if (technique === 'batched') {
-      for (const { mesh, used } of batches.values()) {
+      for (const bucket of batches.values()) {
+        const { mesh, used, range } = bucket;
         mesh.count = used;
         if (!used) continue;
+        // All active matrices are rewritten. The suffix is never drawn.
+        mesh.instanceMatrix.clearUpdateRanges();
+        range.count = used * 16;
+        mesh.instanceMatrix.updateRanges.push(range);
         mesh.instanceMatrix.needsUpdate = true;
-        mesh.instanceColor.needsUpdate = true;
+        if (bucket.dirtyColor) {
+          mesh.instanceColor.needsUpdate = true;
+          bucket.dirtyColor = false;
+        }
       }
     }
     perUpdateMs = performance.now() - started;

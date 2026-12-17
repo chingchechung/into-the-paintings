@@ -18,7 +18,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
   let busy = 0, peak = 0, hits = 0, started = 0, strategy = 'auto', recent;
   // The accepted ordinary detail is independent of water and render quality.
   let selected = buildingPolicies.includes(initialPolicy) ? initialPolicy : 'lod0';
-  let selectionPending = true;
+  let selectionPending = true, fixedComplete = false;
+  let lastX, lastZ;
   let far, farError, farReadyMs, farBusy = false;
   function ensureFar() {
     if (!policy?.loadFar || farBusy || far || farError) return;
@@ -74,7 +75,8 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     const start = now(), {signature,queued,id,entries:rows} = zone;
     const active = rows.filter(e=>e.next);
     const reuse = recent?.signature===signature;
-    const next = reuse ? recent : assemble(active.map(e=>e.next.source),strategy);
+    const next = reuse ? recent : assemble(active.map(e=>e.next.source),strategy,
+      selected==='lod0' && strategy==='auto');
     if (reuse) recent = null;
     next.signature = signature;
     const before = zone.built;
@@ -101,7 +103,14 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
   // The handscroll still controls visibility and reflection membership.
   function setPolicy(value) {
     if (!buildingPolicies.includes(value)) throw Error('Unknown building policy');
+    // Restore the last distance sample for the engineering prefetch heuristic
+    // when leaving the fixed path after a walk.
+    if (fixedComplete) for (const e of entries) {
+      const [x,,z] = e.spec.pivot;
+      e.distance = Math.hypot(x-lastX,z-lastZ);
+    }
     selected = value;
+    fixedComplete = false;
     selectionPending = true;
     if (value==='auto' || value==='lod3') ensureFar();
     for (const e of entries) {
@@ -112,6 +121,9 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
 
   function update(position,forward) {
     if (signal.aborted) return;
+    lastX = position.x;
+    lastZ = position.z;
+    if (fixedComplete) return;
     selectionPending = false;
     const wanted = [];
     for (const e of entries) {
@@ -178,6 +190,11 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
       commit(first);
       rebuilds.lastCallbackMs = now()-at;
       record(callbacks,{at,ms:rebuilds.lastCallbackMs,count:1});
+    } else if (selected==='lod0' && !busy && !farBusy && !wanted.length &&
+        entries.every(e=>e.active?.lod===0 && !e.waiting)) {
+      // Cell visibility and reflection membership still update independently.
+      // No distance, queue or signature can change until the next explicit selection.
+      fixedComplete = true;
     }
   }
 
@@ -193,7 +210,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     let ordinaryReady = 0, singleReady = 0, theaterReady = false;
     let ready = 0, activeCount = 0, inCells = 0, cellBatches = 0;
     const fixed = selected!=='auto', target = fixed ? Number(selected.at(-1)) : null;
-    let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, instanceBytes = 0, pending = Number(farBusy);
+    let batches = 0, instances = 0, triangles = 0, mergedBytes = 0, sharedVertexBytes = 0, instanceBytes = 0, pending = Number(farBusy);
     for (const z of zones) {
       const b = z.built;
       if (b) {
@@ -202,6 +219,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
         instances += b.instances;
         triangles += b.triangles;
         mergedBytes += b.mergedBytes;
+        sharedVertexBytes += b.sharedVertexBytes;
         instanceBytes += b.instanceBytes;
       }
       if (z.queued!==null) pending++;
@@ -228,7 +246,7 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     return {selected,ready,settled,singleReady,theaterReady,
       ordinaryReady,activeCount,inCells,cellBatches,strategy,placements,pending,busy,started,peak,hits,batches,instances,triangles,rebuilds:{...rebuilds},errors,
       far:{readyMs:farReadyMs,busy:farBusy,error:farError,hosts:far?.entries.size??0,sourceBytes:far?.sourceBytes??0},
-      cache:{...stock.state(),...pool.state(),keys:[...cache.keys()],mergedBytes,instanceBytes,
+      cache:{...stock.state(),...pool.state(),keys:[...cache.keys()],mergedBytes,sharedVertexBytes,instanceBytes,
         recentBytes:recent ? recent.mergedBytes+recent.instanceBytes : 0}};
   }
   lifecycle.onStop(()=>{
@@ -259,5 +277,6 @@ export function createBuildingAssets({lifecycle,cells,reaches,resources=createRe
     setStrategy(value) {
       if (!['auto','individual','static'].includes(value)) throw Error('Unknown building strategy');
       strategy = value;
+      fixedComplete = false;
     }};
 }

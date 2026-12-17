@@ -359,6 +359,53 @@ function createBoat(materials, large) {
   return { group, oars };
 }
 
+// Each flat water rectangle forms a cone with the mirrored eye. Expand its
+// four side planes by the shader's maximum UV warp and a filter/roundoff
+// margin. This bounds all possible texture reads, including near the banks.
+export function createWaterReceivers(reach, pool) {
+  const river = {minX: reach?.minX ?? -110, maxX: reach?.maxX ?? 110,
+    minZ: -waterWidth/2, maxZ: waterWidth/2};
+  const volumes = (pool ? [river, pool] : [river]).map(bounds => ({
+    bounds, planes: Array.from({length: 4}, () => new Plane()),
+  }));
+  const forward = new Vector3(), corner = new Vector3();
+  let valid = false;
+  function update(camera, width, height) {
+    const eye = camera.position, h = -eye.y, m = camera.projectionMatrix.elements;
+    valid = camera.isPerspectiveCamera && h > .16 && width > 0 && height > 0 &&
+      m[0] > 0 && m[5] > 0 && m[1] === 0 && m[4] === 0 && m[11] === -1;
+    if (!valid) return;
+    forward.setFromMatrixColumn(camera.matrixWorld, 2).negate();
+    // An NDC displacement at positive view depth d moves a ray by at
+    // most pad*d. The oblique near plane changes neither XY nor W.
+    const pad = (.006 + 4/width)/m[0] + (.007 + 4/height)/m[5] + .003;
+    for (const {bounds, planes} of volumes) {
+      planes[0].normal.set(h, eye.x-bounds.minX, 0);
+      planes[1].normal.set(-h, bounds.maxX-eye.x, 0);
+      planes[2].normal.set(0, eye.z-bounds.minZ, h);
+      planes[3].normal.set(0, bounds.maxZ-eye.z, -h);
+      for (const plane of planes) {
+        plane.normal.normalize().addScaledVector(forward, pad);
+        plane.constant = -plane.normal.dot(eye);
+      }
+    }
+  }
+  function accepts(box) {
+    if (!valid) return true;
+    next: for (const {planes} of volumes) {
+      for (const plane of planes) {
+        const n = plane.normal;
+        corner.set(n.x >= 0 ? box.max.x : box.min.x, n.y >= 0 ? box.max.y : box.min.y,
+          n.z >= 0 ? box.max.z : box.min.z);
+        if (plane.distanceToPoint(corner) < -.1) continue next;
+      }
+      return true;
+    }
+    return false;
+  }
+  return {update, accepts};
+}
+
 export function createRiverPrototype({ reach = null, pool = null } = {}) {
   const group = new Group();
   group.name = 'Rainbow Bridge river and boat experiments';
@@ -391,6 +438,7 @@ export function createRiverPrototype({ reach = null, pool = null } = {}) {
     group.add(poolWater);
   }
   const reflectionCamera = new PerspectiveCamera();
+  const receivers = createWaterReceivers(reach, pool);
   reflectionCamera.layers.set(reflectionLayer);
   const plane = new Plane();
   const reflectedPosition = new Vector3();
@@ -434,6 +482,7 @@ export function createRiverPrototype({ reach = null, pool = null } = {}) {
   }
 
   function update(time) {
+    if (poses && uniforms.seconds.value === time) return;
     uniforms.seconds.value = time;
     poses = prototypeBoatPoses(time);
     for (const [index, pose] of poses.entries()) {
@@ -477,7 +526,7 @@ export function createRiverPrototype({ reach = null, pool = null } = {}) {
     return true;
   }
 
-  function renderReflection({ renderer, scene, camera, quality }) {
+  function renderReflection({ renderer, scene, camera, quality, render }) {
     uniforms.reflectionFocus.value = Math.min(1, Math.max(0, (109 - Math.abs(camera.position.x)) / 35));
     reflectionPasses = 0;
     reflectionUpdated = false;
@@ -522,7 +571,10 @@ export function createRiverPrototype({ reach = null, pool = null } = {}) {
         targetCheckRequired = false;
       }
       if (!renderer.autoClear) renderer.clear();
-      renderer.render(scene, reflectionCamera);
+      if (render) {
+        receivers.update(reflectionCamera, reflectionWidth, height);
+        render(renderer, scene, reflectionCamera, receivers);
+      } else renderer.render(scene, reflectionCamera);
       uniforms.reflectedScene.value = reflectionTarget.texture;
       uniforms.reflected.value = 1;
       reflectionPasses = 1;

@@ -430,12 +430,12 @@ export function mountWorld({ lifecycle, params, setStatus }) {
     const timer = probe ? probe.timer : diagnosticTimer;
     timer?.begin();
     const submit = performance.now();
-    river.renderReflection({ renderer, scene, camera, quality });
+    river.renderReflection({ renderer, scene, camera, quality, render: cells.render });
     if (probe) {
       probe.reflectionDraws.push(renderer.info.render.calls);
       probe.reflectionTriangles.push(renderer.info.render.triangles);
     }
-    renderer.render(scene, camera);
+    cells.render(renderer, scene, camera);
     const submitElapsed = performance.now() - submit;
     timer?.end();
 
