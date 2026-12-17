@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint · Gate 12C.5A.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. Stop for [manual acceptance](docs/phase-12c5a-instructor-review.md).
+**Current checkpoint · Gate 12C.5B.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) awaits [manual review](docs/phase-12c5b-instructor-review.md).
+
+**Gate 12C.5A history.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. The instructor accepted all 20 checks.
 
 **Gate 12C.4G history.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. The instructor accepted all 20 checks.
 
@@ -449,9 +451,13 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
 
-### Gate 12C.5A · Full-world visual integration
+### Gate 12C.5B · Performance and resources
 
-Compare all [22 plates](docs/phase-12c5a-matrix.md) and [seven transitions](docs/phase-12c5a-integration.md) against the accepted regional evidence. Three P1 changes cover the field beds and the road edges near the port and the timber crossing. Keep 700 people (123 dynamic, 52 semi-static, 525 static), the 840.344 m route, the branch paths, C2 Refined, market B, Fixed LOD0 and both water modes. Keep the full gallery local. No new browser automation without explicit approval of purpose and method. [Optimization candidates](docs/phase-12c5b-optimization-candidates.md) are planning notes only. Stop at instructor review.
+Use the unchanged PR #27 diagram build as control. Check the [candidate decisions](docs/phase-12c5b-resource-optimization.md) against [matched evidence](docs/phase-12c5b-performance.md). Preserve the full walk, seven transitions, 20 cells, fixed ordinary detail, independent landmarks, reflection quality, 700 people and all motion. Limit adoption to proven invisible work or identical storage and update results. New browser automation requires a purpose, method, launch count and prior instructor agreement. Wait for manual review after the draft PR.
+
+### Gate 12C.5A · Full-world visual integration (accepted 20/20)
+
+Compare all [22 plates](docs/phase-12c5a-matrix.md) and [seven transitions](docs/phase-12c5a-integration.md) against the accepted regional evidence. Three P1 changes cover the field beds and the road edges near the port and the timber crossing. Keep 700 people (123 dynamic, 52 semi-static, 525 static), the 840.344 m route, the branch paths, C2 Refined, market B, Fixed LOD0 and both water modes. Keep the full gallery local. No new browser automation without explicit approval of purpose and method. The [candidate list](docs/phase-12c5b-optimization-candidates.md) informed the separate 5B authorization.
 
 ### Gate 12C.4G · Gardens and palace courts (accepted 20/20)
 

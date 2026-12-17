@@ -1,6 +1,8 @@
 # Gate 12C.5A · Full World Visual Integration
 
-**Awaiting instructor review** · [本機啟動及驗收表](phase-12c5a-instructor-review.md) · [Matrix](phase-12c5a-matrix.md) · [Transitions and before/after](phase-12c5a-integration.md) · [Future candidates](phase-12c5b-optimization-candidates.md)
+**Instructor accepted 20/20** · [本機啟動及驗收表](phase-12c5a-instructor-review.md) · [Matrix](phase-12c5a-matrix.md) · [Transitions and before/after](phase-12c5a-integration.md) · [Future candidates](phase-12c5b-optimization-candidates.md)
+
+[PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. The instructor accepted all 22 plates, three edits and seven transitions. Use the existing wide six-region diagram for development, performance tests, instructor review and official packaging. Keep its size, position, locator, visibility controls and Original Painting View unchanged. The image strip and illustrated atlas below remain private local research.
 
 2026-12-17 Asia/Taipei. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. The instructor reported 20/20 on 4G. All 22 plates have regional acceptance. Branch `feature/phase-12c5a-full-world-visual-integration` starts at that merge. Runtime, package and tests at `14de0316f8c6f935933c54fbd994610e973b2941`. See decisions D103–D104.
 
@@ -60,4 +62,4 @@ python -X utf8 scripts/handscroll/world-gallery.py
 
 During staging a footprint probe found two field corners too near the existing people or animals. The beds were moved inwards before packaging. The first offline drawings showed a width and colour step at two joins. The final version feathers those ends only. The local scripts used for the final studies and packaging do not start a browser.
 
-**Not run in 5A** — browser automation, browser rendering of the gallery or new scenes, Chrome or Edge regression, real-time performance sampling, interactive teaching or form submission, manual acceptance and account-lockout reproduction. No change to QA architecture, OS policies or personal profiles. Historical evidence is labelled separately. Any new automated browser work requires an instructor-approved purpose and method first. No merge, deployment, release or 5B implementation.
+**Not run by development during 5A** — browser automation, browser rendering of the gallery or new scenes, Chrome or Edge regression, real-time performance sampling, interactive teaching or form submission and account-lockout reproduction. No change to QA architecture, OS policies or personal profiles. Historical evidence is labelled separately. Any new automated browser work requires an instructor-approved purpose, method and launch count first. The subsequent instructor decision is recorded above.

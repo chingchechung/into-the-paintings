@@ -1,15 +1,25 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Gate 12C.5A · Full World Visual Review Gallery
+## Gate 12C.5B · Full-world performance and resources
+
+The instructor accepted Gate 12C.5A **20/20**, including all 22 plates, field beds and both road transitions. The existing in-house **wide six-region diagram** is the standard for general development, performance tests, instructor acceptance and distribution. Keep the same size, position, locator, visibility controls and Original Painting View. The image strip and illustrated atlas stay local for research.
+
+The candidate checks static bounds separately in the main and mirror passes, shares fixed building vertex storage and avoids redundant animation work. The 700 people, both water presets and Fixed LOD0 remain in place. On the prepared machine run `node scripts/serve.mjs 8080 / .review-output/phase-12c5b/final/static` and paste [the Qingming URL](http://127.0.0.1:8080/?painting=qingming-riverside) into an existing browser.
+
+[教師人工驗收及兩版比較](docs/phase-12c5b-instructor-review.md) · [Checks and ZIP](docs/phase-12c5b-results.md) · [Offline metrics and limits](docs/phase-12c5b-performance.md) · [Resource decisions](docs/phase-12c5b-resource-optimization.md)
+
+No new browser automation without approval of purpose, method and launch count. Historical launch commands below are archived. Keep both local incident reports intact.
+
+## Gate 12C.5A · Full World Visual Review Gallery (accepted)
 
 The instructor accepted R5 **20/20**, completing the 22 regional plates. Follow the [matrix](docs/phase-12c5a-matrix.md) from the first field to the last pavilion. This pass adds three small groups of field and roadside details and blends two dirt-road joins. All 700 people and the original route remain in place.
 
 [繁體中文驗收表及圖廊](docs/phase-12c5a-instructor-review.md) · [Seven transitions and changes](docs/phase-12c5a-integration.md) · [Checks and ZIP](docs/phase-12c5a-results.md) · [Future optimization candidates](docs/phase-12c5b-optimization-candidates.md)
 
-On the prepared machine run `node scripts/serve.mjs 8080 / .review-output/phase-12c5a/final/static`. In an existing browser visit [Qingming](http://127.0.0.1:8080/?painting=qingming-riverside). Open `.review-output/phase-12c5a/gallery/index.html` as a local file to compare the historical screenshots and six new geometry studies. The studies and live display require separate review. Keep research files private.
+The PR #27 control is the diagram build at `.review-output/phase-12c5a/final/static/`. The historical gallery at `.review-output/phase-12c5a/gallery/index.html` links the local research materials and six geometry studies. Keep it private.
 
-**Browser launchers and automated tests below are historical instructions.** Use only the server and browser-free checks for this gate. New browser automation needs prior instructor approval.
+The following historical instructions are subject to the current browser restrictions.
 
 ## Launch the immersive world
 
