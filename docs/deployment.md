@@ -1,81 +1,83 @@
-# 靜態網站部署
+# 靜態網站部署與回退｜v1.1.0 RC1
 
-教師已在大學網站部署並測試 RC2，回報網站運作正常，並核准 Gate 7。v1.0.0 網站 ZIP 與該 RC2 逐位元相同。ZIP 解壓後可由靜態 HTTP 或 HTTPS 伺服器直接提供，HTML、JavaScript、CSS、模型、貼圖與 Three.js 都由同一站點供應。正式站各項 TLS 設定與實際 Google Form 提交仍無獨立驗證紀錄。 [驗收紀錄](decision-log.md) · [發布核對](release-checklist.md)
+**目前只做本機驗證。** 學校站仍由教師與管理員決定是否及何時變更。原 v1.0.0 正式站、課程清單與私下備份應完整保留。**不可把 RC1 直接解壓到現行網站，也不可用 RC1 空白 manifest 覆蓋現行課程清單。**
 
-## Windows 本機開發
+[封裝稽核](phase-15-rc1-packaging-audit.md) · [本機三個入口](phase-15-rc1-instructor-review.md) · [課程發布](phase-6-teacher-publishing.md) · [發布核對](release-checklist.md)
 
-在原始碼專案根目錄使用 Node.js 22 以上與 npm。
+## 1　先核對並解壓
 
-```powershell
-npm.cmd ci
-npm.cmd run dev
-```
-
-瀏覽 [本機開發站](http://localhost:8080/) 預設會進入 **Original Painting View**。在開發站選 **Digital Electronics** 展開合成示範。平常可以分開執行建置與啟動伺服器。
+專案根目錄可直接使用下列 PowerShell。收到獨立 ZIP 與側錄時，把 $dir 改成它們的目錄。校驗成功才解壓。若只需使用已核對的 `rc1/static/`，執行到「另行解壓」之前即可。
 
 ```powershell
-npm.cmd run build
-npm.cmd run serve -- 8080 /course/digital-electronics/into-the-paintings/
+Set-Location C:\Codex_program\into-the-paintings
+$dir = '.review-output/phase-15/rc1'
+$name = 'into-the-paintings-v1.1.0-rc1-web.zip'
+$zip = Join-Path $dir $name
+$expected = 'f2df10f0fc472885f76b64e28a3afac8caa5052fb0887bb3ec44ccc8abc38211'
+$sum = Get-Content -LiteralPath (Join-Path $dir 'SHA256SUMS.txt') -TotalCount 1 -ErrorAction Stop
+if ($sum -ne "$expected  $name") { throw 'Wrong checksum file or ZIP name' }
+if ((Get-Item -LiteralPath $zip -ErrorAction Stop).Length -ne 20184799) { throw 'Wrong ZIP size' }
+if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expected) { throw 'Wrong SHA-256' }
+
+# 另行解壓到全新目錄。已有同名目錄時停止。
+$site = Join-Path $dir 'isolated-check'
+if (Test-Path -LiteralPath $site) { throw 'Choose a new directory' }
+Expand-Archive -LiteralPath $zip -DestinationPath $site -ErrorAction Stop
+if (!(Test-Path -LiteralPath (Join-Path $site 'index.html') -PathType Leaf)) { throw 'Missing entry' }
 ```
 
-開發用 `dist/` 只有空白課程清單。教師測試資料放在獨立解壓的網站目錄。
-
-## 打包、校驗與解壓
-
-已取得 v1.0.0 網站 ZIP 和 `SHA256SUMS.txt` 時，直接校驗並解壓。若要從原始碼重建，可在已安裝依賴的專案執行 `npm.cmd run package`，打包需要 Python 3.10 以上。Apache 直接提供解壓後的檔案。
+已解壓站共 321 個檔案。保留根目錄的三份 HTML、`src/`、`vendor/`、`assets/`、`assignments/manifest.json` 和 `THIRD_PARTY_NOTICES.txt`。壓縮檔、清單側錄、測試紀錄及工具放在網站之外。驗證本機巢狀路徑時執行以下指令，再把 [測試網址](http://127.0.0.1:8081/course/digital-electronics/into-the-paintings/) 貼進既有瀏覽器。
 
 ```powershell
-$name = 'into-the-paintings-v1.0.0-web.zip'
-$zip = Join-Path '.release-artifacts' $name
-$expected = '151bce78fcc2524804dd12ff777f401b31f9fecf4d5aec2527e8178c68538499'
-$checksumLine = (Get-Content -LiteralPath '.release-artifacts/SHA256SUMS.txt' -TotalCount 1)
-if ($checksumLine -ne "$expected  $name") { throw 'Unexpected v1.0.0 checksum or filename' }
-if ((Get-Item -LiteralPath $zip).Length -ne 4867108) { throw 'ZIP size mismatch' }
-if ((Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash -ne $expected) { throw 'ZIP SHA-256 mismatch' }
-$site = Join-Path (Get-Location) 'Into the Paintings v1.0.0'
-if (Test-Path -LiteralPath $site) { throw 'Choose a new extraction directory' }
-Expand-Archive -LiteralPath $zip -DestinationPath $site
+node scripts/serve.mjs 8081 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc1/static
 ```
 
-在目前目錄執行以下指令，可從原始碼專案啟動本機驗證伺服器，只供應剛解壓的網站。
+## 2　日後獲准才準備學校測試站
 
-```powershell
-node --input-type=module -e "import { serveSite } from './scripts/serve.mjs'; const { url } = await serveSite({ root: process.argv[1] }); console.log(url)" -- $site
-```
+使用獨立測試路徑，例如 `/course/digital-electronics/into-the-paintings-rc1/`。不得指向正式站的實體目錄、共享作業目錄或其連結。先限制測試站的使用對象。只放經核對的解壓內容，保留相對目錄及大小寫。入口使用尾斜線，保留 `?painting=starry-night` 或 `?painting=qingming-riverside`。伺服器只須提供靜態 HTTP(S)，不需要 Node、Python、資料庫或外部 CDN。正式操作需瀏覽器支援 WebGL 2。
 
-若要複驗巢狀路徑，在上述 `serveSite` 選項中加入 `mount: '/course/digital-electronics/into-the-paintings/'`，再開啟指令印出的網址。底欄應只有 **Original Painting View**、**Digital Electronics** 和 **Settings**。 [教師複驗清單](phase-7-instructor-review.md)
-
-確認網站根目錄可直接看到 `index.html`、兩個檢視器、`vendor/`、`src/`、`assets/`、`THIRD_PARTY_NOTICES.txt` 和含空清單的 `assignments/`。新版本應解壓到獨立目錄。直接覆蓋舊站可能以空白清單取代現有課程清單。 [教師放置與更新步驟](phase-6-teacher-publishing.md)
-
-## Apache 2.4
-
-使用學校既有 HTTPS 站台。把解壓後的網站目錄放在文件根目錄下的對應子目錄，或請管理員使用 `Alias` 掛載。以下是第一種方式的目錄設定示例，實際路徑由管理員代入。
+管理員可對照以下既有 Apache 2.4 範例檢查測試目錄。依校方現有存取規則處理 HTTPS 及授權，不要放寬權限。不要把遺失的模型、JS 或 JSON 改寫成首頁。
 
 ```apache
-<Directory "/srv/www/course/digital-electronics/into-the-paintings">
-    Require all granted
-    Options -Indexes
-    DirectoryIndex index.html
-    AddType text/html .html
-    AddType application/javascript .js
-    AddType text/css .css
-    AddType application/json .json
-    AddType model/gltf-binary .glb
-    AddType image/png .png
-    AddType image/webp .webp
-</Directory>
+DirectoryIndex index.html
+Options -Indexes
+AddType text/html .html
+AddType application/javascript .js
+AddType application/json .json
+AddType text/css .css
+AddType model/gltf-binary .glb
+AddType application/octet-stream .bin
+AddType image/png .png
+AddType image/webp .webp
+AddType image/svg+xml .svg
 ```
 
-檢查設定語法後由管理員依既有流程重新載入。以帶最後一個斜線的路徑開站，例如 `/course/digital-electronics/into-the-paintings/`。先複驗 `src/main.js`、`assignments/manifest.json` 及教堂 GLB 的 Content-Type，並確認不存在的資源回傳 HTTP 404。以 HTTPS 提供站點可使用符合限制的原生 WebGPU。一般 WebGL 2 也能從靜態 HTTP 運作。本機 loopback 可被瀏覽器視為可信來源，實驗路徑能否使用仍取決於瀏覽器、GPU 和驅動。 [Apache MIME 設定](https://httpd.apache.org/docs/2.4/mod/mod_mime.html) · [Apache Alias](https://httpd.apache.org/docs/2.4/mod/mod_alias.html) · [瀏覽器安全來源](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts) · [WebGPU 條件](https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API)
+[Apache MIME 設定](https://httpd.apache.org/docs/2.4/mod/mod_mime.html) · [Alias](https://httpd.apache.org/docs/2.4/mod/mod_alias.html)。實際站點設定、TLS、反向代理、快取與外部連結可用性均待校方實測。
 
-## 驗收與排錯
+## 3　從 v1.0.0 移轉課程
 
-| 現象 | 檢查方式 |
-| --- | --- |
-| 頁面無法啟動 | 確認由 HTTP(S) 開啟，網址根目錄正確，且 HTML 中指向本地的 JS、CSS、GLB 和 PNG/WebP 都回傳正確內容與類型。 |
-| 清單是空白 | v1.0.0 的空白清單是預期結果。若已放置課程，檢查實際站點的 `assignments/manifest.json`，再按 **Refresh list**。 |
-| 看得到單元，但無法開始 | 檢查 `Sxx.json` 大小寫、HTTP 狀態、schema、單元 ID 與正規化後的標題。用離線 CLI 檢查同批檔案。 |
-| WebGPU 預覽未使用原生後端 | 在 **Diagnostics** 檢查實際渲染後端。先複驗 HTTPS、安全來源及 GPU 支援；正式複驗以 WebGL 2 為主。 |
-| 需要暫時降低繪圖負擔 | 在 **Settings** 選 **Light · 30 FPS cap**。Low 保留主要場景、碰撞和題點，降低渲染解析度及部分植物、閃光負擔。 |
+1. 先備份現行網站與完整課程目錄，記錄時間、版本、檔案清單及校驗值。置於非公開位置。保留舊站可立即復原的路徑。確認測試站仍是獨立副本。
+2. 把教師原有已核准匯出檔的**副本**放在私下暫存目錄。既有 Maze Lab 格式不變，可沿用 v1、v2，不需全部重製。清單採 schemaVersion 1，S01 至 S12 的檔名須與 unitId 完全相同，例如 `S01.json`。清單標題與檔內正規化後標題須相符。
+3. 從原始碼專案根目錄執行下列唯讀檢查。驗證會檢查清單及每個列出的單元。若失敗，先修正副本，保留現行檔案不動。
 
-自動複驗環境為 Windows 11 桌面 Chrome 與 Edge，以及 Intel Core i7-12700、Intel UHD 770。v1.0.0 以本機靜態 HTTP 檢查根目錄與巢狀路徑。學校站的實地結果來自教師回報。其他 GPU、行動裝置、正式站 TLS 設定與真實表單提交仍需對應環境驗證。 [版本與測試證據](phase-7-release-candidate.md) · [教師複驗](phase-7-instructor-review.md)
+```powershell
+$course = Read-Host '私人暫存目錄的完整路徑'
+python -B -X utf8 tools/validate_assignments.py (Join-Path $course 'manifest.json')
+if ($LASTEXITCODE -ne 0) { throw 'Invalid published assignment set' }
+```
+
+4. 只把清單中核准公開的 `Sxx.json` 複製至獨立測試站的 `assignments/`。確認每個單元皆可讀後，最後才把成套清單放到**測試站**的 `assignments/manifest.json`。再次驗證。日後更新一樣先在新目錄備妥整批單元與清單，避免混版。未發布草稿、備份、個資及合成測試站不得上傳。公開 JSON 含答案，只適合作為練習。
+5. 兩幅畫共用同一目錄。選 Digital Electronics → Refresh list，選取單元後按 Start assignment。以兩種名畫核對題數、影片連結、重試、進度及表單門檻。僅在獲授權的真實課程測試中驗證外部服務，本次不送出表單。
+6. 先完成 [人工驗收](phase-15-rc1-instructor-review.md) 和校內測試。正式替換需教師另行批准。屆時以完整已驗證目錄切換，避免原地覆蓋及混合新舊快取。
+
+## 4　排錯與回退
+
+| 現象 | 檢查 |
+|---|---|
+| 空白畫面或模組錯誤 | 確認 HTTP(S)、尾斜線及 WebGL 2。檢查 src/main.js、vendor/three/three.module.js、GLB、SVG 狀態與類型，排除 200 HTML 錯誤頁及舊快取 |
+| 清單空白 | 原 ZIP 預設如此。自備課程站核對實際清單網址、大小寫、JSON 類型與權限，再按 Refresh list |
+| 單元無法啟動 | 檢查檔名、ID、標題、單元格式、重新導向及 404。重新驗證整份清單。失敗不得清除既有進度 |
+| 影片或表單未開 | 先區分示範與發布單元。確認所有題目通過，另查服務權限、網址與校網限制 |
+| 倒影或流暢度異常 | 記錄畫質、視角、瀏覽器、裝置、操作及 Settings 診斷。Low 與倒影目標不可用時採 Water A |
+
+測試站有問題時停止切換，原站照常使用。若日後正式切換後需回退，由管理員依原有流程把站點指回保留的 v1.0.0 目錄及其相符課程版本，核對快取、首頁、課程清單和單元載入。切換後若有教師更新，先私下備份並核對差異，避免遺失。保留問題版本供調查。若需重建，使用 [v1.0.0 正式包](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) 及 [已記錄的雜湊](phase-15-rc1-packaging-audit.md)，另行復原教師課程。舊版空白清單也不能用來復原正式課程。

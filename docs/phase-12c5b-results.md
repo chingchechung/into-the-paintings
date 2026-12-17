@@ -1,6 +1,8 @@
 # Gate 12C.5B · Full-world performance and resource optimization
 
-2026-12-17 Asia/Taipei · **Awaiting instructor review** · [本機啟動與驗收](phase-12c5b-instructor-review.md) · [Matched measurements](phase-12c5b-performance.md) · [Implementation and risk](phase-12c5b-resource-optimization.md)
+2026-12-17 Asia/Taipei · **Instructor accepted 20/20** · [本機啟動與驗收](phase-12c5b-instructor-review.md) · [Matched measurements](phase-12c5b-performance.md) · [Implementation and risk](phase-12c5b-resource-optimization.md)
+
+On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`.
 
 ## Baseline
 
@@ -59,8 +61,8 @@ node scripts/handscroll/geometry-audit.mjs .review-output/phase-12c5b/final/stat
 | Motion and walking | 1,680 population samples matched active matrices and colours. Per site, each quality walked forward at 3.8 m/s and returned at 5.7 m/s in simulated time. Each leg covered 840.343569 m. All four support/position hashes matched, 7,432 solver steps and 122 visibility checkpoints per site. Nine initial fixed cell commits, zero later rebuilds. |
 | Resource lifetime | Both replays reached 56 placements. After stop, building map references and landmark texture entries returned to zero. Separate tests cover late completions and shared release. Both prior local incident reports retained their SHA-256 values. |
 
-## Pending
+## Scope of developer verification
 
-No new Chrome, Edge or browser automation runs. No lockout reproduction, policy change, profile change or QA redesign. The replay reads real local geometry using dimension-only PNG substitutes. It does not execute a WebGL renderer. Real draw counts, submitted triangles, CPU and GPU frame timings, interval tails, cold and warm startup, live memory, repeated browser switching, visual parity, Settings, Clean View, Fullscreen, practice and Starry Night interaction remain **unverified in 5B**. Use the existing browser for the manual comparison. A future automated run requires a separate proposal specifying purpose, method and launch count and explicit teacher approval. No automatic retries.
+No new Chrome, Edge or browser automation runs. No lockout reproduction, policy change, profile change or QA redesign. The replay reads real local geometry using dimension-only PNG substitutes. It does not execute a WebGL renderer. Real draw counts, submitted triangles, CPU and GPU frame timings, interval tails, cold and warm startup, live memory, repeated browser switching, visual parity, Settings, Clean View, Fullscreen, practice and Starry Night interaction were not independently browser-tested by development in 5B. See the instructor decision above. A future automated run requires a separate proposal specifying purpose, method and launch count and explicit teacher approval. No automatic retries.
 
-Stop at this gate with one draft PR. No merge, tag, release, deployment or subsequent phase.
+This gate closed with PR #28. The following [Phase 15](phase-15-regression-results.md) keeps its runtime unchanged.
