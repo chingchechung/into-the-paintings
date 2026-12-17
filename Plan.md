@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint · Gate 12C.4G.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. Stop for [manual review](docs/phase-12c4g-instructor-review.md).
+**Current checkpoint · Gate 12C.5A.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. Stop for [manual acceptance](docs/phase-12c5a-instructor-review.md).
+
+**Gate 12C.4G history.** On 2026-12-17 (Asia/Taipei) the instructor confirmed [R4](docs/phase-12c4f-instructor-review.md) **20/20**, including acceptable operation on both water presets. [PR #25](https://github.com/chingchechung/into-the-paintings/pull/25) merged at `17cc1b31ef8b89241f935be4c7dbcc350a5dfb88`. Plates 01–17 are accepted. [R5](docs/phase-12c4g-results.md) covers 18–22 only. The instructor accepted all 20 checks.
 
 **Gate 12C.4F history.** On 2026-12-16 (Asia/Taipei) the instructor accepted [R3](docs/phase-12c4e-instructor-review.md) **20/20** and the [two mounted trios](docs/phase-12c4e-cavalry.md) **8/8**. [PR #24](https://github.com/chingchechung/into-the-paintings/pull/24) merged at `5300821422594732626a3c727bf4036520ce29a8`. [R4](docs/phase-12c4f-results.md) covers the existing timber crossing and working banks in 15–17. [Gate 12C.4F](docs/phase-12c4f-instructor-review.md) passed 20/20.
 
@@ -447,9 +449,13 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
 
-### Gate 12C.4G · Gardens and palace courts
+### Gate 12C.5A · Full-world visual integration
 
-Keep the 840.344 m promenade, the island and terrace walks, the 609 figures and all accepted architecture. Follow [the five plates](docs/phase-12c4g-artwork.md) from the last transfer through deer and paired pavilions to the two courts, then return to the eastern outlook. Add a west spur and a court behind the pond within [the mapped bounds](docs/research/qingming-riverside/phase-12c4g-garden.svg). Verify both water modes against PR #25. Keep all 22 comparisons local. Only the instructor can accept the new scenes. Gate 12C.5 remains outside scope.
+Compare all [22 plates](docs/phase-12c5a-matrix.md) and [seven transitions](docs/phase-12c5a-integration.md) against the accepted regional evidence. Three P1 changes cover the field beds and the road edges near the port and the timber crossing. Keep 700 people (123 dynamic, 52 semi-static, 525 static), the 840.344 m route, the branch paths, C2 Refined, market B, Fixed LOD0 and both water modes. Keep the full gallery local. No new browser automation without explicit approval of purpose and method. [Optimization candidates](docs/phase-12c5b-optimization-candidates.md) are planning notes only. Stop at instructor review.
+
+### Gate 12C.4G · Gardens and palace courts (accepted 20/20)
+
+Keep the 840.344 m promenade, the island and terrace walks, the 609 figures and all accepted architecture. Follow [the five plates](docs/phase-12c4g-artwork.md) from the last transfer through deer and paired pavilions to the two courts, then return to the eastern outlook. Add a west spur and a court behind the pond within [the mapped bounds](docs/research/qingming-riverside/phase-12c4g-garden.svg). Verify both water modes against PR #25. Keep all 22 comparisons local. The instructor accepted all 20 checks before 5A.
 
 ### Gate 12C.4F · Timber bridge and work along the two banks
 

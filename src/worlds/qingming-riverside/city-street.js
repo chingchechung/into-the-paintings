@@ -1,4 +1,5 @@
 import {wood,ink,gold,sides,sheet} from './city-craft.js';
+import {vergeClump} from './village-craft.js';
 
 const east=Math.PI/2;
 function dog(g){
@@ -114,7 +115,22 @@ export function commerce(sector){
     person('crate',215.82,-41.91,-1.27);
     item('loads',219.96,-41.98,2.1,.54,.088);
   });
-  sector('east',230,({person,item})=>{
+  sector('east',230,({person,item,decor})=>{
+    // 14 → 15. Broken stone skirts give way to foliage below the first
+    // riverbank trees. Keep a clear sightline to the camel train.
+    decor(g=>{
+      for(const [x,z,length,h] of [
+        [267.9,-28.22,1.43,.38],[270.86,-29.26,2.25,.65],
+        [267.5,-19.42,1.57,.46],[270.77,-18.7,2.82,.72],
+      ]){
+        vergeClump(g,x,z,length,h);
+        const side=Math.sign(z+24);
+        for(let i=-1;i<=1;i++){
+          g.oval(x+i*.39,.014,z-side*(.47+.05*Math.cos(x+i)),.276,.12+.047*i,.21,
+            i===0?0x928874:0xa3977c,5);
+        }
+      }
+    });
     item('innTable',213,-28.47,1.72,.83,.04);
     person('diner',211.67,-28.44,east);
     person('sitter',214.33,-28.48,-east);

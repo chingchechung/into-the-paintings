@@ -8,6 +8,7 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_zip import collect_paths, digest, package
 
+integration = '--integration' in sys.argv
 garden = '--garden' in sys.argv
 waterfront = '--waterfront' in sys.argv
 cavalry = '--cavalry' in sys.argv
@@ -17,6 +18,9 @@ trial = market and '--sparse' in sys.argv
 riverside = '--riverside' in sys.argv or market
 rural = '--rural' in sys.argv or riverside or city
 phase = 'phase-12c4g' if garden else 'phase-12c4f' if waterfront else 'phase-12c4e' if city else 'phase-12c4d' if market else 'phase-12c4c' if riverside else 'phase-12c4b' if rural else 'phase-12c4a'
+if integration:
+    assert sys.argv[1:] == ['--integration']
+    phase = 'phase-12c5a'
 target = Path('.review-output', phase, 'density-a' if trial else 'final').absolute()
 if cavalry:
     target = target.parent/'cavalry'/'final'
@@ -35,10 +39,14 @@ if waterfront:
     control = target.parents[1]/'phase-12c4e/cavalry/final'
 if garden:
     control = target.parents[1]/'phase-12c4f/final'
-inventory = control if rural else Path('docs/evidence/phase-12c3a')
+if integration:
+    control = target.parents[1]/'phase-12c4g/final'
+inventory = control if rural or integration else Path('docs/evidence/phase-12c3a')
 baseline = json.loads((inventory/'runtime-inventory.json').read_bytes())
 old = control / baseline['archive']
-if garden:
+if integration:
+    assert old.is_file() and baseline['zipSha256'] == 'e5ee466af58b4c76c3742c2eb669bec58883fc93a4b6986cc58b0e52795027d5'
+elif garden:
     assert old.is_file() and baseline['zipSha256'] == '1255c0c75e542063904de6bb6e3f4219af0199d2e584a363291945dce2dddf6f'
 elif waterfront:
     assert old.is_file() and baseline['zipSha256'] == 'f230b47fe06ce290a59a4ae7f15674e96b034ee63e03bfbefcf21b909d36fbee'
@@ -74,7 +82,9 @@ if waterfront:
     additional = {source+'waterfront-'+p+'.js' for p in ['layout', 'scene', 'buildings', 'craft']}
 if garden:
     additional = {source+'garden-'+p+'.js' for p in ['layout', 'scene', 'architecture', 'landscape', 'deer']}
-assert len(expected) == (316 if garden else 312 if waterfront else 311 if cavalry else 306 if city else 303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
+if integration:
+    additional = set()
+assert len(expected) == (321 if integration else 316 if garden else 312 if waterfront else 311 if cavalry else 306 if city else 303 if market else 299 if riverside else 294 if rural else 289) and not additional.intersection(expected)
 changes = additional | {source+'visual-prototype.js'}
 if garden:
     changes.update(source+p+'.js' for p in ['handscroll-layout','handscroll-mapping','handscroll-terrain'])
@@ -88,6 +98,9 @@ if market:
     changes.update(source+p+'.js' for p in ['village-actors', 'village-craft'])
 elif riverside:
     changes.update(source+p+'.js' for p in ['village-craft', 'village-props', 'village-actors', 'rural-scene', 'handscroll-cells'])
+if integration:
+    changes = {source+p+'.js' for p in
+               ['rural-scene', 'village-craft', 'riverside-scene', 'city-street', 'handscroll-terrain']}
 expected.update(dict.fromkeys(additional))
 assert target.resolve() == target and not any(p.endswith(('.jpg', '.jpeg')) for p in expected)
 target.mkdir(parents=True, exist_ok=False)
