@@ -3,11 +3,10 @@
 import argparse
 import json
 from pathlib import Path
-import subprocess
 from tempfile import TemporaryDirectory, mkdtemp
 from zipfile import ZipFile
 
-from package_zip import collect_paths, digest, package
+from package_zip import build_pinned_site, collect_paths, digest, package
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "docs/evidence/phase-15"
@@ -32,21 +31,7 @@ def pins(file):
 
 def build(folder, expected):
     site = folder / "build"
-    subprocess.run(["node", "scripts/build.mjs", "--output", str(site)], cwd=ROOT, check=True)
-    require(collect_paths(site) == sorted(expected), "Unexpected RC2 runtime list")
-    for name, sha in expected.items():
-        path = site / name
-        data = path.read_bytes()
-        if digest(data) == sha:
-            continue
-        if path.suffix in {".txt", ".js", ".html", ".css", ".svg", ".json"}:
-            # Only change staging line endings when the result matches a reviewed digest.
-            lf = data.replace(b"\r\n", b"\n")
-            for candidate in (lf, lf.replace(b"\n", b"\r\n")):
-                if digest(candidate) == sha:
-                    path.write_bytes(candidate)
-                    break
-        require(digest(path.read_bytes()) == sha, "Unexpected runtime bytes " + name)
+    build_pinned_site(ROOT, site, expected)
     return package(site, folder, NAME, list(expected))
 
 

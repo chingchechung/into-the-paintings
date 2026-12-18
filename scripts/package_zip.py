@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import stat
+import subprocess
 import sys
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -36,6 +37,32 @@ def collect_paths(root):
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def build_pinned_site(root, site, expected):
+    """Build into an isolated directory using the accepted checkout line endings."""
+    if site.exists():
+        raise FileExistsError(site)
+    subprocess.run(["node", "scripts/build.mjs", "--output", str(site)], cwd=root, check=True)
+    if collect_paths(site) != sorted(expected):
+        raise ValueError("Unexpected runtime list.")
+    normalized = 0
+    for name, sha in expected.items():
+        path = site / name
+        data = path.read_bytes()
+        if digest(data) == sha:
+            continue
+        if path.suffix in {".txt", ".js", ".html", ".css", ".svg", ".json"}:
+            # Only change staging line endings when the result matches a reviewed digest.
+            lf = data.replace(b"\r\n", b"\n")
+            for candidate in (lf, lf.replace(b"\n", b"\r\n")):
+                if digest(candidate) == sha:
+                    path.write_bytes(candidate)
+                    normalized += 1
+                    break
+        if digest(path.read_bytes()) != sha:
+            raise ValueError("Unexpected runtime bytes " + name)
+    print(f"Matched {len(expected)} pinned files ({normalized} normalized line endings).")
 
 
 def package(root, output, zip_name, expected):

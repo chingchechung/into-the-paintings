@@ -1,6 +1,6 @@
 {
   "name": "into-the-paintings",
-  "version": "1.1.0-rc2",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
@@ -10,6 +10,8 @@
     "verify:rc1": "node tests/phase-15-rc1.mjs",
     "package:rc2": "python -B -X utf8 scripts/package-rc2.py",
     "verify:rc2": "node tests/phase-15-rc2.mjs",
+    "package:release": "python -B -X utf8 scripts/package-release.py",
+    "verify:release": "python -B -X utf8 scripts/package-release.py --verify",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test tests/*.test.mjs",

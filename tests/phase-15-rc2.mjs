@@ -24,8 +24,12 @@ for (const line of changes) {
 }
 assert.equal(hashes.size, 322);
 const expected = [...hashes.keys()].sort().map(path => hashes.get(path) + '  ' + path);
-await verifySite('rc2', '4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b', expected);
+// The release must pass the identical RC2 pins, marker checks and HTTP workflows.
+const release = process.argv[2] === '--release';
+const site = release ? process.argv[3] : '.review-output/phase-15/rc2/static';
+await verifySite(release ? 'release' : 'rc2',
+  '4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b', expected, site);
 const root = fileURLToPath(new URL('../', import.meta.url));
 execFileSync(process.execPath, ['--test', 'tests/phase-15-rc2.test.mjs'], {
-  stdio: 'inherit', cwd: root, env: { ...process.env, RC2_SITE: '.review-output/phase-15/rc2/static' },
+  stdio: 'inherit', cwd: root, env: { ...process.env, RC2_SITE: site },
 });
