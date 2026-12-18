@@ -11,7 +11,9 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 15.** **v1.1.0 RC2 frozen** · 2026-12-18 (Asia/Taipei). The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) is for final review. Campus testing, migration and release remain unconfirmed.
+**CURRENT SCOPE** · **Gate 15 Final · v1.1.0 release preparation** · 2026-12-18 (Asia/Taipei). The instructor merged [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) at `4055e6b8292a19b7c777759ecf287324e26e4fde` and authorized a release preparation PR on `release/v1.1.0`. Preserve the [12/12 accepted RC2](docs/phase-15-rc2-instructor-review.md) runtime byte for byte. [Package audit](docs/v1.1.0-packaging-audit.md) · [Release notes](docs/v1.1.0-release-notes.md) · [Checklist](docs/release-checklist.md). Stop for instructor review and manual merge. No tag, GitHub Release or deployment in this step.
+
+**Phase 15 RC2 history.** The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) has merged. Campus testing, migration and release remain unconfirmed.
 
 **RC1 baseline.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
 
@@ -144,7 +146,15 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Phase 15 · v1.1.0 RC2 accepted and frozen
+## 10. Gate 15 Final · v1.1.0
+
+Use `release/v1.1.0` from the verified PR #29 merge. Only version metadata, offline packaging, verification and documentation may change. Keep Three.js r187 and all dependency pins. No browser automation, OS, account, profile or QA settings changes. Keep all private course files, local research and investigation records out of Git and the website.
+
+Use `npm.cmd run package:release` only for a new output directory. The sole runtime source of truth is the original RC2 ZIP at `.review-output/phase-15/rc2/` with SHA-256 `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. Stop on any mismatch. Preserve RC1, RC2, #28 and v1.0.0. Verify the existing `.release-artifacts/v1.1.0/` with `npm.cmd run verify:release`. The inventory stays local.
+
+Only after the instructor confirms the release PR merge and explicitly authorizes publication, verify the reviewed tree on main and check for an existing tag or release. Stop on either conflict. Follow the [publication checklist](docs/release-checklist.md) for the annotated tag, two assets and download verification. School deployment requires separate authorization.
+
+### Archived Phase 15 · v1.1.0 RC2 accepted and frozen
 
 Keep `feature/phase-15-v1.1.0-release-candidate` on [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). The final candidate is [the accepted revision](https://github.com/chingchechung/into-the-paintings/commit/2417a59e905d8213457639bd10319172edb8ecc3) and its [original ZIP](docs/phase-15-rc2-packaging-audit.md) with SHA-256 `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. Preserve `.review-output/phase-15/rc2/`, RC1, PR #28, v1.0.0, all earlier archives, teacher data, private research and both incident reports. No changes to runtime, art, scenes, performance, education, dependencies, packaging or version. Use read-only checks.
 

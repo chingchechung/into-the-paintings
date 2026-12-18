@@ -22,10 +22,10 @@
 | Q01–Q05、四題停用 Q05 | [共用面板](../src/education/learning.js)、[星夜](../src/education/markers.js)、[清明實際位置](../src/worlds/qingming-riverside/handscroll-layout.js)。題點、路線及四五題測試 | [Gate 9](phase-9-instructor-review.md)、11B 與 5B 第 18 項涵蓋操作及進度。5B 使用五題示範 |
 | 橋梁多層互動 | [11A 可達判定](phase-11a-marker-reachability.md) 與 [分層回歸](../tests/phase-11a-markers.test.mjs) 檢查上下層、路障、接縫及距離。11B 檢查五個實際落點 | 11A 收到整體操作回饋。11B 起採近岸、田園、城街、水岸、高臺，Q03 在城內。橋面 Q03 屬舊原型，現版沒有固定橋面題。若要求橋面實題須另審位置 |
 | 清明圖紋、日光下可讀性 | RC1 僅有箭頭與題號。RC2 在原有五處題點補上[祥雲如意](../src/worlds/qingming-riverside/ground-motif.js)，星夜保留六瓣圓圈。[原設計](research/qingming-riverside/09-education-and-marker-design.md) | [RC2 回歸](phase-15-rc2-regression-results.md) 核對支撐面與範圍。教師第 01–05 項通過，採用圖紋、原位置及正式標題。 |
-| Manifest v1、作業 v1/v2、Form 門檻 | [原契約](phase-6-assignment-compatibility.md)、[雙驗證器](../tests/education-contract.test.mjs)、[載入器](../src/education/loader.js)。四或五題、三或四選項、單選接受集合、重試、失敗保護與檔案式測試 | [既往兩世界測試](phase-9-regression-results.md) 分開引用。兩世界檔案式實機流程須由教師在隔離副本驗收。無實際送單 |
+| Manifest v1、作業 v1/v2、Form 門檻 | [原契約](phase-6-assignment-compatibility.md)、[雙驗證器](../tests/education-contract.test.mjs)、[載入器](../src/education/loader.js)。四或五題、三或四選項、單選接受集合、重試、失敗保護與檔案式測試 | [既往兩世界測試](phase-9-regression-results.md) 另列。[RC2 教師 Chrome 驗收](phase-15-rc2-instructor-review.md) 已通過兩畫檔案式 S01、S02、既有教師匯出檔相容性、重試及 Form 門檻。校內移轉與真實送單未確認。 |
 | 換畫重置、原畫返回、純欣賞 | [生命週期](phase-9-learning-session-isolation.md)、[測試](../tests/painting-registry.test.mjs) 及學習控制器。換畫與歷史導覽重開，畫內返回及模式切換保留 | Gate 9 已驗進度規則，5B 第 18–19 項接受返回與切換。RC1 第 18 項及 RC2 反覆換畫補驗已通過 |
 | 易用性及兩幅畫學生流程 | 鍵盤 X、選項單選、提示、通過文字、焦點返回與對話框控制。測項見 [RC1 驗收表](phase-15-rc1-instructor-review.md) | RC2 教師確認對話框、重試、解析及操作。未取得獨立無障礙合規認證 |
 
 ## 發布判定
 
-[RC1](phase-15-rc1-instructor-review.md) 當時未驗的四項已於 RC2 驗收通過。清明開發版字樣已移除。RC2 凍結為最終候選版本，後續依[發布核對表](release-checklist.md)等待教師最終審查。
+[RC1](phase-15-rc1-instructor-review.md) 當時未驗的四項已於 RC2 驗收通過。清明開發版字樣已移除。[PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) 已合併。v1.1.0 [正式封裝](v1.1.0-packaging-audit.md) 沿用 RC2 完整位元，等待教師審查發布準備 PR。

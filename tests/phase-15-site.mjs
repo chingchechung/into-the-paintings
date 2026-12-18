@@ -10,12 +10,14 @@ import { exercise, markerProbes, units as templates } from './phase-15-practice.
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const parent = join(root, '.review-output/phase-15');
-export async function verifySite(version, frozen, pins) {
-  assert(['rc1', 'rc2'].includes(version));
-  const dir = join(parent, version), site = join(dir, 'static');
+export async function verifySite(version, frozen, pins, releaseSite) {
+  assert(['rc1', 'rc2', 'release'].includes(version));
+  const release = version === 'release';
+  const dir = release ? join(root, '.release-artifacts/v1.1.0') : join(parent, version);
+  const site = release ? resolve(releaseSite) : join(dir, 'static');
   const load = name => import(pathToFileURL(join(site, 'src', name + '.js')).href);
   const sha = data => createHash('sha256').update(data).digest('hex');
-  const zip = 'into-the-paintings-v1.1.0-' + version + '-web.zip';
+  const zip = release ? 'into-the-paintings-v1.1.0-web.zip' : 'into-the-paintings-v1.1.0-' + version + '-web.zip';
   assert.equal(relative(site, await realpath(site)), '');
   const inv = JSON.parse(await readFile(join(dir, 'runtime-inventory.json')));
   assert.equal(inv.archive, zip);
