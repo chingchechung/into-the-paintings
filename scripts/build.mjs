@@ -92,6 +92,7 @@ const authoredFiles = [
   'src/worlds/qingming-riverside/bridge-prototype.js',
   'src/worlds/qingming-riverside/greybox-parts.js',
   'src/worlds/qingming-riverside/handscroll-cells.js',
+  'src/worlds/qingming-riverside/ground-motif.js',
   'src/worlds/qingming-riverside/handscroll-city.js',
   'src/worlds/qingming-riverside/handscroll-east.js',
   'src/worlds/qingming-riverside/handscroll-layout.js',

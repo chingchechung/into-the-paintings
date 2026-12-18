@@ -11,7 +11,11 @@ Policy baseline: 2026-12-06 (Asia/Taipei)
 
 Read this file and `Plan.md` in full before taking any action. The instructor is the project owner and final reviewer. This is a new independent repository; Engineering City Lab and Engineering Maze Lab are references, not targets for modification.
 
-**CURRENT SCOPE — PHASE 12C.5B.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) awaits [manual review](docs/phase-12c5b-instructor-review.md).
+**CURRENT SCOPE — PHASE 15.** **v1.1.0 RC2 frozen** · 2026-12-18 (Asia/Taipei). The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) is for final review. Campus testing, migration and release remain unconfirmed.
+
+**RC1 baseline.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
+
+**Gate 12C.5B history.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) passed [manual review](docs/phase-12c5b-instructor-review.md).
 
 **Gate 12C.5A history.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. The instructor accepted all 20 checks.
 
@@ -140,7 +144,19 @@ At the end of each authorized work package, report:
 3. Evidence, tests actually run and results; explicit limitations, blockers and missing access/rights.
 4. Instructor review/acceptance checklist and decisions needed. Do not automatically start the next phase.
 
-## 10. Gate 12C.5B
+## 10. Phase 15 · v1.1.0 RC2 accepted and frozen
+
+Keep `feature/phase-15-v1.1.0-release-candidate` on [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). The final candidate is [the accepted revision](https://github.com/chingchechung/into-the-paintings/commit/2417a59e905d8213457639bd10319172edb8ecc3) and its [original ZIP](docs/phase-15-rc2-packaging-audit.md) with SHA-256 `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. Preserve `.review-output/phase-15/rc2/`, RC1, PR #28, v1.0.0, all earlier archives, teacher data, private research and both incident reports. No changes to runtime, art, scenes, performance, education, dependencies, packaging or version. Use read-only checks.
+
+Documentation and review status only. No browser automation, OS, profile or QA changes, lockout reproduction or real submissions. Keep [campus staging and migration](docs/deployment.md) pending separate authorization. Stop after marking the existing PR ready for review. No merge, tag, release or deployment.
+
+### Archived Phase 15 · RC1
+
+Use `feature/phase-15-v1.1.0-release-candidate` and one draft PR. Keep production code, assets, assignment contract, diagram and dependencies frozen at #28. Preserve all rollback archives, teacher data, private research and both incident reports. Use `npm.cmd run package` only for a fresh RC1 directory. Use `-- --repeat` for additional clean pairs. Validate the actual extraction under `.review-output/phase-15/rc1/static/`. Only isolated, ignored siblings may receive synthetic course files. Keep private courses and real Form submissions out of verification.
+
+Use browser-free tests and the existing browser for teacher review. Do not change QA architecture, personal profiles or OS settings. No lockout reproduction or launch retries. Propose purpose, method and exact launch count and await teacher authorization before any automated browser run. Record gaps without auto-accepting Gates 13 or 14. Stop for instructor review. No merge, stable tag, release, deployment or later work.
+
+### Archived Gate 12C.5B
 
 Use `feature/phase-12c5b-full-world-performance-optimization`. Retain the accepted PR #27 verification site and ZIP. Keep new verification evidence in ignored `.review-output/phase-12c5b/`. Preserve 700 people (123 dynamic, 52 semi-static, 525 static), all animations, 20 visibility cells, the entire 840.344 m walk and branches, C2 Refined, market B, 56 Fixed LOD0 placements in both presets, all 12 landmark policies, L2, Water B and A, learning and Starry Night.
 

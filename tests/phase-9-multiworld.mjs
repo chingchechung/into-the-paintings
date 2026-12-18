@@ -138,7 +138,8 @@ async function openedWith(page, painting) {
   await assertArtworkReference(page, painting);
   if (painting === day) {
     assert.match(await page.locator('body').innerText(), /Along the River During the Qingming Festival/);
-    assert.match(await page.locator('body').innerText(), /Development visual prototype/);
+    assert.equal(await page.title(), '清明上河圖（清院本） · Along the River During the Qingming Festival — Qing Court Version');
+    assert.doesNotMatch(await page.locator('body').innerText(), /Development visual prototype/i);
     await page.locator('#settings > summary').click();
     for (const id of ['animate', 'speed', 'freeze', 'backend-link', 'sound']) {
       assert.equal(await byId(page, id).isVisible(), false, 'Starry Night setting hidden in Qingming: ' + id);

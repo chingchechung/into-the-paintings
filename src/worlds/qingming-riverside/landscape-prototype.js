@@ -81,8 +81,11 @@ export function createRiversideLandscape(scene, { width = 220 } = {}) {
   scene.add(hemisphere, sun, fill);
   group.add(groundMesh(true, soil, width), groundMesh(false, soil, width));
 
+  let nearPaving;
   for (const sign of [-1, 1]) {
-    group.add(bankPath(sign, paving, width));
+    const path = bankPath(sign, paving, width);
+    if (sign === 1) nearPaving = path.geometry;
+    group.add(path);
     const edge = new Mesh(new BoxGeometry(width, 1.85, 1.1), stone);
     edge.position.set(0, .275, sign * 13.53);
     group.add(edge);
@@ -149,7 +152,7 @@ export function createRiversideLandscape(scene, { width = 220 } = {}) {
     return { id: 'bank-tree', x, z, radius: h * .051, minY: y, maxY: y + h * .7 };
   });
   return {
-    group, footprints,
+    group, footprints, nearPaving,
     reflectionObjects: [group.children[2], group.children[3], group.children[4], group.children[5]],
     setStyle(id) {
       const palette = daylight[id];

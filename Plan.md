@@ -6,7 +6,11 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint · Gate 12C.5B.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) awaits [manual review](docs/phase-12c5b-instructor-review.md).
+**Current checkpoint · Phase 15.** **v1.1.0 RC2 frozen** · 2026-12-18 (Asia/Taipei). The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) is for final review. Campus testing, migration and release remain unconfirmed.
+
+**RC1 baseline.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
+
+**Gate 12C.5B history.** The instructor accepted [5A](docs/phase-12c5a-instructor-review.md) **20/20**, all 22 plates and the three local edits including both joins. [PR #27](https://github.com/chingchechung/into-the-paintings/pull/27) merged at `cfb29e4d56479130089b6b7d5ebff948327cfd57`. Use the existing wide six-region diagram for development, measurement, instructor review and packaging. Keep its dimensions, position, visibility toggle, locator and Original Painting View unchanged. The image strip and full gallery remain private local research only. [5B verification](docs/phase-12c5b-results.md) passed [manual review](docs/phase-12c5b-instructor-review.md).
 
 **Gate 12C.5A history.** The instructor confirmed [4G](docs/phase-12c4g-instructor-review.md) **20/20**. [PR #26](https://github.com/chingchechung/into-the-paintings/pull/26) merged at `9127b8ffcc134cb4f2e8f4605efc4c4f42bb177a`. All 22 regional reconstructions are accepted. [Full-world review](docs/phase-12c5a-results.md) covers visual integration only. Use archived evidence and browser-free checks. The instructor accepted all 20 checks.
 
@@ -451,9 +455,25 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
 
-### Gate 12C.5B · Performance and resources
+### Phase 15 · v1.1.0 final candidate (RC2 accepted)
 
-Use the unchanged PR #27 diagram build as control. Check the [candidate decisions](docs/phase-12c5b-resource-optimization.md) against [matched evidence](docs/phase-12c5b-performance.md). Preserve the full walk, seven transitions, 20 cells, fixed ordinary detail, independent landmarks, reflection quality, 700 people and all motion. Limit adoption to proven invisible work or identical storage and update results. New browser automation requires a purpose, method, launch count and prior instructor agreement. Wait for manual review after the draft PR.
+1. [RC1](docs/phase-15-rc1-instructor-review.md) recorded 16/20 on Chrome. Its items 11, 15, 16 and 19 passed in [RC2](docs/phase-15-rc2-instructor-review.md), including file-based S01/S02, question dialogs, Form gating and roaming with repeated painting switches.
+2. Freeze revision `2417a59e905d8213457639bd10319172edb8ecc3` and the [audited package](docs/phase-15-rc2-packaging-audit.md). Preserve the reviewed files and prior rollback versions. No runtime or packaging changes.
+3. Submit the [release notes draft](docs/v1.1.0-release-notes-draft.md), [campus test and migration plan](docs/deployment.md) and [checklist](docs/release-checklist.md) on [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). Stop for final instructor review. Campus verification, merge, tagging, publication and deployment need separate authorization.
+
+### Archived Phase 15 · v1.1.0 RC2 preparation
+
+1. Keep RC1 at `269ae4820a976787abd86d9df93166bdbac515d1` as the frozen control. Carry Chrome items 11, 15, 16 and 19 forward without repeating all 22 plates.
+2. Apply the [original design](docs/research/qingming-riverside/09-education-and-marker-design.md) to the current five handscroll supports. Fit the quay, rural road edge and high terrace. Keep the existing progression, display rules, world geometry and Starry Night rosettes. Use bilingual Qing Court titles.
+3. Check the pinned runtime delta, independent ZIP builds, root and nested extraction, and a separate synthetic S01/S02 site. Use no automated browser launches. Wait at [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) for instructor review before any release action.
+
+### Archived Phase 15 · v1.1.0 RC1
+
+Retain the original 13–15 requirements above. The [coverage matrix](docs/phase-15-requirements-coverage.md) separates delivered work, historical acceptance and unresolved decisions on the Qingming ground motif, positions and prototype wording. Freeze art, performance, learning and navigation. Verify both worlds offline using the diagram, real HTTP and isolated synthetic files. Check two independent packages against #28. Protect v1.0.0 and all older artifacts. Use the [school migration and rollback guide](docs/deployment.md) only after separate deployment approval. Hold one draft PR for [manual review](docs/phase-15-rc1-instructor-review.md). No browser automation without prior approval of purpose, method and launch count. No release or deployment.
+
+### Gate 12C.5B · Performance and resources (accepted 20/20)
+
+Use the unchanged PR #27 diagram build as control. Check the [candidate decisions](docs/phase-12c5b-resource-optimization.md) against [matched evidence](docs/phase-12c5b-performance.md). Preserve the full walk, seven transitions, 20 cells, fixed ordinary detail, independent landmarks, reflection quality, 700 people and all motion. Limit adoption to proven invisible work or identical storage and update results. New browser automation requires a purpose, method, launch count and prior instructor agreement. The instructor accepted this gate and the optimization work.
 
 ### Gate 12C.5A · Full-world visual integration (accepted 20/20)
 
