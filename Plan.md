@@ -6,7 +6,9 @@
 **Plan baseline:** 2026-12-06 (Asia/Taipei)  
 Gates 0–7 are complete. The instructor accepted RC2 `ac5ae841e1d722a710b09a0b01c9298ff5ecd7fc` after university-site testing, and v1.0.0 was published from the PR #8 merge at `8028a21f16c9c969ad2eb94b15c33175ce3d9b8a`. Phase 8 research merged in PR #9 at `836b9baa85b8be370b43c5195ed3ca3e43475c28`. The instructor reviewed the local Phase 8.1 artwork analysis and authorized Phase 9. [v1.0.0 release](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) · [Decision log](docs/decision-log.md)
 
-**Current checkpoint · Phase 15.** **v1.1.0 RC2 frozen** · 2026-12-18 (Asia/Taipei). The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) is for final review. Campus testing, migration and release remain unconfirmed.
+**Current checkpoint** · **Gate 15 Final · v1.1.0 release preparation** · 2026-12-18 (Asia/Taipei). The instructor merged [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) at `4055e6b8292a19b7c777759ecf287324e26e4fde` and authorized a release preparation PR on `release/v1.1.0`. Preserve the [12/12 accepted RC2](docs/phase-15-rc2-instructor-review.md) runtime byte for byte. [Package audit](docs/v1.1.0-packaging-audit.md) · [Release notes](docs/v1.1.0-release-notes.md) · [Checklist](docs/release-checklist.md). Stop for instructor review and manual merge. No tag, GitHub Release or deployment in this step.
+
+**Phase 15 RC2 history.** The instructor [accepted all 12 local Chrome checks](docs/phase-15-rc2-instructor-review.md) with zero failures or pending checks. Duration provisionally recorded as 10 minutes. All four outstanding RC1 items and existing teacher export compatibility passed. Keep the Qingming cloud and ruyi markers, existing Q01–Q05 positions and production titles. [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) has merged. Campus testing, migration and release remain unconfirmed.
 
 **RC1 baseline.** On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`. Freeze this runtime for **v1.1.0 RC1**. Audit [13 and 14](docs/phase-15-requirements-coverage.md) without reimplementation. [Regression](docs/phase-15-regression-results.md) and [packaging](docs/phase-15-rc1-packaging-audit.md) lead to [instructor review](docs/phase-15-rc1-instructor-review.md).
 
@@ -411,7 +413,7 @@ The completed Starry Night world is `starry-night`. The authorized second artwor
 | **12 — Hero assets and architectural production (12C.2 accepted, Fixed LOD0 selected)** | 12A.1 accepted M2 stonework, P1 paving, R1 timber rails and the A1 approach. 12A.2 implements the complete clearance-preserving Rainbow Bridge. 12B.1 compares major landmarks, including the large wooden bridge, city gate, wall and garden structures. 12C proposes approved modular architecture, supports, boats, stalls and props. |
 | **13 — Environment and dynamic objects** | Secondary buildings, vegetation, street props, shared painting-specific materials, decorative pedestrians/vendors/boatmen/boats/animals and carts, fabric/wind, daylight/atmosphere and optional ambience. Gate 13 checks density, route clearance and measured budgets. |
 | **14 — Education integration** | Q01–Q05, Qingming motif, daylight readability, bridge interaction, v1/v2 parity and Form gating, painting reset. Gate 14 reviews accessibility and both worlds' student flows. |
-| **15 — Regression, performance and release candidate** | Match accepted Starry Night and Qingming, switching and history stress, long-session stability, supported browsers, deterministic ZIP and nested static checks. Gate 15 reviews a local candidate for provisional `v1.1.0`. |
+| **15 — Regression, performance and release** | Both worlds passed the [RC2 local Chrome checks](docs/phase-15-rc2-instructor-review.md). Gate 15 Final prepares v1.1.0 for manual PR review. Publication and campus deployment have separate authorizations. |
 
 The reviewed artwork set supports gradual transitions across the six regions. Retain the short crossing before the city gate, smaller crossings near the large wooden bridge, and the red-column gateway, quay and long wall at Jinming Pool. Include domed and round-window variants in building studies. The accepted development layout uses a route of 840.344 m. The 620 m and 1,100 m figures are historical travel-time estimates. The local exhibition images and derivatives are research-only and excluded from Git and runtime packaging. [Direct image analysis](docs/research/qingming-riverside/12-direct-artwork-image-analysis.md) · [Accepted layout](docs/phase-11b-handscroll-world-layout.md)
 
@@ -455,11 +457,17 @@ The instructor accepted 12C.4A 14/14. Evaluate regional sequences at walking hei
 
 The order is a work plan. Existing cross-tile evidence, including the parade ground near the seam of 09 and 10, stays in the historical matrix. Preserve established architecture, ground, navigation, learning and the first world. Check sightlines alongside costs on both quality settings. Stop after each regional review.
 
-### Phase 15 · v1.1.0 final candidate (RC2 accepted)
+### Gate 15 Final · v1.1.0 release preparation
+
+1. Update only the package versions, packaging tools, offline checks and release documentation. Keep all runtime files and dependency versions as accepted at `2417a59e905d8213457639bd10319172edb8ecc3`.
+2. Verify the isolated build, 322 member hashes, empty manifest, notices, root and nested HTTP, assignment compatibility and identical 20,188,213-byte archive. The [audit](docs/v1.1.0-packaging-audit.md) records the exact checks and scope.
+3. Open one draft PR for manual review. After instructor confirmation of the merge and explicit publication authorization, follow the [checklist](docs/release-checklist.md) to verify main, create a new annotated tag, publish the two assets and compare the downloads. Keep [school migration](docs/deployment.md) separate.
+
+### Archived Phase 15 · v1.1.0 final candidate (RC2 accepted)
 
 1. [RC1](docs/phase-15-rc1-instructor-review.md) recorded 16/20 on Chrome. Its items 11, 15, 16 and 19 passed in [RC2](docs/phase-15-rc2-instructor-review.md), including file-based S01/S02, question dialogs, Form gating and roaming with repeated painting switches.
 2. Freeze revision `2417a59e905d8213457639bd10319172edb8ecc3` and the [audited package](docs/phase-15-rc2-packaging-audit.md). Preserve the reviewed files and prior rollback versions. No runtime or packaging changes.
-3. Submit the [release notes draft](docs/v1.1.0-release-notes-draft.md), [campus test and migration plan](docs/deployment.md) and [checklist](docs/release-checklist.md) on [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). Stop for final instructor review. Campus verification, merge, tagging, publication and deployment need separate authorization.
+3. Submitted the [release notes draft](docs/v1.1.0-release-notes-draft.md), [campus test and migration plan](docs/deployment.md) and [checklist](docs/release-checklist.md) on [PR #29](https://github.com/chingchechung/into-the-paintings/pull/29). The instructor merged that PR at `4055e6b8292a19b7c777759ecf287324e26e4fde`.
 
 ### Archived Phase 15 · v1.1.0 RC2 preparation
 

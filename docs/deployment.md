@@ -1,19 +1,19 @@
-# 靜態網站部署與回退｜v1.1.0 RC2
+# 靜態網站部署與回退｜v1.1.0
 
-**本機驗收已通過，校內站尚未部署驗證。** 教師以 Chrome 完成 RC2 12/12，既有教師課程匯出檔相容。以下是獲准後的操作步驟。校內測試、正式網站切換及 GitHub 發布須分別取得授權。
+**本機 Chrome 驗收已通過，校內站尚未部署驗證。** v1.1.0 正式 ZIP 與 RC2 的 322 個檔案及整份 ZIP 位元完全相同。教師已確認既有匯出檔相容。以下是本機核對及日後獲准的校內操作步驟。GitHub 發布不會自動更新校內站。
 
 **不要直接覆寫 v1.0.0 網站或課程清單。** 凍結的 RC2 原包、解壓站、[RC1](phase-15-rc1-packaging-audit.md) 及舊版備份保留原狀。合成課程副本只供本機驗收。
 
-[封裝稽核](phase-15-rc2-packaging-audit.md) · [本機三個入口](phase-15-rc2-instructor-review.md) · [課程發布](phase-6-teacher-publishing.md) · [發布核對](release-checklist.md)
+[正式封裝稽核](v1.1.0-packaging-audit.md) · [本機驗收](phase-15-rc2-instructor-review.md) · [課程發布](phase-6-teacher-publishing.md) · [發布核對](release-checklist.md)
 
 ## 1　先核對並解壓
 
-專案根目錄可直接使用下列 PowerShell。收到獨立 ZIP 與側錄時，把 $dir 改成它們的目錄。校驗成功才解壓。若只需使用已核對的 `rc2/static/`，執行到「另行解壓」之前即可。
+在專案根目錄使用以下 PowerShell，或將 `$dir` 改為放有正式 ZIP 與 `SHA256SUMS.txt` 的目錄。`runtime-inventory.json` 僅供本機稽核，GitHub 下載者不需要此檔。先檢查 SHA-256，確認符合後再解壓至獨立目錄。
 
 ```powershell
 Set-Location C:\Codex_program\into-the-paintings
-$dir = '.review-output/phase-15/rc2'
-$name = 'into-the-paintings-v1.1.0-rc2-web.zip'
+$dir = '.release-artifacts/v1.1.0'
+$name = 'into-the-paintings-v1.1.0-web.zip'
 $zip = Join-Path $dir $name
 $expected = '4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b'
 $sum = Get-Content -LiteralPath (Join-Path $dir 'SHA256SUMS.txt') -TotalCount 1 -ErrorAction Stop
@@ -21,27 +21,31 @@ if ($sum -ne "$expected  $name") { throw 'Wrong checksum file or ZIP name' }
 if ((Get-Item -LiteralPath $zip -ErrorAction Stop).Length -ne 20188213) { throw 'Wrong ZIP size' }
 if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expected) { throw 'Wrong SHA-256' }
 
-# 另行解壓到全新目錄。只在獲准準備獨立副本時繼續。
-$site = Join-Path $dir ('staging-' + [guid]::NewGuid().ToString('N'))
+# 解壓至全新的本機暫存目錄，保留原 ZIP、正式站與授課資料。
+$site = Join-Path ([IO.Path]::GetTempPath()) ('into-the-paintings-v1.1.0-' + [guid]::NewGuid().ToString('N'))
 if (Test-Path -LiteralPath $site) { throw 'Choose a new directory' }
 Expand-Archive -LiteralPath $zip -DestinationPath $site -ErrorAction Stop
 if (!(Test-Path -LiteralPath (Join-Path $site 'index.html') -PathType Leaf)) { throw 'Missing entry' }
-$inventory = Get-Content -LiteralPath (Join-Path $dir 'runtime-inventory.json') -Raw -Encoding UTF8 -ErrorAction Stop | ConvertFrom-Json
-if ($inventory.zipSha256 -ne $expected -or $inventory.files.Count -ne 322) { throw 'Wrong inventory' }
-if (@(Get-ChildItem -LiteralPath $site -File -Recurse -Force -ErrorAction Stop).Count -ne 322) { throw 'Wrong file count' }
-foreach ($file in $inventory.files) {
-    $path = Join-Path $site $file.path
-    if ((Get-FileHash -LiteralPath $path -Algorithm SHA256 -ErrorAction Stop).Hash -ne $file.sha256) {
-        throw "Unexpected file content $($file.path)"
+$inventoryFile = Join-Path $dir 'runtime-inventory.json'
+if (Test-Path -LiteralPath $inventoryFile -PathType Leaf) {
+    $inventory = Get-Content -LiteralPath $inventoryFile -Raw -Encoding UTF8 -ErrorAction Stop | ConvertFrom-Json
+    if ($inventory.archive -ne $name -or $inventory.zipSha256 -ne $expected -or $inventory.files.Count -ne 322) { throw 'Wrong inventory' }
+    foreach ($file in $inventory.files) {
+        $path = Join-Path $site $file.path
+        if ((Get-FileHash -LiteralPath $path -Algorithm SHA256 -ErrorAction Stop).Hash -ne $file.sha256) {
+            throw "Unexpected file content $($file.path)"
+        }
     }
 }
+$files = @(Get-ChildItem -LiteralPath $site -File -Recurse -Force -ErrorAction Stop)
+if ($files.Count -ne 322 -or ($files | Measure-Object -Property Length -Sum).Sum -ne 65009354) { throw 'Wrong runtime size' }
 Write-Output $site
 ```
 
 已解壓站共 322 個檔案。保留根目錄的三份 HTML、`src/`、`vendor/`、`assets/`、`assignments/manifest.json` 和 `THIRD_PARTY_NOTICES.txt`。壓縮檔、清單側錄、測試紀錄及工具放在網站之外。驗證本機巢狀路徑時執行以下指令，再把 [測試網址](http://127.0.0.1:8091/course/digital-electronics/into-the-paintings/) 貼進既有瀏覽器。
 
 ```powershell
-node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc2/static
+node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ "$site"
 ```
 
 ## 2　獲准後建立獨立校內測試站
@@ -50,7 +54,7 @@ node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ .rev
 2. 建立獨立目錄並限制存取。只複製上一步核對成功的 `$site` **目錄內容**，不複製上層目錄或本機合成課程站。暫留空白清單。
 3. 使用測試站網址核對首頁及清明直接入口、相對路徑、資源回應類型、空白清單與示範。請求不存在的 JS 或 JSON 應收到 404。若收到首頁 HTML、出現權限錯誤或影響現行站，停止移轉並先排除原因。
 
-使用獨立測試路徑，例如 `/course/digital-electronics/into-the-paintings-rc2/`。不得指向正式站的實體目錄、共享作業目錄或其連結。先限制測試站的使用對象。只放經核對的解壓內容，保留相對目錄及大小寫。入口使用尾斜線，保留 `?painting=starry-night` 或 `?painting=qingming-riverside`。伺服器只須提供靜態 HTTP(S)，不需要 Node、Python、資料庫或外部 CDN。正式操作需瀏覽器支援 WebGL 2。
+使用獨立測試路徑，例如 `/course/digital-electronics/into-the-paintings-v1-1-0-test/`。不得指向正式站的實體目錄、共享作業目錄或其連結。先限制測試站的使用對象。只放經核對的解壓內容，保留相對目錄及大小寫。入口使用尾斜線，保留 `?painting=starry-night` 或 `?painting=qingming-riverside`。伺服器只須提供靜態 HTTP(S)，不需要 Node、Python、資料庫或外部 CDN。正式操作需瀏覽器支援 WebGL 2。
 
 管理員可對照以下既有 Apache 2.4 範例檢查測試目錄。依校方現有存取規則處理 HTTPS 及授權，不要放寬權限。不要把遺失的模型、JS 或 JSON 改寫成首頁。
 

@@ -1,15 +1,17 @@
 # into-the-paintings
 An immersive 3D web-based learning experience that brings famous paintings to life through interactive exploration, historically inspired landscapes, detailed architectural models, and gamified Digital Electronics education. Beginning with Vincent van Gogh's The Starry Night.
 
-## Phase 15 · v1.1.0 final release candidate (RC2)
+## v1.1.0 · Release preparation
 
 The instructor accepted RC2 on desktop Chrome on 2026-12-18 (Asia/Taipei). **12/12 passed, zero failed, zero pending** in a session provisionally recorded as 10 minutes. This covers the four remaining RC1 checks and existing teacher export compatibility. The original gold and jade cloud and ruyi markers are approved at the five existing sites in **清明上河圖（清院本）** / **Along the River During the Qingming Festival — Qing Court Version**. The public development label is retired.
 
-[PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) awaits final review. Campus staging and course migration remain unverified. [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) remains the published version.
+[PR #29](https://github.com/chingchechung/into-the-paintings/pull/29) merged at `4055e6b8292a19b7c777759ecf287324e26e4fde`. The official website package is ready for instructor review. The GitHub Release has not been published. [v1.0.0](https://github.com/chingchechung/into-the-paintings/releases/tag/v1.0.0) remains available for rollback. Campus migration and live form submission remain unverified.
 
-[教師驗收與三個入口](docs/phase-15-rc2-instructor-review.md) · [離線回歸](docs/phase-15-rc2-regression-results.md) · [封裝稽核](docs/phase-15-rc2-packaging-audit.md) · [部署與回退](docs/deployment.md) · [發布核對](docs/release-checklist.md) · [發布說明草稿](docs/v1.1.0-release-notes-draft.md) · [RC1 紀錄](docs/phase-15-rc1-instructor-review.md)
+[正式發布說明](docs/v1.1.0-release-notes.md) · [正式封裝稽核](docs/v1.1.0-packaging-audit.md) · [部署與回退](docs/deployment.md) · [發布核對](docs/release-checklist.md) · [RC2 教師驗收](docs/phase-15-rc2-instructor-review.md) · [RC2 離線回歸](docs/phase-15-rc2-regression-results.md) · [RC1 紀錄](docs/phase-15-rc1-instructor-review.md)
 
-Use the frozen `.review-output/phase-15/rc2/into-the-paintings-v1.1.0-rc2-web.zip` or its existing `static/` extraction. The ZIP contains 322 files and an empty course list. Its SHA-256 is `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. See the package audit for the original build steps. Keep teacher exports in an isolated copy. Use an already open browser. Historical browser commands require separate instructor authorization.
+The verified package is `.release-artifacts/v1.1.0/into-the-paintings-v1.1.0-web.zip`. Its 20,188,213 bytes and 322 files match RC2 exactly. SHA-256 `4a3c387dbc8cc31846a88cc7ffbfa37efcbbea6f1299cd8b4149a55d1bddf70b`. The website package contains an empty assignment manifest. Keep teacher files and the audit inventory separate.
+
+For maintainers with the accepted RC2 archive and its sidecars, `npm.cmd run package:release` creates the official directory once. Use `npm.cmd run verify:release` to check it without overwriting any artifact. The historical `package` and `package:rc2` commands target RC1 and RC2 respectively. See the audit for prerequisites. No browser automation is authorized.
 
 On 2026-12-17 (Asia/Taipei) the instructor accepted [Gate 12C.5B](docs/phase-12c5b-instructor-review.md) **20/20** and adopted the optimizations. Perceived smoothness was similar to PR #27. Art, Fixed LOD0, Water B, long walks, painting switches and the in-house wide six-region diagram were normal. [PR #28](https://github.com/chingchechung/into-the-paintings/pull/28) merged at `c22ffefde6d73bbdc4f6a6cd82cc4c47f5f66d4d`.
 
@@ -33,12 +35,12 @@ The PR #27 control is the diagram build at `.review-output/phase-12c5a/final/sta
 
 The following historical instructions are subject to the current browser restrictions.
 
-## Launch the immersive world from RC2
+## Launch the immersive world from the v1.1.0 ZIP
 
-Use Node.js 22+ with npm, and desktop Chrome or Edge with WebGL 2. Run these commands from the repository root.
+Use Node.js 22+ for the local server and an existing desktop browser with WebGL 2. Follow [the checksum and extraction steps](docs/deployment.md) from the repository root. In that same PowerShell session, serve the new `$site` directory.
 
 ```powershell
-node scripts/serve.mjs 8090 / .review-output/phase-15/rc2/static
+node scripts/serve.mjs 8090 / "$site"
 ```
 
 The world opens at **Original Painting View**, with the original Hybrid C sky. Use **WASD** or the arrow keys to start walking immediately as the lens opens to Walking View over 1.5 seconds. The browser's reduced-motion preference switches the lens immediately. Drag the canvas to look around. Walk at **3.8 m/s** or hold either **Shift** key for **5.7 m/s**. **Original Painting View** restores the 49.5° painting lens, starting pose and orientation, and clears held input while preserving practice and settings. Open the world at [localhost:8090](http://localhost:8090/).
@@ -51,10 +53,10 @@ Qingming opens at the instructor-selected **C2 Refined — Lower Framing**, with
 
 The page starts on WebGL 2. The Settings link **Try C / WebGPU** opens C's bounded TSL comparison. Diagnostics reports the actual backend. To force the TSL WebGL 2 path for comparison, open [the TSL/WebGL 2 preview](http://localhost:8090/?backend=tsl-webgl). Open [the fixed, paused proof frame](http://localhost:8090/?frame=painting&motion=off) for direct visual comparison.
 
-## Serve RC2 in a nested directory
+## Serve v1.1.0 in a nested directory
 
 ```powershell
-node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ .review-output/phase-15/rc2/static
+node scripts/serve.mjs 8091 /course/digital-electronics/into-the-paintings/ "$site"
 ```
 
 The isolated static root includes exact Three.js modules and their license under `vendor/three/`. Pass `/` as the mount to serve at the root. Keep temporary coursework in an isolated copy. The upper-right artwork link opens the selected painting's reference in a separate tab. [Nested test entry](http://localhost:8091/course/digital-electronics/into-the-paintings/) · [Qing Court handscroll at the National Palace Museum](https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000988) · [The Starry Night at MoMA](https://www.moma.org/collection/works/79802)
@@ -73,7 +75,7 @@ Walk under the red arch, skirt the planted rock and turn through the green gate 
 
 [繁體中文驗收與快速入口](docs/phase-12c4g-instructor-review.md) · [Changes and checks](docs/phase-12c4g-results.md) · [Reading the painting](docs/phase-12c4g-artwork.md) · [Plan and paths](docs/research/qingming-riverside/phase-12c4g-garden.svg) · [Inventory](docs/phase-12c4g-assets.md) · [Costs](docs/phase-12c4g-performance.md)
 
-Use the current [manual instructions](docs/phase-15-rc2-instructor-review.md) to visit the palace. The ordinary build uses the independent diagram. Keep the research site, all reference images and the comparison atlas private.
+Use the [RC2 review routes](docs/phase-15-rc2-instructor-review.md) to visit the palace. The ordinary build uses the independent diagram. Keep the research site, all reference images and the comparison atlas private.
 
 ## R4 · Timber crossing and working waterfront
 
